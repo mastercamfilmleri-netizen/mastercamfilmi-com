@@ -1,0 +1,21 @@
+name: Siteyi ac
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ac.yml']
+permissions:
+  contents: write
+jobs:
+  ac:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo "afd36c9130edd13af2568d34af93f8e86f2a6265fbb13d35bd01d24d5146c2d8  site.zip" | sha256sum -c
+          unzip -qo site.zip
+          rm site.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Master Cam Filmi yeni site: 48 sayfa"
+          git push
