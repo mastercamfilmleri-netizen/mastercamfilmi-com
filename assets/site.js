@@ -1,0 +1,5 @@
+if(document.getElementById('cam')){const M={yok:['Film yok. Yaklaşan herkes içeriyi görür.','Lamba yanınca oda vitrin gibi görünür.'],aynali:['Dışarıdan ayna gibi. Siz içeriden dışarıyı görürsünüz.','Lamba yandı, ayna etkisi bitti. Gece için perde gerekir.'],buzlu:['Işık girer, görüntü girmez.','Değişmez, yine görünmez. Yalnız siz de dışarıyı göremezsiniz.'],gunes:['Isı ve parlama azalır, içerisi zor seçilir.','Lamba yanınca içerisi görünür.'],seritli:['Göz hizası kapanır, aralardan ışık geçer.','Kısmi gizlilik sürer.']};
+const c=document.getElementById('cam'),b=[...document.querySelectorAll('[data-s]')],g=document.getElementById('gg'),s=document.getElementById('son');
+function ciz(){const n=c.classList.contains('gece');b.forEach(x=>x.setAttribute('aria-pressed',x.dataset.s==c.dataset.f));s.textContent=(n?'Gece: ':'Gündüz: ')+M[c.dataset.f][+n];g.textContent=n?'Gündüze çevir':'Geceye çevir'}
+b.forEach(x=>x.onclick=()=>{c.dataset.f=x.dataset.s;ciz()});g.onclick=()=>{c.classList.toggle('gece');ciz()};ciz();
+}

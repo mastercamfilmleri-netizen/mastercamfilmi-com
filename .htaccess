@@ -1,0 +1,96 @@
+# Master Cam Filmi - eski WordPress adresleri 404 vermesin
+DirectoryIndex index.html
+DirectorySlash On
+Options -Indexes
+ErrorDocument 404 /404.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^(.*)$ https://www.mastercamfilmi.com/$1 [R=301,L]
+RewriteCond %{HTTP_HOST} ^mastercamfilmi\.com$ [NC]
+RewriteRule ^(.*)$ https://www.mastercamfilmi.com/$1 [R=301,L]
+RewriteCond %{THE_REQUEST} \s/index\.(php|html)
+RewriteRule ^index\.(php|html)$ / [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id|cat|attachment_id|s)= [NC]
+RewriteRule ^$ /? [R=301,L]
+RewriteRule ^tag/disaridan-gostermeyen-cam-filmi(/.*)?$ /disaridan-gostermeyen-cam-filmi/ [R=301,L]
+RewriteRule ^tag/atasehir-cam-filmi-yapan-yerler(/.*)?$ /atasehir-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/cekmekoy-cam-filmi-yapan-yerler(/.*)?$ /cekmekoy-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/umraniye-cam-filmi-yapan-yerler(/.*)?$ /umraniye-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/kadikoy-cam-filmi-yapan-yerler(/.*)?$ /kadikoy-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/maltepe-cam-filmi-yapan-yerler(/.*)?$ /maltepe-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/iceriyi-gostermeyen-cam-filmi(/.*)?$ /iceriyi-gostermeyen-cam-filmi/ [R=301,L]
+RewriteRule ^tag/kartal-cam-filmi-yapan-yerler(/.*)?$ /kartal-cam-filmi-cam-filmi-fiyatlari/ [R=301,L]
+RewriteRule ^tag/atasehir-cam-filmi-fiyatlari(/.*)?$ /atasehir-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/cekmekoy-cam-filmi-fiyatlari(/.*)?$ /cekmekoy-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/umraniye-cam-filmi-fiyatlari(/.*)?$ /umraniye-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/fabrika-cam-filmi-fiyatlari(/.*)?$ /fabrika-cam-filmi/ [R=301,L]
+RewriteRule ^tag/kadikoy-cam-filmi-fiyatlari(/.*)?$ /kadikoy-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/maltepe-cam-filmi-fiyatlari(/.*)?$ /maltepe-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/kartal-cam-filmi-fiyatlari(/.*)?$ /kartal-cam-filmi-cam-filmi-fiyatlari/ [R=301,L]
+RewriteRule ^tag/bina-cam-filmi-fiyatlari(/.*)?$ /bina-cam-filmi/ [R=301,L]
+RewriteRule ^tag/gunes-kontrol-cam-filmi(/.*)?$ /gunes-kontrol-cam-filmi/ [R=301,L]
+RewriteRule ^tag/isi-yalitimli-cam-filmi(/.*)?$ /isi-yalitimli-cam-filmi/ [R=301,L]
+RewriteRule ^tag/ayna-efektli-cam-filmi(/.*)?$ /aynali-cam-filmi/ [R=301,L]
+RewriteRule ^tag/aynali-gizlilik-filmi(/.*)?$ /aynali-cam-filmi-ozellikleri-ve-faydalari/ [R=301,L]
+RewriteRule ^tag/endustriyel-cam-filmi(/.*)?$ /fabrika-cam-filmi/ [R=301,L]
+RewriteRule ^tag/cam-filmi-uygulamasi(/.*)?$ /pencere-cam-filmi/ [R=301,L]
+RewriteRule ^tag/mahremiyet-cam-filmi(/.*)?$ /mahremiyet-cam-filmi/ [R=301,L]
+RewriteRule ^tag/cam-filmi-fiyatlari(/.*)?$ /isi-kesen-cam-filmi-modelleri-ve-fiyatlari/ [R=301,L]
+RewriteRule ^tag/dis-cephe-cam-filmi(/.*)?$ /bina-cam-filmi/ [R=301,L]
+RewriteRule ^tag/ev-mahremiyet-filmi(/.*)?$ /mahremiyet-cam-filmi/ [R=301,L]
+RewriteRule ^tag/isi-kesen-cam-filmi(/.*)?$ /isi-kesen-cam-filmi/ [R=301,L]
+RewriteRule ^tag/tek-yonlu-cam-filmi(/.*)?$ /disaridan-gostermeyen-cam-filmi/ [R=301,L]
+RewriteRule ^tag/atasehir-cam-filmi(/.*)?$ /atasehir-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/cekmekoy-cam-filmi(/.*)?$ /cekmekoy-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/umraniye-cam-filmi(/.*)?$ /umraniye-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/fabrika-cam-filmi(/.*)?$ /fabrika-cam-filmi/ [R=301,L]
+RewriteRule ^tag/kadikoy-cam-filmi(/.*)?$ /kadikoy-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/maltepe-cam-filmi(/.*)?$ /maltepe-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteRule ^tag/aynali-cam-filmi(/.*)?$ /aynali-cam-filmi/ [R=301,L]
+RewriteRule ^tag/kartal-cam-filmi(/.*)?$ /kartal-cam-filmi-cam-filmi-fiyatlari/ [R=301,L]
+RewriteRule ^tag/plaza-cam-filmi(/.*)?$ /bina-cam-filmi/ [R=301,L]
+RewriteRule ^tag/bina-cam-filmi(/.*)?$ /bina-cam-filmi/ [R=301,L]
+RewriteRule ^tag/gizlilik-filmi(/.*)?$ /mahremiyet-cam-filmi/ [R=301,L]
+RewriteRule ^tag/ev-cam-filmi(/.*)?$ /ev-cam-filmi/ [R=301,L]
+RewriteRule ^tag/aynali-film(/.*)?$ /aynali-cam-filmi/ [R=301,L]
+RewriteRule ^tag(/.*)?$ /blog/ [R=301,L]
+RewriteRule ^category/cam-filmi(/.*)?$ /hizmetlerimiz/ [R=301,L]
+RewriteRule ^category(/.*)?$ /blog/ [R=301,L]
+RewriteRule ^testimonial(/.*)?$ /referanslar/ [R=301,L]
+RewriteRule ^author(/.*)?$ /hakkimizda/ [R=301,L]
+RewriteRule ^(comments/)?feed(/.*)?$ /blog/ [R=301,L]
+RewriteRule ^(blog/)?page/[0-9]+/?$ /blog/ [R=301,L]
+RewriteRule ^(sitemap_index|wp-sitemap|[a-z_]+-sitemap)[a-z0-9-]*\.xml$ /sitemap.xml [R=301,L]
+RewriteRule ^[0-9]{4}(/[0-9]{1,2}){0,2}/?$ /blog/ [R=301,L]
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^[0-9]{4}/[0-9]{2}/[0-9]{2}/([a-z0-9-]+)(/.*)?$ /$1/ [R=301,L]
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^([a-z0-9-]+)/(feed|amp|page/[0-9]+|[0-9]+)/?$ /$1/ [R=301,L]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^atasehir-cam-filmi[a-z0-9-]*/?$ /atasehir-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^cekmekoy-cam-filmi[a-z0-9-]*/?$ /cekmekoy-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^kadikoy-cam-filmi[a-z0-9-]*/?$ /kadikoy-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^maltepe-cam-filmi[a-z0-9-]*/?$ /maltepe-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^umraniye-cam-filmi[a-z0-9-]*/?$ /umraniye-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^uskudar-cam-filmi[a-z0-9-]*/?$ /uskudar-cam-filmi-cam-filmi-uzmani/ [R=301,L]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^kartal-cam-filmi[a-z0-9-]*/?$ /kartal-cam-filmi-cam-filmi-fiyatlari/ [R=301,L]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^kagithane-cam-filmi[a-z0-9-]*/?$ /kagithane-cam-filmi-cam-filmi-modelleri/ [R=301,L]
+RewriteRule ^cam-filmi-fiyatlari[a-z0-9-]*/?$ /isi-kesen-cam-filmi-modelleri-ve-fiyatlari/ [R=301,L]
+RewriteRule ^balkon-cam-filmi/?$ /balkon-cam-filmi-fiyatlari/ [R=301,L]
+</IfModule>
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/webp "access plus 1 year"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType text/css "access plus 7 days"
+</IfModule>
