@@ -2,4 +2,4 @@ if(document.getElementById('cam')){const M={yok:['Film yok. Yaklaşan herkes iç
 const c=document.getElementById('cam'),b=[...document.querySelectorAll('[data-s]')],g=document.getElementById('gg'),s=document.getElementById('son');
 function ciz(){const n=c.classList.contains('gece');b.forEach(x=>x.setAttribute('aria-pressed',x.dataset.s==c.dataset.f));s.textContent=(n?'Gece: ':'Gündüz: ')+M[c.dataset.f][+n];g.textContent=n?'Gündüze çevir':'Geceye çevir'}
 b.forEach(x=>x.onclick=()=>{c.dataset.f=x.dataset.s;ciz()});g.onclick=()=>{c.classList.toggle('gece');ciz()};ciz();
-}
+}(()=>{const M=[...document.querySelectorAll('.mi')],k=x=>M.forEach(m=>{const a=m===x;m.classList.toggle('ac',a);m.firstElementChild.setAttribute('aria-expanded',a)});M.forEach(m=>{const b=m.firstElementChild;b.onclick=()=>k(m.classList.contains('ac')&&!m.fare?null:m);m.onpointerenter=e=>{if(e.pointerType=='mouse'){k(m);m.fare=1;setTimeout(()=>m.fare=0,300)}};m.onpointerleave=e=>{if(e.pointerType=='mouse')k(null)}});document.addEventListener('keydown',e=>{if(e.key=='Escape')k(null)});document.addEventListener('click',e=>{if(!e.target.closest('.mi')||e.target.closest('.pn a'))k(null)})})();
