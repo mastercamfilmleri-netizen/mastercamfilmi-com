@@ -1,0 +1,114 @@
+@Gaziosmanpaşa|gaziosmanpasa|Avrupa|ev|Eyüpsultan,Sultangazi,Bayrampaşa,Esenler
+L Yenilenen binalar, eğimli sokaklar ve kalabalık caddeler. Gaziosmanpaşa'da cam filmi seçimi binanın eski ya da yeni olmasına göre değişir.
+D Gaziosmanpaşa cam filmi: yeni binalar, eğimli sokaktaki daireler ve cadde dükkânları için gizlilik ve güneş filmi rehberi.
+N Yenilenen apartman, cadde mağazası|Eğim ve üstten bakış
+# Yenilenen binada cam filmi
+Kentsel dönüşümle yapılan binalarda pencere eskisine göre büyüktür. Büyük cam ferahlık getirir, ama taşınınca perdeyi hiç açamadığınızı fark edebilirsiniz. Eve yerleştikten sonra birkaç gün yaşayıp hangi saatte rahatsız olduğunuzu görmek, taşınmadan karar vermekten iyidir. Yeni çift camın özelliklerini müteahhitten isteyin.
+# Eğimli sokakta Gaziosmanpaşa daireleri
+Yokuşta karşı binanın girişi sizin üçüncü katınızla aynı hizada olabilir. Yukarıdan bakan biri pencerenin alt bandının üstünden içeriyi görür. Bu durumda göz hizası bandı işe yaramaz, tam boy çözüm gerekir. Karar için pencerenin önünde ayakta durun ve sizi görebilecek en yüksek noktayı bulun.
+# Mağaza ve klinikler için film
+Cadde üzerindeki mağazalarda akşam vitrini aydınlıktır, dolayısıyla içerisi zaten görünmelidir. Film burada saklamak için değil, düzenlemek için kullanılır. Kasa arkasına desenli film, kapıya kumlama isim iyi bir başlangıçtır. Diş hekimi ve güzellik merkezi gibi iş yerlerinde ise koltuğun bulunduğu cama tam boy buzlu film gerekir.
+# Uygulamadan sonraki ilk hafta
+Film altında kalan nem camın dışına doğru yavaşça çıkar. Bu sürede hafif bulanıklık ve küçük su cepleri görülebilir. Cam silmek, bant yapıştırmak ve pencere kenarına bastırmak doğru değildir. Birkaç hafta sonra hâlâ geçmeyen kabarcık ya da kenar açılması varsa fotoğrafla bildirin.
+* Üstten görünen oda|Tam boy buzlu film.|buzlu
+* Yeni binada güney salon|Güneş kontrol filmi.|gunes-kontrol
+* Klinik ön camı|Işığı geçiren mat film.|isyeri
+* Mağaza kasa arkası|Desenli film.|dekoratif
+? Yeni binada camın garantisi bozulur mu?|Üreticinin şartına bağlıdır. Garanti belgesini okuyun ya da cam firmasına film uygulanacağını sorun.
+? Film kabarcığı ne zaman geçer?|Su kaynaklı küçük izler kuruma ile kaybolur. Süre mevsime ve filme göre değişir.
+? Gaziosmanpaşa'da hafta sonu uygulama olur mu?|Uygun gün iş yoğunluğuna göre belirlenir. Tercih ettiğiniz günü teklif mesajına yazın.
+@Güngören|gungoren|Avrupa|isyeri|Bağcılar,Esenler,Bahçelievler,Zeytinburnu
+L Merter'in tekstil mağazaları ve Güngören'in sık apartmanları. Bu küçük ilçede cam filmi hem kumaşı hem mahremiyeti korumak için istenir.
+D Güngören cam filmi: Merter showroomları, tekstil mağazaları ve daireler için solmayı yavaşlatan ve gizlilik sağlayan filmler.
+N Tekstil showroomu, apartman|Solan ürün ve karşı bina
+# Merter'de vitrin ve showroom cam filmi
+Vitrindeki kumaş haftalarca aynı yerde durur. Önce omuz ve kat yerlerinde renk farkı başlar. Morötesi ışığı kesen şeffaf film bu süreci yavaşlatır ve ürünün rengini fazla değiştirmez. Yine de solma görünür ışık ve ısıdan da kaynaklanır. Film taktırdıktan sonra bile vitrin ürününü düzenli değiştirmek gerekir.
+# Model gizliliği için buzlu film
+Toptancılar yeni sezon ürününün yoldan fotoğraflanmasını istemez. Tasarım ve numune odası camına tam boy buzlu film bu sorunu çözer. Ön cephede ise geniş kumlama yüzey içinde yalnızca marka adını şeffaf bırakmak hem gizler hem dikkat çeker. Kesim yapılmadan önce yazının ters mi düz mü okunacağını kontrol edin.
+# Güngören'de daireler için cam filmi
+İlçe yüz ölçümü olarak küçüktür ve yapılaşma sıktır. Apartman aralığına bakan pencerede manzara beklentisi yoktur. Mutfakta alt yarıyı, banyoda tamamını kaplamak yaygın bir çözümdür. Işık azsa beyaz tonlu mat film, gri tonluya göre odayı daha aydınlık hissettirir.
+# Tekstil atölyesinde uygulama günü
+Kumaş tozu havada uzun süre kalır ve ıslak filme yapışır. Kesim masasının bulunduğu katta uygulama, makineler kapandıktan ve zemin silindikten sonra yapılmalıdır. Mümkünse pazar ya da resmî tatil seçin. Cam önündeki top kumaşların kaldırılması işin süresini belirgin biçimde kısaltır.
+* Merter vitrini|Solmayı yavaşlatan şeffaf film.|gunes-kontrol
+* Numune odası|Tam boy buzlu film.|buzlu
+* Showroom kapısı|İçi şeffaf harfli kumlama.|kumlama
+* Aralığa bakan mutfak|Alt yarıda mat film.|ev
+? Film vitrindeki kumaşın solmasını tamamen önler mi?|Hayır, yavaşlatır. Işık, ısı, boya kalitesi ve süre de etkilidir.
+? Şeffaf film dışarıdan belli olur mu?|Yakından bakınca kenarı görülebilir. Vitrin mesafesinden bakıldığında az fark edilir.
+? Merter'deki mağazaya mesai dışında gelinir mi?|Çalışma saatini teklif sırasında konuşabiliriz. Bina giriş kuralını da bildirmeniz gerekir.
+@Küçükçekmece|kucukcekmece|Avrupa|bina|Avcılar,Bakırköy,Bahçelievler,Başakşehir
+L Göl manzaralı siteler, Halkalı'nın yeni blokları ve Sefaköy'ün iş yerleri için Küçükçekmece'de cam filmi rehberi.
+D Küçükçekmece cam filmi: Halkalı ve Atakent siteleri, Sefaköy iş yerleri ve göl manzaralı daireler için film seçimi.
+N Büyük site, iş yeri, göl manzarası|Göl parlaması ve geniş cephe
+# Halkalı ve Atakent sitelerinde cam filmi
+Çok bloklu sitelerde daireler aynı planı tekrar eder. Bu, komşunuzun yaptırdığı filmi yerinde görme şansı verir. Örneği öğle ve akşam olmak üzere iki kez izleyin. Kendi dairenizin yönü farklıysa sonuç da farklı olur. Komşudaki açık ton size yetmeyebilir ya da onun koyu tonu sizde odayı karartabilir.
+# Göl manzaralı dairede parlama
+Küçükçekmece Gölü'ne bakan camlarda akşamüstü ışık alçaktan ve parlak gelir. Bu saatte balkon kapısının önünde oturmak zorlaşır. Güneş kontrol filmi parlaklığı düşürür, renkleri bir miktar değiştirir. Mavi tonları soğutmayan nötr bir seçenek, göl görüntüsünü daha doğal bırakır. Renk farkını beyaz bir kâğıtla test edebilirsiniz.
+# Sefaköy ve Florya sınırında iş yeri cam filmi
+Ana yol üstündeki iş yerlerinde tozlu cam, güzel tasarımı bile solgun gösterir. İç yüze uygulanan kumlama yazı temizlik sırasında aşınmaz. Küçük üretim yapan firmalarda sokağa bakan camın alt yarısını kapatmak yeterlidir. Yangın çıkışı ve acil kapı camlarında yönlendirme yazısını film ile örtmeyin.
+# Yapı yönetimi için bina cam filmi
+Ortak merdiven, lobi ve sığınak giriş camları genellikle unutulur. Lobide güneş alan geniş cam, danışma görevlisini gün boyu zorlar. Burada açık tonlu güneş filmi kullanılabilir. Merdiven sahanlığındaki camın karşı daireyi göstermesi durumunda mat film uygundur. Bu işler ortak alan sayıldığından karar defterine yazılmalıdır.
+* Göl cephesi|Nötr tonlu güneş filmi.|gunes-kontrol
+* Site lobisi|Açık tonlu film.|bina
+* Merdiven sahanlığı|Işığı geçiren mat film.|buzlu
+* Sefaköy ofis camı|İç yüze kumlama yazı.|kumlama
+? Film renkleri değiştirir mi?|Her filmin az ya da çok bir tonu vardır. Beyaz kâğıdı camın arkasına tutarak farkı görebilirsiniz.
+? Küçükçekmece'de site için toplu teklif alınır mı?|Alınır. Blok sayısı, daire tipleri ve cam ölçüleriyle yazmanız yeterlidir.
+? Ortak alana film için kim karar verir?|Yapının yönetim planına bakılır. Çoğunlukla yönetim ya da kat malikleri kurulu kararı istenir.
+@Silivri|silivri|Avrupa|ev|Çatalca,Büyükçekmece,Beylikdüzü,Arnavutköy
+L Sahil yazlıkları, çiftlik evleri ve sanayi tesisleri. Silivri'de cam filmi yaz gelmeden konuşulursa seçim ve takvim rahat olur.
+D Silivri cam filmi: Selimpaşa ve Gümüşyaka yazlıkları, çiftlik evleri ve fabrikalar için güneş ve gizlilik filmi seçimi.
+N Yazlık, çiftlik evi, tesis|Yaz güneşi ve sezonluk kullanım
+# Silivri'de yazlık için cam filmi
+Selimpaşa, Kumburgaz sınırı ve Gümüşyaka boyunca uzanan siteler yazın dolar, kışın boşalır. Haziran geldiğinde herkes aynı anda ölçü ister. İşi nisan ya da mayısta planlamak hem gün seçmeyi hem kuruma süresini kolaylaştırır. Sezon içinde uygulama yaptıracaksanız güneşin cama doğrudan vurmadığı saatler tercih edilir.
+# Bahçe katında mahremiyet
+Yazlık sitede sahile inen yol çoğu zaman bahçe duvarının hemen önünden geçer. Mayolu ve ıslak hâlde eve giren aile için salonun görünmemesi önemlidir. Aynalı film gündüz bu saatlerde iyi çalışır. Dış duş, soyunma ve alt kat banyosunun camında ise yalnızca buzlu film düşünülmelidir.
+# Ortaköy ve Değirmenköy tarafındaki tesisler
+İç kesimde fabrika, depo ve tarım işletmeleri bulunur. İdari binanın güney camları gölgesizdir. Film, çalışanların kartonla cam kapatma alışkanlığını ortadan kaldırabilir. Karton camı içeriden ısıtır ve bazı camlarda çatlama riskini artırır, bu nedenle kalıcı çözüm değildir. Film öncesi camın üstündeki bant izleri temizlenmelidir.
+# Rüzgâr ve kum alan camlar
+Kıyıda rüzgârın taşıdığı kum, camın dış yüzünü zamanla çizebilir. Mümkünse filmi iç yüze uygulatın. Dış uygulama gerekiyorsa buna uygun üretilmiş ürün seçilmelidir. Yazlığı kapatırken panjuru indirin ve filmli camın önüne ısıyı hapseden kalın köpük koymayın.
+* Sahil yoluna bakan salon|Gündüz gizleyen aynalı film.|aynali
+* Alt kat banyosu|Tam boy buzlu film.|buzlu
+* Tesis idari ofisi|Güneş kontrol filmi.|ofis
+* Kapalı balkon|Güneş alan panellere film.|balkon
+? Silivri uzak diye fiyat artar mı?|Yol, cam adedi ve işin süresi birlikte değerlendirilir. Metrekare fiyatları 500 TL + KDV'den başlar.
+? Cama karton koymak neden sakıncalı?|Cam ile karton arasında ısı birikir. Özellikle ısı kontrollü ya da kenarı kusurlu camda çatlama riski artar.
+? Yazlığı kışın kapatırken ne yapmalıyım?|Camı temiz ve kuru bırakın, evi ara sıra havalandırın. Film için ayrıca bir işlem gerekmez.
+@Sultangazi|sultangazi|Avrupa|ev|Gaziosmanpaşa,Esenler,Başakşehir,Eyüpsultan
+L Sık apartmanlar, küçük sanayi ve yeni konut alanları. Sultangazi'de cam filmi için en doğru başlangıç, camın kime baktığını bulmaktır.
+D Sultangazi cam filmi: apartman, dükkân ve atölye camları için buzlu, aynalı ve güneş kontrol filmi. Ölçü gönderip teklif alın.
+N Apartman, atölye, yeni konut|Yakın bina ve öğle güneşi
+# Sultangazi'de evde hangi cam filmi?
+Bir dairede dört ayrı pencerenin dört ayrı derdi olabilir. Salon caddeye, mutfak aralığa, yatak odası komşu balkona, banyo merdiven boşluğuna bakar. Tek ürün seçip hepsine uygulamak ucuz görünür ama birinde ışığı, birinde gizliliği kaybettirir. Oda oda liste yapın ve her satıra yalnızca bir şikâyet yazın.
+# Üst katlarda öğle güneşi
+En üst kat hem çatıdan hem camdan ısınır. Film yaptırdıktan sonra sıcaklık hâlâ yüksekse sebep büyük olasılıkla çatı yalıtımıdır. Bunu önceden bilmek boşa harcamayı önler. Elinizi öğle saatinde cama ve tavana yaklaştırın, hangisinin daha çok ısı verdiğini hissedebilirsiniz. Cam ağır basıyorsa güneş kontrol filmi doğru adımdır.
+# Küçük sanayide iş yeri cam filmi
+Oto servis, mobilya ve metal işleri yapan dükkânlarda ön cam çabuk kirlenir. Açık renk mat film kiri ve parmak izini şeffaf camdan daha az belli eder. Müşteri kabul masasının önünü açık, malzeme rafının önünü kapalı bırakmak dükkânı düzenli gösterir.
+# Gazi ve Cebeci çevresinde dükkân camı
+Mahalle dükkânında müşteri tanıdıktır, ama akşam kapandıktan sonra içerideki ürünün görünmesi istenmeyebilir. Aynalı film karanlık dükkânda ve aydınlık sokakta gece de bir ölçüde yansıma verir. Yine de güvenlik için kepenk ve alarmın yerini tutmaz.
+* Komşu balkona bakan yatak odası|Buzlu film.|buzlu
+* Üst kat salon|Güneş kontrol filmi.|gunes-kontrol
+* Servis dükkânı|Raf önüne mat kumlama.|isyeri
+* Caddeye bakan salon|Gündüz aynalı film.|aynali
+? Her odaya ayrı film seçmek pahalı mı?|Çoğu zaman hayır, çünkü ihtiyaç olmayan camı kaplamazsınız. Teklifte camlar ayrı ayrı yazılabilir.
+? Film yangında tehlikeli mi?|Kaçış yollarındaki camlarda yapının yangın kurallarına uyulmalıdır. Bu alanlar için ürün belgesini isteyin.
+? Sultangazi için ölçüyü kendim alabilir miyim?|Evet. Camın görünen enini ve boyunu santimetre olarak yazın, kesin ölçü uygulamadan önce kontrol edilir.
+@Zeytinburnu|zeytinburnu|Avrupa|gunes-kontrol|Fatih,Bakırköy,Bayrampaşa,Güngören
+L Kazlıçeşme'nin sahil kuleleri, deri mağazaları ve mahalle apartmanları. Zeytinburnu'nda cam filmi üç ayrı ihtiyaca cevap verir.
+D Zeytinburnu cam filmi: sahil rezidansları, deri mağazaları ve apartman daireleri için güneş, solma ve gizlilik filmi.
+N Sahil rezidansı, mağaza, apartman|Marmara güneşi ve ürün solması
+# Kazlıçeşme'de deniz manzaralı cam filmi
+Sahildeki yüksek yapılarda güney ve batı cephesi hiçbir engel olmadan güneş alır. Bu dairelerde asıl soru hangi manzaradan ne kadar vazgeçeceğinizdir. Koyu ton ısıda daha etkili, akşam görüntüsünde daha zayıftır. Seçici filmler görünür ışığı daha çok geçirip ısıyı azaltmaya çalışır, fiyatları ise genelde daha yüksektir. İki seçeneği teklifte yan yana isteyin.
+# Zeytinburnu'nda deri ve tekstil mağazaları
+Deri, doğrudan güneşte renk ve nem kaybeder. Vitrinde sergilenen ceketin bir omzu birkaç haftada farklı görünebilir. Morötesi ışığı kesen film ve düzenli ürün değişimi birlikte kullanılmalıdır. Vitrin spotlarının ısısı da deriyi yorar. Yalnızca camı kaplatmak, içerideki güçlü spot sürerken beklenen sonucu vermez.
+# Mahalle apartmanlarında gizlilik
+Telsiz, Çırpıcı ve çevresinde sokaklar dar, zemin katlar doludur. Zemin kattaki evin penceresi park eden araca bile yakındır. Burada gece de çalışan buzlu film önerilir. Demir korkuluklu pencerede uygulama içeriden yapılabildiği için korkuluğu sökmek çoğu zaman gerekmez.
+# Muayenehane ve hastane çevresi
+Merkezefendi tarafında sağlık alanında çalışan pek çok ofis bulunur. Kan alma, muayene ve danışma alanlarının camı farklı düzenlenmelidir. Danışma açık, muayene tam kapalı, bekleme alanı yarı kapalı olabilir. Aynı desenin farklı yükseklikte kullanılması mekânı bütün gösterir.
+* Sahil dairesi|Seçici güneş kontrol filmi.|gunes-kontrol
+* Deri mağazası vitrini|Açık tonlu, solmayı yavaşlatan film.|isyeri
+* Zemin kat penceresi|Gece de gizleyen buzlu film.|buzlu
+* Muayene odası|Desenle uyumlu tam boy film.|dekoratif
+? Seçici film ile koyu film arasındaki fark nedir?|Koyu film ışığı da belirgin azaltır. Seçici film ışığı daha çok geçirirken ısıyı azaltmayı hedefler.
+? Demir parmaklıklı pencereye film olur mu?|İçeriden uygulandığı için genellikle olur. Kanat açılmıyorsa fotoğrafla gösterin.
+? Zeytinburnu'nda deri ürünler için film yeterli mi?|Yardımcı olur, tek başına yetmez. Ürünü döndürün ve spot ısısını azaltın.

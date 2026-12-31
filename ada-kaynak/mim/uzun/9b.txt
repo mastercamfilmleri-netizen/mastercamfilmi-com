@@ -1,0 +1,6 @@
+@+ofis
+### Ölçüyü alan ile kararı veren aynı kişi olsun
+Ofis filminde yanlış anlaşılma çoğunlukla iki kişinin ayrı liste göndermesinden çıkar. Ölçü, oda adı ve istenen uygulamayı tek kişi toplasın, son listeyi de o onaylasın. Böylece bir odaya iki kez film kesilmez, bir diğeri de unutulmaz.
+@+isyeri
+### Kartvizit, tabela ve cam aynı şeyi söylesin
+Camda eski telefon, kartvizitte yeni telefon varsa müşteri hangisini arayacağını bilemez. Cam yazısını değiştireceğiniz gün internet sitenizdeki, haritadaki ve faturadaki bilgileri de aynı listeyle karşılaştırın. Küçük bir adres farkı bile yeni müşteriyi yanlış kapıya gönderebilir.

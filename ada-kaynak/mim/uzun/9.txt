@@ -1,0 +1,24 @@
+@+buzlu
+### Mat yüzeyde küçük onarım
+Bez takıldığında köşede açılan küçük bir kenar yapıştırıcı sürülerek düzeltilmemelidir. Yapıştırıcı mat dokuyu parlatır ve leke bırakır. Kenarı çekmeden fotoğraflayın, uzunluğunu yazın. Bazen kısa bir kenar düzeltmesi yeterli olur, bazen o camın filmi yenilenir.
+@+kumlama
+## Yazım hatasını kesimden önce bulmak
+Metni bir kez de sondan başa doğru okuyun. Göz, alıştığı firma adını düzgün sanıp eksik harfi atlayabilir. Türkçe karakterleri ayrıca kontrol edin. Seçilen yazı karakterinde ş, ğ ve İ harfi yoksa program bunları başka bir karakterle değiştirebilir ve camda uyumsuz görünür. Onayı büyük harfli son metin üzerinden verin.
+@+iceriyi-gostermeyen
+### Kamera ve kapı zili bulunan evler
+Görüntülü zil kapının dışını gösterir, bu yüzden kapı camını şeffaf tutma zorunluluğu azalabilir. Yine de elektrik kesildiğinde ya da cihaz çalışmadığında dışarıyı nasıl göreceğinizi düşünün. Mat kapıda küçük bir şeffaf aralık bırakmak bu durumda pratik bir önlemdir.
+@+balkon
+### Balkon için küçük bakım takvimi
+İlkbaharda rayları ve kenarları, yaz ortasında panelin hareketini, sonbaharda yağmur girişini kontrol edin. Üç kısa kontrol, film kenarındaki sorunu büyümeden gösterir. Fotoğrafı her seferinde aynı köşeden çekerseniz renkteki değişimi de fark edersiniz.
+@+ev
+## Taşınmadan önce son oda kontrolü
+Boş evde sesler ve ışık olduğundan güçlü gelir. Halı, perde ve kitaplık yerleştikten sonra cam da farklı görünür. Kesin ihtiyacı olan banyo ve sokak yatak odasını önce tamamlayın, salonun tonunu eşya geldikten sonra seçin. Böylece ilk gece rahat eder, manzaralı oda için aceleye gelmezsiniz. Evin bütün ölçülerini aynı listede tutmak ikinci siparişi kolaylaştırır.
+@+isyeri
+## Çalışanların yerinden bakmak
+Kasada, tezgâhta ve atölyede çalışan kişi camı müşteriden çok daha uzun görür. Gün boyu gölgede kalan bir bölmeyi koyulaştırmak onları yorabilir. Tasarımı onaylamadan önce örneği çalışma yerinden izletin. Kapıya gelen müşteriyi görmek, kargo aracını fark etmek ve güvenli çıkmak için hangi bölümün açık kalması gerektiğini en iyi onlar bilir.
+@+ofis
+## Küçük deneme, büyük karar
+Kattaki kırk camı konuşmadan önce bir toplantı odasını ve bir cephe camını tamamlayın. İki hafta boyunca kullananlardan kısa not isteyin. Oda karanlık mı, ekran rahat mı, kapıdan içerisi görünüyor mu? Cevaplar olumluysa aynı ürün kodu ve ölçüyle devam edin. Olumsuzsa yalnızca iki camı değiştirirsiniz, bütün ofisi değil.
+@+bina
+### Asansör duyurusunda ne yazmalı?
+Uygulama tarihi, katı, camın önünden kaldırılacak eşya ve aranacak kişi yeterlidir. Uzun teknik metin okunmaz. Kısa duyuruyu bir gün önce de yinelemek, kapalı oda yüzünden yarım kalan camların sayısını azaltır.

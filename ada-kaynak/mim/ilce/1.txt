@@ -1,0 +1,147 @@
+@Şişli|sisli|Avrupa|ofis|Kağıthane,Beşiktaş,Beyoğlu,Eyüpsultan
+L Plazada ekran parlaması, vitrinde güneş, bitişik apartmanda karşı pencere. Şişli'de her sokağın camı ayrı bir çözüm ister.
+D Şişli'de ofis, mağaza ve daireler için cam filmi. Mecidiyeköy, Nişantaşı ve Bomonti'de cam tipine göre seçim ve teklif.
+N Plaza, bitişik apartman, mağaza|Ekran parlaması ve karşı bina
+# Şişli'de cam filmi neden sorulur?
+Şişli'nin gündüz nüfusu, gece nüfusundan çok farklıdır. Mecidiyeköy ve Esentepe hattında binlerce kişi cam cepheli binalarda bilgisayar başında çalışır. Birkaç sokak ötede ise apartmanlar bitişik düzendedir ve karşı binanın penceresi salonunuzun tam önüne düşer. Bu yüzden ilçeden gelen isteklerin bir ucunda parlayan ekran, öbür ucunda kapalı duran perde vardır.
+# Mecidiyeköy ve Esentepe’de ofis cam filmi
+Cam cepheli bir katta güneş her masaya aynı saatte gelmez. Film seçmeden önce hangi cephede perdenin kaçta indiğini not edin. Güneş kontrol filmi, o cephede ısıyı ve parlamayı azaltırken manzarayı açık bırakır. Kat kiralıksa bina yönetiminin cephe kuralını baştan öğrenin. Çoğu plazada dışarıdan görünen ton değişikliği izne bağlıdır.
+# Nişantaşı ve Osmanbey’de vitrin cam filmi
+Vitrinde iki istek çarpışır: Ürün dışarıdan net görünsün, ama güneş kumaşı soldurmasın. Koyu bir film ilkini bozar. Burada açık tonlu, morötesi ışığı kesen bir film daha doğru olur. Solmayı tamamen durduran film yoktur, çünkü görünür ışık ve ısı da etkilidir. Film süreci yavaşlatır. Osmanbey'deki toptan showroomlarında ise giriş kapısına kumlama logo, prova bölümüne buzlu film sık kullanılan bir ikilidir.
+# Bomonti, Feriköy ve Kurtuluş’ta ev cam filmi
+Dar sokakta karşı komşuyla aranızda birkaç metre olabilir. Aynalı film gündüz içeriyi gizler, akşam lamba yanınca bu etki tersine döner. Akşam da görünmek istemiyorsanız pencerenin alt yarısına buzlu film uygulanabilir. Üst yarı açık kalınca oda karanlık olmaz. Bomonti'nin yeni kulelerinde ise geniş camlar öğleden sonra ısınır, orada öncelik gizlilikten çok güneş kontrolüdür.
+# Şişli’de cam filmi uygulama günü
+Halaskargazi çevresinde araçla yanaşmak zaman alır, bu yüzden randevu saatini ve yük asansörü iznini önceden netleştirmek işi hızlandırır. Camın önünde yaklaşık bir metrelik boş alan yeterlidir. Eski ahşap doğramalı binalarda macun ve boya kalıntısı temizliği uzatabilir, fotoğrafta doğramayı da gösterin.
+* Plaza cephesi|Ekran parlamasına karşı güneş kontrol filmi.|gunes-kontrol
+* Toplantı odası|Göz hizasında buzlu bant, üstü açık.|buzlu
+* Mağaza kapısı|Kumlama logo ve çalışma saati.|kumlama
+* Arka oda penceresi|Alt yarıda buzlu film, üstten ışık.|iceriyi-gostermeyen
+? Şişli'de plazada film için izin gerekir mi?|Dışarıdan görünen cephede genellikle bina yönetiminin onayı istenir. İç bölme camlarında çoğu zaman yalnızca kiracının kararı yeterlidir. Yine de sözleşmenize bakın.
+? Mağaza vitrinim kararır mı?|Açık tonlu film seçilirse vitrin belirgin biçimde kararmaz. Karar vermeden önce örneği camın üstünde gün ışığında görün.
+? Çalışma saatlerinde uygulama yapılabilir mi?|İş oda oda planlanabilir. Yoğun mağazalarda açılıştan önceki saatler daha rahattır, uygun saati teklif sırasında konuşun.
+@Kağıthane|kagithane|Avrupa|bina|Şişli,Beşiktaş,Eyüpsultan,Sarıyer
+L Merkezimiz Kağıthane'de, Hamidiye Mahallesi'nde. Cendere'nin yeni ofislerinden eski mahalle apartmanlarına kadar cam filmi seçimini burada anlattık.
+D Kağıthane'de merkezi bulunan Ada Cam Filmi. Cendere ofisleri, Seyrantepe siteleri ve evler için film seçimi ve teklif.
+N Yeni ofis, site, eski apartman|Batı güneşi ve yakın binalar
+# Kağıthane cam filmi merkezimiz
+Ada Cam Filmi'nin merkezi Hamidiye Mahallesi, Çetinkaya Sokak No: 4 adresindedir. Kağıthane'de oturuyor ya da çalışıyorsanız film örneklerini konuşmak için en kısa yol merkezi aramaktır. Gelmeden önce haber verin ki camınıza uygun örnekler hazır olsun.
+# Cendere’de ofis ve bina cam filmi
+Dere boyundaki eski sanayi alanlarının yerini son yıllarda ofisler ve karma projeler aldı. Bu binaların ortak yanı, tabandan tavana inen geniş camlardır. Geniş cam bol ışık verir, ama öğleden sonra klimayı da zorlar. Yeni binalarda cam çoğunlukla ısı kontrollü çift camdır. Film seçerken camın kaplamasını bilmek gerekir, çünkü her film her cama uygulanmaz. Bina teslim dosyasında cam bilgisi varsa fotoğrafını gönderin.
+# Yamaçtaki dairede güneş ve gizlilik
+Kağıthane bir vadi ilçesidir. Bir yamaçtaki daire sabah güneşini doğrudan alırken karşı yamaç öğleden sonra ısınır. Eğimden dolayı üst sokaktan alt katın içi, alt sokaktan üst katın balkonu görünebilir. Yalnızca kata bakarak karar vermeyin. Camın önünde durup nereden göründüğünüzü kontrol edin. Yukarıdan bakılıyorsa pencerenin üst bölümü de kapatılmalıdır.
+# Seyrantepe ve Çağlayan’da iş yeri cam filmi
+Atölye, matbaa ve küçük ofislerin olduğu sokaklarda istek genellikle nettir: Girişte tabela yerine geçen kumlama yazı, içeride muhasebe odasına buzlu film. Çağlayan çevresindeki hukuk bürolarında görüşme odasının dışarıdan okunmaması önemlidir. Göz hizasında buzlu bant, evrakı ve yüzleri gizlerken koridorun ışığını korur.
+# Eski apartmanda cam filmi uygulaması
+Eski tek camlı pencerelerde film uygulaması çoğu zaman sorunsuzdur, ancak film ısı yalıtım camının yerini tutmaz. Kışın camdan gelen soğuktan şikâyetçiyseniz önce doğramanın hava kaçırıp kaçırmadığına bakın. Biz yazın güneşini ve bakışı azaltan bölümü çözeriz, doğrama sorununu filmle örtmeyi önermeyiz.
+* Ofis cephesi|Batıya bakan camda güneş kontrol filmi.|gunes-kontrol
+* Alt sokaktan görünen salon|Gündüz gizlilik için aynalı film.|aynali
+* Atölye girişi|Kumlama firma adı ve telefon.|kumlama
+* Site balkonu|Isınan panellere balkon filmi.|balkon
+? Merkeze gelip örnek görebilir miyim?|Önce 0212 294 09 18 numarasını arayın. Cam tipinizi ve isteğinizi söylerseniz konuşma daha verimli geçer.
+? Cendere'deki yeni binamda çift cam var, film olur mu?|Birçok çift camda uygun film bulunur, ama önce camın kaplamasına bakılır. Yanlış film camın aşırı ısınmasına yol açabilir.
+? Kiracıyım, film sökülünce iz kalır mı?|Uygun yöntemle sökülen film camda kalıcı iz bırakmaz. Yapıştırıcı kalıntısı ayrıca temizlenir.
+@Beşiktaş|besiktas|Avrupa|gunes-kontrol|Şişli,Sarıyer,Kağıthane,Beyoğlu
+L Boğaz'a bakan camda manzarayı koruyarak parlamayı azaltmak, çarşıda sokak bakışını kesmek. Beşiktaş'ta iki ihtiyaç yan yana durur.
+D Beşiktaş'ta Levent ofisleri, Etiler evleri ve Boğaz manzaralı daireler için cam filmi seçimi. Ölçünüzü gönderin, teklif alın.
+N Kule, Boğaz dairesi, çarşı apartmanı|Sudan yansıyan ışık ve parlama
+# Beşiktaş’ta manzaralı cama cam filmi
+Bebek, Arnavutköy ve Ortaköy sırtlarında pencerenin değeri manzaradadır. Koyu bir film gündüz serinlik verir ama akşam Boğaz ışıklarını soluklaştırır. Bu yüzden önce görünür ışık geçirgenliği yüksek seçeneklere bakılmalıdır. İki ayrı tonu aynı cama yan yana tutup hem öğlen hem hava karardıktan sonra bakmak, katalogdan seçmekten daha güvenilirdir.
+# Boğaz’dan yansıyan ışığa güneş kontrol filmi
+Doğuya bakan Boğaz camları sabah güneşini iki kez alır, biri gökyüzünden, biri su yüzeyinden. Alttan gelen bu yansıma, perdenin ya da saçağın engelleyemediği bir parlamadır. Güneş kontrol filmi camın tamamında çalıştığı için bu yansımayı da azaltır. Sabah kahvaltı masasında gözünüzü kısıyorsanız sorun büyük olasılıkla budur.
+# Levent ve Zincirlikuyu’da ofis cam filmi
+Yüksek katta karşı kuleyle göz göze çalışmak sık yaşanır. Gündüz aynalı film işe yarar, fakat akşam mesaisinde içerisi görünür. Akşam çalışan ekiplerde toplantı odasını cepheden değil, iç bölmeden kapatmak daha kesin sonuç verir. Cephe için kule yönetimi genelde belirli bir ton tanımlar. O kodu bize iletirseniz seçim kısalır.
+# Çarşı, Abbasağa ve Yıldız’da buzlu film
+Merkezdeki apartmanların giriş ve birinci katları kalabalık kaldırıma bakar. Burada gündüz ve gece aynı gizlilik istenir, dolayısıyla buzlu film ya da alt yarıya bant uygun olur. Üst katlarda oturan kiracılar için ise sökülebilen film, stor değiştirmekten daha az yer kaplayan bir çözümdür.
+# Korunan yapılar ve yalı camları
+Boğaz kıyısında korunan yapı sayısı fazladır. Dış görünümü değiştiren yansımalı bir filmden önce yapının durumunu belediyeye ve yönetime sorun. Bu yapılarda içeriden uygulanan, rengi ve yansıması düşük filmler daha uygun olur. Eski el yapımı camlarda ise yüzey dalgalı olabilir, uygulamadan önce camın yakından fotoğrafı gerekir.
+* Boğaz cephesi|Işık geçirgenliği yüksek güneş kontrol filmi.|gunes-kontrol
+* Kule ofisi|Görüşme odasında buzlu bant.|ofis
+* Giriş kat pencere|Gece de gizleyen buzlu film.|buzlu
+* Teras camı|Isınan panellere balkon filmi.|balkon
+? Film Boğaz manzarasını bozar mı?|Açık tonlu film manzarayı büyük ölçüde korur, koyu film ise özellikle akşam fark edilir. Kararı örneği camda görerek verin.
+? Etiler'de villamın bahçe camı için ne önerirsiniz?|Gündüz bahçeden görünmemek için aynalı, akşam için perde ya da kısmi buzlu film birlikte düşünülür.
+? Yüksek katta uygulama dışarıdan mı yapılır?|Mimari filmlerin çoğu içeriden uygulanır. Dış uygulama gereken durumlarda erişim ayrıca planlanır.
+@Sarıyer|sariyer|Avrupa|ev|Beşiktaş,Kağıthane,Eyüpsultan,Şişli
+L Maslak'ta kule, Zekeriyaköy'de bahçeli ev, kıyıda yalı. Sarıyer'de film seçimi mahalleye göre baştan değişir.
+D Sarıyer'de Maslak ofisleri, Zekeriyaköy villaları ve kıyı evleri için cam filmi. Isı, parlama ve gizliliğe göre seçim.
+N Kule, villa, kıyı evi|Geniş cam ve bahçeden görünme
+# Sarıyer’de cam filmi nasıl seçilir?
+Sarıyer, Maslak'ın yoğun iş merkezinden Karadeniz kıyısındaki köylere uzanır. Kuzeyde rüzgâr ve nem fazladır, orman içindeki evler az güneş alır. Maslak'ta ise asfalt ve cam cepheler ısıyı toplar. Aynı filmi her yere önermek doğru değildir. Orman gölgesindeki bir salona koyu film koymak, zaten az olan ışığı daha da azaltır.
+# Maslak ve Ayazağa’da ofis cam filmi
+Büyükdere Caddesi üzerindeki binalarda cephe çoğunlukla fabrikada renklendirilmiş camdır. Buna rağmen alçak kış güneşi masaya kadar girer. Bu binalarda parlamayı kesen film, yalnızca sorunlu cephede kullanıldığında bile fark yaratır. Bütün katı kaplatmadan önce iki pencerede deneme yapmak bütçe açısından akıllıcadır.
+# Zekeriyaköy ve Uskumruköy’de villa cam filmi
+Bahçeli evde mahremiyet sorunu karşı binadan değil, bahçeden ve yoldan gelir. Yerden tavana camın önünden geçen herkes salonu görür. Aynalı film gündüz bunu çözer. Akşam için bahçe aydınlatmasını içeriden güçlü tutmak yansımayı kısmen korur, ama kesin gizlilik istiyorsanız perdeyi planınızdan çıkarmayın.
+# Yeniköy ve Tarabya’da kıyı evi cam filmi
+Deniz kenarında camın dış yüzünde tuz birikir. İçeriden uygulanan film bundan etkilenmez, dış yüze uygulanan film ise daha sık temizlik ister. Kıyıdaki eski yapılarda koruma kararı olabileceği için dış görünümü değiştiren filmlerden önce yazılı görüş almak yararlıdır. Rumelihisarı ve Emirgan yamaçlarında yukarıdaki yoldan aşağıya bakış fazladır, tavan ışıklıkları da hesaba katılmalıdır.
+# Villada ölçü nasıl çıkarılır?
+Villa camları standart ölçüde değildir. Merdiven boşluğu, üçgen alınlık ve çatı penceresi ayrı ayrı yazılmalıdır. Ulaşılması zor camların yerden yüksekliğini de ekleyin, çünkü iskele gerekip gerekmediği maliyeti değiştirir. Her camı numaralandırıp fotoğrafın üstüne aynı numarayı koyarsanız teklif karışmaz.
+* Bahçeye açılan sürme cam|Gündüz gizlilik için aynalı film.|aynali
+* Maslak ofis cephesi|Parlamaya karşı güneş kontrol filmi.|gunes-kontrol
+* Banyo penceresi|Gece de kapatan buzlu film.|buzlu
+* Kış bahçesi|Tavan ve yan panele ayrı seçim.|balkon
+? Orman içindeki evime film gerekir mi?|Güneş almıyorsanız ısı için gerekmeyebilir. Yalnızca gizlilik istiyorsanız ışığı az azaltan bir seçenek konuşulur.
+? Çatı penceresine film uygulanır mı?|Uygulanabilir, ancak eğimli cam daha çok ısınır. Cam tipi bilinmeden film seçilmez.
+? Yazlık gibi kullandığım evde film dayanır mı?|İçeriden uygulanan filmde boş kalma süresi sorun yaratmaz. Yoğuşma olan pencerelerde önce havalandırma çözülmelidir.
+@Beyoğlu|beyoglu|Avrupa|isyeri|Şişli,Beşiktaş,Kağıthane,Fatih
+L Otel odası, stüdyo daire, kafe vitrini. Beyoğlu'nda camın önünden günün her saatinde biri geçer.
+D Beyoğlu'nda otel, kafe, ofis ve daireler için buzlu, kumlama ve güneş kontrol cam filmi. Galata, Cihangir ve Karaköy.
+N Tarihî bina, otel, kafe|Gece de süren sokak bakışı
+# Beyoğlu’nda gece gizliliği için cam filmi
+Birçok ilçede gündüz gizliliği yeterlidir. Beyoğlu'nda İstiklal'e, Asmalımescit'e ya da Karaköy'e bakan bir pencere gece yarısı da kalabalığa bakar. Aynalı film ışık yanınca içeriyi gösterdiği için bu sokaklarda tek başına yetmez. Yatak odası ve banyoda buzlu film, salonda ise filmle birlikte perde düşünmek gerekir.
+# Otel odası için buzlu cam filmi
+Karşı binaya birkaç metre uzaklıktaki otel odasında misafir perdeyi hiç açmaz, oda da olduğundan küçük görünür. Pencerenin alt bölümüne uygulanan buzlu film, ışığı içeri alıp perdeyi açtırır. Banyo ile oda arasındaki cam bölmede desenli film hem örtücü hem dekoratiftir. İş, oda doluluğuna göre kat kat planlanabilir.
+# Kafe ve dükkânda kumlama cam filmi
+Dar cepheli dükkânda cam, tabela kadar iş görür. Kumlama film ile isim, çalışma saati ve ince bir şerit aynı camda çözülür. Göz hizasını tamamen kapatmayın, çünkü içerideki hareket yoldan geçeni çeker. Şerit yalnızca oturanların göğüs hizasını örterse hem müşteri rahat eder hem mekân görünür kalır.
+# Galata’da tarihî yapıya cam filmi
+Galata, Cihangir ve çevresinde çok sayıda korunan yapı bulunur. Cephe görünümünü değiştiren işlerden önce belediyeye ya da yapı yönetimine danışın. İçeriden uygulanan mat film çoğu zaman dışarıdan az fark edilir, ama kural yapıya göre değişir. Eski camlarda çatlak, çizik ve macun taşması sık görülür. Film kusuru örtmez, bazen daha belirgin gösterir.
+# Boğaz ve Haliç'e bakan katlar
+Cihangir ve Şişhane'nin üst katlarında sorun bakış değil ışıktır. Haliç yönünden gelen akşamüstü güneşi bilgisayarda çalışmayı zorlaştırır. Açık tonlu güneş kontrol filmi bu saatleri rahatlatır. Stüdyo dairede tek pencere varsa çok koyu ton seçmeyin, kışın lambayı daha erken yakmak zorunda kalırsınız.
+* Otel banyosu|Cam bölmeye desenli film.|dekoratif
+* Kafe vitrini|İnce kumlama şerit ve logo.|kumlama
+* Sokak katı yatak odası|Gece gündüz kapatan buzlu film.|buzlu
+* Üst kat çalışma odası|Açık tonlu güneş kontrol filmi.|gunes-kontrol
+? Tarihî binada cama film yaptırabilir miyim?|Yapının koruma durumuna bağlıdır. İçeriden mat film çoğu zaman daha az sorun çıkarır, yine de önce yazılı bilgi alın.
+? Otelde odalar doluyken çalışılır mı?|Boşalan odalar sırayla yapılabilir. Oda listesi ve giriş saatleri paylaşılırsa plan kolaylaşır.
+? Kafe camındaki yazı sonradan değişir mi?|Eski kesim sökülür ve yenisi uygulanır. Çalışma saatini logodan ayrı parça yapmak değişikliği ucuzlatır.
+@Fatih|fatih|Avrupa|buzlu|Beyoğlu,Zeytinburnu,Eyüpsultan,Bayrampaşa
+L Sur içinde sokaklar dar, binalar yakın, yapılar eski. Fatih'te doğru film çoğu zaman sade olandır.
+D Fatih'te otel, dükkân ve evler için cam filmi. Dar sokakta gizlilik, tarihî yapıda uygun seçim ve teklif bilgisi.
+N Tarihî yapı, otel, dükkân|Dar sokak ve karşı pencere
+# Fatih’te cam filmi nasıl seçilir?
+Fatih, İstanbul'un en eski dokusunu taşır. Balat ve Fener'de cumbalı evler, Laleli'de oteller, Eminönü'nde hanlar iç içedir. Dar sokaklar güneşi zaten süzer, bu nedenle ilçede ısıdan çok mahremiyet konuşulur. Koyu bir film loş odayı daha da karartır. Işığı geçiren ama görüntüyü bozan buzlu film çoğu evde daha doğru başlangıçtır.
+# Önce yapının durumunu öğrenin
+Tarihî yarımadada tescilli yapı ve koruma alanı çoktur. Camın dış görünüşünü değiştiren yansımalı ya da renkli filmden önce belediyeye danışmak gerekir. Bu adımı atlamak, yapılan işin sökülmesine yol açabilir. İçeriden uygulanan sade film için bile yönetimin yazılı onayını almanızı öneririz.
+# Laleli ve Sultanahmet’te otel cam filmi
+Arka cepheye bakan odalar çoğunlukla aydınlığa açılır. Misafir bir başka odayı görmek istemez, ama tamamen kapalı bir pencere de ferah değildir. Tam boy buzlu film burada işe yarar, çünkü korunacak bir manzara yoktur. Ön cephede ise yalnızca alt bölümü kapatmak odayı aydınlık tutar.
+# Eminönü ve Sirkeci’de iş yeri cam filmi
+Han içindeki büro ve mağazalarda camlı kapı hem duvar hem tabeladır. Kumlama yazı, kasa ya da depo tarafını kapatırken firma adını gösterir. Toptan satış yapan dükkânlarda ürün rafının arkasındaki camı dekoratif filmle kapatmak, dağınıklığı gizlemenin pratik yoludur.
+# Fındıkzade ve Çapa’da muayenehane cam filmi
+Muayenehane ve kliniklerde bekleme alanıyla görüşme odasını ayıran cam, hastanın yüzünü göstermemelidir. Tam boy buzlu film ya da göz hizasını geçen geniş bant kullanılabilir. Kapı camında çok ince bir açık çizgi bırakmak, içeride biri olup olmadığını anlamayı sağlar. Ses ise filmle azalmaz, bunun için cam ve kapı değişikliği gerekir.
+* Aydınlığa bakan oda|Tam boy buzlu film.|buzlu
+* Han içi büro kapısı|Kumlama firma adı.|kumlama
+* Muayenehane bölmesi|Göz hizasını geçen buzlu bant.|ofis
+* Dükkân arka camı|Dağınıklığı kapatan desenli film.|dekoratif
+? Balat'taki evim tescilli, film yaptırabilir miyim?|Önce belediyeye yapınızın durumunu sorun. Dış görünümü değiştirmeyen seçenekler daha rahat değerlendirilir.
+? Buzlu film odayı karartır mı?|Işığın önemli bir bölümünü geçirir ve yayar. Zaten az ışık alan odada bütün cam yerine alt bölümü kaplamak daha iyidir.
+? Araç giremeyen sokakta hizmet alınır mı?|Film rulo hâlinde taşınır, büyük malzeme gerekmez. Sokağın erişim durumunu önceden yazmanız yeterlidir.
+@Bakırköy|bakirkoy|Avrupa|balkon|Bahçelievler,Zeytinburnu,Küçükçekmece,Bağcılar
+L Ataköy'ün deniz gören balkonları, Yeşilköy'ün bahçeli evleri, çarşının vitrinleri. Bakırköy'de güneş denizden de yansır.
+D Bakırköy'de Ataköy, Florya ve Yeşilköy evleri, balkonlar ve çarşı mağazaları için cam filmi seçimi ve teklif.
+N Site bloğu, bahçeli ev, çarşı|Güney güneşi ve deniz yansıması
+# Bakırköy’de güneş kontrol cam filmi
+Bakırköy'ün Marmara kıyısı gün boyu güneş alır. Ataköy bloklarında güney cephesindeki salon sabahtan akşama ısınır, deniz yüzeyi de ışığı yukarı doğru yansıtır. Tente üstten gelen güneşi keser ama sudan gelen parlamayı kesemez. Güneş kontrol filmi bu ikinci ışığı camda karşılar.
+# Ataköy’de balkon cam filmi
+Kapatılmış balkon, yazın evin en sıcak odası olabilir. Film seçiminde panellerin katlanır olup olmadığına bakılır, çünkü katlanan panelde kenar payı bırakılması gerekir. Uygulama her panele ayrı yapılır. Bloklarda dış görünüm birliği önemsendiği için karşı komşularla aynı tonu seçmek yönetimle yaşanacak sorunu azaltır. Balkonu serinletmenin tek yolu film değildir, üst havalandırma açıklığını kapatmayın.
+# Yeşilköy ve Florya’da ev cam filmi
+Alçak yapılı sokaklarda pencere kaldırıma ve komşu bahçeye yakındır. Gündüz görünmemek için aynalı film uygundur. Ağaç gölgesi alan odada koyu tona ihtiyaç yoktur. Eski köşklerde ahşap doğrama ve ince cam bulunabilir. Böyle pencerelerde önce küçük bir camda deneme yapılmalıdır.
+# Bakırköy çarşı ve İncirli’de iş yeri cam filmi
+Yaya yoğunluğu yüksek çarşıda vitrin camı sık el izi alır. İçeriden uygulanan film temizlikten etkilenmez, dışarıdan yapılan yazı ise zamanla kenarından kalkabilir. Bu nedenle kumlama logoyu mümkünse iç yüze uygulatın. İncirli tarafındaki muayenehane ve ofislerde ise caddeye bakan camın alt bandını kapatmak çoğu zaman yeterlidir.
+# Deniz kenarında bakım
+Tuzlu hava camın dışını çabuk kirletir. Filmli iç yüzü yumuşak bez ve amonyaksız temizleyiciyle silin, sert sünger kullanmayın. İlk haftalarda filmin altında küçük su izleri görülebilir, bunlar kuruma sürecinde kaybolur. Kenarlardan bastırmaya ya da iğneyle delmeye çalışmayın.
+* Güney balkon|Panellere güneş kontrol filmi.|balkon
+* Bahçe katı salon|Gündüz gizleyen aynalı film.|aynali
+* Çarşı vitrini|İç yüze kumlama logo.|kumlama
+* Deniz gören salon|Manzarayı koruyan açık ton.|gunes-kontrol
+? Ataköy'de site yönetimi filme karışır mı?|Dış görünüm ortak karar konusu olabilir. Ton örneğini yönetime göstermek en kısa yoldur.
+? Katlanır cam balkona film yapılır mı?|Yapılır, her panel ayrı kesilir. Panel sayısını ve birinin ölçüsünü gönderin.
+? Film uçak ve trafik sesini azaltır mı?|Hayır. Film ses yalıtımı ürünü değildir, bunun için cam yapısına bakmak gerekir.

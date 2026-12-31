@@ -1,0 +1,67 @@
+# ada-site2 -> ada-son : gorsel boyutlari, kucuk yazi tipi, satir ici css, on yukleme, og/twitter, gorsel haritasi
+import re,os,glob,shutil,json
+from concurrent.futures import ThreadPoolExecutor
+from fontTools import subset
+from fontTools.ttLib import TTFont
+from PIL import Image,ImageOps
+S='/tmp/claude-0/s/583914717325/scratchpad/';G=S+'ada-site2/';O=S+'ada-son/';ALAN='https://adacamfilmi.com';GEN=[200,360,560,760,1100]
+shutil.rmtree(O,ignore_errors=True);shutil.copytree(G,O);shutil.rmtree(O+'assets/img');os.makedirs(O+'assets/img');os.makedirs(O+'assets/paylas')
+FX=S+'mim/gorsel2/';os.makedirs(FX,exist_ok=True)
+P_=sorted(glob.glob(O+'**/index.html',recursive=True));T_=[open(p).read() for p in P_]
+used=sorted({x for t in T_ for x in re.findall(r'assets/img/([\w-]+)\.webp',t)});SZ={n:Image.open(S+'g/'+n+'.webp').size for n in used}
+gn=lambda n:[x for x in GEN if x<SZ[n][0]*.93]+([SZ[n][0]] if SZ[n][0]<1100 else [])
+def kc(n):
+  i=Image.open(S+'g/'+n+'.webp').convert('RGB');w,h=i.size
+  for x in gn(n):
+    p=FX+f'{n}-{x}.webp'
+    if not os.path.exists(p):(i if x==w else i.resize((x,round(h*x/w)),Image.LANCZOS)).save(p,quality=64 if x<800 else 60,method=6)
+    shutil.copy(p,O+'assets/img/')
+  p=FX+n+'.jpg'
+  if not os.path.exists(p):ImageOps.fit(i,(1200,630),Image.LANCZOS).save(p,quality=80,optimize=True,progressive=True)
+  shutil.copy(p,O+'assets/paylas/')
+with ThreadPoolExecutor(8) as e:list(e.map(kc,used))
+CH=''.join(sorted(set(''.join(T_)+open(G+'assets/ada.js').read())|set(map(chr,range(32,127)))|set('çğıöşüÇĞİÖŞÜâîû’“”–…')))
+css=open(G+'assets/ada.css').read();fc=''
+for x,ur in(('latin','U+0-FF,U+131,U+2010-2030'),('latin-ext','U+100-130,U+132-17F,U+20BA')):
+  f0=TTFont(S+'mim/'+x+'.woff2');c=[a for a in CH if ord(a) in f0.getBestCmap()]
+  if x=='latin-ext':c=[a for a in c if ord(a)>255 and a!='ı']
+  o=subset.Options();o.flavor='woff2';o.layout_features=['kern','mark','mkmk','ccmp','locl'];o.hinting=False;s_=subset.Subsetter(o);s_.populate(text=''.join(c));s_.subset(f0);f0.flavor='woff2';f0.save(O+f'assets/font/{x}.woff2')
+  if x=='latin' and 'ı' not in c:raise SystemExit('ı latin icinde yok')
+  fc+=f"@font-face{{font-family:Archivo;font-weight:400 700;font-stretch:100% 125%;font-display:swap;src:url(@assets/font/{x}.woff2) format('woff2');unicode-range:{ur}}}"
+fc+="@font-face{font-family:Yedek;src:local('Arial');size-adjust:101%}"
+css=re.sub(r'@font-face\s*\{.*?\}','',css,flags=re.S);css=re.sub(r'/\*.*?\*/','',css,flags=re.S)
+css=css.replace('Archivo,sans-serif','Archivo,Yedek,sans-serif')+EK_CSS if 'EK_CSS' in globals() else css.replace('Archivo,sans-serif','Archivo,Yedek,sans-serif')
+c2=re.sub(r'\s+',' ',fc+css);c2=re.sub(r'\s*([{};,])\s*',r'\1',c2);c2=re.sub(r';}','}',c2).strip();os.remove(O+'assets/ada.css')
+SM=[]
+for p,t in zip(P_,T_):
+  r=os.path.relpath(p,O)[:-10];d='../' if r else '';u=f'{ALAN}/{r}'
+  i=t.index('<main');kes=t.index('</section>',i);kes=kes if '<img' in t[i:kes] or r in('hizmetler/','blog/')else t.index('>',t.index('<img',i))+1 if r=='uygulamalar/' else kes;ilk=[1]
+  def g(m):
+    q=m[0];n=re.search(r'img/([\w-]+)\.webp',q)[1];w,h=SZ[n];hero=ilk[0] and m.start()<kes;L=gn(n)
+    sz='(max-width:700px) 46vw,84px' if t.rfind('class="dg"',0,m.start())>t.rfind('</section>',0,m.start()) else '(max-width:1000px) calc(100vw - 40px),'+('570px' if hero else '690px' if t[:m.start()].endswith('<figure class="ar">') else '390px')
+    if not hero and 'class="bl"' in t[max(0,t.rfind('<section',0,m.start())):m.start()]:sz='(max-width:700px) 80vw,(max-width:1000px) calc(100vw - 40px),390px'
+    if '<div class="gx"' in t[max(0,t.rfind('<section',0,m.start())):m.start()]:sz='(max-width:1000px) 46vw,390px'
+    y=f'<img src="{d}assets/img/{n}-{next((x for x in L if x>=560),L[-1])}.webp" srcset="'+','.join(f'{d}assets/img/{n}-{x}.webp {x}w' for x in L)+f'" sizes="{sz}" alt="{re.search(chr(97)+"lt=.([^"+chr(34)+"]*)",q)[1]}" width="{w}" height="{h}"'
+    if hero:ilk[0]=0;ilk.append((n,re.search('srcset="([^"]*)',y)[1],sz));return y+' fetchpriority="high">'
+    return y+' loading="lazy" decoding="async">'
+  t=re.sub(r'<img [^>]*assets/img/[^>]*>',g,t)
+  hi=ilk[1] if len(ilk)>1 else None;og=hi[0] if hi else (re.search(r'assets/img/([\w-]+?)-\d+\.webp',t[i:]) or [0,'temsili-8'])[1]
+  pre=f'<link rel="preload" as="image" imagesrcset="{hi[1]}" imagesizes="{hi[2]}" fetchpriority="high">' if hi else ''
+  t=re.sub(r'<meta name="robots"[^>]*>|<link rel="canonical"[^>]*>|<meta property="og:[^>]*>','',t)
+  ti=re.search('<title>(.*?)</title>',t)[1];ds=re.search('name="description" content="(.*?)"',t)[1];assert 60<len(ds)<=165,(r,len(ds))
+  jp=f'{ALAN}/assets/paylas/{og}.jpg';art='"@type": "Article"' in t
+  t=re.sub(r'<link rel="stylesheet"[^>]*>',lambda _:'<style>'+c2.replace('@assets',d+'assets')+'</style>',t)
+  t=t.replace('</title>',f'</title><link rel="canonical" href="{u}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">{pre}<link rel="preload" href="{d}assets/font/latin.woff2" as="font" type="font/woff2" crossorigin><meta name="theme-color" content="#081729"><meta property="og:type" content="{"article" if art else "website"}"><meta property="og:locale" content="tr_TR"><meta property="og:site_name" content="Ada Cam Filmi"><meta property="og:title" content="{ti}"><meta property="og:description" content="{ds}"><meta property="og:url" content="{u}"><meta property="og:image" content="{jp}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{ti}"><meta name="twitter:description" content="{ds}"><meta name="twitter:image" content="{jp}">',1)
+  wp={"@context":"https://schema.org","@type":"WebPage","url":u,"name":ti.replace('&amp;','&'),"description":ds,"inLanguage":"tr","primaryImageOfPage":{"@type":"ImageObject","url":jp,"width":1200,"height":630}}
+  t=t.replace('</head>','<script type="application/ld+json">'+json.dumps(wp,ensure_ascii=False)+'</script></head>',1)
+  if art:t=t.replace('"@type": "Article",',f'"@type": "Article", "image": "{jp}", "mainEntityOfPage": "{u}", "publisher": {{"@type": "Organization", "name": "Ada Cam Filmi", "url": "{ALAN}/"}},',1)
+  t=t.replace('"@type": "Service",',f'"@type": "Service", "image": "{jp}",',1)
+  for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>',t,re.S):json.loads(x)
+  open(p,'w').write(t)
+  im_=[jp]+[f'{ALAN}/assets/img/{n}-{gn(n)[-1]}.webp' for n in list(dict.fromkeys(re.findall(r'<img src="[^"]*?img/([\w-]+?)-\d+\.webp',t[t.index('<main'):t.index('</main>')])))[:6]]
+  SM.append(f'<url><loc>{u}</loc>'+''.join(f'<image:image><image:loc>{x}</image:loc></image:image>' for x in im_)+'</url>')
+open(O+'sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+'\n'.join(SM)+'\n</urlset>\n')
+for e,h in {'is-yeri-cam-filmi':'isyeri-cam-filmi'}.items():
+  assert os.path.exists(O+h);os.makedirs(O+e);open(O+e+'/index.html','w').write(f'<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>İş yeri cam filmi | Ada Cam Filmi</title><link rel="canonical" href="{ALAN}/{h}/"><meta http-equiv="refresh" content="0;url=../{h}/"></head><body><a href="../{h}/">İş yeri cam filmi sayfasına git</a></body></html>')
+for x in('CNAME','robots.txt','404.html','.nojekyll'):shutil.copy(S+'uzak/'+x,O)
+print(len(P_),'sayfa; css',len(c2),'font',[os.path.getsize(x) for x in glob.glob(O+'assets/font/*')])

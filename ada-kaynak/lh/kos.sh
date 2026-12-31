@@ -1,0 +1,3 @@
+# kullanim: kos.sh mobil|masa sayfa...
+cd "$(dirname "$0")"; m=$1; shift; mkdir -p s
+for u in "$@"; do [ "$u" = ana ] && y= || y="$u/"; CHROME_PATH=/opt/pw-browsers/chromium npx lighthouse "http://localhost:8123/$y" --quiet $([ $m = masa ] && echo --preset=desktop) --chrome-flags="--headless --no-sandbox" --output=json --output-path="s/$m-$u.json" >/dev/null 2>s/$m-$u.err; done

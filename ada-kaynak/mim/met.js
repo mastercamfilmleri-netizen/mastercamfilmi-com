@@ -1,0 +1,14 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),R='file://'+require('path').resolve(__dirname,'../uzak-taslak');
+const er=[];const nw=async(w,u,s=1)=>{const p=await b.newPage({viewport:{width:w,height:900},deviceScaleFactor:s});p.on('pageerror',e=>er.push(u+' '+e.message));await p.goto(R+u);return p};
+const p=await nw(390,'/index.html',2);
+console.log(JSON.stringify(await p.evaluate(()=>[[[120,200,1]],[[70,100,4]],[[152,100,1]],[[200,300,1]],[[50,50,3]],[[160,140,2]]].map(c=>metraj(c)))));
+const r=p.locator('.mr').first();await r.locator('[data-m=en]').fill('120');await r.locator('[data-m=boy]').fill('200,5');await r.locator('[data-m=adet]').fill('2');await p.click('.me');const q=p.locator('.mr').nth(1);await q.locator('[data-m=en]').fill('70');await q.locator('[data-m=boy]').fill('110');await q.locator('[data-m=adet]').fill('3');
+console.log(await p.locator('.mk').innerText(),decodeURIComponent(await p.locator('.mk .b').getAttribute('href')));
+const hz=async(p)=>{await p.addStyleTag({content:'.ba{display:none!important}header{position:static!important}'});await p.evaluate(()=>Promise.all([...document.images].map(i=>{i.loading='eager';return i.decode().catch(()=>0)})))};
+await hz(p);await p.locator('#metraj').screenshot({path:'k-m1.png'});await p.locator('#hakkimizda').screenshot({path:'k-h1.png'});
+await p.evaluate(()=>scrollTo(0,0));await p.click('.mm>summary');await p.click('.mm .ib summary');await p.waitForTimeout(300);await p.screenshot({path:'k-n1.png'});
+const d=await nw(1440,'/index.html');await d.locator('.sm.ib summary').click();await d.waitForTimeout(200);await d.screenshot({path:'k-n2.png'});await d.keyboard.press('Escape');await d.locator('[data-m=en]').fill('120');await d.locator('[data-m=boy]').fill('200');await hz(d);await d.locator('#metraj').screenshot({path:'k-m2.png'});
+for(const[u,w,o]of[['/sisli-cam-filmi/index.html',1440,'k-s2.png'],['/sisli-cam-filmi/index.html',390,'k-s1.png'],['/hakkimizda/index.html',1440,'k-a2.png'],['/hakkimizda/index.html',390,'k-a1.png']]){const x=await nw(w,u);await hz(x);await x.screenshot({path:o,fullPage:true});if(w==390)console.log(u,'ilce',await x.locator('input[name=ilce]').inputValue())}
+const fs=require('fs');let n=0;for(const f of fs.readdirSync(__dirname+'/../uzak-taslak'))if(fs.existsSync(__dirname+'/../uzak-taslak/'+f+'/index.html'))for(const w of[360,1010]){const x=await nw(w,'/'+f+'/index.html');const t=await x.evaluate(()=>[document.documentElement.scrollWidth-innerWidth,document.querySelectorAll('h1').length]);if(t[0]>0||t[1]!=1)console.log('SORUN',f,w,t);n++;await x.close()}
+for(const w of[320,360,1010,1100]){const x=await nw(w,'/index.html');const t=await x.evaluate(()=>document.documentElement.scrollWidth-innerWidth);if(t>0)console.log('TASMA ana',w,t)}
+console.log('gorunum',n,'hata',er);await b.close()})()
