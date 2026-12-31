@@ -1,0 +1,72 @@
+import shutil,json
+S='/tmp/claude-0/s/583914717325/scratchpad/';O=S+'ada-site2/';ALAN='https://adacamfilmi.com'
+src=open(S+'mim/ada2.py').read();used=set()
+i=src.index("  return f'<img src=\"data:image");j=src.index('\n',i)
+src=src[:i]+"  used.add(n);return f'<img src=\"@assets/img/{n}.webp\" alt=\"{html.escape(a)}\" width=\"{w}\" height=\"{h}\" loading=\"lazy\">'"+src[j:]
+src=src[:src.index("open(S+'ada-ana-sayfa.html'")]
+src=src.replace("'data:font/woff2;base64,'+base64.b64encode(open(S+'mim/'+sub+'.woff2','rb').read()).decode()","'font/'+sub+'.woff2'")
+exec(src);exec(open(S+'mim/hizmet.py').read())
+shutil.rmtree(O,ignore_errors=True)
+for x in('assets/img','assets/font'):os.makedirs(O+x)
+css=re.search('<style>(.*?)</style>',H,re.S)[1]+'''
+.cr{display:flex;flex-wrap:wrap;gap:2px 9px;font-size:15px;color:#b4c3cf;margin-bottom:22px}.cr a,.cr span{padding:4px 0}.cr a:hover{color:var(--v)}.he.hz1{padding:56px 0 72px}.hz1 .ph{height:430px}.hz1 h1{font-size:clamp(38px,4.6vw,60px)}
+.kn{display:grid;grid-template-columns:repeat(4,1fr);margin:0}.kn div{padding:28px 20px}.kn div+div{border-left:1px solid var(--c)}.kn div:first-child{padding-left:0}.kn dt{font-size:15px;color:var(--g)}.kn dd{margin:3px 0 0;font-size:20px;font-weight:600;line-height:1.3}
+.mt{display:grid;grid-template-columns:7fr 4fr;gap:72px;align-items:start}.mt h2{font-size:32px;margin:44px 0 12px}.mt h2:first-child{margin-top:0}.mt p{font-size:18px;line-height:1.75;max-width:64ch}.mt aside{display:grid;gap:16px}.mt aside div{border:1px solid var(--c);border-radius:20px;padding:24px}.mt aside h3{font-size:20px;margin-bottom:8px}.mt aside li{display:grid;grid-template-columns:20px 1fr;gap:10px;padding:9px 0;line-height:1.45}.mt aside .ic{width:18px;height:18px;margin-top:3px;color:var(--a)}.mt aside .no .ic{color:#9a5b13}
+.cs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cs li{background:#fff;border:1px solid var(--c);border-radius:20px;padding:26px}.cs p{color:var(--g);margin-top:8px}.cs a{display:inline-block;margin-top:8px;padding:8px 0;font-weight:600;color:var(--a)}.cs.n4{grid-template-columns:repeat(2,1fr)}
+.dg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.dg a{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:center;border:1px solid var(--c);border-radius:18px;padding:10px;font-weight:600;line-height:1.3;background:#fff}.dg a:hover{border-color:var(--a);color:var(--a)}.dg img{height:68px;border-radius:11px}.hz h3 a:hover{color:var(--a)}
+@media(max-width:1000px){.he.hz1{padding:26px 0 40px}.hz1 .ph{height:270px}.kn{grid-template-columns:1fr 1fr}.kn div{padding:18px 12px 18px 0}.kn div+div{border-left:0}.kn div:nth-child(even){border-left:1px solid var(--c);padding-left:16px}.kn div:nth-child(n+3){border-top:1px solid var(--c)}.kn dd{font-size:17.5px}.mt{grid-template-columns:minmax(0,1fr);gap:34px}.mt h2{font-size:27px;margin-top:34px}.mt p{font-size:17.5px}.cs,.cs.n4,.dg{grid-template-columns:minmax(0,1fr)}.cs{gap:12px}.cs li{padding:22px}.gx figure:nth-child(3):last-child{grid-column:1/-1}.gx figure:nth-child(3):last-child>img{height:200px}}'''
+open(O+'assets/ada.css','w').write(css)
+js=re.search('<script>(.*?)</script>',H,re.S)[1];open(O+'assets/ada.js','w').write('// WhatsApp numarasi: 905xxxxxxxxx\n'+js.replace("const d=document.querySelector(a.hash+' details')","const d=a.hash&&document.querySelector(a.hash+' details')"))
+for x in('latin','latin-ext'):shutil.copy(S+'mim/'+x+'.woff2',O+'assets/font/')
+open(O+'assets/ada-simge.svg','w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'+mark()+'</svg>')
+H=re.sub('<style>.*?</style>','<link rel="stylesheet" href="@assets/ada.css">',H,flags=re.S);H=re.sub('<script>.*?</script>','<script src="@assets/ada.js" defer></script>',H,flags=re.S);H=re.sub('<link rel="icon"[^>]*>','<link rel="icon" href="@assets/ada-simge.svg">',H)
+fl='<h3>Hizmetler</h3><ul>'+''.join(f'<li><a href="@{h["s"]}/">{h["a"]} cam filmi</a></li>' for h in HZ)+'</ul>'
+H=re.sub(r'<h3>Hizmetler</h3><ul>.*?</ul>',lambda m:fl,H,flags=re.S)
+def yaz(p,t,d):
+  t=t.replace('@',d) if d else t.replace('href="@"','href="./"').replace('@assets','assets').replace('href="@','href="')
+  os.makedirs(O+p,exist_ok=True);open(O+p+'index.html','w').write(t)
+hd_=H[H.index('<header>'):H.index('<main>')];ft_=H[H.index('<footer'):H.index('</body>')]
+# ana sayfa: gorunum ayni, kart basliklari hizmet sayfasina gider
+A=H
+for a in ANA:
+  assert f'<h3>{a[1]}</h3>' in A;A=A.replace(f'<h3>{a[1]}</h3>',f'<h3><a href="@{a[0]}/">{a[1]}</a></h3>',1)
+yaz('',A,'')
+up=lambda t:re.sub(r'href="#(hizmetler|uygulamalar|yazilar)"',r'href="@#\1"',t).replace('href="#" aria-label="Ada','href="@" aria-label="Ada')
+hd2,ft2=up(hd_),up(ft_)
+fo=H[H.index('<section class="s z" id="teklif">'):];fo=fo[:fo.index('</section>')+10]
+for k,h in enumerate(HZ):
+  ad=h['a']+' cam filmi';u=f'{ALAN}/{h["s"]}/'
+  kn=''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in zip(['Gündüz gizler','Gece gizler','Dışarısı görünür','Kullanım yeri'],h['o']))
+  mt=''.join(f'<h2>{a}</h2><p>{b}</p>' for a,b in h['m'])
+  li=lambda l,i:'<ul>'+''.join(f'<li>{ic(i)}<span>{x}</span></li>' for x in l)+'</ul>'
+  P['eksi']='<path d="M6 12h12"/>'
+  T={x['s']:x['a'] for x in HZ};es={'gunes-kesen-cam-filmi':'gunes-kontrol-cam-filmi','gunes-gecirmeyen-cam-filmi':'gunes-kontrol-cam-filmi','isi-yalitimli-cam-filmi':'gunes-kontrol-cam-filmi'}
+  cs=''
+  for a,b,l in h['c'][:4]:
+    l=es.get(l,l);cs+=f'<li><h3>{a}</h3><p>{b}</p>'+(f'<a href="@{l}/">{T[l]} cam filmi</a>' if l else '')+'</li>'
+  dg=''.join(f'<a href="@{x["s"]}/">{im(x["g"],"")}<span>{x["a"]} cam filmi</span></a>' for x in HZ if x is not h)
+  form=re.sub(r'<h2>.*?</h2>',f'<h2>{ad} için teklif alın</h2>',fo)
+  form=form.replace(f'<option>{ad}</option>',f'<option selected>{ad}</option>') if f'<option>{ad}</option>' in form else form.replace('<option>Emin değilim</option>',f'<option>Emin değilim</option><option selected>{ad}</option>')
+  ld={"@context":"https://schema.org","@graph":[{"@type":"Service","name":ad,"description":h['l'],"areaServed":"İstanbul","url":u,"provider":{"@type":"Organization","name":"Ada Cam Filmi","url":ALAN+"/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":ALAN+"/"},{"@type":"ListItem","position":2,"name":ad,"item":u}]}]}
+  ds=h['l'] if len(h['l'])<125 else h['l'][:h['l'].index('.')+1]
+  t=f'''<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{ad} | İstanbul | Ada Cam Filmi</title><meta name="description" content="{html.escape(ds)} İstanbul için teklif alın."><link rel="canonical" href="{u}"><link rel="icon" href="@assets/ada-simge.svg"><link rel="stylesheet" href="@assets/ada.css"><script type="application/ld+json">{json.dumps(ld,ensure_ascii=False).replace("@","&at;")}</script></head><body>
+{hd2}<main><section class="dk he hz1"><div class="w"><div><nav class="cr" aria-label="Sayfa yolu"><a href="@">Ana sayfa</a><span>/</span><a href="@#hizmetler">Hizmetler</a><span>/</span><span aria-current="page">{h["a"]}</span></nav><h1>{h["a"]} <em>cam filmi</em></h1><p>{h["l"]}</p><div class="cta"><a class="b" href="#teklif">{ic("wa")}Ölçümü gönder</a><a class="b w2" href="#iletisim">{ic("tel")}Hemen ara</a></div></div><div class="ph">{im(h["g"],ad+" örneği").replace(' loading="lazy"','')}</div></div></section>
+<div class="z" style="border-bottom:1px solid var(--c)"><div class="w"><dl class="kn">{kn}</dl></div></div>
+<section class="s"><div class="w mt"><article>{mt}</article><aside><div><h3>Uygun olduğu yerler</h3>{li(h["u"],"ok")}</div><div class="no"><h3>Uygun olmadığı durumlar</h3>{li(h["d"],"eksi")}</div></aside></div></section>
+<section class="s z"><div class="w"><div class="hd"><h2>{h["cb"]}</h2></div><ul class="cs{" n4" if len(h["c"])>3 else ""}">{cs}</ul></div></section>
+<section class="s"><div class="w"><div class="hd"><h2>{ad} görselleri</h2></div><div class="gx">{"".join(f"<figure>{im(g,a)}<figcaption>{a}</figcaption></figure>" for g,a in h["ft"])}</div></div></section>
+{form}
+<section class="s" id="sorular"><div class="w"><div class="hd"><h2>{ad} hakkında sorular</h2></div><div class="fq">{"".join(f"<details><summary>{a}</summary><p>{b}</p></details>" for a,b in h["q"])}</div></div></section>
+<section class="s z"><div class="w"><div class="hd"><h2>Diğer hizmetler</h2></div><div class="dg">{dg}</div></div></section></main>{ft2}</body></html>'''
+  yaz(h['s']+'/',t,'../');p=O+h['s']+'/index.html';x=open(p).read().replace('&at;','@');open(p,'w').write(x)
+for n in used:shutil.copy(S+'g/'+n+'.webp',O+'assets/img/')
+# ---- tek dosyalik onizleme
+b=lambda p,m:f'data:{m};base64,'+base64.b64encode(open(p,'rb').read()).decode()
+C=re.sub(r'url\(font/(.*?)\)',lambda m:f'url({b(O+"assets/font/"+m[1],"font/woff2")})',css);I={n:b(O+'assets/img/'+n+'.webp','image/webp') for n in used};PG={}
+for s in ['']+[h['s'] for h in HZ]:
+  t=open(O+(s+'/' if s else '')+'index.html').read();x=re.search('<body>(.*?)<script src',t,re.S)[1]
+  x=re.sub(r'src="(?:\.\./)?assets/img/([\w-]+)\.webp"',r'data-i="\1"',x);x=re.sub(r'href="(?:\.\./|\./)?([\w-]*)/?(#[\w-]+)?"',lambda m:f'href="{m[2] or "#"}"' + (f' data-p="{m[1]}"' if m[0]!=f'href="{m[2]}"' else ''),x);PG[s]=[re.search('<title>(.*?)</title>',t)[1],x]
+J=open(O+'assets/ada.js').read()
+open(S+'ada-site-onizleme.html','w').write(f'''<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ada Cam Filmi</title><style>{C}</style></head><body><div id="kok"></div><script>const I={json.dumps(I)},SF={json.dumps(PG,ensure_ascii=False).replace("</","<"+chr(92)+"/")};function kur(){{{J}
+}}function git(s,h){{const k=document.getElementById('kok');k.innerHTML=SF[s][1];document.title=SF[s][0];k.querySelectorAll('[data-i]').forEach(i=>i.src=I[i.dataset.i]);kur();const t=h&&h!='#'&&document.querySelector(h);document.documentElement.style.scrollBehavior='auto';t?t.scrollIntoView():scrollTo(0,0);document.documentElement.style.scrollBehavior=''}}document.addEventListener('click',e=>{{const a=e.target.closest('a');if(!a)return;e.preventDefault();const h=a.getAttribute('href');if('p' in a.dataset)git(a.dataset.p,h);else{{const t=h!='#'&&document.querySelector(h);t&&t.scrollIntoView()}}}});git('')</script></body></html>''')
+print(len(HZ),len(used))

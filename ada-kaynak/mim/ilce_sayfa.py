@@ -1,3 +1,4 @@
+exec(open(S+'mim/ilce_uzun.py').read())
 HS={h['s'][:-10]:h for h in HZ}
 li_=lambda l:'<ul>'+''.join(f'<li>{ic("ok")}<a href="@{u}">{t}</a></li>' for u,t in l)+'</ul>'
 say_=0
@@ -9,7 +10,7 @@ for no,x in enumerate(sorted(ILCE,key=lambda x:(AVR+AND_).index(x['a']))):
     for g in HS[s]['ft']:
       if g[0] not in [z[0] for z in hav]:hav.append(g)
   k=no%len(hav);hav=hav[k:]+hav[:k];hero=hav[0];ft=hav[1:4]
-  mt=''.join(f'<h2>{b}</h2><p>{p}</p>' for b,p in x['m'])
+  mt=uzun_ilce(x,ft)
   mt,n=iclink(mt,None,'@',14,KLX);say_+=n
   kn=''.join(f'<div><dt>{p}</dt><dd>{q}</dd></div>' for p,q in zip(['Yaka','Yapılar','Sık görülen istek','m² fiyatı'],[x['y']+' Yakası',x['n'][0],x['n'][1],TABAN+'’den başlar']))
   cs=''.join(f'<li><h3>{p}</h3><p>{q}</p><a href="@{l}-cam-filmi/">{HS[l]["a"]} cam filmi</a></li>' for p,q,l in x['c'])
@@ -27,3 +28,4 @@ for no,x in enumerate(sorted(ILCE,key=lambda x:(AVR+AND_).index(x['a']))):
 <section class="s z"><div class="w"><div class="hd"><h2>Cam filmi hizmetlerimiz</h2></div><div class="dg">{dg}</div></div></section></main>{ft2}</body></html>'''
   yaz(x['s']+'/',t,'../');p=O+x['s']+'/index.html';y=open(p).read().replace('&at;','@');open(p,'w').write(y)
 print('ilce',len(ILCE),'metin ici link',say_)
+print('eksik (kisa haliyle kalir)',EKS)
