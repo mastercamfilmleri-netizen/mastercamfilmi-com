@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 from fontTools import subset
 from fontTools.ttLib import TTFont
 from PIL import Image,ImageOps
-S='/tmp/claude-0/s/583914717325/scratchpad/';G=S+'ada-site2/';O=S+'ada-son/';ALAN='https://adacamfilmi.com';GEN=[200,360,560,760,1100]
+S='/tmp/claude-0/s/583914717325/scratchpad/';G=S+'ada-site2/';O=S+'ada-son/';ALAN='https://adacamfilmi.com';GEN=[200,360,480,660,860,1100]
 shutil.rmtree(O,ignore_errors=True);shutil.copytree(G,O);shutil.rmtree(O+'assets/img');os.makedirs(O+'assets/img');os.makedirs(O+'assets/paylas')
 FX=S+'mim/gorsel2/';os.makedirs(FX,exist_ok=True)
 P_=sorted(glob.glob(O+'**/index.html',recursive=True));T_=[open(p).read() for p in P_]
@@ -14,7 +14,7 @@ def kc(n):
   i=Image.open(S+'g/'+n+'.webp').convert('RGB');w,h=i.size
   for x in gn(n):
     p=FX+f'{n}-{x}.webp'
-    if not os.path.exists(p):(i if x==w else i.resize((x,round(h*x/w)),Image.LANCZOS)).save(p,quality=64 if x<800 else 60,method=6)
+    if not os.path.exists(p):(i if x==w else i.resize((x,round(h*x/w)),Image.LANCZOS)).save(p,quality=60,method=6)
     shutil.copy(p,O+'assets/img/')
   p=FX+n+'.jpg'
   if not os.path.exists(p):ImageOps.fit(i,(1200,630),Image.LANCZOS).save(p,quality=80,optimize=True,progressive=True)
@@ -35,10 +35,10 @@ c2=re.sub(r'\s+',' ',fc+css);c2=re.sub(r'\s*([{};,])\s*',r'\1',c2);c2=re.sub(r';
 SM=[];TAR=json.load(open(S+'mim/tarih.json'))
 for p,t in zip(P_,T_):
   r=os.path.relpath(p,O)[:-10];d='../' if r else '';u=f'{ALAN}/{r}'
-  i=t.index('<main');kes=t.index('</section>',i);kes=kes if '<img' in t[i:kes] or r in('hizmetler/','blog/')else t.index('>',t.index('<img',i))+1 if r=='uygulamalar/' else kes;ilk=[1]
+  i=t.index('<main');kes=t.index('</section>',i);kes=t.index('>',t.index('<img',i))+1 if r in('hizmetler/','blog/','uygulamalar/') else kes;ilk=[1]
   def g(m):
     q=m[0];n=re.search(r'img/([\w-]+)\.webp',q)[1];w,h=SZ[n];hero=ilk[0] and m.start()<kes;L=gn(n)
-    sz='(max-width:700px) 46vw,84px' if t.rfind('class="dg"',0,m.start())>t.rfind('</section>',0,m.start()) else '(max-width:1000px) calc(100vw - 40px),'+('570px' if hero else '690px' if t[:m.start()].endswith('<figure class="ar">') else '390px')
+    sz='(max-width:700px) 46vw,84px' if t.rfind('class="dg"',0,m.start())>t.rfind('</section>',0,m.start()) else '(max-width:1000px) calc(100vw - 40px),'+('570px' if hero and r not in('hizmetler/','blog/','uygulamalar/') else '690px' if t[:m.start()].endswith('<figure class="ar">') else '390px')
     if not hero and 'class="bl"' in t[max(0,t.rfind('<section',0,m.start())):m.start()]:sz='(max-width:700px) 80vw,(max-width:1000px) calc(100vw - 40px),390px'
     if '<div class="gx"' in t[max(0,t.rfind('<section',0,m.start())):m.start()]:sz='(max-width:1000px) 46vw,390px'
     if 0:pass

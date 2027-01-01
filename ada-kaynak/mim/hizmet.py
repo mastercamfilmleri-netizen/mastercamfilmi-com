@@ -6,7 +6,7 @@ def film(s,ad,g,ct,ek,ft,l=None):
 def yer(s,ad,g,l,o,m,u,d,ek,ft,t=None,q=None):
   return dict(s=s+'-cam-filmi',a=ad,g=g,l=l,o=o,m=m,u=u,d=d,cb='Hangi cama hangi film?',c=t or M(s)['t'],q=(q or M(s)['q'])+ek,ft=ft)
 HZ=[
- film('aynali','Aynalı','aynali-cam-filmi-cephe',[('Gümüş aynalı','En belirgin yansıma. Cam cepheli bina ve ofislerde sık kullanılır.'),('Gri ve bronz aynalı','Yansıması daha sakindir. Taş ve ahşap cephelerle uyumludur.'),('İç yüzü az yansıtan','Dışarıdan ayna görünür, akşam içeride kendi yansımanızı daha az görürsünüz.')],
+ film('aynali','Aynalı','aynali-cam-filmi-bina',[('Gümüş aynalı','En belirgin yansıma. Cam cepheli bina ve ofislerde sık kullanılır.'),('Gri ve bronz aynalı','Yansıması daha sakindir. Taş ve ahşap cephelerle uyumludur.'),('İç yüzü az yansıtan','Dışarıdan ayna görünür, akşam içeride kendi yansımanızı daha az görürsünüz.')],
   [('Aynalı film gece de içeriyi gizler mi?','Hayır. İçeride ışık yandığında dışarıdan görünür. Gece için perde ya da buzlu film gerekir.'),('Apartmanda aynalı film için izin gerekir mi?','Dış görünüşü değiştirdiği için yönetim planına bakın ve yönetime danışın.')],
   [('temsili-8','Cam cephede güneş yansıması'),('cam-filmi-11','Mağaza camında aynalı film'),('cam-filmi-7','Eğimli cam cephede film')]),
  film('buzlu','Buzlu','buzlu-serit-ofis-bolme',[('Tam kaplama','Camın tamamı matlaşır. Banyo, muayene odası ve giriş kapısı için.'),('Göz hizası bandı','Ortayı kapatır, üstü ve altı açık kalır. Toplantı odalarında kullanılır.'),('Degrade geçiş','Alttan yoğun başlar, yukarı doğru saydamlaşır.')],

@@ -37,3 +37,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - İyi olan görsellere ve Uygulamalar sayfasındaki gerçek iş fotoğraflarına dokunulmadı; üç bulanık iş fotoğrafı ile bir düşük çözünürlüklü kapı fotoğrafı galeriden çıkarıldı.
 - Kullanıcı isteğiyle dükkan cam kaplama ve mahremiyet yazılarının görselleri ayrıca yenilendi (cam-cepheli-dukkan, genis-camli-yatak-odasi).
 - Kullanıcı isteğiyle ana sayfanın ilk görseli, balkon, iş yeri ve kumlama görselleri yenilendi. Kullanıcı görselleri onaylayınca haber verecek; sonra Google/paylaşım görselleri (LocalBusiness image dahil) aynı görsellere çevrilecek. Hedef: bütün sayfalar hız 100.
+- Kullanıcı diğer görselleri onayladı. İlk görsel güneşli binaya, aynalı görseli ayna gibi yansıtan binaya çevrildi; Google/paylaşım görselleri eşitlendi. hiz.py yeni boylar: 200/360/480/660/860/1100. gz.py: gzip veren yerel ölçüm sunucusu.

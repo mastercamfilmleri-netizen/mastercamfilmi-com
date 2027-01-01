@@ -137,7 +137,7 @@ _i['k']='Gündüz mü, gece de mi gizlilik istediğinize göre seçilir.'
 _i['l']='Sokaktan ya da karşı binadan görünmek istemeyenler için. Dışarıyı görmek istiyorsanız aynalı, gece de gizlilik istiyorsanız buzlu film gerekir.'
 _i['m'][0]=('Hangi film içeriyi göstermez?','Aynalı film gündüz gizler ve manzarayı korur. Buzlu ve kumlama film gündüz de gece de gizler ama dışarıyı görmenizi engeller. Koyu film ise bakışı azaltır, tek başına tam gizlilik sağlamaz. Aşağıdaki bilgiler aynalı seçenek içindir.')
 ANA=[
- ('aynali-cam-filmi','Aynalı cam filmi','aynali-cam-filmi-cephe','Gökyüzünü ayna gibi yansıtan cam cephe','yansitan-mavi-cephe','Gökyüzünü yansıtan mavi cephe','Güneşi dışarıda bırakan ayna görünümü',
+ ('aynali-cam-filmi','Aynalı cam filmi','aynali-cam-filmi-bina','Ağaçları ve gökyüzünü ayna gibi yansıtan camlar','yansitan-mavi-cephe','Gökyüzünü yansıtan mavi cephe','Güneşi dışarıda bırakan ayna görünümü',
   ['Aynalı cam filmi güneş ışığının bir bölümünü cama ulaştığı anda geri yansıtır. Oda daha geç ısınır, ekrana ve masaya vuran parlama azalır. Dışarıdan bakan kişi gündüz içeriyi değil, gökyüzünün ve sokağın yansımasını görür.',
    'Ayna etkisi aydınlık tarafta oluşur. Akşam içeride ışık yandığında dışarıdan görünürsünüz, bu yüzden gece kullanılan odalarda perdeyi kaldırmayın. Gümüş ton en güçlü yansımayı verir, gri ve bronz tonlar cephede daha sakin durur.']),
  ('buzlu-cam-filmi','Buzlu cam filmi','buzlu-serit-ofis-bolme','Ofis bölmesinde buzlu şeritli cam','cam-filmi-16','Klinik bölmesinde buzlu ve şeritli film','Işık içeri girsin, görüntü dışarıda kalsın',
