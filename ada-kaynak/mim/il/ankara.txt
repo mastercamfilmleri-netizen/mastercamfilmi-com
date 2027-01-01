@@ -1,0 +1,150 @@
+@Ankara|ankara|İç Anadolu|cam-cepheli-bina
+T Ankara Cam Filmi | Ofis, Aynalı, Buzlu ve Güneş Kontrol Cam Filmi
+D Ankara cam filmi: ofis, aynalı, buzlu ve güneş kontrol filmi. Çankaya, Yenimahalle, Keçiören için öneriler, uygulama bilgisi ve kargo ile gönderim.
+H ofis, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Söğütözü’nde plaza katı, Kızılay’da büro ya da Çayyolu’nda güneye bakan salon. Camınızı anlatın, uygun filmi seçip Ankara’ya kargolayalım.
+N Cam bölmeler ve kuru yaz güneşi|Buzlu, güneş kontrol
+K Kırıkkale,Eskişehir,Çankırı,Konya
+C Söğütözü’nde plaza ofisi|Toplantı odası koridordan seçilmez, kat planı ferah kalır.|ofis
+C Çayyolu’nda güney salon|Yaz öğlesinde parlama azalır, kış güneşi tamamen kesilmez.|gunes-kontrol
+C Kızılay’da büro|Karşı binadan masanın üstü gündüz kolay okunmaz.|aynali
+C Keçiören’de giriş kat|Kaldırımdan bakan kişi akşam da içeriyi seçemez.|buzlu
+? Ankara’ya cam filmi kaç ilçeye gönderiliyor?|Ankara’nın bütün ilçelerine gönderiyoruz. Çankaya, Keçiören, Yenimahalle, Mamak, Etimesgut ve Sincan gibi merkez ilçelerin yanında Polatlı, Beypazarı ve Çubuk da buna dahildir.
+? Kamu binası ya da okul için nasıl teklif alabilirim?|Cam listesini en, boy ve adet olarak gönderin. Kurumunuz teknik şartname istiyorsa metnini de ekleyin. Hangi ürün değerlerinin arandığını görmeden film önermeyiz.
+? Ankara’nın kışında uygulama yapılabilir mi?|Yapılabilir, ancak oda ısıtılmış ve cam buzsuz olmalıdır. Soğuk camda kuruma uzar. Mümkünse günün en ılık saatini seçin.
+? Plaza camı zaten renkliyse ikinci film gerekir mi?|Çoğu zaman gerekmez. Önce bina yönetiminden cam bilgisini isteyin. Sorun yalnız parlama ise stor ya da masa düzeni daha doğru çözüm olabilir.
+? Uygulama ekibiniz Ankara’ya geliyor mu?|Ekibimiz İstanbul’da çalışır. Ankara’ya film kargolanır. Ofis bölmesi gibi kolay ulaşılan camları kendiniz yapabilir ya da yerel bir uygulayıcıyla anlaşabilirsiniz.
+? Ofis taşınırsa film sökülebilir mi?|Sökülebilir. Yapışkan kalıntısının temizlenmesi gerekir. Kira sözleşmenizde camın nasıl teslim edileceğine bakın.
+# Ankara’da cam filmi ihtiyacını iş günü belirler
+Ankara’da camla en çok çalışma saatlerinde baş başa kalınır. Bakanlık koridoru, hukuk bürosu, üniversite odası ve plaza katı sabah dokuzdan akşama kadar doludur. Bu yüzden başkentte film sorusu çoğu zaman manzaradan değil, ekrandan ve görüşme odasından başlar.
+Evlerde ise tablo mevsimle döner. Yaz günü kuru ve parlak, gecesi serindir. Kışın güneşli ama dondurucu günler olur. Aynı cam temmuzda fazla, ocakta değerli ışık verir. Doğru film, bu iki uç arasında size rahat gelen noktadır.
+## Kuru havanın getirdiği parlaklık
+Nem az olduğunda gökyüzü daha net, gölgeler daha keskin görünür. Sıcaklık yüksek olmasa bile göz yorulabilir. Böyle bir odada aranan şey serinlik değil, ışığın sertliğini azaltmaktır. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) bu nedenle yalnız yaz ürünü gibi düşünülmemelidir.
+! gunesli-bina-pencereleri|Güneş alan bina pencereleri
+## Gece ile gündüz arasındaki fark
+Ankara’da yaz akşamı pencereyi açmak çoğu evi rahatlatır. Gündüz camdan giren güneşi azaltıp gece havalandırmak birlikte çalışır. Bütün gün kapalı duran ve akşam da havalanmayan bir ofiste ise filmden tek başına büyük değişim beklemeyin.
+## Kar ve yansıma
+Kar yağdıktan sonraki güneşli sabahta ışık yerden de gelir. Giriş kat ofislerinde masadaki kişi aşağıdan vuran parlaklıktan yakınabilir. Bu sorun yılda birkaç gün yaşanıyorsa film yerine yarıya kadar çekilen bir stor yeterlidir.
+# Çankaya’da ofis cam filmi: Söğütözü, Kızılay ve Kavaklıdere
+## Söğütözü ve Eskişehir Yolu’ndaki plazalar
+Yüksek katlarda cephe camı bütünüyle yönetimin konusudur. Kiracı olarak dış yüzeye karışamazsınız, iç bölmede ise hareket alanınız geniştir. [Ofis cam filmi](ofis-cam-filmi) siparişlerinde en sağlıklı başlangıç, kat planının üzerine bölme camlarını numaralamaktır.
+Toplantı odasında oturanların başı, ayakta geçenlerin gözünden aşağıda kalır. Mat bandın üst çizgisini ayakta duran kişiye göre ayarlayın. Alt çizgi masanın altına kadar inerse bacaklar ve çantalar da görünmez, oda daha düzenli durur.
+#### Ekran cama bakıyorsa
+Sunum ekranı koridora dönükse bant yetmeyebilir. Ekranı açın, koridorun iki ucundan fotoğraf çekin. Yazılar okunuyorsa ya ekranın yerini ya da kaplanacak alanı değiştirin.
+## Kızılay ve Sıhhiye’de büro katları
+Dar caddede karşılıklı bürolar birbirinin masasını görür. Avukat, mali müşavir ya da hekim için bu yalnız rahatsızlık değil, müşteri mahremiyeti konusudur. Gündüz çalışan bir büroda [aynalı cam filmi](aynali-cam-filmi) işe yarayabilir. Akşam mesaisine kalıyorsanız lambalar yanınca etkisi azalır, jaluziyi yedekte tutun.
+Cadde gürültüsünden de yakınıyorsanız bunu ayrı not edin. Film sesi azaltmaz. Gürültü için cam kalınlığına ve doğrama contasına bakılır.
+## Kavaklıdere ve Tunalı’da mağaza
+Vitrinin önünden yavaş yürünür, insanlar içeri bakar. Koyu kaplama bu alışkanlığı bozar. Işık bir ürünü yıpratıyorsa önce o ürünün yerini değiştirin. Kalan sorun için açık tonlu bir film düşünün. [İş yeri cam filmi](isyeri-cam-filmi) sayfasında vitrinin hangi bölümünün boş bırakılacağını anlattık.
+# Ankara ilçelerine göre ev cam filmi önerileri
+## Çayyolu, Ümitköy ve Beytepe
+Geniş camlı siteler ve villalar çoğunluktadır. Salon güneye bakıyorsa kış güneşi oturma odasını gündüz ısıtır. En koyu tonu seçip bunu kaybetmek istemezsiniz. Yazın güneş yüksekken balkon ya da saçak gölge veriyorsa film daha açık seçilebilir.
+Villalarda bahçeye bakan zemin katın sorunu başkadır. Akşam salonda ışık yanınca yoldan geçen içeriyi görebilir. Buraya ısı için alınan film gizlilik sağlamaz. İki isteği ayrı ayrı yazın, biz de tek ürünün ikisini karşılayıp karşılamadığını açıkça söyleyelim.
+## Keçiören ve Mamak
+Yamaçta sıralanan apartmanlarda balkonlar birbirine yukarıdan bakar. Giriş katta oturanlar için [buzlu cam filmi](buzlu-cam-filmi) en sade yanıttır. Bütün pencereyi kapatmak yerine üstte açık bir şerit bırakmak, sokak lambasını değil gökyüzünü görmenizi sağlar.
+## Batıkent, Eryaman ve Etimesgut
+Toplu konutlarda pencereler aynı ölçüdedir. Komşunuzdan ölçü almak kolay görünür, yine de kendi camınızı ölçün. Doğraması yenilenmiş dairede görünen cam alanı değişmiş olabilir. Cephede tek tip görünüm isteniyorsa yönetimin daha önce izin verdiği ürünü öğrenin.
+## Gölbaşı, İncek ve çevresi
+Yeni yapılarda tabandan tavana cam yaygındır. Cam büyüdükçe hem uygulama zorlaşır hem de cam bilgisinin önemi artar. Isı kontrollü cam kullanılmışsa üzerine koyu film eklemeden önce üretici değerini isteyin. [Isı yalıtımlı cam filmi](isi-yalitimli-cam-filmi) yazısı bu değerlerin ne anlattığını sade dille açıklıyor.
+## Polatlı, Beypazarı ve Çubuk
+İlçe merkezlerinde ev ile iş yeri çoğu zaman aynı binadadır. Altta dükkân, üstte daire varsa iki kat için ayrı film yazın. Beypazarı’nın eski evlerinde küçük bölmeli pencereler bulunur. Bu camlarda her göz ayrı kesilir, işçilik metrekareden daha belirleyici olur.
+! cam-bolmeli-ofis-koridoru|Cam bölmeli ofis koridoru
+# Okul, muayenehane ve kamu binasında dikkat edilecekler
+## Sınıf camı
+Tahtaya ya da akıllı ekrana düşen ışık, yalnız öğleden önce sorun yaratabilir. Ders programına bakın. Sınıf o saatte boşsa film gerekmeyebilir. Gerekiyorsa çocukların dışarıyı görmesini tamamen engelleyen mat kaplama yerine hafif tonlu bir seçenek konuşun.
+## Muayene odası
+Kapıdaki küçük cam çoğu kez unutulur. Koridorda bekleyen kişi oradan içeriyi görebilir. Bu parçaya küçük bir mat film yeter. Kapının üzerindeki uyarı yazılarını filmle birlikte planlarsanız sonradan yapıştırılan kâğıtlar camı kirletmez.
+## Bekleme salonu
+Hastanın dışarıdan tanınmasını istemezsiniz, ama karanlık bir bekleme alanı da sıkıcıdır. Oturma hizasında desenli bir bölüm, üstte açık cam rahat bir dengedir. Desenler için [dekoratif cam filmi](dekoratif-cam-filmi) örneklerine bakın.
+## Şartname varsa
+Kurumlar ürünün ışık geçirgenliğini ya da kalınlığını yazılı isteyebilir. Bu rakamları tahmin etmeyiz. Şartnameyi gönderin, uyan ürün varsa söyleyelim, yoksa bunu da belirtelim. Böylece teslimattan sonra geri dönen ürün sorunu yaşanmaz.
+# Ankara aynalı, buzlu ve kumlama cam filmi uygulaması
+## Ankara aynalı cam filmi uygulaması
+Gündüz dışarısı aydınlık, içerisi loşken çalışır. Kışın gün erken karardığı için Ankara’daki bir ofiste etkinin bittiği saat yaza göre çok öne gelir. Aralık ayında akşam beşte hâlâ çalışıyorsanız bunu hesaba katın. [Aynalı film gece gösterir mi](aynali-cam-filmi-gece-gosterir-mi) yazısındaki testi kendi odanızda yapabilirsiniz.
+## Ankara buzlu cam filmi uygulaması
+Bölme camında iki yüz vardır. Filmi koridor tarafına değil, oda tarafına uygulamak elle dokunulmasını azaltır. Temizlik ekibine hangi yüzde film olduğunu gösterin. Aynı hizada devam eden birkaç bölme varsa çizgiyi lazerle işaretlemek göz kararından güvenlidir.
+## Ankara kumlama cam filmi uygulaması
+Kurum adı, oda numarası ya da yön oku cama [kumlama cam filmi](kumlama-cam-filmi) ile işlenebilir. Yazı dosyasını çizim olarak gönderin. Ekran görüntüsünden harf kesmek kenarların bozuk çıkmasına yol açar. Yazının hangi yüzden okunacağını da yazın, ters kesilen harf yeniden yapılır.
+## Ankara güneş kontrol cam filmi uygulaması
+Yazın sabah saatleri serindir, doğu cephesi bile rahat çalışılır. Kışın ise öğle vakti beklenir. Camın iç yüzünde buğu varken film uygulanmaz. Oda nemini düşürmek için uygulamadan bir saat önce kısa süre havalandırın ve camı yeniden kurulayın.
+# Kışın buğulanan camda film ne yapar?
+Ankara kışında camın iç yüzü terleyebilir. Bunun sebebi çoğunlukla odadaki nem ile soğuk cam yüzeyidir. Film bu dengeyi düzeltmez. Çamaşırı odada kurutmak, perdeyi radyatörün önüne indirmek ve hiç havalandırmamak buğuyu artırır.
+Su çerçevenin dibinde birikiyorsa filmin alt kenarı zamanla kalkabilir. Önce bu suyu kesin. Doğramanın tahliye deliği tıkalı olabilir. Buğu iki camın arasındaysa cam ünitesi bozulmuştur ve değişmesi gerekir. Bu durumda film siparişini yeni camdan sonraya bırakın.
+## Film odayı soğutur mu?
+Güney camından giren kış güneşini azaltan bir film, gündüz kazancını da azaltır. Yaz rahatı ile kış kazancını birlikte düşünün. Yıl boyunca ofiste klima çalışıyorsa karar başka, kışın gündüz evde oturuluyorsa başkadır. Bunu mesajınızda belirtmeniz tonu doğrudan etkiler.
+# Ankara için kargo ile cam filmi siparişi
+## Ofis siparişinde tek sorumlu belirleyin
+Bir kişi ölçsün, aynı kişi onaylasın. Üç ayrı çalışanın gönderdiği listeler çoğu zaman birbirini tutmaz. Kat, oda ve cam numarasını birleştirerek “4-B-2” gibi kısa kodlar verin. Aynı kodu paketin üzerinde ve uygulama gününde de kullanabilirsiniz.
+## Ev siparişinde fotoğraf yeter mi?
+Fotoğraf film türünü seçmeye yeter, kesim için yetmez. En ve boyu santimetreyle yazın. Çekmediğiniz bir ayrıntı varsa sorarız. Bir camın önünde radyatör ya da sabit dolap bulunuyorsa uygulamayı yapacak kişinin sığıp sığmayacağını da düşünün.
+## Teslimat yeri ve saati
+Plazalarda kargo çoğu zaman danışmaya bırakılır. Uzun paketin asansöre sığıp sığmadığını, güvenliğin kimi arayacağını önceden ayarlayın. Evde gündüz kimse yoksa iş yeri adresi verin. Paketi alırken dış kutuda ezik görürseniz görevlinin yanında fotoğraflayın.
+#### Listenizde bulunması gerekenler
+- Camın kodu, eni ve boyu
+- Oda yönü ve masa konumu
+- İç bölme mi, dış pencere mi olduğu
+- Üzerinde film, yazı ya da etiket bulunup bulunmadığı
+- Bina yönetiminin kuralı
+Kaç metre film gerektiğini [metraj aracımızda](#metraj) deneyebilirsiniz. Çok sayıda aynı bölme varsa hesap daha kolaydır. Farklı boyda camlarda rulodan kalan parçaları küçük kapı camlarına yerleştirmek mümkündür.
+! desenli-toplanti-odasi-cami|Desenli toplantı odası camı
+# Ankara’da filmi kendiniz uygularken bilmeniz gerekenler
+Kuru hava statik elektriği artırır. Koruyucu folyoyu ayırdığınız anda film havadaki tüyü çekebilir. Uygulamadan önce zemine ve havaya çok hafif su püskürtmek tozu aşağı indirir. Yünlü kazakla çalışmayın, düz ve tüy bırakmayan bir kıyafet seçin.
+## İlk parçayı küçük seçin
+Kapı üstündeki cam ya da küçük bölme, elinizi alıştırmak için uygundur. Yan yana iki ofis bölmesi tamamen aynıysa önce daha az görünen tarafı yapın. Böylece öğrenme hataları girişte değil, arka odada kalır.
+## Su ve çekçek dengesi
+Az su filmi yapıştırır, çok su işi uzatır ama düzeltme şansı verir. Kuru iç mekân havasında su düşündüğünüzden çabuk uçar. Yüzeyi sık sık yeniden ıslatın. Çekçeği ortadan dışa, birbirinin üstüne binen şeritler halinde çekin.
+## Ertesi gün kontrolü
+Karşıdan değil, yandan bakın. Kabarcık su ise zamanla küçülür. Kenarda şerit halinde hava kaldıysa ilk saatlerde çekçekle alınabilir, kuruduktan sonra zorlanmaz. Büyük bir kırık çizgi oluşmuşsa o parça düzelmez, yenisi kesilir.
+# Film yerine başka çözüm gereken durumlar
+Masa yönünü değiştirmekle biten bir parlama için film almayın. Karşı binadan yalnız akşam görünüyorsanız perde daha ucuz ve kesindir. Esinti varsa conta, buğu varsa havalandırma, ses varsa cam değişimi konuşulur. Bunu baştan söylemek bizi de sizi de gereksiz kargodan kurtarır.
+Doğraması yıl içinde değişecek evde beklemek en doğrusudur. Sökülen camla birlikte film de gider. Tadilat yapan ofislerde ise alçı ve boya bitmeden filmi açmayın. İnce alçı tozu, temizlenmiş cama bile dakikalar içinde yeniden konar.
+# Ankara cam filmi fiyatı neye göre değişir?
+Ofiste toplam alan büyük, parçalar birbirine benzerdir. Evde alan küçük, ölçüler dağınıktır. Bu iki işin fiyatı aynı metrekarede bile farklı çıkabilir. Logo kesimi, desen ve ürün serisi de hesaba girer. Sayfanın üst bölümündeki listeden film türünü seçip fiyat sorabilirsiniz.
+Yerel uygulayıcıdan işçilik fiyatı alırken eski film sökümünü ve merdiven ya da iskele ihtiyacını ayrıca sorun. Teklifin yalnız malzemeyi mi, yoksa işçiliği de mi kapsadığını yazılı isteyin.
+# Ankara’da evden çalışanlar için çalışma odası camı
+Başkentte pek çok kişi haftanın bir bölümünü evden çalışarak geçiriyor. Eskiden yatak odası olan küçük oda ofise dönünce cam yeni bir görev üstlenir. Sabah görüşmesinde yüzünüz karanlık çıkıyorsa sorun arkanızdaki penceredir. Masayı çevirmek, film almaktan önce denenecek ilk iştir.
+## Masa pencereye dik durursa
+Işık yandan geldiğinde ekran daha rahat okunur. Oda dar olduğu için masa yalnız cam önüne sığıyorsa tonu hafif bir film parlaklık farkını azaltabilir. Ekranın parlaklığını da gün içinde değiştirin. Çok kısık ekran, normal bir pencereyi bile rahatsız edici gösterir.
+## Görüntülü görüşmede arkanız görünüyorsa
+Arkanızda cam kapı varsa ev halkının geçişi ekrana yansır. Kapının camına uygulanan mat bir film bu hareketi siler, koridora ışık gitmeye devam eder. Kapı camı küçük olduğundan, salondan artan bir parça buraya yetebilir.
+#### Öğleden sonra değişen ışık
+Aynı masa sabah rahat, saat üçten sonra kullanılamaz olabilir. Üç gün boyunca yerinizden kalktığınız saati not edin. Not hep aynı saati gösteriyorsa güneşin açısı, dağınıksa aydınlatma ya da yorgunluk söz konusudur.
+# Öğrenci evi ve kiralık dairede cam filmi
+Bahçelievler, Beşevler ve Cebeci çevresinde kiralık daireler sık el değiştirir. Kiracıysanız iki soruyu önce ev sahibine sorun: Film yapılabilir mi, çıkarken sökülmeli mi? Cevabı mesajla almak, depozito konuşulurken işinizi kolaylaştırır.
+## Kısa süre kalacaksanız
+Bir ders yılı için bütün evi kaplamak anlamlı olmayabilir. Sokağa bakan giriş kat odasının alt camı ya da banyo penceresi öncelik olabilir. Küçük bir parçanın sökülmesi de kolaydır. Salondaki güneş için kalın bir perde, taşınırken yanınızda götürebileceğiniz bir çözümdür.
+## Ev sahibiyseniz
+Boş daireye kiracı gelmeden film uygulamak rahattır, mobilya çekilmez. Her kiracının isteğini karşılayan nötr bir görünüm seçin. Çok koyu bir salon, evi gezmeye gelen kişiye daha küçük görünebilir. Uygulanan ürünün adını ve bakım notunu kira dosyasına koyun.
+# Kafe, kuaför ve spor salonu: Ankara’da işletme camları
+## Bahçelievler ve Tunalı’da kafe
+Yedinci Cadde’de akşam dolan bir kafenin gündüz sorunu ile gece görünümü farklıdır. Cam kenarındaki masada laptop açan öğrenci ekrandan, akşam gelen müşteri vitrinin loşluğundan söz eder. Oturma hizasından yukarısını açık bırakmak caddeyle bağı korur. Menü yazısını filmle değil, sonradan değişebilecek folyoyla yazın.
+## Kuaför ve güzellik merkezi
+Yıkama koltuğunun ve işlem odasının caddeden seçilmemesi gerekir. Ön vitrinin tamamını kapatmak ise içeride hizmet verilmediği izlenimi yaratabilir. İşlem odasını ayıran iç bölmeye mat film uygulayın, girişteki camı açık tutun. Akşam lambalar yandığında karşı kaldırımdan son bir kez bakın.
+## Zemin kat spor salonu
+Çalışan kişi izlenmek istemez, salon sahibi ise hareketli bir görüntü vermek ister. Göz hizasını kapatan, üstte ışık bırakan bir bant ikisini uzlaştırır. Aletlerin camla arasındaki boşluğu ölçün. Filmli yüzeye sürekli çarpan bir bar ya da top, en iyi uygulamayı bile kısa sürede çizer.
+#### Terleyen cam
+Kapalı salonda nem yükselir ve cam kenarında su birikir. Havalandırma yetersizse filmin alt çizgisi önce orada kalkar. Siparişten önce sabah açılışında camın kuru olup olmadığına bakın.
+# Ankara’dan üç örnek istek nasıl değerlendirilir?
+Aşağıdaki anlatımlar gerçek müşteri kaydı değil, sık karşılaşılabilecek durumları göstermek için yazılmış örneklerdir.
+## “Toplantı odamız akvaryum gibi”
+Yenimahalle’de üç yanı cam bir oda düşünün. İlk istek çoğu kez bütün camın buzlu olmasıdır. Oturan kişilerin göz ve omuz hizası ölçüldüğünde, tam kaplama yerine orta bölümün yeterli olduğu görülebilir. Kapının kolu, kilidi ve menteşesi bu bandı bölüyorsa çizgi biraz yukarı ya da aşağı kaydırılır.
+## “Salon yazın sıcak, kışın güzel”
+Ümitköy’de güneye bakan bir salonda oturan kişi, şubattaki güneşi sevdiğini söylüyorsa en yüksek engelleme yapan ürün ilk tercih olmaz. Saçak ve balkon gölgesi de hesaba katılır. Yalnız batıya dönen küçük cam sorunluysa bütün salon için ürün almak gerekmeyebilir.
+## “Karşı apartman mutfağa bakıyor”
+Dikmen gibi yamaç mahallelerinde bakış üst kattan gelebilir. Mutfakta gündüz ışığı çok değerlidir. Alt yarıyı kapatmak, yukarıdan bakan kişiyi durdurmaz. Bu durumda camın hangi yüksekliğinden göründüğünüz, ocağın ve masanın yeri birlikte incelenir.
+# Ofis taşıma ve tadilat takviminde film ne zaman yapılır?
+Sıralama işin yarısıdır. Alçı, boya, zemin ve mobilya montajı bitmeden iç bölmeye film yapılırsa çizilme olasılığı yükselir. Öte yandan çalışanlar yerleştikten sonra masaları çekmek zorlaşır. En uygun aralık, son temizlikle taşınma günü arasındaki boşluktur.
+## Hafta sonu çalışacaksanız
+Plaza yönetimleri hafta sonu girişini önceden listeye alır. Uygulayıcının adını, araç plakasını ve kullanılacak malzemeyi bildirmeniz istenebilir. Klima kapalıysa oda soğuk ya da havasız kalır. Kuruma için merkezi sistemin çalışıp çalışmayacağını teknik birime sorun.
+## Birkaç kat birden yapılacaksa
+Bir katı bitirip kullanıma açın, sonra diğerine geçin. İlk katta fark edilen ölçü ya da çizgi hatası böylece bütün binaya yayılmaz. Oda adları değişecekse yazılı filmleri en sona bırakın. Her katın camlarından birinde küçük bir etiketle ürün adını saklamak, ileride kırılan camın aynı filmle yenilenmesini sağlar.
+# Ankara’da filmli camın bakımı ve temizliği
+Kuru yaz tozu camda ince, açık renkli bir tabaka bırakır. Filmli iç yüzü her hafta silmek gerekmez. Toz görünce önce nemli bezle alın, sonra temiz bir bezle kurulayın. Kuru bezle bastırarak ovmak küçük taneleri yüzeyde gezdirir.
+## Ofiste temizlik ekibine bırakılacak not
+Hangi bölmede film bulunduğunu, hangi yüzün filmli olduğunu ve kullanılmayacak malzemeyi tek sayfada yazın. Jilet, aşındırıcı krem ve sert sünger listenin başında dursun. Ekip değişince not da yeni kişiye verilsin. Yapışkanlı kâğıtları filmin üzerine değil, duvardaki panoya asın.
+#### Kenar kalkarsa
+Tırnakla oynamayın ve bantla kapatmayın. Yakından fotoğraf çekip ne zaman başladığını yazın. Küçük bir köşe ile bütün kenar boyunca ilerleyen ayrılma aynı şekilde değerlendirilmez.
+## Giriş katında dış temizlik
+Kışın yola atılan tuz ve kum, araçların sıçrattığı suyla cama ulaşır. Dış yüzü bol suyla yıkarken iç yüzdeki filmin kenarına su yürümediğinden emin olun. Kapı altı ve alt conta bu konuda en zayıf noktadır. Kurulamayı aşağıdan değil, yukarıdan başlatın.
+# Ankara siparişiniz için bize yazın
+İlçenizi, camın nerede olduğunu ve günün hangi saatinde sorun yaşadığınızı anlatın. Ofisler kat planını, evler pencere fotoğrafını ekleyebilir. Uygun seçenekleri farklarıyla birlikte yazalım. Başka bir şehirdeki şubeniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasındaki illere de bakabilirsiniz.

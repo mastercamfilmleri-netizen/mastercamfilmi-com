@@ -1,0 +1,152 @@
+@Antalya|antalya|Akdeniz|cam-korkuluklu-teras
+T Antalya Cam Filmi | Güneş Kontrol, Aynalı, Balkon ve Otel Cam Filmi
+D Antalya cam filmi: güneş kontrol, aynalı, buzlu ve balkon filmi. Konyaaltı, Lara, Alanya, Kemer için öneriler, uygulama ve kargo ile gönderim.
+H güneş kontrol, aynalı ve balkon cam filmi uygulaması
+L Güneye açılan deniz manzaralı salon, kapatılmış balkon ya da otel odası. Camın ölçüsünü gönderin, uygun filmi seçip Antalya’ya kargolayalım.
+N Uzun ve nemli yaz güneşi|Güneş kontrol, aynalı
+K Burdur,Isparta,Mersin,Muğla
+C Lara’da deniz gören daire|Manzara açık kalır, öğle parlaması yumuşar.|gunes-kontrol
+C Konyaaltı’nda cam balkon|Kapalı panellerin arkasında biriken güneş azalır.|balkon
+C Alanya’da yazlık|Ev boşken koltuk ve perdeye gelen ışık azalır.|ev
+C Otel banyosu|Cam ışık verir, oda içinden ayrıntı görünmez.|buzlu
+? Antalya’nın hangi ilçelerine film gönderiliyor?|Muratpaşa, Konyaaltı, Kepez, Döşemealtı ve Aksu ile birlikte Alanya, Manavgat, Serik, Kemer, Kaş, Kumluca, Finike ve diğer ilçelerin hepsine kargo yapılır.
+? Antalya sıcağı için en koyu film mi alınmalı?|Hayır. Koyuluk tek başına ısı değerini göstermez. Cam tipine uyan, güneş enerjisi değeri belli bir ürün seçmek gerekir. Çok koyu film manzarayı ve akşam ışığını da azaltır.
+? Denize bakan cama film dışarıdan uygulanabilir mi?|Ürün dış kullanıma uygunsa mümkündür. Tuz, kum ve güçlü güneş dış yüzeydeki filmi daha çabuk yıpratır. İç yüzeye uygun bir seçenek varsa önce o değerlendirilir.
+? Otel için çok sayıda oda camını nasıl yazmalıyım?|Oda tiplerini gruplayın. Her tipin cam ölçüsünü ve o tipten kaç oda olduğunu yazın. Farklı cephedeki odaları ayrı satırda gösterin.
+? Yazlık kapalıyken kargo teslim alınabilir mi?|Bunu önceden planlayın. Komşu, yönetici ya da bulunduğunuz şehirdeki adres kullanılabilir. Paketi sıcak depoda uzun süre bekletmeyin.
+? Filmi Antalya’da kim uygular?|Biz Antalya’ya film gönderiyoruz, uygulama ekibimiz İstanbul’dadır. Küçük camlarda kendiniz deneyebilir, büyük sürgülü kapılarda yerel bir uygulayıcıya başvurabilirsiniz.
+# Antalya’da cam filmi neden güneşin süresine göre seçilir?
+Antalya’da güneşli mevsim uzundur. Nisan sonunda başlayan ışık, ekim ortasında hâlâ balkonu ısıtır. Başka şehirde üç ay çekilen sıkıntı burada yılın yarısına yayılabilir. Film seçerken en sıcak günü değil, güneşten kaçtığınız ayların toplamını düşünün.
+Nem de hesabın içindedir. Gölgede bile ağır hissedilen bir günde camdan giren güneşi azaltmak odayı rahatlatır, fakat nemi almaz. Klimanın görevi sürer. Filmin katkısı, klimanın karşısındaki yükü hafifletmektir.
+## Deniz güneyde, güneş de güneyde
+Şehrin merkez kıyısında manzara ile güneş çoğunlukla aynı taraftan gelir. Perdeyi kapatırsanız serinler ama denizi kaybedersiniz. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) bu çelişki için sorulur. Denizin renginin ne kadar değişeceğini görmek isterseniz küçük bir örneği öğlen ve akşam cama tutun.
+! sehir-manzarali-genis-cam|Geniş camdan manzara
+## Öğle güneşi yüksek, akşam güneşi alçaktır
+Yazın öğlen balkon döşemesi camın büyük bölümünü gölgeler. Akşamüstü güneş alçalınca gölge kaybolur ve ışık salonun dibine ulaşır. Koltuğunuzu öğlen değil akşam terk ediyorsanız güney camından önce batı yan camına bakın. O küçük cam, büyük pencereden daha çok rahatsız edebilir.
+## Dağ tarafındaki serinlik
+Elmalı, Korkuteli ve İbradı gibi yüksek ilçelerde yaz geceleri serindir, kış soğuktur. Kıyı için uygun görülen koyu ton burada kışın odayı gereksiz yere karartır. Aynı ilde iki eviniz varsa iki ayrı sipariş gibi düşünün.
+# Konyaaltı, Lara ve Muratpaşa: şehir içindeki evler
+## Lara ve Fener
+Falez üzerindeki yapılarda deniz açık, karşı komşu uzaktır. Gizlilikten çok parlama konuşulur. Denizden yansıyan ışık tavana bile vurabilir. Burada aynalı film şart değildir. Açıkta kalan bir cephede parlak film, dışarıdan gereğinden fazla dikkat çekebilir.
+## Konyaaltı ve Liman
+Sıra sıra bloklarda ön cephe denizi, arka cephe komşuyu görür. Ön ve arka için aynı ürünü istemek kolaydır ama doğru olmayabilir. Arka odada gündüz bakışı için [aynalı cam filmi](aynali-cam-filmi), ön salonda manzarayı koruyan güneş filmi daha uygun olabilir.
+## Kaleiçi
+Dar sokaklarda pencereler birbirine çok yakındır ve çoğu yapı koruma altındadır. Dış görünüşü değiştiren parlak ya da renkli film için önce izin sorulur. Pansiyon odalarında içeriden takılan ahşap panjur, bazen filmden hem daha uygun hem daha şık durur.
+## Kepez ve Döşemealtı
+Daha yeni ve kalabalık mahallelerde ev ile atölye bir aradadır. Evde çocuk odasının güneşi, atölyede tezgâh üzerindeki parlama konuşulur. Atölye camını kaplarken iş güvenliğini düşünün. Kesim yapan kişinin ışığını azaltmak doğru değildir.
+# Antalya cam balkon ve teras için film seçimi
+Kapatılan balkon kış öğleninde keyiflidir, haziranda oturulmaz hale gelir. Önce panelleri açıp havalandırmayı deneyin. Açık panelle sorun bitiyorsa film yerine düzenli havalandırma yeterlidir. Güvenlik ya da toz nedeniyle kapalı tutmak zorundaysanız [balkon cam filmi](balkon-cam-filmi) düşünülür.
+## Panelleri tek tek değerlendirin
+Ön paneller denizi, yan paneller komşuyu gösterir. Hepsine aynı film şart değildir, yine de yan yana duran camlarda ton farkı belli olur. Köşe dönüşünü doğal sınır olarak kullanın. Bir yüz için tek ürün, diğer yüz için başka ürün seçmek göze daha az batar.
+#### Katlanan panelde kenar payı
+Panel katlandığında camlar birbirine yaklaşır. Filmin kenarı menteşeye ya da contaya değerse zamanla soyulur. Panelleri tamamen toplayıp aradaki boşluğa bakın. Dar yerde film kenardan birkaç milimetre içeride bitirilir.
+## Terasta cam korkuluk
+Cam korkuluk oturan kişiyi aşağıdan gösterir. Mat film gizlilik verir ama otururken denizi de kapatır. Ayakta manzara yeterliyse bu kabul edilebilir. Değilse korkuluğun yalnız yol tarafındaki bölümünü kaplayın.
+! cam-korkuluklu-balkonlar|Cam korkuluklu balkonlar
+# Alanya, Manavgat ve Kemer’de yazlık ile kiralık ev
+## Ev boşken cam çalışmaya devam eder
+Kapalı evde perde açık unutulursa aynı koltuk her gün aynı yerden güneş alır. Dönüşte yalnız bir kol açılmış olabilir. Film bu süreci yavaşlatır. Eşyayı örtmek, halıyı çevirmek ve perdeyi kapatmak da aynı derecede işe yarar. Ayrıntılar [eşyalar neden solar](esyalar-neden-solar) yazısında.
+## Kiralık dairede misafirin görmesi gerekenler
+Günübirlik değişen misafir camda film olduğunu bilmez. Sürgülü kapıyı kazıyarak temizlemeye kalkabilir ya da üzerine kanca yapıştırabilir. Evdeki bilgi notuna “camda film var, yumuşak bezle siliniz” diye bir satır ekleyin. Küçük bir cümle, pahalı bir parçayı korur.
+## Site yönetimi uzaktaysa
+Alanya ve Avsallar’daki sitelerde ev sahiplerinin bir bölümü başka şehirde ya da ülkede yaşar. Yönetimden izin almak zaman alabilir. Filmin rengini gösteren fotoğrafı ve hangi pencerelere uygulanacağını yazıyla gönderin. Yaz başlamadan sormak, tatilin ortasında beklemekten iyidir.
+## Kaş ve Kalkan’da yamaç villaları
+Cam cephe çoğu zaman güneye ve denize bütünüyle açıktır. Havuzun yansıması da içeri gelir. Ev yamaçta olduğundan komşu terasınızı yukarıdan görebilir. Salon camı için güneş, terasın yan camı için gizlilik filmi düşünün. Tek büyük camı ise ek yapılmadan kaplamanın mümkün olup olmadığını ölçüyle birlikte kontrol edelim.
+# Antalya’da otel, restoran ve mağaza camları
+## Otel odası ve balkon kapısı
+Misafir odaya girince ilk iş klimayı açar, perdeyi çeker. Film, perde açıkken de odayı daha rahat kullanmaya yardım eder. Bütün oteli bir defada yapmadan önce güney ve batı cepheden birer deneme odası seçin. Kat görevlileri ve teknik ekip farkı birkaç gün izlesin.
+Oda numaralarını değil, cephe ve cam tipini gruplayın. Aynı katta üç farklı balkon kapısı bulunabilir. İlk listede bunu kaçırmak, yüzlerce parçalık siparişte yanlış kesime yol açar.
+## Spa, hamam ve fitness alanı
+Yoldan ya da havuz başından görünen camda [buzlu cam filmi](buzlu-cam-filmi) kullanılabilir. Sürekli su alan yüzeyde film kenarından zorlanır. Hangi yüzün kuru kaldığını gösteren bir fotoğraf gönderin. Kabin kapısında tam kaplama, spor salonunda oturma ve çalışma hizasını kapatan bölüm yeterli olabilir.
+## Restoran ve sahil kafesi
+Akşam gün batımı manzaradır, ama cam kenarındaki masaya doğrudan vurduğunda müşteri yer değiştirir. Açık tonlu film ile hareketli gölgelik birlikte düşünülür. Camları tamamen koyulaştırmak akşam yemeğinde içeriyi dışarıdan kapalı gösterir.
+## Turistik bölgede mağaza
+Vitrindeki deri, tekstil ve ambalaj güneşte yıpranır. Ürünleri aylarca aynı yerde bırakmayın. Cama yazı yapılacaksa birkaç dilde uzun metin yerine kısa ve okunur ifadeler seçin. [Dükkân cam kaplama](dukkan-cam-kaplama) yazısı film, folyo ve logo arasındaki farkı anlatıyor.
+# Antalya güneş kontrol, aynalı ve buzlu cam filmi uygulaması
+## Antalya güneş kontrol cam filmi uygulaması
+Uygulama için ekimden nisana kadar olan dönem daha rahattır. Yazın yapılacaksa güneş cama ulaşmadan bitirmek gerekir. Kızgın camın yüzeyini soğuk suyla aniden soğutmayın, cam gerilebilir. Gölgelendirip kendiliğinden ılımasını bekleyin.
+Çift cam, kaplamalı cam ya da kenarında küçük çatlak bulunan camda önce bilgi istenir. Güneşin güçlü olduğu yerde yanlış ürünün camı ısıtma etkisi daha belirgin olabilir. Emin olmadığınız camın fotoğrafını ve doğramadaki yazıyı gönderin.
+## Antalya aynalı cam filmi uygulaması
+Açık havada gündüz ışık çok olduğu için gündüz gizliliği güçlü hissedilir. Gece durum değişir. Yaz akşamları perdeler açık, ışıklar yanık oturuyorsanız balkondan görünürsünüz. Parlak yüzün havuz başındaki şezlonglara ya da karşı daireye ışık yansıtıp yansıtmayacağını da sorun.
+## Antalya buzlu cam filmi uygulaması
+Nemli havada kuruma uzayabilir. Banyoya uygulanan filmden sonra duşu hemen kullanmayın. Kenarı silikonlu camda önce eski silikon artıkları temizlenir. Silikon üzerine gelen film tutunmaz ve oradan kalkmaya başlar.
+# Deniz, tuz ve kumla yaşayan camın bakımı
+Rüzgârlı bir günün ardından dış camda ince tuz tabakası oluşur. Bunu kuru bezle silmek zımpara gibi davranır. Önce bol su tutun, sonra yumuşak bez kullanın. Film iç yüzdeyse dışarıyı rahatça yıkayabilirsiniz, yine de kapı altından içeri su kaçırmamaya dikkat edin.
+İç yüzde kazıyıcı, tel ve çözücü kullanmayın. Güneş kremi elle cama bulaşmışsa sabunlu suyla yumuşatın. Köşesi kalkan bir parçayı bantla tutturmak altına toz toplar. Fotoğraf gönderirseniz parçanın kurtarılıp kurtarılamayacağını söyleyebiliriz.
+#### Klor ve havuz kimyasalı
+Havuz deposunun yanındaki camda kimyasal buharı bulunabilir. Bu ortamı siparişte belirtin. Standart bir ev filmi her kapalı teknik alan için uygun olmayabilir.
+# Antalya için ölçü alma ve kargo hazırlığı
+## Büyük sürgülü kapılar
+Kapıyı kapatıp iki kanadı ayrı ölçün. Görünen camı alın, kayıtları dışarıda bırakın. Yüksekliği iki kenarda ve ortada kontrol edin. Tek başınıza metreyi tutuyorsanız bandın sarkmadığından emin olun, iki metrelik camda küçük sarkma ölçüyü değiştirir.
+## Yönü doğru yazın
+“Deniz tarafı” demek Kemer’de doğuyu, Lara’da güneyi anlatabilir. Bu yüzden pusula yönünü yazın. Mümkünse öğle ve akşam güneşinin odada nereye kadar geldiğini gösteren iki kare ekleyin.
+#### Fotoğraf çekerken
+- Camı içeriden, perdeler açıkken çekin
+- Balkonu ve gölge yapan saçağı ayrıca gösterin
+- Karşıdaki en yakın binayı kadraja alın
+- Doğramadaki marka ya da cam yazısını yakından çekin
+- Varsa eski filmin köşesini gösterin
+Film miktarını [metraj hesaplama](#metraj) ile yaklaşık görebilirsiniz. Geniş camlarda 152 cm rulo eni önem kazanır. Cam bu ölçüden hem en hem boy olarak büyükse ek gerekebilir. Ekin nereye geleceğini uygulamadan önce konuşmak gerekir.
+## Paketi bagajda bırakmayın
+Yazın park halindeki araç çok ısınır. Kargoyu alıp yazlığa götürecekseniz başka işleri sonraya bırakın. Rulo evde serin odada, üzerine eşya konmadan bekletilmelidir. Uygulayacak kişi aynı hafta gelmiyorsa teslim tarihini buna göre ayarlayın.
+! yansitan-camli-ev|Camları yansıtan müstakil ev
+# Antalya cam filmi fiyatını etkileyen ayrıntılar
+Güneş filmi serileri arasında fark vardır ve fiyat yalnız metrekareyle belirlenmez. Büyük cam, ek yeri, desen ve çok farklı ölçüler fireyi değiştirir. Otellerde aynı ölçünün tekrarlanması hesabı kolaylaştırır. Yazlık evlerde ise yuvarlak ya da üçgen camlar ayrıca konuşulur.
+Uygulayıcıdan işçilik isterken merdiven, iskele ve eski film sökümünü tek tek sorun. Malzeme ile işçiliği ayrı görmek, iki teklifi doğru karşılaştırmanızı sağlar. Sayfanın başındaki tablodan film türünü seçerek bize doğrudan yazabilirsiniz.
+# Hangi durumda film yerine gölgelik önerilir?
+Güneş camın dışında durdurulduğunda içeri hiç girmez. Panjur, tente ya da hareketli gölgelik bu yüzden çok etkilidir. Yönetim izin veriyor ve rüzgâr koşulu uygunsa önce bunu düşünün. Film, dış gölgeliğin takılamadığı ya da manzaranın sürekli açık kalmasının istendiği camlarda öne çıkar.
+İkisi birlikte de kullanılabilir. Panjuru yalnız en sıcak saatlerde indirir, günün geri kalanında filmin yumuşattığı ışıkla oturursunuz. Böylece daha açık bir ton seçmek mümkün olur ve kış günlerinde oda karanlık kalmaz.
+# Antalya’da evin odalarına göre film seçimi
+## Salon ve açık mutfak
+Yeni dairelerde mutfak ile salon tek hacimdir. Güneye açılan büyük kapıdan giren ışık tezgâha kadar uzanır. Ocağı kullandığınız öğlen saatinde bu sıcaklık birikir. Büyük kapıyı ele almadan yalnız mutfak penceresini kaplamak beklediğiniz rahatlığı vermeyebilir.
+## Yatak odası
+Sabah erken doğan güneş doğu odasını yazın çabuk aydınlatır. Film odayı tam karartmaz, uyku için karartma perdesi yine gerekir. Film burada perdeyi açtığınız saatlerde işe yarar. Klimayı gece kullanıyorsanız gündüz camı gölgede tutmak, akşam odanın daha ılık başlamasına yardımcı olur.
+## Çocuk odası
+Yerde oynayan çocuk, yetişkinin fark etmediği güneş lekesinin içinde kalabilir. Odaya çocuğun boyundan bakın. Kırılma konusunda endişeniz varsa bunu ayrıca söyleyin. Standart güneş filmi güvenlik filmi değildir, iki ürünün amacı farklıdır.
+## Banyo ve duş
+Otel tipi cam bölmeli banyolar evlerde de yaygınlaştı. Duş camında kireç lekesi varken film uygulanmaz. Suyun doğrudan değmediği dış yüz genellikle daha uygundur. Banyo penceresinde ise komşuya olan uzaklığa göre tam ya da yarım kaplama seçilir.
+# Kemer’den Gazipaşa’ya: kıyı boyunca değişen ihtiyaç
+## Kemer ve Olimpos çevresi
+Kemer’de kıyı doğuya bakar, arkada ise yüksek dağ vardır. Güneş sabah denizden gelir, öğleden sonra dağın arkasına erken iner. Lara’daki bir dairenin akşam sorunu burada yaşanmayabilir. Kahvaltı masasının yerini ve yatak odasının doğu camını öne alın.
+## Serik ve Belek
+Golf ve tatil sitelerinde geniş bahçeler, yeşil alanlar ve alçak evler bulunur. Karşı komşu uzaksa gizlilik için bütün evi kaplamak gereksizdir. Yürüyüş yoluna bakan tek cephe yeterli olabilir. Sitede ortak bir cam rengi uygulanıyorsa seçenekler baştan daralır.
+## Manavgat ve Side
+Side’de kıyı batıya açıldığından gün batımı cama karşıdan gelir. Seyir keyifli, oturmak zordur. Terasın gölgeliği güneşi öğlen tutar, akşam alttan geçen ışığı tutmaz. Burada yalnız üst saçağa güvenmek yerine düşey perde ya da film konuşulur.
+## Alanya ve Gazipaşa
+Alanya’da yüksek bloklar denize paralel dizilir, yarımadanın iki yanında güneşin geldiği yön farklıdır. Kleopatra tarafı akşam, Keykubat tarafı sabah ışığını daha çok hisseder. Gazipaşa’da müstakil evler ve seralarla iç içe mahalleler vardır. Sera yansıması pencerenize vuruyorsa fotoğrafta mutlaka gösterin.
+#### Aynı sitede iki farklı blok
+Komşunuzun memnun kaldığı ürün sizin bloğa uymayabilir. Binanın kendi gölgesini, havuza uzaklığı ve kat farkını sorun. En sağlıklı karşılaştırma, aynı saatte iki dairenin aynı odasında yapılır.
+# Antalya’da filmi kendiniz uygulayacaksanız
+Nem, sabırlı çalışana zaman kazandırır. Su kuru şehirlerdeki kadar hızlı uçmaz. Buna karşılık ter ve rüzgârla gelen kum işi bozabilir. Denize yakın evde camı temizledikten sonra balkon kapısını kapatın, ellerinizi yeniden yıkayın ve yerdeki kumu ıslak bezle alın.
+## Pencere camı uygun, dört metrelik cephe değil
+Banyo ya da yatak odasının küçük camı ilk deneme için uygundur. Balkona açılan dev sürgülü camı tek başınıza yapmaya çalışmayın. Islak film ağırlaşır, rüzgârda katlanır ve kırılan iz düzelmez. İki kişi çalışsanız bile önce küçük bir parça üzerinde el birliğini deneyin.
+## Uygulama sırası
+Önce contaların çevresini temizleyin, sonra cam yüzeyini. Ters yapılırsa contadan çıkan kir, temizlenmiş cama akar. Filmi üstten yerleştirip aşağı indirin. Çekçeği hafif basınçla bir kez, sonra daha güçlü ikinci kez kullanın. Filmin yapısını ve hangi yüzünün cama geldiğini [cam filmi nedir](cam-filmi-nedir) yazısında görebilirsiniz.
+#### Klimayı cama çevirmeyin
+Soğuk hava üflenen köşe hızlı kurur, diğer taraf ıslak kalır. Kuruma dengesizleşir. İlk saatlerde odanın sıcaklığını sabit tutun, filmin üzerine doğrudan üfleyen kanadı başka yöne verin.
+# Antalya için üç örnek durum
+Bu bölümdeki örnekler karar vermeyi kolaylaştırmak için kurgulandı, belirli bir müşteriyi anlatmaz.
+## Denizi kaybetmek istemeyen aile
+Lara’da sekizinci kattaki salonun perdesi haziranda hiç açılmıyor. Aile manzaradan vazgeçmek istemiyor. Önce en açık ton denenir, öğle saatinde denizin rengi ve televizyon yansıması karşılaştırılır. Bu ton yeterse daha koyusuna geçilmez. Akşam vuran yan cam ise ayrı ürünle çözülebilir.
+## Yazlığını ekimde kapatan kişi
+Manavgat’ta ev yılın yedi ayı boş kalıyor. Güneş gören tek pencerenin önünde ahşap masa ve tekstil var. Masayı çekip perdeyi kapatmak en ucuz ilk adımdır. Kişi evde değilken perdelerin kiralama için açık kalması isteniyorsa film seçeneği öne çıkar.
+## Küçük pansiyon işletmesi
+Kaleiçi’nde zemin katta iki oda sokağa çok yakın. Camı tamamen matlaştırmak misafiri rahatlatır, ama odayı da ışıksız bırakabilir. Alt bölüm mat, üst bölüm açık düşünülür. Uygulamadan önce yapının koruma kuralları sorulur, renkli ve parlak yüzeyden uzak durulur.
+# Sezon öncesi Antalya sipariş takvimi
+Oteller için en doğru zaman misafirin olmadığı aylardır. Kasım ile mart arasında oda boşaltmak, deneme yapmak ve cam bilgisini toplamak daha kolaydır. Nisan ortasında verilen büyük sipariş, açılış temizliğiyle aynı güne denk gelebilir.
+Yazlık sahipleri de bayram trafiğini beklemesin. Evde geçireceğiniz ilk hafta sonundan önce ölçü elinizde yoksa komşudan yalnız fotoğraf isteyin, kesim ölçüsünü kendiniz doğrulayın. Başkasının yuvarladığı bir ölçüyle büyük cam kestirmek riskidir.
+## Kış siparişinin bir faydası daha
+Serin havada hangi odanın güneşle ısındığını daha iyi anlarsınız. Kışın mutlu olduğunuz bir pencereyi yazın tamamen kapatmak istemeyebilirsiniz. İki mevsimi de aklınızda tutarak seçilen film, yıl boyu daha az pişmanlık yaratır.
+# Antalya’da ofis ve muayenehane camları
+Şehir merkezinde Güllük, Işıklar ve 100. Yıl çevresinde bürolar apartman katlarına yerleşmiştir. Eski daire planında salon bekleme alanı, balkonlu oda görüşme odası olur. Güneye bakan görüşme odasında masanın arkasındaki kişi siluet gibi görünür. Masayı yan çevirmek çoğu zaman ilk çözümdür.
+## Muayenehanede mahremiyet
+Karşı binayla mesafe azsa gündüz aynalı, sürekli gizlilik gerekiyorsa mat yüzey konuşulur. Muayene alanı ile bekleme salonu arasındaki cam kapıyı dış pencereden ayrı değerlendirin. [Ofis cam filmi](ofis-cam-filmi) sayfasında kapı ve bölme için ölçü örnekleri yer alıyor.
+## Emlak ofisi vitrini
+Camı ilanlarla dolu ofiste film ikinci planda kalır. İlanların arasından güneş giriyor ve çalışanı rahatsız ediyorsa önce ilan panosunun yerini değiştirin. Tamamı kâğıtla kaplı vitrin hem dağınık görünür hem de içerisini gereksiz yere karartır. Birkaç seçilmiş ilan ile temiz bir cam, yoldan geçenin daha kolay durmasını sağlar.
+## Yat ve tekne camı için aynı film olur mu?
+Bina camı için hazırlanan ürün tekneye doğrudan önerilmez. Tekne camı kavisli, plastik ya da sürekli tuzlu suya açık olabilir. Böyle bir istek varsa malzemeyi baştan belirtin. Uygun bir ürünümüz yoksa bunu açıkça söyleriz.
+#### Karavan ve prefabrik yapı
+Prefabrik ofiste cam ince ya da plastik olabilir. Camın köşesine hafifçe vurup sesine bakmak yetmez, üreticisinden malzeme bilgisini isteyin. Plastik yüzeyde cam için hazırlanmış film kabarabilir.
+Siparişte yüzeyin cam olduğunu doğrulayan bir fotoğraf bulunsun.
+# Antalya’ya sipariş için yazın
+İlçe, yön, cam ölçüsü ve sizi rahatsız eden saat yeterli bir başlangıçtır. Oteller oda tiplerini, yazlık sahipleri evde bulunacakları tarihi eklesin. Uygun ürünleri anlatalım, seçiminizden sonra filminiz adresinize kargolansın. Diğer şehirleri [kargo ile gönderim](kargo-ile-gonderim) sayfasından görebilirsiniz.

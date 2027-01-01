@@ -1,0 +1,152 @@
+@Konya|konya|İç Anadolu|gunesli-oturma-odasi
+T Konya Cam Filmi | Ev, Aynalı, Buzlu ve Güneş Kontrol Cam Filmi
+D Konya cam filmi: ev, aynalı, buzlu ve güneş kontrol filmi. Selçuklu, Meram, Karatay ve Ereğli için öneriler, uygulama ve kargo ile gönderim.
+H ev, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Ovanın açık ufku, geniş salonlar ve yola yakın giriş katlar. Camınızı ve ölçünüzü gönderin, uygun filmi seçip Konya’ya kargolayalım.
+N Gölgesiz ova güneşi ve toz|Güneş kontrol, buzlu
+K Karaman,Aksaray,Ankara,Afyonkarahisar
+C Selçuklu’da yüksek kat|Açık ufuktan gelen güneş salonda yumuşar.|gunes-kontrol
+C Meram’da bahçeli ev|Yola bakan oda ışık alır, içerisi seçilmez.|buzlu
+C Büsan’da atölye ofisi|Camlı büro üretim alanından daha az görünür.|ofis
+C Zafer’de mağaza|Öne dizilen ürün güneşten daha az etkilenir.|isyeri
+? Konya’da hangi ilçelere cam filmi gönderiyorsunuz?|Selçuklu, Meram ve Karatay ile birlikte Ereğli, Akşehir, Beyşehir, Seydişehir, Çumra, Cihanbeyli, Ilgın, Kulu, Karapınar ve diğer bütün ilçelere gönderiyoruz.
+? Konya’nın tozu filme zarar verir mi?|Toz kendi başına durduğu yerde zarar vermez. Kuru bezle bastırarak silmek ise yüzeyi çizer. Önce suyla yumuşatın, sonra temiz bezle alın.
+? Yüksek katta gizlilik için film gerekir mi?|Karşınızda yakın bina yoksa çoğu zaman gerekmez. Yüksek katta önce güneş ve parlama sorununu değerlendirin. Yalnız güneş için ayna görünümü zorunlu değildir.
+? Kışın güneşi kaybetmeden film seçilebilir mi?|Daha açık ve dengeli bir ürün düşünülebilir. Yine de her güneş filmi kış kazancını bir miktar azaltır. Gündüz evde oturduğunuz odaları bize yazın.
+? Atölye camına film önerir misiniz?|Çalışma güvenliğini etkilemeyecekse evet. Makine başındaki ışığı azaltan koyu filmden kaçınırız. Kaynak ışığı için cam filmi koruma yerine geçmez.
+? Konya’da montaj yapıyor musunuz?|Montaj ekibimiz İstanbul’da. Konya siparişlerinde filmi kargoluyoruz. Kolay camları kendiniz uygulayabilir, zor camlarda yerel ustadan destek alabilirsiniz.
+# Konya’da cam filmi seçerken önce gölgeyi arayın
+Konya düz bir ovaya yayılır. Denizden yansıyan ışık, güneşi erken saklayan dağ ya da dar boğaz rüzgârı burada karar sebebi değildir. Asıl soru pencerenin önünde gölge yapan bir şey olup olmadığıdır. Karşıda bina, ağaç ya da saçak yoksa güneş gün boyunca cama ulaşmanın bir yolunu bulur.
+Aynı mahallede iki daire bu yüzden farklı yaşar. Biri karşı bloğun gölgesine sığınır, diğeri boş arsaya bakar. Arsaya yeni bina yapılacaksa bugünkü sorun iki yıl sonra değişebilir. Film almadan önce pencerenizin önündeki planı da düşünün.
+## Açık ufukta alçak güneş
+Dağın ya da binanın kesmediği akşam güneşi ufka kadar cama vurur. Işık neredeyse yatay gelir ve karşı duvara ulaşır. Tavana yakın küçük bir perde bunu çözmez. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) düşünürken yalnız öğleni değil, güneşin gözünüzün hizasına indiği son iki saati de ölçün.
+! gunes-alan-salon|Güneş alan salon
+## Yüksek yerde serin gece
+Şehir deniz seviyesinden epey yukarıdadır. Yazın gündüz sıcak geçse de gece hava belirgin biçimde serinler. Salonu akşam havalandırabiliyorsanız, gündüz camdan giren kazancı azaltmak daha çok işe yarar. Bütün gece kapalı kalan odada aynı farkı beklemeyin.
+## Toz taşıyan gün
+Rüzgârlı günlerde ovadan gelen toz dış camı matlaştırır. Bu, filmin kararması sanılabilir. Dışarıyı yıkayıp yeniden bakın. Aynı şekilde yeni film denerken iki camın da eşit temizlikte olması gerekir, yoksa karşılaştırma yanıltır.
+# Selçuklu, Meram ve Karatay’da ev cam filmi
+## Bosna Hersek ve Yazır
+Öğrencilerin ve ailelerin birlikte yaşadığı geniş caddelerde yüksek bloklar çoğunluktadır. Üst kat dairesinde gizlilik değil, kesintisiz ışık konuşulur. Alt katlarda ise dükkân ışıkları ve kaldırım hareketi öne çıkar. Aynı binada üçüncü kat ile on ikinci kat için aynı ürünü varsaymayın.
+## Nalçacı ve çevresi
+Ana cadde üzerindeki dairelerde salon çoğu zaman yola bakar. Gündüz görünmekten rahatsızsanız [aynalı cam filmi](aynali-cam-filmi) düşünülebilir. Gece oda ışığı yanınca görünüm tersine döner. Tül perdeyi kaldırmadan önce akşam dışarı çıkıp kendi pencerenize bakın.
+## Meram bağları
+Ağaçlı bahçeler yazın doğal gölge verir, sonbaharda yaprak dökülünce güneş içeri döner. Bu çoğu evde istenen bir şeydir. Bahçedeki gölge yeterliyse film gerekmez. Yol tarafındaki banyo ve mutfak için [buzlu cam filmi](buzlu-cam-filmi) daha anlamlı bir başlangıç olabilir.
+## Karatay ve eski mahalleler
+Mevlana çevresindeki eski dokuda sokaklar dardır, pencereler birbirine yakındır. Giriş kat odasının yalnız alt camını kapatmak günlük hayatı rahatlatabilir. Koruma altındaki yapılarda dış görünüşü değiştirecek işten önce ilgili yerden bilgi alın. Parlak film bu sokaklarda çabuk göze çarpar.
+## Müstakil evde çatı ışıklığı
+Merdiven boşluğundaki ya da çatı katındaki eğik cama güneş yukarıdan vurur. Bu cam duvar penceresi gibi değerlendirilmez. Erişimi zor, ısınması farklıdır. Altından net bir fotoğraf ve dışarıdan çekilmiş bir görüntü gönderin. Uygunluk anlaşılmadan kesim yapılmaz.
+# Konya evlerinde hangi odaya hangi film?
+## Misafir odası ve salon
+Konya’da pek çok evde misafir odası ayrı tutulur ve perdesi gün boyu kapalı durur. Orayı kaplamak yerine ailenin gerçekten yaşadığı odadan başlayın. Salondaki halı, koltuk kumaşı ve ahşap vitrin güneş alıyorsa solma konusu da hesaba girer. [Eşyaların neden solduğunu](esyalar-neden-solar) anlatan yazı burada yardımcı olur.
+## Mutfak
+Büyük mutfaklarda yemek yenir, ders çalışılır, misafir karşılanır. Öğleden sonra masaya gelen güneş nerede oturduğunuza göre rahatsız eder. Masayı yarım metre kaydırmak sonucu değiştiriyorsa filmi erteleyin. Tezgâh üstündeki küçük camda gizlilik isteniyorsa yalnız o bölümü kaplamak yeterlidir.
+## Yatak odası
+Ovada sabah güneşi erken gelir. Uykunuz bölünüyorsa film değil, kalın perde doğrudan çözüm olur. Gündüz yatağın ve dolabın üstüne vuran ışığı azaltmak istiyorsanız film konuşulur. Bu iki ihtiyaç sık karıştırılır, mesajınızda ayırmanız işi hızlandırır.
+## Kapalı balkon
+Kışlık erzakın saklandığı balkonda güneş istenmeyebilir. Ürünler ısıya duyarlıysa önce yerlerini değiştirin. Balkon oturma alanı olarak kullanılıyorsa [balkon cam filmi](balkon-cam-filmi) düşünülebilir. Panelleri açıp bir hafta gözlemlemek, gereksiz siparişi önleyen en ucuz denemedir.
+#### Balkonda çamaşır kurutuyorsanız
+Nem kapalı balkonda cama yerleşir. Uygulama gününden önce balkonu boşaltıp kurutun. Film kuruyana kadar çamaşırı başka yerde asın. Alt köşelerde sürekli su birikiyorsa önce bunun nedenini bulun.
+! mavi-banyo-buzlu-cam|Buzlu camlı banyo
+# Konya sanayisinde, mağazada ve ofiste cam filmi
+## Büsan, Horozluhan ve organize sanayi
+Üretim alanına bakan camlı büroda çalışan kişi hem izlenir hem izler. Bütün camı matlaştırırsanız üretimi göremezsiniz. Önce oturma yüksekliğini ölçün. Bilgisayar ekranını kapatan dar bir bant, ayağa kalktığınızda makineyi görmenizi sağlayabilir. [Ofis cam filmi](ofis-cam-filmi) bölümündeki bant örneklerine bakın.
+Metal tozu ve yağ buharı cam yüzeyinde ince tabaka bırakır. Uygulamadan önce bu tabaka tamamen alınmalıdır. Alanda sürekli titreşim varsa kapı camının çerçevede oynayıp oynamadığını kontrol edin. Gevşek camı önce usta sabitlemelidir.
+## Zafer ve Kazımkarabekir’de mağaza
+Vitrinde duran ayakkabı, kumaş ve kutu aynı yönden ışık aldığında bir tarafı solabilir. Film bu etkiyi yavaşlatabilir, tamamen durdurmaz. Ürünleri belirli aralıklarla çevirmek gerekir. Rengin doğru görünmesi satış için önemliyse çok koyu ve renkli görünen filmden uzak durun.
+## Gıda ve tatlı satan dükkân
+Ürün saklama sıcaklığı filmle sağlanmaz. Camın önünde duran çikolata ya da tatlıyı önce gölgeye alın. Cam kenarındaki müşteri masası için parlama ayrı konudur. Vitrindeki ürünün rengi ile masadaki müşterinin rahatı arasında öncelik belirleyin.
+## Okul ve kurs binası
+Dershane ve kurslarda sınıflar sokağa bakar. Yoldaki hareket dikkati dağıtıyorsa oturma hizasında buzlu bir bölüm yeterli olabilir. Yazılar ve yönlendirmeler için [kumlama cam filmi](kumlama-cam-filmi) kullanılabilir. Yazının uzaktan okunup okunmadığını kâğıda basıp cama tutarak önceden deneyin.
+# Ereğli, Akşehir, Beyşehir ve diğer ilçeler
+## Ereğli ve Karapınar
+Kuru ve rüzgârlı günlerde toz, güneşten daha çok konuşulabilir. Film içeri toz girmesini engellemez. Pencere açık kaldığında sorun sürer. Karapınar’da geniş arazinin ortasındaki evde bütün yönler güneşe açıktır, oda oda gözlem bu yüzden daha da önem kazanır.
+## Akşehir ve Ilgın
+Dağ eteğindeki Akşehir’de bahçeler ve eğim güneşin saatini değiştirir. Ova tarafındaki komşu ilçeyle aynı varsayım yapılamaz. Ilgın’da termal tesis gibi nemli alanlarda camın hangi yüzünün kuru kaldığı sorulur. Buhar alan iç yüzde kenar sızdırmazlığı daha dikkatli ele alınır.
+## Beyşehir
+Göle bakan pencerede yüzeyden yansıyan akşam ışığı görülebilir. Güneş gölün üzerinden batarken manzara en güzel, oturmak en zordur. Perdeyi kapatmadan o bir saati geçirmek istiyorsanız açık tonla başlayın. Yalnız hafta sonu kullanılan evde ise eşyayı koruma önceliği öne geçebilir.
+## Seydişehir ve Bozkır
+Daha dağlık bu yöne gidildikçe kış uzar. Güneşin odayı ısıttığı günler değerlidir. Yazın birkaç haftası için bütün camları koyulaştırmak yerine batıdaki tek odayı seçin. Kuzeye bakan camda güneş filmi aramak çoğu zaman gereksizdir.
+## Cihanbeyli ve Kulu
+Yurt dışından yazın gelen ailelerin evleri yılın büyük bölümünde boş kalabilir. Filmi kimin teslim alacağını ve uygulama sırasında evi kimin açacağını önceden belirleyin. Ağustosta birkaç haftalık izin içinde ölçü, seçim, kargo ve uygulamayı üst üste koymak telaş yaratır.
+# Konya aynalı, buzlu ve güneş kontrol cam filmi uygulaması
+## Konya aynalı cam filmi uygulaması
+Gündüz dışarısı çok aydınlıksa aynalı yüz içeriyi gizler. Ovadaki açık güneş bu farkı güçlendirir, yağmurlu ve karanlık günde etki azalır. Dışarıdan parlak bir yüz göreceğinizi bilin. Site yönetiminin fotoğraf görmeden onay vermesini istemek yerine örneği birlikte gösterin.
+## Konya buzlu cam filmi uygulaması
+Cam kapının iki yanında duran dar parçalar sıkça unutulur. Kapıyı kaplayıp yan camı açık bırakmak içerinin görülmesini engellemez. Önce kaldırımda durup gözünüzün hangi boşluktan içeri girdiğine bakın. Çizginin bütün parçalarda aynı yükseklikte olması temiz görünüm sağlar.
+## Konya güneş kontrol cam filmi uygulaması
+Camın yapısını bilmeden ürün kesilmez. Yeni daire reklamında yazan “özel cam” ifadesi yeterli bilgi değildir. Çıtadaki kodu, varsa tapu teslim dosyasındaki cam belgesini ya da yapı firmasının cevabını gönderin. Cama aşırı ısı yükleyebilecek bir birleşim varsa o film önerilmez.
+## Konya kumlama cam filmi uygulaması
+Firma adını kapıya koyarken yazı kadar çevresindeki boşluk da önemlidir. Çok küçük harfler yakından güzel, kaldırımdan okunmaz. Cam ölçüsüyle birlikte yazının kaç metre uzaktan okunmasını istediğinizi belirtin. Logonun çizim dosyası yoksa yeniden çizilmesi gerekebilir.
+! cam-kapida-yazi|Cam kapıda yazı uygulaması
+# Konya’da uygulama gününü hazırlamak
+Tozlu ve rüzgârlı günü erteleyin. Pencere kapalıyken bile süpürülen halıdan kalkan ince tüy ıslak filme yapışabilir. Temizliği uygulamadan bir akşam önce bitirin. Ertesi sabah yalnız camı ve çerçeveyi silmek yeterli olur.
+## Kısa kontrol sırası
+- Radyatörü kısın ve camın ılımasını bekleyin
+- Halıyı pencereden uzaklaştırın
+- Conta köşesindeki kumu nemli bezle alın
+- Filmi açmadan önce ölçüyü son kez karşılaştırın
+- Bitince pencerenin bir süre açılmamasını sağlayın
+#### Kireçli suyla çalışmayın
+Sert su kururken iz bırakabilir. Püskürtme şişesine temiz ve kireci düşük su koyun. Cam kenarında oluşan beyaz lekeyi sonradan sert süngerle çıkarmaya kalkmayın. Film yüzeyi, çıplak cam kadar dayanıklı değildir.
+## Kendiniz mi yapmalısınız?
+Merdivensiz ulaşılan, kenarı temiz ve küçük bir cam iyi bir deneme parçasıdır. Çatı ışıklığı, dört metre yükseklik ya da tek parça salon camı deneme yeri değildir. Yerel ustayla anlaşırken daha önce bina camına film uygulayıp uygulamadığını sorun. Araç camı deneyimi faydalıdır ama büyük düz camın zorluğu başkadır.
+# Konya’dan üç örnek karar
+Örnekler gerçek müşteri kaydı değildir, seçim sırasını göstermek için yazıldı.
+## Boş arsaya bakan salon
+Selçuklu’da batı cephesi tamamen açık bir daire düşünün. Aile yalnız akşam yemeğinde rahatsız oluyor. Masayı çevirmek yetmezse batı camına denge tonu denenir. Kuzeydeki çocuk odası aynı siparişe sırf görünüm için eklenmez.
+## İki katlı Meram evi
+Yola bakan alt kat banyosu ile bahçeye bakan üst kat salonu aynı listede yer alır. Banyo için sürekli gizlilik, salon için güneş istenir. Tek film seçmek kolay görünür, fakat iki sorunun biri açıkta kalır. Listeye camların yanına sebebini yazmak bu hatayı önler.
+## Sanayide küçük yönetim ofisi
+Yönetici üretimi görmek, çalışan ise ekranını göstermemek istiyor. Bant yüksekliği ayakta ve otururken ayrı ölçülür. Bir kâğıt şerit cama tutulur, iki kişi kendi yerinden bakar. Herkes kabul ettiğinde ölçü kesinleşir.
+# Konya siparişinde ölçü, kargo ve fiyat
+## Ölçü listesini oda adıyla yazın
+“Büyük cam” ya da “küçük cam” ertesi hafta size de anlamlı gelmeyebilir. Salon batı 1, mutfak güney 2 gibi adlar kullanın. Enleri hep ilk sıraya, boyları ikinci sıraya yazın. Kapı camı ve sabit camı ayrı satırda tutun.
+## Rulo ve fire
+Film 152 cm eninde hazırlanır. Camın dar kenarı bu ölçüye yakınsa kesim payı unutulmamalıdır. Yaklaşık ihtiyacı [metraj hesaplama aracında](#metraj) görebilirsiniz. Fiyatı film türü, toplam uzunluk, desen ve camların dağılımı etkiler. Üst bölümdeki tablodan istediğiniz tür için fiyat sorabilirsiniz.
+## Paketi alırken
+Uzun ruloyu kapı ağzında dik bırakmayın, devrilip kenarı ezilebilir. Sanayi adresine gönderilecekse firma unvanıyla birlikte teslim alacak kişinin telefonunu verin. İlçelerde şube teslimi tercih edecekseniz bunu sipariş sırasında söyleyin.
+#### Kutuyu açınca
+Etiketteki ürün adını mesajdaki adla karşılaştırın. Metrajı ve dış yüzdeki ezikleri kontrol edin. Bir fark varsa folyoyu ayırmadan, kesim yapmadan bize yazın. Uygulanmış ya da kesilmiş filmi sonradan değerlendirmek daha zordur.
+# Konya’da film almadan önce son üç soru
+Birincisi, bu sorun yılda kaç ay sürüyor? İkincisi, perdeyi ya da masayı değiştirmek yeterli mi? Üçüncüsü, kışın bu güneşi arayacak mısınız? Üçüne verdiğiniz cevap, katalogdaki renk adlarından daha yol göstericidir.
+Kararsızsanız en çok kullandığınız odanın tek camından başlayın. Diğer odalar için acele yoktur. [Ton seçimi](gunes-kontrol-filminde-ton-secimi) yazısındaki karşılaştırmayı aynı camda yapıp aile bireylerinin fikrini alabilirsiniz. Gündüz evde en çok zaman geçiren kişinin sözü burada ağır basmalıdır.
+# Konya’da yeni daire ve tadilat sonrası cam filmi
+Yeni teslim edilen dairede camın üzerinde etiket, silikon ve alçı izi bulunur. Filmi hemen uygulamak yerine önce evin inşaat temizliğini bitirin. Camda üretici kusuru, çizik ya da çatlak varsa yapı firmasına filmden önce bildirin. Sonradan kimin sorumlu olduğunu ayırmak güçleşir.
+## Taşınmadan önce
+Boş evde merdiven rahat kurulur, perde kornişi henüz takılmamıştır. Öte yandan evde yaşamadan güneşin hangi odada rahatsız edeceğini bilmek zordur. Emin olduğunuz giriş kat banyosunu önce yapabilir, salon kararını ilk yaz aylarına bırakabilirsiniz.
+## Oturduğunuz evde
+Her gün bir odayı hazırlayın. Önce perdeyi yıkamaya verin, ertesi gün camı silin, sonraki gün uygulayın. Bütün evi aynı sabah boşaltmaya çalışmak camdan çok eşyayla uğraşmanıza neden olur. Evde küçük çocuk varsa ıslak zemini ve kesici aletleri ayrı bir odada tutun.
+#### Garanti belgesini saklayın
+Pencere firmasının garanti koşullarında cama yapılan ek işlemler hakkında madde olabilir. Filmden önce okuyun ya da firmaya yazılı sorun. Bu soru, özellikle birkaç aylık yeni pencerelerde atlanmamalıdır.
+# Konya’da villa, çiftlik evi ve yazlık bağ evi
+## Geniş camlı villa
+Yeni villalarda salon iki kata kadar yükselebilir. Üst cam göz hizasında olmadığı için gizlilik sorunu yaratmaz, yine de güneşi içeri alan asıl yüzey o olabilir. Aşağıdaki kapıyı koyulaştırıp üstteki camı unutmak dengesiz bir oda oluşturur. Güneş lekesinin hangi camdan geldiğini zeminde takip edin.
+Yüksek cama ulaşmak için iskele gerekebilir. İşçilik fiyatı alırken bunu filmden ayrı yazdırın. Merdivenin duvara dayanacağı yer alçı ya da taş kaplamaysa koruma konması gerekir.
+## Tarla kenarındaki ev
+Komşu uzaksa ayna etkisine para vermek anlamsızdır. Toz nedeniyle dış cam sık yıkanacağından film iç yüzde kalmalıdır. Sulama suyu sürekli cama geliyorsa önce fıskiyenin yönünü değiştirin. Kireç lekesi, filmin sağladığı temiz görünümü kısa sürede gölgeler.
+## Hafta sonu kullanılan bağ evi
+Evin yalnız iki odası kullanılıyorsa bütün camlara film almak gerekmez. Kapalı dönemde perdeyi çekmek ve eşyayı örtmek çoğu kez yeterlidir. Hırsızlığa karşı görünmezlik isteniyorsa aynalı film güvenlik sistemi sayılmaz. Kilit, kepenk ve aydınlatma ayrı düşünülmelidir.
+# Konya’da filmli camı yıllarca düzgün kullanmak
+Kuruyan filmi temizlemek için özel kimyasala gerek yoktur. Temiz su, yumuşak bez ve çok az sabun çoğu kir için yeterlidir. Toz bol olduğundan bezi sık sık çevirin. Aynı kirli yüzle bütün pencereyi silmek, ilk camdaki kumu son cama taşır.
+## Mevsim dönümünde bakılacak yerler
+İlkbaharda pencereyi açmaya başladığınızda kenarları yandan inceleyin. Açılan kanadın contası filme sürtüyor olabilir. Sonbaharda ise ilk soğuk sabahta buğunun nerede toplandığına bakın. Alt köşedeki su her gün oluyorsa silmekle yetinmeyip havalandırmayı düzenleyin.
+## Çocukların yapıştırdığı etiket
+Çıkartma filmin üzerindeyse hızla çekmeyin. Ilık suyla ıslatılmış bezi bir süre üzerinde tutun, kenarından yavaşça ayırın. Jiletle kazımak çıkartmayla birlikte filmi de keser. İz kalırsa çözücü denemeden önce bize ürün adını yazın.
+#### Cam değişirse
+Kırılan camın filmi yeni cama taşınamaz. Aynı görünümü yeniden sağlamak için ürün adını ve siparişin ölçü listesini saklayın. Yan yana iki camdan biri yenilendiğinde eski ve yeni film arasında küçük ton farkı görülebilir.
+# İş yeriniz Konya’daysa teklif isterken bunları yazın
+Çalışma saatleriniz, karar için metrekare kadar önemlidir. Sabah sekizde açılıp akşam altıda kapanan büro ile gece on bire kadar çalışan kafenin aynı camdan beklentisi farklıdır. Gece çalışan iş yerinde aynalı yüzeyin içeriyi göstereceğini baştan hesaba katın.
+Tabela, klima, kepenk ve ürün rafı camın yakınında duruyorsa fotoğrafta görünmelidir. Kepenk filme sürtecek kadar yakınsa dış yüz uygun değildir. Raf sabitse uygulayıcının elinin sığacağı boşluk ölçülür. Birden fazla şubeniz varsa her şubeyi ayrı sayfada yazın, aynı logonun ölçüsü bile cama göre değişebilir.
+# Konya’da film seçerken sık karışan üç kavram
+## Karanlık film ile ısı filmi
+Koyu görünen ürün gözü rahatlatabilir, fakat güneş enerjisini ne kadar azalttığını rengi söylemez. Ürün belgesinde toplam güneş enerjisiyle ilgili değere bakılır. İki örneği yalnız elinizde tutup karşılaştırmayın, güneş gören camın önünde deneyin.
+## Mat cam ile filmli cam
+Kumlanmış cam fabrikada işlenir ve görünümü kalıcıdır. Mat film ise var olan cama uygulanır, istenirse sökülebilir. Kiracı için bu fark önemlidir. Sökülen yerde iz kalmaması için yapışkanın türü ve geçen süre de etkili olur.
+## Güvenlik filmi ile güneş filmi
+İki ürün bazen aynı rafta durur ama aynı işi yapmaz. Camın kırılınca dağılmasından endişe ediyorsanız bunu açıkça belirtin. Güneş için hazırlanmış ince bir filmden darbe koruması beklemek yanlış güven duygusu oluşturur.
+#### Katalogdaki fotoğraf neden farklı görünür?
+Fotoğrafın çekildiği saat, arkadaki bina ve odanın ışığı görünümü değiştirir. Konya’nın açık göğü altında aynı ürün daha parlak durabilir. Son kararı ekrandan değil, kendi pencerenizde tuttuğunuz küçük parçadan verin. Örneği gündüz ve akşam ayrı inceleyin, bir kez de ailenizden birini dışarı gönderip içeriyi sorun.
+Böylece gördüğünüz renk ile satın aldığınız görünüm birbirini tutar.
+# Konya için ölçünüzü gönderin
+İlçenizi, camın yönünü ve sizi rahatsız eden saati yazın. Birkaç fotoğrafla yaklaşık ölçü eklemeniz yeterli. Size uygun film seçeneklerini ve farklarını sade biçimde anlatalım. Başka ildeki yakınlarınız için bütün illeri [kargo ile gönderim](kargo-ile-gonderim) sayfasında bulabilirsiniz.

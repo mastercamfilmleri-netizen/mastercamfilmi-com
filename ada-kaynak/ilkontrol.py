@@ -29,6 +29,6 @@ for f in sorted(glob.glob(S+'mim/il/*.txt')):
   if Q<5:H.append(f'?{Q}')
   if len(re.findall('^! ',t,re.M))<3:H.append('gorsel<3')
   if len(L)<10:H.append(f'link{len(L)}')
-  if w<2490:H.append(f'KISA {w}')
+  if w<2500:H.append(f'KISA {w}')
   print(a,w,'link',len(L),' '.join(H))
 T=[(c,s) for c,s in R.items() if len(s)>1];print(n,'il; tekrar cumle',len(T));[print('  ',sorted(s),c[:110]) for c,s in T[:8]]
