@@ -69,3 +69,6 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - 25 il yayında. Yeni: Balıkesir, Manisa, Aydın, Muğla, Hatay, Diyarbakır, Şanlıurfa, Malatya, Erzurum, Tekirdağ. Kalan 55 il.
 - Düzeltildi: "Hızlı teklif" formu il sayfalarından kalkınca ada.js duruyordu; il ve kargo sayfalarında metraj hesabı, il araması çalışmıyordu. Betik artık formu olmayan sayfada devam ediyor.
 - hesap.js bütün sayfalarda hesaplayıcıyı ve WhatsApp mesajını dener; yayinla.sh bu test geçmeden yayınlamaz. ada.js bağlantısında sürüm eki var.
+
+## Üçüncü il grubu
+- 35 il yayında. Yeni: Çanakkale, Edirne, Kırklareli, Yalova, Bolu, Düzce, Zonguldak, Ordu, Rize, Kahramanmaraş. Kalan 45 il.
