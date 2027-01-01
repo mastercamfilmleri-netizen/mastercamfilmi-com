@@ -136,5 +136,13 @@ Mağazada depoyu kapatmak için vitrine dokunmak gerekmez. Arka bölmenin çizgi
 # Uşak’ta bir aylık deneme planı
 Birinci hafta güneşli rafı belirleyin. İkinci hafta ürünleri ters çevirin. Üçüncü hafta lambayı ve camı temizleyin. Dördüncü hafta hâlâ rahatsız eden bölüme örnek koyun. Her adımı tek başına değerlendirirseniz kumaşın mı, ışığın mı yoksa yerin mi sorun çıkardığını daha kolay anlayabilirsiniz.
 Evde de aynı düzen kurulabilir: önce perde, sonra koltuk, sonra saat notu, en son film. Bu sıra doğru camı bulmanıza yardım eder. Güneşten solan halı için [eşyalar neden solar](esyalar-neden-solar) yazısını; dükkân için [dükkân cam kaplama](dukkan-cam-kaplama) yazısını okuyup kendi notlarınızla karşılaştırabilirsiniz.
+# Uşak’ta vardiyalı çalışan evlerde cam düzeni
+## Gündüz uyuyan kişi
+Gece vardiyasından dönen kişi, güneş en parlakken uyumak ister. Hiçbir ince film odayı gece gibi yapmaz. Karartma perdesini pencerenin kenarlarından taşacak genişlikte seçin. Filmi yalnız gündüz dışarıdan görünmek rahatsız ediyorsa ekleyin. İki ihtiyacı ayırdığınızda yanlış ürüne para vermeden daha iyi bir uyku düzeni kurabilirsiniz.
+## Evdeki diğer kişiler
+Bir kişi uyurken mutfakta günlük hayat sürer. Koridora ışık veren camlı kapı, yatak odasını aydınlatıyorsa dış pencereden önce o kapıya bakılmalıdır. Kapının camına açık tonlu bir kumaş ya da mat yüzey deneyin. Çocuk odaya seslenmeden girmek istiyorsa üstte küçük bir görüş payı bırakmak işe yarayabilir.
+## Servisi beklerken
+Servis aracının geldiğini görmek için her sabah perdeyi aralıyorsanız pencerenin o köşesini açık bırakın. Gizlilik isteyen bölüm ile yol gözlenen bölüm aynı camda yan yana durabilir. Köşeyi hangi yükseklikten kullandığınızı işaretleyin; küçük bir boşluk, bütün camı yeniden açtırma isteğini baştan önleyebilir.
+Küçük bir kâğıtla bu boşluğu bir hafta önceden denemek mümkündür.
 # Uşak’taki camınızı ve ürününüzün rengini yazın
 Mağaza ya da fabrika ise hangi kumaşın görüneceğini, ev ise hangi odanın kullanıldığını belirtin. Ölçü, yön ve fotoğraf ekleyin. Gönderim mi montaj mı istediğinizi seçin. Başka adresler için [kargo ile gönderim](kargo-ile-gonderim) sayfasından ilgili ili açın.

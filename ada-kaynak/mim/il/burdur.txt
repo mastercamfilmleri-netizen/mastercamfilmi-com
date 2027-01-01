@@ -1,0 +1,134 @@
+@Burdur|burdur|Akdeniz|yansitan-mavi-cephe
+T Burdur Cam Filmi | Güneş Kontrol, Aynalı, Buzlu ve İş Yeri Cam Filmi
+D Burdur cam filmi: güneş kontrol, aynalı, buzlu ve iş yeri film. Merkez, Bucak, Gölhisar, Yeşilova, Tefenni için montaj ve kargo.
+H güneş kontrol, aynalı, buzlu ve iş yeri filmi uygulaması
+L Bucak’ta mermer ofisi, merkezde öğrenci dairesi, Yeşilova’da göl yolunda işletme. Camınızı yazın; filmi Burdur’a gönderelim ya da montajını yapalım.
+N Açık ova, mermer ve göl yolu|Güneş kontrol, iş yeri
+K Isparta,Afyonkarahisar,Denizli,Antalya,Muğla
+C Bucak’ta mermer fabrikası|Bloktan gelen parlama masaya vurmaz.|gunes-kontrol
+C Yeşilova’da yol üstü kafe|Gelen araç görünür, mutfak görünmez.|isyeri
+C Merkezde kiralık daire|Gündüz karşı pencere ile göz göze gelinmez.|aynali
+C Gölhisar’da diş kliniği|Koltuk kapanır, bekleme aydınlık kalır.|buzlu
+? Burdur’da hangi ilçelere cam filmi gönderiyorsunuz?|Merkez, Bucak, Gölhisar, Yeşilova, Tefenni, Karamanlı, Ağlasun, Çavdır, Altınyayla, Kemer ve Çeltikçi adreslerine gönderim için yazabilirsiniz.
+? Burdur’da montaj da yapıyor musunuz?|Evet, Burdur için montaj hizmetimiz mevcut. Cam sayısı, ilçe, kat ve çalışılacak saat bilgisi günün planlanmasını kolaylaştırır.
+? Salda yolundaki kafede aynalı film uygun olur mu?|Yola yansıma, içerinin açık görünmesi ve gece ışığı önce denenmelidir. Yemek salonu açık tutulup yalnız servis alanı kapatılabilir.
+? Süt toplama merkezinin camına film yapılabilir mi?|Kuru ofis bölümünde mümkündür. Yıkanan, buharlı ya da hijyen kuralı bulunan üretim bölümünde işletmenin teknik sorumlusuna danışılmalıdır.
+? Mermer fabrikasında toz varken uygulama olur mu?|Kesim sürerken olmaz. Üretim durmalı, toz çökmeli ve ofis temizlenmelidir. Dış cam ayrıca yıkanmalıdır.
+? Burdur’a tek metre film alabilir miyim?|Az miktar için ölçünüzü yazabilirsiniz. Kesilecek ölçü, fire ve stok durumuna göre size uygun miktarı söyleriz.
+# Burdur’da cam filmi, açık arazinin ışığına göre seçilir
+Burdur’dan Bucak’a ya da Yeşilova’ya giderken önünüzü kapatan yüksek bina azdır. Aynı açıklık evin ve ofisin camında da hissedilir: güneş sabah erkenden girer, akşamüstü geç çıkar. Gölgesiz pencere bazen parlar, bazen de kışın odanın en sevilen yeri olur. Seçim bu iki yüzü birlikte görmelidir.
+Gizlilik ihtiyacı ise yerleşimin sıklığına göre değişir. Köy evinde kilometrelerce tarlaya bakan pencere için film gerekmeyebilir. Merkezde on metre karşıdaki blok için gerekebilir. Aynı ailenin iki evinde bile iki cevap çıkar. Başlangıçta ilçe adı kadar pencerenin neye baktığını yazmak bu yüzden değerlidir.
+## Beyaz zemin ve kuru toprak
+Kuruyan göl kıyısı, açık renk taş ve beyaz blok güneşi yukarı doğru yansıtabilir. Şapka taktığınız halde gözünüz kamaşıyorsa ışık yerden geliyordur. Evde de camın alt bölümünü kapatıp bunu sınayın. Sorun altta kalıyorsa üst camı koyulaştırmak yalnız gökyüzünü eksiltir.
+! yansitan-mavi-cephe|Yansıtan mavi cam cephe
+## Rüzgârın bıraktığı tabaka
+Ovada esen rüzgâr pencerenin dış fitiline ince toprak doldurur. Cam her açıldığında bu toprak içeri dökülür. Filmi yapmadan önce yalnız yüzeyi değil rayı da temizleyin. Aynı gün traktör ya da kamyon geçişi yoğunsa dış kanadı açmadan çalışmak küçük taneciklerin odaya girmesini azaltacaktır.
+## Kış öğleni
+Soğuk günde camdan giren güneş, sobaya en yakın sandalye kadar kıymetli olabilir. Ağustosta verdiğiniz kararı ocakta da savunabiliyor musunuz? Yanıtınız hayırsa tente ya da açılan perde deneyin. Her iki mevsimde de ekranı göremiyorsanız o masa için film denemek anlamlı hale gelir.
+# Bucak’ta mermer, sanayi ve ofis camları
+## Blok sahasına bakan yönetim
+Beyaz bloklar yan yana durduğunda küçük bir kar sahası gibi parlar. Müdür gözünü masadan kaldırınca yorulabilir. Önce blokların duruş yönünü ve masayı değiştirin. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) denenirken vinç hareketinin ve işçi yeleğinin net görünmesi de kontrol edilmelidir; sahada güvenlik görüntüden önce gelir.
+## Taş seçen müşteri
+Mermerin damarı satış kararının tam merkezindedir. Renkli cam, krem ile griyi birbirine yaklaştırabilir. Aynı plakayı hem açık havada hem showroomda gösterin. Aradaki fark büyüyorsa satış camına film koymayın. Gizli kalması gereken teklif masası için ayrı bir bölme seçmek ürün rengini korur.
+## Makine ve çamur
+Islak kesimde bulanık su, kuru zeminde toz oluşur. İkisi de film için uygun değildir. Uygulama günü odanın kapısını kapatın, çizmeleri dışarıda bırakın ve ilk temizliği bir gün önce yapın. Pencerenin üstünde basınçlı su kullanılıyorsa tarih ertelenmelidir; su damlası çok uzaktan bile içeri ulaşabilir.
+#### Kamyoncu bekleme odası
+Şoför sırasını görebilmeli, yükünü izleyebilmelidir. Camı tamamen kapatmak onu sürekli dışarı çıkarır. Yalnız içerideki evrak masasını örtmek daha düzenli bir bekleme sağlar.
+# Burdur merkezde ev, öğrenci ve esnaf
+## Üniversiteye yakın daireler
+Ev arkadaşları aynı pencereden farklı şey bekler: biri çalışmak, diğeri uyumak, üçüncüsü dışarıyı görmek ister. [Aynalı cam filmi](aynali-cam-filmi) gündüz karşı bakış için denenebilir, fakat uyku için karanlık vermez. Ortak kararı kirayı ödeyen değil, her gün o odayı kullanan kişilerle birlikte almak gerekir.
+## Gazi Caddesi çevresi
+Mağaza önünde duran kişi ürünü kendi yansımasından seçemiyorsa camdan önce iç ışığı düzenleyin. Siyah arka duvar önündeki koyu ürün zaten kaybolabilir. Açık bir fon koymak film almadan görüntüyü değiştirebilir. Üst kattaki büroda ise yola bakan pencere için mahremiyet ayrı bir konu olarak incelenir.
+## Eski Burdur evleri
+Ahşap tavanlı ve küçük pencereli odada ışık zaten sınırlıdır. Bu evlerde koyu film, süslemeyi de gölgede bırakır. Banyo ya da koridor için içeriden görünen küçük bir mat parça yeterli olabilir. Koruma altındaki binada cephe rengini değiştirecek her işlem için önce yetkili kurumun görüşü sorulmalıdır.
+## Sağlık ve danışma
+Hastanın ilacını aldığı ya da kişisel formunu doldurduğu masa herkese açık durmamalıdır. [Buzlu cam filmi](buzlu-cam-filmi) ile yalnız bu bölüm örtülebilir. Görevlinin yüzü ve sıra işareti açık kalırsa gelen kişi kapıda beklemeden nereye gideceğini anlar. Yaşlılar için yazının büyük ve karşıt renkli olması gerekir.
+# Yeşilova, Salda ve yol işletmeleri
+## Göl manzarasına bakan oturma yeri
+Beyaz kıyı ve turkuaz su için gelen ziyaretçi cam rengini hemen fark eder. Maviye ya da griye kaçan bir film fotoğrafı da değiştirebilir. Manzara penceresini açık bırakıp dışarıda ayarlanabilir gölge kullanmayı önce deneyin. Yalnız güneşli kasa ya da personel bölümü için ayrı ürün konuşmak daha dengelidir.
+## Kafe ve konaklama
+Yaz kalabalığında kapı açık, mutfak yoğun olur. Açık kapıda film gizlilik sağlayamaz. Hazırlık tezgâhını kapıdan uzaklaştırmak bazen en iyi çözümdür. [İş yeri cam filmi](isyeri-cam-filmi) kapalı duran ara bölmede kullanılırsa sürekli yararı olur. Misafirin tuvalet kapısını kolay bulması için yazıyı okunaklı bırakın.
+## Koruma altındaki alanlar
+Göl çevresinde yapılacak dış görünüm değişikliği yerel izinlere bağlı olabilir. Başka bir işletmede gördüğünüz filmi kendi cepheniz için hazır izin saymayın. Uygulama gününde kullanılan su, kazınan eski parça ve koruyucu tabaka kıyıya bırakılmamalıdır. Bir çöp torbası, bu küçük atıkların hepsini toplamak için yeterlidir.
+! genis-camli-yatak-odasi|Geniş camlı yatak odası
+# Gölhisar, Tefenni ve hayvancılık yapan ilçeler
+## Gölhisar
+Merkezi küçük olan yerde aynı kişi kliniği, bankayı ve çarşıyı aynı gün dolaşır. Kimin hangi kapıda beklediği hemen konuşulabilir. Sağlık biriminde kapıdan koltuk görünüyorsa oturan kişinin baş hizasını örtün. Kapının üstünü açık bırakmak, içeride biri olup olmadığını kapıyı çalmadan anlamaya yardım eder.
+## Tefenni ve Karamanlı
+Süt ve hayvancılık işletmesinde ofis, yıkama alanının yanında kalabilir. Buharın ulaştığı bölme ile kuru oda aynı ürünü kabul etmez. Ofis masasını rahatsız eden güneşi, üretimin nemiyle karıştırmayın. Gıda güvenliği sorumlusunun uygun görmediği malzemeyi üretim alanına taşımak küçük bir görüntü kazancına değmez.
+## Ağlasun ve dağ yolu
+Sagalassos yönüne giden ziyaretçinin durduğu işletmede tarihî doku ve manzara birlikte satılır. Gölge, parlak dış camdan daha doğal durabilir. Kışın yol sisliyse rulonun yerini ve sürücünün telefonunu kesinleştirmeden montaja çıkmayın. Aksama olursa paketi açık bahçede değil, yakın bir kapalı dükkânda bekletin.
+## Çavdır, Altınyayla ve Kemer
+Uzun köy yolunun kenarındaki ev güneşli diye mutlaka film istemez. Ön bahçedeki asma yaprak döktüğünde bakış artıyorsa kış fotoğrafı daha anlamlıdır. Yazın araç geçerken, kışın ağaçlar çıplakken aynı pencereden bakın. İki görüntüde değişmeyen sorunu bulursanız ölçü almak için doğru yere ulaşmışsınız demektir.
+#### Arıcı ve çiftçi evleri
+Peteği ya da ürünü güneşten korumak için pencereyi değil saklama yerini düzenleyin. Oda güneşi sevdiği halde malzeme istemiyorsa küçük bir kapalı dolap yeterli olabilir.
+# Burdur’da film türleri ve uygulama
+## Burdur aynalı cam filmi uygulaması
+Öğrenci dairesi, büro ve yola bakan giriş için gündüz denenebilir. Karşı tarafta boş arazi varsa gizlemeniz gereken kişi olmayabilir. Ürünü yalnız şık göründüğü için tüm evde kullanmayın. Köy yolunda akşam far vuran camda yansımanın yönünü ve içerideki lambanın etkisini ayrıca görün.
+## Burdur buzlu cam filmi uygulaması
+Banyo, klinik, servis bölmesi ve danışma için uygundur. Islak üretim alanının yanında duran camı ise otomatik olarak banyo camı gibi değerlendirmeyin. Suyun türünü ve temizlik maddesini yazın. Kuru ofis tarafı uygunsa mat yüzeyi o tarafta düşünmek daha az bakım gerektirebilir.
+## Burdur güneş kontrol cam filmi uygulaması
+Blok sahası, açık yol ve batı cepheli salon için düşünülür. Camın cinsini, güneşin yerden yansıyıp yansımadığını ve ürün renginin önemli olup olmadığını bildirin. Uygulamadan önce aynı odada bir güneşli, bir kapalı gün geçirmeniz; yazın parlayan örneğin kışın fazla koyu kalmasını fark etmenizi sağlar.
+## Burdur kumlama cam filmi uygulaması
+Firma logosu, yönlendirme, klinik adı ya da düz mahremiyet bandı hazırlanabilir. [Kumlama cam filmi](kumlama-cam-filmi) üzerindeki harfin mermer deseni içinde kaybolmamasına dikkat edin. Kâğıt örneğini üç metreden okuyun. Anlamayan biri yardımıyla yapılan deneme, grafiği çizen kişinin görmediği eksikliği ortaya çıkarabilir.
+# Evde odalara göre karar
+## Salon
+Gün boyu televizyon açık değilse ekrana göre kalıcı film almak gerekmeyebilir. Hangi saatlerde izlediğinizi yazın. Salon ailece oturulan tek odaysa kış güneşini de listeye ekleyin. [Ev cam filmi](ev-cam-filmi) için en çok boş kalan köşe iyi bir başlangıçtır; dolu kalan köşe zaten rahattır.
+## Mutfak
+Ceviz ezmesi, sütlü tatlı ve kızartma kokusu pencereyi açtırır. Açık pencereden komşu görünüyorsa kapalı cam filmi yardımcı olmaz. Ocağa yakınlık, buhar ve bakış yönünü birlikte ele alın. Lavabo üstündeki küçük mat kısım bazen gizliliği sağlar, ancak üst bölümün açılıp havalanması gerekir.
+## Yatak odası
+Seher vakti doğan güneş için karartma, gündüz yolu kapatmak için mat bölüm düşünülebilir. İkisi aynı ürün değildir. Yayla yönünde geceleri soğuyan pencerede perde altı terliyorsa önce havayı düzeltin. Filmi kuru bir yüzeye koymak, sabah kalkan kenarı düzeltmeye çalışmaktan daha kolaydır.
+## Banyo
+Kuyu suyu kireçliyse her damla camda küçük bir halka bırakabilir. Çok sert çözücü hem doğramayı hem ürünü bozabilir. Duş camını ve dış pencereyi ayrı değerlendirin. Gerçekten dışarıdan görülen parça küçükse yalnız orayı kapatın. Islanan taraf yerine kuru tarafta çalışma ihtimalini sormayı unutmayın.
+# Burdur’da uygulama ve montaj günü
+## Fabrika ve açık alan
+Camın ilk temizliği toz kalkmadan sabah yapılabilir. Blok kamyonu ile işçinin aynı kapıyı kullanmadığı bir zaman seçin. Kapının önüne işaret koyun, ama acil çıkışı kapatmayın. Yüksek dış cam için işletmenin iş güvenliği görevlisinden erişim ve rüzgâr onayı alınmalıdır.
+- Blok ve forklift yolu ayrıldı
+- Kesim makinesi durdu
+- Cam rayındaki toprak temizlendi
+- Kapı ölçüsü menteşe açıkken alındı
+- Temiz su ve havlu hazırlandı
+## Köy evinde
+Rulo, tarladan gelen toprak ya da saman yığınının yanına bırakılmamalıdır. Kutu açılmadan önce odanın tozunu alın. Yaşlı birinin sürekli oturduğu sandalye pencerenin önündeyse bir gün başka odaya taşıyın. Böylece kimse ıslak filmin kenarına dayanmak ya da çalışma merdiveninin altından geçmek zorunda kalmaz.
+# Burdur’dan üç örnek
+Bu olaylar yalnız anlatım içindir; gerçek işletme ya da aile belirtilmemiştir.
+## Bucak’ta beyaz blok sahası
+Ofis çalışanı pencereyi koyulaştırmak istiyor. Işığın bir kısmı beyaz bloklardan geliyor. Bloklar birkaç metre yana alınınca masa rahatlıyor. Kalan parlama için yalnız alt camda açık örnek deneniyor. Vinç yönünü gösteren işaretler uzaktan hâlâ okunabildiği için uygulama büyütülmüyor.
+## Salda yolunda küçük kafe
+İşletmeci yansıyan cephe sayesinde içerisi serin kalır diye düşünüyor. Gelen araç kafenin kapalı olduğunu sanıp geçiyor. Cephe örneği çıkarılıyor, güneş alan iki masaya gölgelik konuyor. Mutfağın ara camı mat kalırken müşterinin oturduğu salon dışarıdan eskisi gibi okunuyor.
+## Öğrenciler ve tek pencere
+Üç arkadaşın üç isteği var. Aynalı örnek gündüz birini, akşam kimseyi memnun etmiyor. Masa karşı duvara alınıyor, yatak önüne karartma perdesi geliyor. Kalan göz teması camın yalnız alt bölümünde çözülüyor. Ev sahibine de tek bir küçük değişiklik için izin yazılıyor.
+# Burdur’da uzun süreli bakım
+Açık arazinin toprağını kuru bezle sürtmeyin. Önce suyla indirin, sonra yumuşak havluyla kurulayın. Mermer çamuru kuruduğunda küçük taşlar taşıyabilir. Bunu filmli yüzeye sürmek çizer. Yaz boyunca kapalı kalan misafir odasında ayda bir pencere açın, köşede nem ya da kalkma olup olmadığını kontrol edin.
+Klinik ve işletmede personel değiştiğinde camı neyle silmesi gerektiğini yeniden anlatın. Filmi bir kazıyıcıyla düzeltmeye çalışan iyi niyetli bir kişi bütün yüzeye zarar verebilir. Açılan yeri işaretleyip fotoğraf çekmek, hemen üstüne bant yapıştırmaktan daha az sorun bırakır.
+# Burdur siparişi için ölçü, fiyat ve kargo
+## Ölçü
+Beyaz bloklara bakan cam ile karşı duvarın penceresini ayrı satırlara yazın. Köşeleri üç yerden ölçün, açılan kanadı unutmayın. [Metraj hesaplama](#metraj) ile yaklaşık toplamı görün. Yansımanın geldiği alt bölümü fotoğrafta işaretlemek, bütün pencereyi satın almadan önce küçük bir deneme yapmayı sağlar.
+## Fiyat
+Tablodaki tutarlar film içindir. Kargo bedelini alıcı öder; montajın fiyatı adres ve işe göre ayrıca söylenir. Açık manzarayı kaybettiren yanlış ürün, ucuz olduğu için iyi bir seçim sayılmaz. Az alanda başlayıp kullanmak, pişmanlık maliyetini azaltır ve rulo kararını kolaylaştırır.
+## Gönderim
+Kuryeye yalnız mevki adı değil, açık bir tarif bırakın. Mermer fabrikasında teslim kapısı ile blok kapısı farklı olabilir. Köyde paketi kimin alacağını belirtin. Uzun rulonun üstüne taş kolisi koymayın. Geldiğinde uç ve kenarlarına bakın, sonra kapalı bir odada yatay tutun.
+! mat-camli-surme-kapi|Mat camlı sürme kapı
+# Burdur’da okul, yurt ve ortak yaşam alanları
+## Yurt ve çalışma salonu
+Sınav döneminde masaların hepsi doludur, haziranda ise salon boşalır. Parlamayı boş salonda ölçmek yerine öğrencilerin gerçekten oturduğu saatte bakın. Pencere kenarındaki masayı sürekli terk ediyorlarsa orada bir sorun vardır. Tek cam örneğini bir hafta bırakın ve hangi masanın yeniden dolduğunu izleyin.
+## Köy okulu
+Az öğrencisi olan okulda aynı sınıf hem ders hem etkinlik için kullanılabilir. Projeksiyon için karanlık, resim için ışık gerekir. Kalıcı koyu film bu esnekliği azaltır. Açılıp kapanan perde daha uygunsa öğretmenin sözünü dinleyin. Yola yakın tuvalet penceresi içinse küçük mat yüzey ayrı ve kalıcı bir çözüm olabilir.
+## Düğün ve toplantı salonu
+Gündüz nişan, akşam düğün yapılan yerde cam iki farklı kalabalık görür. Hazırlık odasının kapısı kapatılırken ana salonun girişi okunur kalmalıdır. Gelin odasının gece ışığında seçilip seçilmediğini bir kişi dışarıdan kontrol etsin. Gündüz yapılan aynalı deneme tek başına bu sorunun cevabını veremez.
+# Burdur’da satın almadan önce sorulacak sorular
+## Bu cam kaç ay rahatsız ediyor?
+Yalnız iki ay rahatsız eden pencereye on iki ay kalacak koyu ürün seçmeden önce durun. Gölgelik, perde ve masa değişimini deneyin. Cevap “yıl boyu” ise film satırını açın. Ayların adını yazmak, sıcak bir günün öfkesiyle verilen kararları daha sakin bir plana dönüştürür.
+## Kimi görmek istiyorum?
+Mahremiyet konuşurken yalnız sizi kimin gördüğü sorulur. Oysa kapıya gelen komşuyu, bahçedeki çocuğu ya da sırasını bekleyen şoförü siz görmek isteyebilirsiniz. Çift yönlü kapanan mat yüzey bunu engeller. Açık kalacak küçük alanı daha çizimin başında belirlemek sonradan delik kesme isteğini önler.
+## Camın sahibi kim?
+Kiralık dairede, ortak iş yerinde ya da kooperatif binasında izni veren kişi siz olmayabilirsiniz. Camın numarası, seçilen ürün ve sökülme koşulu kısa bir mesajda yazmalıdır. Sözlü onay unutulabilir. Özel kesilen parçayı geri kullanmak kolay olmadığı için onayı satın alma öncesinde almak gerekir.
+## Camdan sonra ne değişecek?
+Oda filmden sonra daha karanlıksa lamba daha uzun yanabilir. Dışarıyı görmeyen bekleyenler kapıya daha sık çıkabilir. Parlamayı çözen ürün, mağaza müşterisini kaybettirebilir. Her kararın yanında oluşturacağı yeni sonucu da yazın. Faydası açık değilse satın almayı bir hafta ertelemek hiçbir kayıp yaratmaz.
+# Burdur’da cam seçimi için tam gün denemesi
+Sabah perdeyi açıp ilk fotoğrafı çekin. Öğlen dışarıdan bakın, ikindi masaya oturun, akşam lambayı yakın. Dört görüntüyü yan yana koyduğunuzda güneş, göz teması ve gece gizliliği birbirinden ayrılır. Bir ürün her fotoğraftaki soruna cevap vermiyorsa hangi sorunun önce çözüleceğini seçin.
+Aynı denemeyi bir de sisli ya da kapalı günde yapın. Işık azaldığında oda hâlâ kullanışlıysa koyuluk ağır değildir. Kumlama yazısı hazırlayan işletmeler [logo dosyası hazırlama](kumlama-logo-icin-dosya-hazirlama) rehberinden çizim ölçülerini okuyabilir. Ev sahipleri ise [dışarıdan içeriyi göstermeyen cam filmi](disaridan-iceriyi-gostermeyen-cam-filmi) yazısında gece perdesinin neden gerekli olduğunu görebilir.
+#### Son imzadan önce
+Alacağınız ürünün adını, metrekaresini ve hangi camda kullanılacağını aynı cümlede yazın. Bu cümle açık değilse siparişi bir gün bekletin. Küçük bir gecikme, yanlış camın yerine gelen pahalı bir kesimden daha kolay düzelir.
+# Burdur’daki camınızı ve çevresini gösterin
+Blok sahası, göl yolu, karşı apartman ya da bahçe; camın dışında ne varsa fotoğrafta görünsün. En, boy, saat ve ilçe yazın. Film mi montaj mı istediğinizi belirtin. Başka bir il için [kargo ile gönderim](kargo-ile-gonderim) sayfasını açabilirsiniz.
