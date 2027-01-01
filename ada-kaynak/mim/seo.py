@@ -44,6 +44,7 @@ t=oku('');i=t.index('id="yazilar"');j=t.index('</section>',i);b=t[i:j]
 for r in REHBER:
   k=b.index(f'href="{r["s"]}/"');p=b.index('<details>',k);q=b.index('</details>',p)+10;b=b[:p]+f'<p style="padding-bottom:12px"><a href="{r["s"]}/" style="color:var(--a);font-weight:600" aria-label="Yazının tamamını oku: {r["a"]}">Yazının tamamını oku</a></p>'+b[q:]
 def dug(b,u,y):assert b.endswith('</div></div>');return b[:-6]+f'<a class="b tk" href="{u}">{y}</a></div>'
+b='</article>'.join(b.split('</article>')[:9])+'</article></div></div></div>'.replace('</div></div></div>','</div></div>') # masaustunde 3 tam sira
 t=t[:i]+dug(b,'blog/','Tüm cam filmi yazıları')+t[j:]
 for id_,u,y in(('uygulamalar','uygulamalar/','Tüm uygulama örnekleri'),('sorular','sorular/','Tüm soruları gör')):
   i=t.index(f'id="{id_}"');j=t.index('</section>',i);t=t[:i]+dug(t[i:j],u,y)+t[j:]

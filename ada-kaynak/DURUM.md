@@ -27,3 +27,7 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - `mim/seo.py` (kur4.py sonunda çalışır): ilçelere dengeli link (her ilçe 7-9 kutu linki), okuma önerileri, ana sayfadaki tekrar blog metinlerinin kaldırılması, görsel açıklamaları, FAQPage/ItemList/Blog verisi, yayın ve değişim tarihi.
 - `mim/tarih.json`: sitemap `lastmod` kaynağı; yalnızca sayfa metni değişince yenilenir. Silmeyin.
 - `denet.py`: iç link ve başlık denetimi.
+
+## 2027-01-01: 4 yeni blog yazısı (HAZIR, yayın onayı bekliyor)
+- dukkan-cam-kaplama, mahremiyet-cam-filmi, disaridan-iceriyi-gostermeyen-cam-filmi, isi-yalitimli-cam-filmi. Metinler `mim/bloguzun/4.txt` ve `5.txt`, başlıklar `mim/blogs.py`, kart bilgisi `icerik.py` (REHBER).
+- `mim/blogtaslak/`: çift cam ve temizlik yazıları, kullanıcı istemedi, yalnızca taslak.

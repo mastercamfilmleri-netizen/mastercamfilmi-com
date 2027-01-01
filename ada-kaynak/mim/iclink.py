@@ -1,6 +1,6 @@
 # metin ici linkler: her sayfada her hizmete en cok bir kez, toplam en cok 6
 KL=[(r'içeriyi göstermeyen (?:cam )?film\w*','iceriyi-gostermeyen'),(r'güneş kontrol (?:cam )?film\w*','gunes-kontrol'),(r'aynalı (?:cam )?film\w*','aynali'),(r'buzlu (?:cam )?film\w*|buzlu bant\w*','buzlu'),(r'kumlama (?:cam )?film\w*|kumlama (?:şerit|logo)\w*','kumlama'),(r'dekoratif (?:cam )?film\w*','dekoratif'),(r'cam balkon\w*','balkon'),(r'toplantı oda\w*','ofis'),(r'vitrin\w*','isyeri'),(r'yatak odası\w*','ev'),(r'cam cephe\w*','bina')]
-KLX=[(r'gece (?:testi|gizliliğ|görünürlüğ)\w*|ışık fark\w*','aynali-cam-filmi-gece-gosterir-mi/'),(r'(?:orta|mat) bant\w*|tam kaplama\w*','buzlu-cam-ofis-bant-mi-tam-kaplama-mi/'),(r'vektör\w*|(?:çizim|logo) dosya\w*','kumlama-logo-icin-dosya-hazirlama/'),(r'çift cam\w*|low-e cam\w*|kaplamalı cam\w*|cam tipi\w*','cam-filmi-nedir/'),(r'ışık geçirgen\w*|koyu (?:film|ton)\w*','gunes-kontrol-filminde-ton-secimi/'),(r'kumaş\w* sol\w*|rengi sol\w*','esyalar-neden-solar/')]+KL+[(r'metraj hesaplama\w*','#metraj'),(r'500 TL \+ KDV’den başlar','#fiyatlar'),(r'mat (?:film|yüzey)\w*','buzlu'),(r'güneş film\w*','gunes-kontrol'),(r'(?:mat )?desen\w*','dekoratif'),(r'logo\w*','kumlama'),(r'(?:mağaza|dükkân|iş yeri)\w*','isyeri'),(r'balkon\w*','balkon'),(r'ofis\w*','ofis'),(r'(?:apartman|plaza|cephe)\w*','bina'),(r'gizlilik\w*','iceriyi-gostermeyen'),(r'(?:salon|banyo)\w*','ev'),(r'ton(?:u|lu)? seç\w*','gunes-kontrol-filminde-ton-secimi/'),(r'solma\w*','esyalar-neden-solar/')]
+KLX=[(r'dışarıdan içeriyi göster\w*(?: cam| film)*\w*|tek yönlü\w*|dışarıdan görün\w*','disaridan-iceriyi-gostermeyen-cam-filmi/'),(r'mahremiyet\w*(?: (?:cam )?film\w*)?|gizlilik (?:iste|gerek|sağla)\w*','mahremiyet-cam-filmi/'),(r'ısı yalıtım\w*(?: (?:cam )?film\w*)?|ısı kayb\w*|güneş ısısı\w*|klima\w*','isi-yalitimli-cam-filmi/'),(r'dükk[aâ]n cam\w*(?: kaplama\w*)?|dükk[aâ]n\w*|mağaza cam\w*','dukkan-cam-kaplama/'),(r'gece (?:testi|gizliliğ|görünürlüğ)\w*|ışık fark\w*','aynali-cam-filmi-gece-gosterir-mi/'),(r'(?:orta|mat) bant\w*|tam kaplama\w*','buzlu-cam-ofis-bant-mi-tam-kaplama-mi/'),(r'vektör\w*|(?:çizim|logo) dosya\w*','kumlama-logo-icin-dosya-hazirlama/'),(r'çift cam\w*|low-e cam\w*|kaplamalı cam\w*|cam tipi\w*','cam-filmi-nedir/'),(r'ışık geçirgen\w*|koyu (?:film|ton)\w*','gunes-kontrol-filminde-ton-secimi/'),(r'kumaş\w* sol\w*|rengi sol\w*','esyalar-neden-solar/')]+KL+[(r'metraj hesaplama\w*','#metraj'),(r'500 TL \+ KDV’den başlar','#fiyatlar'),(r'mat (?:film|yüzey)\w*','buzlu'),(r'güneş film\w*','gunes-kontrol'),(r'(?:mat )?desen\w*','dekoratif'),(r'logo\w*','kumlama'),(r'(?:mağaza|dükkân|iş yeri)\w*','isyeri'),(r'balkon\w*','balkon'),(r'ofis\w*','ofis'),(r'(?:apartman|plaza|cephe)\w*','bina'),(r'gizlilik\w*','iceriyi-gostermeyen'),(r'(?:salon|banyo)\w*','ev'),(r'ton(?:u|lu)? seç\w*','gunes-kontrol-filminde-ton-secimi/'),(r'solma\w*','esyalar-neden-solar/')]
 def iclink(t,self,d,mx=6,KL=KL):
   var=set();say=0
   def par(m):
@@ -22,7 +22,7 @@ TERS={}
 for y,l in IL.items():
   for x in l:TERS.setdefault(x,[]).append(y)
 RB={r['s']:r for r in REHBER}
-YED={'iceriyi-gostermeyen':['aynali-cam-filmi-gece-gosterir-mi'],'ofis':['buzlu-cam-ofis-bant-mi-tam-kaplama-mi'],'ev':['esyalar-neden-solar'],'bina':['gunes-kontrol-filminde-ton-secimi'],'balkon':['gunes-kontrol-filminde-ton-secimi']}
+YED={'isyeri':['dukkan-cam-kaplama'],'iceriyi-gostermeyen':['disaridan-iceriyi-gostermeyen-cam-filmi','mahremiyet-cam-filmi','aynali-cam-filmi-gece-gosterir-mi'],'ofis':['buzlu-cam-ofis-bant-mi-tam-kaplama-mi'],'ev':['esyalar-neden-solar'],'bina':['gunes-kontrol-filminde-ton-secimi'],'balkon':['gunes-kontrol-filminde-ton-secimi']}
 for s in ['']+[h['s'] for h in HZ]+EK:
   if s in('hizmetler','blog','uygulamalar'):continue
   p=O+(s+'/' if s else '')+'index.html';t=open(p).read();d='../' if s else ''
@@ -33,7 +33,7 @@ for s in ['']+[h['s'] for h in HZ]+EK:
     i=t.index('</section>');j=t.index('id="teklif"');a,n=iclink(t[i:j],None,d,11);t=t[:i]+a+t[j:]
   elif s=='iletisim':continue
   else:
-    me=s[:-10] if s.endswith('-cam-filmi') else None
+    me=s[:-10] if s.endswith('-cam-filmi') and s not in BB else None
     i=t.index('<article>');j=t.index('</article>',i);a,n=iclink(t[i:j],me or (s+'/' if s in BB else None),d,18 if me or s in BB else 6,KLX if me or s in BB else KL);t=t[:i]+a+t[j:]
     if me:
       kt='<div><h3>Birlikte düşünün</h3><ul>'+''.join(f'<li>{ic("ok")}<a href="{d}{x}-cam-filmi/">{AD_[x]}</a></li>' for x in BD[me].split())+'</ul></div>'
