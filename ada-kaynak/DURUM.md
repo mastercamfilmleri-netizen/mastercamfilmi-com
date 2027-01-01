@@ -59,3 +59,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - 2. grup yazılıyor: Kayseri, Trabzon (henüz yayında değil).
 - Montaj: İstanbul dışındaki illerde de montaj var (kullanıcı söyledi). İl sayfası üstünde 'Montaj hizmetimiz de mevcuttur' butonu, fiyat bölümünde #montaj kutusu. Yeni il metinlerinde bunu böyle yaz. Kayseri, Trabzon, Sakarya da bu yayına girdi (15 il yayında).
 - 'Montaj hizmetimiz de mevcuttur' butonu doğrudan telefonla arama açar (tel: 0212 294 09 18), kullanıcı istedi.
+- Montaj butonu cep numarasını arar (0539 830 38 87), kullanıcı istedi.
