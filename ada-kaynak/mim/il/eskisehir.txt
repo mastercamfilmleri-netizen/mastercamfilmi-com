@@ -1,0 +1,141 @@
+@Eskişehir|eskisehir|İç Anadolu|cam-bolmeli-toplanti-odasi
+T Eskişehir Cam Filmi | Buzlu, Ofis, Ev ve Güneş Kontrol Cam Filmi
+D Eskişehir cam filmi: buzlu, ofis, ev ve güneş kontrol filmi. Odunpazarı, Tepebaşı, Sivrihisar için öneriler, uygulama ve kargo ile gönderim.
+H buzlu, ofis, ev ve güneş kontrol filmi uygulaması
+L Porsuk’a bakan alt kat, öğrenci evi, kafe vitrini ya da raylı sistem atölyesinin bürosu. Camınızı anlatın, uygun filmi kargolayalım.
+N Yola yakın alt katlar ve kafeler|Buzlu, ofis
+K Bilecik,Kütahya,Ankara,Afyonkarahisar
+C Porsuk kıyısında alt kat|Yürüyüş yolundan geçen kişi odayı seçemez.|buzlu
+C Barlar Sokağı’nda kafe|Gündüz masa rahat, akşam vitrin canlı kalır.|isyeri
+C Batıkent’te salon|Alçak akşam güneşi televizyonu daha az etkiler.|gunes-kontrol
+C Organize sanayide büro|Toplantı odası ışık alır, sunum koridordan okunmaz.|ofis
+? Eskişehir’in hangi ilçelerine film gönderiyorsunuz?|Odunpazarı ve Tepebaşı başta olmak üzere Sivrihisar, Çifteler, Mihalıççık, Alpu, Beylikova, İnönü, Seyitgazi, Mahmudiye, Sarıcakaya, Mihalgazi, Günyüzü ve Han’a gönderiyoruz.
+? Öğrenci evinde sökülebilir film bulunur mu?|Cam filmleri sökülebilir, ancak yapışkan izi temizlik isteyebilir. Ev sahibinden yazılı izin alın. Kısa süre kalacaksanız perde ya da geçici ürün daha uygun olabilir.
+? Yerden ısıtmalı evde film buğuyu önler mi?|Film buğu önleyici değildir. Camda su birikmesi odanın nemi ve camın soğukluğuyla ilgilidir. Önce havalandırma alışkanlığını ve doğramanın durumunu kontrol edin.
+? Kafede cam yazısı ile film birlikte yapılabilir mi?|Evet, sırası önemlidir. Önce hangi bölümün açık kalacağı belirlenir, sonra yazı çizime yerleştirilir. Yazıyı değişebilecek parçalar halinde planlamak ileride kolaylık sağlar.
+? Tramvay hattındaki evde film sesi azaltır mı?|Hayır, filmin amacı ses yalıtımı değildir. Gürültü için cam kalınlığı, çift cam boşluğu ve conta incelenir. Yoldan görünmek ayrı bir konudur, orada film yardımcı olabilir.
+? Eskişehir’de uygulama hizmeti veriyor musunuz?|Uygulama ekibimiz İstanbul’da çalışıyor. Eskişehir’e film gönderiyoruz. Küçük ve düz camları kendiniz yapabilir, büyük vitrin için şehrinizdeki bir uygulayıcıya danışabilirsiniz.
+# Eskişehir’de cam filmi sorusu çoğu zaman sokaktan başlar
+Eskişehir yürünen bir şehirdir. Porsuk boyunda, tramvay duraklarında ve kafelerin önünde günün her saati insan vardır. Bu canlılık güzeldir, alt katta oturan için ise pencerenin önünden sürekli birinin geçmesi demektir. Birçok evde film fikri sıcaktan önce bu duygudan doğar.
+Güneş ise daha kısa ama keskin bir konudur. Yaz öğlesi açık ve parlak, akşamı serindir. Pencereyi gece açabilen bir ev, sabaha rahat başlar. Bu nedenle salon için çok koyu bir ürün aramak yerine gündüz yalnız birkaç saat süren parlamayı hedeflemek çoğu zaman yeterlidir.
+## Bakışı ve güneşi ayrı ayrı yazın
+Kâğıdı ikiye bölün. Sol tarafa “kim, nereden görüyor?” yazın; sağ tarafa “güneş kaçta geliyor?” Sol taraf doluysa [buzlu cam filmi](buzlu-cam-filmi), sağ taraf doluysa [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) öne çıkar. İkisi de doluysa hangi camda ne olduğu ayrılır.
+! cam-bolmeli-toplanti-odasi|Cam bölmeli toplantı odası
+## Uzun kış ve kıymetli ışık
+Kış ayları soğuk ve uzundur, güneşli gün odaya neşe verir. Camı bütün yüksekliğiyle matlaştırmak bu ışığı yumuşatır ama gökyüzünü kapatır. Oturma odasında alt yarıyı kapatıp üstünü açık bırakmak, kış öğleninde büyük fark yaratır.
+## Camdaki buz ve buğu
+Eksi derecede camın iç kenarında buz görürseniz bu filmle çözülecek bir iş değildir. Doğrama ısıyı geçiriyor ya da oda çok nemli demektir. Film uygulanmış camda da aynı su birikir ve alt kenarı zorlar. Uygulamayı, sorunu giderdikten sonra bahara bırakmak akıllıca olur.
+# Odunpazarı ve Tepebaşı’nda ev cam filmi
+## Porsuk çevresi, Köprübaşı ve Hoşnudiye
+Suya bakan dairede manzarayı kapatmak istemezsiniz. Köprüden ve kıyı yolundan bakan kişi ise doğrudan pencerenin hizasındadır. Filmin üst çizgisini, koltukta otururken suyu görebildiğiniz yerin altına çekin. Böylece dışarıdaki kişi yüzünüzü değil, yumuşak bir ışığı görür.
+Gündüz görünmemek, akşam ise perde kullanmak size uyuyorsa [aynalı cam filmi](aynali-cam-filmi) de konuşulabilir. Kıyı şeridindeki binalarda cephe görünümü dikkat çeker. Yöneticiye örnek göstermeden parlak ürün sipariş etmeyin.
+## Batıkent, Çamlıca ve Şirintepe
+Geniş caddeli yeni mahallelerde binalar arası uzaklık artar. Burada ekrandaki akşam parlaması daha çok duyulan şikâyettir. Televizyonu cama dik duvara almak ücretsiz bir denemedir. Çözülmezse yalnız o yöne bakan cam için açık ve orta ton karşılaştırılır.
+## Vişnelik ve Akarbaşı
+Oturmuş mahallelerde ağaçlar önemli bir yaz gölgesi verir. Haziranda gölgede kalan balkon, yaprak dökülünce güneş alır. Bu ritim çoğu aile için idealdir. Film siparişini yalnız ağaçsız cepheye ayırarak hem bütçeyi hem de bu doğal dengeyi korursunuz.
+## Odunpazarı’nın ahşap evleri
+Cumbalı, renkli cepheli evlerin pencereleri sokakla birlikte bir görünüm oluşturur. Aynalı ya da koyu yüzey bu bütünlüğü bozar. Tarihî yapıda dıştan görünen her değişiklik için önce izin durumu öğrenilir. İç tarafta ahşap kepenk ya da tül perde çoğu zaman daha doğru durur.
+#### Giyotin pencerede sürtünme
+Yukarı aşağı kayan eski pencerede iki cam birbirinin önünden geçer. Film kalınlığı bu hareketi zorlayabilir. Kanadı birkaç kez açıp kapatın, aradaki boşluğu kâğıt şeritle kontrol edin. Kâğıt sıkışıyorsa o cama film uygulamayın.
+# Öğrenci evi, yurt ve kiralık dairede ne yapılır?
+## Ev arkadaşlarıyla karar vermek
+Salonu herkes kullanır, fakat herkes aynı saatte evde değildir. Sabah uyuyan ile sabah ders çalışan kişi ışıktan farklı söz eder. Ortak salona kalıcı ürün yerine kişisel odadaki perdeyle başlamak anlaşmazlığı önler. Giriş kat salonda ise gizlilik herkesin ortak isteği olabilir.
+## Ev sahibine göndereceğiniz mesaj
+Ürünün fotoğrafını, uygulanacak camı ve çıkarken ne yapacağınızı tek mesajda yazın. “Küçük bir şey yapıştıracağım” demek sonradan sorun yaratır. Cevabı kira sözleşmesiyle aynı klasörde tutun. Eve girerken camdaki eski çizikleri de tarihli fotoğrafla kaydedin.
+## Dar bütçeyle öncelik
+Yalnız banyo ve sokağa bakan alt cam çoğu öğrenci evi için yeterlidir. Küçük parçalar için kargo bedelini de hesaba katın. Ev arkadaşlarıyla ya da komşuyla birlikte sipariş vermek bu bedeli paylaştırabilir. Ölçüleri karıştırmamak için her parçanın arkasına oda adını yazın.
+## Yurt binası
+Ortak etüt odasının camı koridora açılıyorsa geçen herkes içeriye bakar. Oturanların göz hizasında dar bir mat bant dikkati dağıtan hareketi azaltır. Güvenlik görevlisinin odanın dolu olup olmadığını görmesi isteniyorsa üst bölüm açık bırakılır.
+! buzlu-serit-ofis-bolme|Buzlu şerit uygulanmış ofis bölmesi
+# Eskişehir’de kafe, atölye ve mağaza camları
+## Kafe ve kitapçı
+Cam kenarında saatlerce oturan müşteri, ekrandaki yansımayı garsona söylemez; sessizce başka masaya geçer. Hangi masanın öğleden sonra boşaldığını bir hafta not edin. Boşalan masa hep aynıysa o camı inceleyin. Bütün vitrine dokunmadan tek bir bölüm için film denenebilir.
+Akşam içerideki sıcak ışık sokağa yansır ve davet eder. Koyu film bu etkiyi zayıflatır. Yazıyı ve deseni göz hizasının altına, açık bölümü üstüne yerleştirmek iki isteği birleştirir. [Dükkân cam kaplama](dukkan-cam-kaplama) yazısında film ile folyo arasındaki fark örneklerle açıklanıyor.
+## Lületaşı ve cam sanatı atölyeleri
+El işi üreten atölyede ışık çalışma aracıdır. Taşın dokusu, camın rengi doğal ışıkta anlaşılır. Çalışma tezgâhının penceresine koyu film önermeyiz. Ziyaretçinin dikkatini dağıttığı küçük yan cam ya da depo kapısı gizlenebilir.
+## Mağaza ve pasaj
+Pasaj içindeki dükkân gün ışığı almaz, güneş filmine ihtiyaç duymaz. Burada camın görevi ürünü göstermektir. Logo ve çalışma saati için [kumlama cam filmi](kumlama-cam-filmi) sade bir seçenek olabilir. Karşı dükkânın ışığı camda yansıyorsa önce kendi vitrin lambanızın açısını değiştirin.
+## Kuaför, dövme ve güzellik stüdyosu
+İşlem yapılan koltuk sokaktan görünmemeli, giriş ise açık kalmalıdır. Camı tamamen kapatmak yerine koltuğun bulunduğu bölümü işaretleyin. Aynadan dışarıya yansıyan görüntüyü de kontrol edin. Bazen doğrudan değil, aynanın içinden görünürsünüz.
+# Organize sanayi, raylı sistem ve havacılık bürolarında
+## Gizli çizim ve ekranlar
+Teknik çizimin açık olduğu ekran ile ziyaretçi yolu arasında yalnız cam varsa gizlilik ciddidir. Ziyaretçinin yürüdüğü hattı gerçekten yürüyün. Her üç adımda bir durup ekrana bakın. Yazının okunduğu noktaları yere işaretleyin, [ofis cam filmi](ofis-cam-filmi) bandının yerini bu noktalar belirlesin.
+## Üretimi izleyen cam
+Atölye şefi makineyi görmek zorundadır. Burada tam mat yüzey yerine masa üstünü kapatan bir bölüm düşünülür. Uyarı lambası ve acil durdurma düğmesi her zaman görünür kalmalıdır. İş güvenliği sorumlusunun onayı olmadan kapı ve geçiş camında değişiklik yapmayın.
+## Eğitim salonu
+Projeksiyon kullanılan salonda ışığı kısmak için film tek çözüm değildir. Filmli cam gündüz odayı tamamen karartmaz. Perdenin arkasından sızan ışık perde boyunu düzelterek giderilebilir. Salon sunum dışında boş ve güneşliyse ısı için film ayrı bir başlık olarak ele alınır.
+#### Bölme camını kim silecek?
+Yeni bant takıldıktan sonra temizlik ekibi eski alışkanlıkla kazıyıcı kullanabilir. Uygulamanın bittiği gün ekibe bölmeyi gösterin. Filmli yüzü belirten küçük bir işareti cam kenarına, çalışanların göreceği fakat ziyaretçinin fark etmeyeceği yere koyun.
+# Sivrihisar, Seyitgazi, Çifteler ve kırsal ilçeler
+## Sivrihisar
+Kayalık yamacın altındaki ilçede kış rüzgârı ve açık ova güneşi bir arada yaşanır. Eski taş ve ahşap yapılarda pencere küçüktür, yeni evlerde cam büyür. Yola bakan salonlarda uzun yoldan geçen araçların farları da konuşulur. Far ışığı için gece perdesi filmden daha kesin sonuç verir.
+## Seyitgazi ve Han
+Frig Vadisi’ne yakın konaklama yerlerinde misafir doğayı görmek ister. Odanın banyosu dışında camı kapatmak gerekmez. Ahşap bungalovda pencerenin etrafı nemle genişleyebilir. Filmi kesmeden önce kanadın mevsime göre sıkışıp sıkışmadığına bakın.
+## Çifteler, Mahmudiye ve Alpu
+Geniş ovada gölge yapan bina azdır. Güneş sabah erkenden cama ulaşır, akşam geç ayrılır. Evin önündeki ağaç, çardak ya da sundurma en ucuz yardımcıdır. Bunlar yoksa bütün camlar yerine aile fertlerinin en çok oturduğu odadan başlayın.
+## Sarıcakaya ve Mihalgazi
+Sakarya vadisinde iklim şehir merkezinden belirgin biçimde ılımandır, sebze ve meyve erken yetişir. Merkezde oturan akrabanızın filmi burada yetersiz ya da fazla gelebilir. Aynı ilin iki evi için bile yön ve yüksekliği ayrı yazmanızı bu yüzden isteriz.
+## Mihalıççık ve İnönü
+Yükseklik arttıkça güneşli kış günü daha değerli olur. Yalnız yazın birkaç hafta kullanılan evde stor perde çoğu zaman yeter. Yıl boyu oturulan evde ise banyo ve giriş camındaki gizlilik, güneşten önce sırada olabilir.
+# Eskişehir buzlu, aynalı ve kumlama cam filmi uygulaması
+## Eskişehir buzlu cam filmi uygulaması
+Alt kat için çizgi yüksekliğini dışarıdan belirleyin. Bir yakınınız kaldırımda yürürken siz içeride oturun. Yüzünüzün görünmediği en alçak yeri bantla işaretleyin. Gereğinden yüksek çizilen film, odanın ışığını hiçbir fayda sağlamadan azaltır.
+## Eskişehir aynalı cam filmi uygulaması
+Kışın gün kısa olduğu için ayna etkisinin süresi de kısalır. Öğleden sonra dörtte lambayı yakıyorsanız gizlilik o saatte zayıflar. [Aynalı cam filmi gece gösterir mi](aynali-cam-filmi-gece-gosterir-mi) yazısındaki denemeyi aralıkta yapmak, temmuzda yapmaktan daha öğreticidir.
+## Eskişehir kumlama cam filmi uygulaması
+Klinik, atölye ve ofis kapılarında isim ile bant aynı parçadan kesilebilir. Yazı karakterini seçerken Türkçe harfleri deneyin; ğ, ş ve İ bazı yazı tiplerinde bozuk çıkar. Çizimi onaylamadan önce her kelimeyi yüksek sesle okuyun. Kesildikten sonra düzeltme yapılamaz.
+## Eskişehir güneş kontrol cam filmi uygulaması
+Cam bilgisini yazmadan ton konuşmak eksik kalır. Isıcam etiketi çoğu zaman iki cam arasındaki çıtada bulunur. Okunmuyorsa pencerenin yapıldığı yılı ve firmayı yazın. Bahar ve sonbahar, hem hava hem de evdeki nem bakımından uygulamaya elverişli dönemlerdir.
+! mat-camli-surme-kapi|Mat camlı sürme kapı
+# Soğuk şehirde film uygulamasının püf noktaları
+## Oda ve cam sıcaklığı
+Kaloriferi bir gece önceden açık bırakmak camın da ılımasını sağlar. Uygulama sırasında radyatörü kısın, çünkü yükselen sıcak hava alt kenarı hızlı kurutur. Perdeyi ve mobilyayı çektikten sonra camın önünde bir metrelik boş alan kalsın.
+## Püskürtme şişesi
+Suyu buz gibi kullanmayın. Oda sıcaklığındaki su film ile cam arasında daha rahat yayılır. İçine birkaç damladan fazla şampuan koymak kaydırmayı kolaylaştırır ama kurumayı uzatır ve leke bırakabilir. Denemeyi küçük bir camda yapın.
+## Bekleme süresi
+Soğuk mevsimde film haftalar içinde tamamen kuruyabilir. Arada görülen sisli görünüm her zaman hata değildir. Cam kenarına saç kurutma makinesi tutmak camı bölgesel ısıtır, bunu yapmayın. Odanın düzenli ısınması ve kısa havalandırmalar yeterlidir.
+# Eskişehir için üç örnek durum
+Bu anlatımlar örnektir, gerçek müşteri bilgisi içermez.
+## Köprüye bakan ikinci kat
+Salonda oturanlar yürüyenlerin gözüyle aynı hizada kalıyor. Aile suyu görmek istiyor. Camın alt üçte biri mat filmle denenir, üstü açık kalır. Oturup suyu görebiliyorlarsa çizgi sabitlenir. Koltuğun yerini değiştirmek yeterse film siparişi verilmez.
+## Üç ortaklı yazılım ofisi
+Ortaklardan biri karanlık, diğeri aydınlık oda istiyor. Ekranlar cama dik çevrilir, parlak masa yüzeyi mat bir örtüyle kapatılır. Kalan rahatsızlık yalnız bir masadaysa bütün cam yerine o bölüm ele alınır. Ekipte kavga yaratan şey bazen cam değil, masanın yansımasıdır.
+## Zemin kattaki muayenehane
+Bekleyen hasta dışarıdan tanınmak istemiyor, hekim ise doğal ışıktan vazgeçmiyor. Bekleme camı alt bölümde kapatılır, muayene odasının camı açık bırakılıp stor eklenir. Kapıdaki küçük cam da listeye alınır. Böylece üç farklı cam için üç farklı karar çıkar.
+# Eskişehir siparişinde ölçü ve fiyat
+## Ölçüyü kaç noktadan almalı?
+Eski binada pencere tam dikdörtgen olmayabilir. Eni üstte, ortada ve altta; boyu iki kenarda ölçün. Aradaki fark üç milimetreyi geçiyorsa hepsini yazın. Kesimde en büyük değer kullanılır, fazlalık camda temizlenir.
+## Doğru film miktarı
+Bu sayfadaki [metraj hesaplama](#metraj) bölümüne her camı ayrı satır olarak girin. Küçük parçaları da ekleyin, çünkü çoğu zaman büyük camın yanında kalan şeride yerleşirler. Sonucu gönderdiğinizde film türü de mesajda yer alır. Uygun olmayan bir seçim varsa size yazarız.
+## Fiyat tablosunu okurken
+Tabloda film bedeli yazar, kargo ve yerel işçilik ayrıdır. Tek bir banyo camı için rulo almak gereksizdir. Buna karşılık birkaç dairelik bir iş yapıyorsanız rulo ile metrekare fiyatını karşılaştırın. Hangisinin mantıklı olduğunu camların enine bakarak birlikte hesaplayabiliriz.
+# Eskişehir’de site, okul ve sağlık yapılarında cam filmi
+## Site yönetimi ve ortak alan
+Girişteki cam kapıda çarpma tehlikesi varsa önce camın görünür hale getirilmesi gerekir. Göz hizasına konan bant hem süs hem uyarı olabilir, yine de yönetimin uyduğu kural bulunup bulunmadığı sorulmalıdır. Spor salonu ve çocuk oyun odasında ise içerisini gözeten velinin görüşünü kapatmayın.
+Kapalı garaj, kazan dairesi ve depo camında ışık aranmaz. Buralara dekoratif film almak bütçeyi boşa harcar. Yönetim toplantısına yalnız fiyatla değil, hangi cam için neden istediğinizi gösteren iki fotoğrafla gidin.
+## Okul ve üniversite binası
+Koridora bakan derslik camında dışarıdaki öğrenci hareketi dersi bölebilir. Oturan öğrencinin göz hizası ayakta duran öğretmeninkinden farklıdır. Bandı ikisi için de deneyin. Öğretmenin koridoru görmesi gerekiyorsa üst bölüm açık kalsın.
+Laboratuvarda film kararı öncesinde kullanılan maddeler öğrenilir. Camın önünde ısıtıcı ya da çeker ocak varsa yüzeyin sıcaklığı değişebilir. Böyle bölümlerde laboratuvar sorumlusunun cevabını beklemek gerekir.
+## Muayenehane ve fizik tedavi merkezi
+Fizik tedavide kişi yere yakın egzersiz yapar. Ayakta duran birine göre ayarlanan bant, yerdeki hastayı açıkta bırakabilir. Kaplamanın alt sınırını da düşünün. Kadın ve erkek bölümlerinin ayrı olduğu yerde kapı açıldığında görünen alanı da sınayın.
+#### Yangın ve kaçış camı
+Kaçış yolunda kalan camda film kullanmadan önce bina sorumlusuna danışın. Kırılması gereken özel camlara ürün yapıştırmak işlevini bozabilir. Bu tür camları fotoğrafta mutlaka belirtin.
+# Eskişehir’de tadilat, taşınma ve film takvimi
+## Ağustos ve eylül yoğunluğu
+Üniversiteler açılırken birçok daire el değiştirir. Boya, temizlik ve taşınma üst üste gelir. Filmi bu kalabalığın ortasına koymak yerine boyanın ardından, eşya gelmeden önce bir boş gün ayırın. Ölçüyü ise ev boşken bir hafta önceden alın.
+## Kışın sipariş verip baharda uygulamak
+Film uzun süre bekletilecekse siparişi uygulamaya yakın verin. Evde birkaç hafta bekleyecekse rulo yatay, kuru ve serin yerde tutulmalıdır. Radyatörün üstündeki dolap uygun yer değildir. Kutunun üzerine tarih yazmanız iş gününü unutmayı önler.
+## Aynı gün bitirilmeyecek işler
+Sekiz pencereyi tek günde yapmak acemiyi yorar. Yorulan el çekçeği eğri çeker, köşeyi unutur. Günde iki camla başlayın. İlk camda yaptığınız yanlışı ertesi gün tekrar etmezsiniz. Kalan parçaları sırasıyla numaralandırıp ayrı bir kâğıda sarın.
+# Eskişehir’de filmli camın bakımı
+Yerden ısıtma ve kuru kış havası elektrostatik toz toplar. Camı haftalık toz bezinden geçirmek yerine ayda bir nemli bezle silmek daha yumuşak bir yöntemdir. Bezi sıkarken su damlamamasına dikkat edin; alt kenarda kalan su gereksiz yere bekler.
+Kafede cam, günde birkaç kez silinir. Kullanılan sprey amonyak içeriyorsa filmi etkileyebilir. Ürünün arkasındaki içerik yazısını kontrol edin. En güvenli yol, ekibe filmli cam için ayrı bir şişe hazırlamaktır. Şişenin üstüne büyük harflerle “filmli cam” yazın.
+## Küçük hasar görürseniz
+Anahtar çiziği, köpek patisi ya da sandalye sırtı küçük bir iz bırakabilir. İzin üzerine tırnak cilası, yapıştırıcı veya bant sürmeyin. Çizik göz hizasında değilse çoğu zaman kimse fark etmez. Parçayı yenilemek isterseniz yandaki camla renk farkını önceden düşünün.
+## Kedi besleyenler
+Pencere pervazı kedinin en sevdiği yerdir. Tırnak izi genelde alt yirmi santimde oluşur. Bu bölgeyi açık bırakıp filmi daha yukarıdan başlatmak ya da pervaza bir minder koymak işe yarar. [Ev cam filmi](ev-cam-filmi) sayfasında oda oda başka öneriler de bulabilirsiniz.
+# Yanlış film seçtiğinizi nasıl anlarsınız?
+İlk işaret, lambayı eskisinden erken yakmanızdır. Gün ortasında odada okumakta zorlanıyorsanız ton fazla koyudur. İkinci işaret, perdenin hâlâ her gün aynı saatte kapanmasıdır. Bu durumda film sorununuza uymamış demektir. Üçüncüsü, dışarıdan gelen ilk yorumun “çok parlıyor” olmasıdır.
+Bu üç sonucu küçük bir örnekle sipariş öncesinde görebilirsiniz. Örneği cama suyla tutturup iki gün bırakın. Gece, sabah ve öğleden sonra aynı yerden bakın. Örnek küçükse gözünüzü yaklaştırıp yalnız o parçanın arkasından dışarıyı izleyin.
+# Eskişehir adresinize gönderelim
+Pencerenin sokağa uzaklığını, katı ve sizi rahatsız eden saati yazmanız iyi bir başlangıçtır. Öğrenciyseniz evde ne kadar kalacağınızı da belirtin, belki kalıcı ürüne gerek yoktur. Uygun filmi seçince paketinizi hazırlarız. Ailenizin bulunduğu şehir için [kargo ile gönderim](kargo-ile-gonderim) sayfasına bakın.
