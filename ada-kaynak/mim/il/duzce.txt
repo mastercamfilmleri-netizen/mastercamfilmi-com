@@ -106,5 +106,36 @@ Pencereyi kapalı konumda, iç taraftan ölçün. Üç genişlik ve üç yüksek
 Tabloda film fiyatlarını bulursunuz. Kargo ayrı ve alıcı ödemelidir, montaj istenirse yerine göre hesaplanır. Ofis ile evin filmini birlikte alacaksanız iki listeyi ayırın. Fatura bilgisi, ürün adı ve parça sayısı yazılı olduğunda teslimde eksik olup olmadığını dakikalar içinde anlarsınız.
 ## Teslim
 Yağmurlu havada koli dışarıda bırakılmamalıdır. Karton ıslandıysa içindeki koruma naylonunu kontrol edin. Filmi kazan dairesinin yanına koymayın. Kuru bir odada yatık duran rulo, doğru gün gelene kadar bekleyebilir. Kesilmiş parçaları sert katlamak yerine geldiği gibi geniş biçimde sarılı tutun.
+! mat-camli-gorusme-odasi|Mat camlı görüşme odası
+# Düzce’de okul, yurt ve kamu binalarında cam
+## Üniversite ve yurtlar
+Konuralp yönünde öğrencilerin kaldığı bloklarda akşam ışıkları geç saate kadar yanar. Alt katta oturanlar yürüyüş yolundan görünür. Bütün odaya kalın perde vermek gündüz ışığını da götürür. Alt bölümün mat, üstün açık olduğu tek örnek odayla başlamak ve öğrencilerden bir hafta sonra görüş almak doğru bir sıradır.
+## Okul
+Yağışlı günlerde sınıf zaten loştur. Güneş şikâyetini mayıs ayında duyan yönetici, kasımda aynı odanın lambasız kullanılamadığını da bilmelidir. Öğretmen masasını pencereye yan almak ve tahtanın açısını değiştirmek denenebilir. Kalan parlama belirli bir derste sürüyorsa tek camlık deneme yeterli bilgi verir.
+## Banko ve danışma
+Vatandaşın adı, telefonu ve adresi ekranda açık dururken arkada bekleyen kişi okuyabilir. Sırayı bir metre geri çekmek, cam kaplamaktan kolaydır. Alan dar ise bankonun yan camında küçük bir bölüm kapatılır. Görevliyi tamamen saklamak, gelen kişinin kime soracağını bulmasını zorlaştıracağı için doğru değildir.
+# Düzce’de filmli camın bakımı
+## Nemli evde
+Sabah perdeleri açıp kenarı kontrol etmek bir dakikanızı alır. Alt fitilde su varsa kâğıt havluyla çekin. Film üstündeki ince buğuyu elinizle silmeyin; parmaktaki yağ iz bırakır. Havalandırma sonrası kendiliğinden kaybolmasını bekleyin. Aynı köşe her gün ıslaksa kapı ve pencere ayarı için ustaya danışın.
+## Atölye ve fabrikada
+Basınçlı havayla temizlik yapan ekip, tozu filmli cama doğru üflemesin. İnce talaş yüzeye kuru bezle bastırıldığında çizik yapar. Önce yumuşak süpürgeyle kenarı alın, ardından nemli bez kullanın. Tiner, selülozik ve yapıştırıcı buharının bulunduğu alanda ürünün dayanımını ayrıca sormanız gerekir.
+## Sahil evinde
+Yaz bitince kapıyı kilitlemeden önce dış camı durulayın ve perdeyi camdan ayırın. Şubatta bir kez uğrayabilirseniz pencereleri kısa süre açın. Döndüğünüzde kenarda beyaz çizgi görüyorsanız tuz mu, ayrılma mı olduğunu anlamak için önce suyla silin. Silinince kaybolan iz için yenileme gerekmez.
+# Düzce’de bütçeyi doğru sıraya koymak
+## Önce onarım
+Kırık cam, çalışmayan aspiratör ve boşalan fitil listenin başına yazılır. Bunlar bekletildiğinde film de zarar görür. İkinci sırada gün boyu kullanılan oda, üçüncü sırada ara sıra açılan misafir odası gelir. Bu kadar basit bir sıralama, aynı parayla daha çok rahatlık elde etmenizi sağlar.
+## Sonra deneme
+Toplantı odası için altı, ev için üç günlük deneme çoğu soruyu cevaplar. Deneme boyunca lamba yakma ve perde kapatma saatini yazın. Filmden sonra bu saatler değişmediyse ürün işinizi görmüyordur. Rengini beğenmek tek başına yeterli değildir; günlük davranışınızın değişmesi daha sağlam bir ölçüttür.
+## En son toplu sipariş
+Denediğiniz camdan memnunsanız aynı ürün adını kullanarak diğerlerini ekleyin. Fabrika için her kata bir sorumlu, ev için bir ölçü kâğıdı yeterlidir. Toplu sipariş indirimi beklemek adına ihtiyacı olmayan camları listeye koymayın. Boş yere kaplanan cam, hesaplı görünen alışverişi pahalı hale getirir.
+#### Ne zaman vazgeçmeli?
+Yakında taşınacaksanız, bina güçlendirme ya da yenileme sırası bekliyorsa ve sorun yılda birkaç günden ibaretse vazgeçmek akıllıcadır. Kâğıt perde, saksı ya da mobilya değişikliği sizi o güne kadar rahatça götürebilir.
+# Düzce’de cam ve film için sık karıştırılanlar
+Desenli cam ile desenli film aynı şey değildir. Birincisi üretimden gelir, ikincisi var olan sağlam cama yapılır. Kumlama da iki ayrı anlamda kullanılır: cam yüzeyinin aşındırılması ve aynı görünümü veren film. Teklif isterken “film olarak istiyorum” demeniz yanlış anlaşılmayı önler.
+Ofiste mahremiyet isteyenler çoğunlukla bütün camın kapanacağını düşünür. Oysa kuşak, yarım ve tam uygulama arasında büyük fark vardır. Seçenekleri görmek için [buzlu bant mı, tam kaplama mı](buzlu-cam-ofis-bant-mi-tam-kaplama-mi) yazısındaki örneklere bakın. Ardından kendi odanızda kâğıtla aynı yüksekliği deneyerek hangisinin yeterli olduğuna karar verin.
+## Parlak ve mat yüzey farkı
+Parlak yüzey çevreyi yansıtır, mat yüzey ışığı dağıtır. Kalabalık koridorda yansıma yorucu olabilir; dar banyoda ise mat cam ferahlık verir. Aynı binada ikisini birlikte kullanmak mümkündür. Yeter ki her birinin hangi kapıda, ne amaçla bulunduğu en baştan belli olsun.
+## Örnek parçayı doğru denemek
+Numuneyi elinizde tutup lambaya bakmak yanıltır. Parçayı gerçek cama yaklaştırın, bir adım geri çekilin ve bu kez dışarıya bakın. Ardından biri dışarı çıkıp içeriyi kontrol etsin. Yağmurlu sabah, güneşli öğle ve lambalı akşam için üç kısa not alın. Notların ikisi olumsuzsa başka bir ürün isteyin. Üçü de olumluysa aynı denemeyi evin en karanlık odasında bir kez daha yapın. O oda da rahat görünüyorsa ölçü listenizi gönül rahatlığıyla hazırlayabilirsiniz. Ofiste bu kontrolü karar veren kişi değil, o masada her gün çalışan kişi yaparsa sonuç daha güvenilir olur.
 # Düzce’deki camınızın durumunu yazın
 Nem, güneş ya da görünme; sizi en çok hangisi uğraştırıyorsa onu ilk cümleye koyun. Ölçü ve iki fotoğraf ekleyin. Montaj mı yalnız film mi istediğinizi belirtin. Düzce dışında bir adresiniz varsa [kargo ile gönderim](kargo-ile-gonderim) sayfasından ilini seçebilirsiniz.

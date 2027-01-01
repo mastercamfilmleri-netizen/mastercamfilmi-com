@@ -1,0 +1,138 @@
+@Zonguldak|zonguldak|Karadeniz|sehir-manzarali-genis-cam
+T Zonguldak Cam Filmi | Aynalı, Buzlu, Ofis ve Güneş Kontrol Filmi
+D Zonguldak cam filmi: aynalı, buzlu, ofis ve güneş kontrol film. Merkez, Ereğli, Çaycuma, Devrek, Alaplı için montaj ve kargo.
+H aynalı, buzlu, ofis ve güneş kontrol filmi uygulaması
+L Yokuşta alttan ve üstten görünen ev, Ereğli’de ofis, Filyos’ta yazlık. Camınızı yazın; filmi Zonguldak’a gönderelim ya da montajını yapalım.
+N Yamaç evleri, liman ve sanayi|Aynalı, buzlu
+K Bartın,Karabük,Bolu,Düzce
+C Merkezde yamaç dairesi|Üst yoldan geçen gündüz içeriyi zor görür.|aynali
+C Ereğli’de idari ofis|Ekran ve dosya koridordan saklanır.|ofis
+C Kozlu’da giriş kat|Merdivenden inen kişi salonu seçemez.|buzlu
+C Devrek’te el işi dükkânı|Raf güneşten korunur, baston görünür kalır.|gunes-kontrol
+? Zonguldak’ta hangi ilçelere hizmet veriyorsunuz?|Merkez, Ereğli, Çaycuma, Devrek, Alaplı, Gökçebey, Kozlu ve Kilimli için kargo ve montaj talebi alıyoruz.
+? Zonguldak’a cam filmi montajı için geliyor musunuz?|Evet, montaj hizmetimiz Zonguldak’ta da bulunuyor. Yokuş ve merdivenli adreslerde aracın nereye kadar yaklaşabildiğini, kaç basamak çıkıldığını yazın.
+? Üst yoldan görünen pencereye hangi film uygundur?|Yalnız gündüz görünüyorsanız aynalı, akşam da gizlilik istiyorsanız mat seçenek konuşulur. Bakış yukarıdan geldiği için alt bant tek başına yetmeyebilir.
+? Kömür isi olan camda film tutar mı?|Cam tamamen temizlenip yağdan ve isten arınırsa uygulanabilir. Kenarda kalan siyah toz yapışmayı bozar. Birkaç temizlik turu gerekebilir.
+? Deniz kenarındaki camda dış film önerir misiniz?|Uygun camda çoğunlukla iç yüz tercih edilir. Tuz, rüzgâr ve yağmur dış yüzü zorlar. Kesin seçim cam türü ve erişime göre yapılır.
+? Bir yer altı madeni ofisinde kullanılabilir mi?|Yer altı alanları özel güvenlik kurallarına tabidir ve burada anlatılan ürünler bunun için değildir. Yer üstündeki idari ofis camı ayrıca değerlendirilebilir.
+# Zonguldak’ta pencereye kim, nereden bakıyor?
+Zonguldak’ta zemin kat bir sokağa göre dördüncü kat, arkadaki sokağa göre giriş olabilir. Evler yamaca tutunur, merdivenler pencerelerin yanından geçer. Bu yüzden film konuşurken kat numarası çok az şey anlatır. Asıl bilgi, bakışın aşağıdan mı, yandan mı, yoksa tam tepeden mi geldiğidir.
+Kendi pencerenizi öğrenmek için evden çıkın ve üst yola yürüyün. Salonunuzun hangi bölümü görünüyor? Ardından alt merdivene inip yeniden bakın. İki noktadan çekilen fotoğraf birbirinden çok farklı olacaktır. Filmi alt bant mı, üst bant mı, tam yüzey mi yapacağınızı bu iki kare belirler.
+## Yamaçta ışık
+Güneş bazı mahallelere öğlene kadar hiç uğramaz, bazılarına sabahtan vurur. Karşı yamacın gölgesi yazın kısa, kışın uzundur. Bir üst sokaktaki akrabanızın evi sizinkinden iki saat fazla güneş görebilir. Pencerenizin yönünü telefon pusulasıyla bulun, ama güneşin gerçekten geldiği saati gözünüzle doğrulayın.
+! sehir-manzarali-genis-cam|Şehir manzaralı geniş cam
+## Limandan gelen parlaklık
+Açık denizle mendirek arasında kalan su bazen çok parlaktır. Ereğli ve merkezde liman gören evler bunu iyi bilir. Işık aşağıdan geldiği için tavana vurur. Böyle bir durumda üst perdeyi indirmek çözüm olmaz. Camın alt yarısını kısa süre kapatın ve rahatsızlığın azalıp azalmadığını izleyin.
+## Yağmurlu günlerin çokluğu
+Karadeniz’de bulut günlerce gitmeyebilir. Ağustosun bir haftasında rahat eden çok koyu cam, yılın geri kalanında lambayı erken yaktırır. Burada sık söylediğimiz şey şudur: kararınızı en parlak günde değil, sıradan bir salı gününde verin. Sıradan gün, evde geçirdiğiniz zamanın çoğudur.
+# Zonguldak merkez, Kozlu ve Kilimli’de evler
+## Merdivenli sokaklar
+Basamakların yanındaki pencerede geçen kişi önce tavanınızı, sonra başınızı, en son koltuğu görür. Yürüdükçe açı değişir. [Buzlu cam filmi](buzlu-cam-filmi) bu hareketli bakışı gece de gündüz de engelleyebilir. Tamamını kapatmak istemiyorsanız basamağın en yüksek ve en alçak noktasına göre iki çizgi belirleyin.
+Gelip geçenin çok olduğu saat okul çıkışı ya da vardiya değişimiyle sınırlı olabilir. Bu durumda gün boyu kapalı cam yerine o saatte inen bir stor da yeter. Evinizin önündeki hayatı bir gün izlemek, hangi çözümün kalıcı olması gerektiğini size açıkça gösterecektir.
+## Karşı yamaç
+Vadinin öbür yakasındaki evler uzak görünür, ama ışıklı salonlar akşam yan yana gibidir. Gündüz yüz seçilmez, gece hareket seçilir. Gündüz için [aynalı cam filmi](aynali-cam-filmi) almak bu uzaklıkta gereksiz olabilir. Akşam perdesi zaten ihtiyacı karşılıyorsa manzarayı olduğu gibi bırakmak daha iyidir.
+## Kozlu sahili
+Sahil yolunun karşısındaki dairede gün batımı doğrudan salona gelir. Aynı cam yağmurda günlerce kapalı gökyüzü gösterir. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) burada açık tonla denenmelidir. Gün batımında gözlerinizi kısmadan oturabiliyor, bulutlu sabahta da lamba yakmıyorsanız doğru dengeye yaklaşmışsınız demektir.
+#### Arka sokağa açılan kapı
+Yamaç evlerinde ikinci giriş çok yaygındır. Ana kapı unutulmaz, arka kapının camı unutulur. Oysa komşular en çok o yoldan geçer. Ölçü listesine bu küçük camı da yazın.
+# Karadeniz Ereğli’de ofis ve konut
+## Sanayi çevresindeki bürolar
+Büyük üretim tesislerinin çevresinde mühendislik, nakliye ve tedarik ofisleri bulunur. Masadaki çizim ya da fiyat listesi ziyaretçinin önünde açık kalabilir. [Ofis cam filmi](ofis-cam-filmi) bekleme alanı ile çalışma alanı arasında kullanıldığında bilgi korunur, içerinin dolu olduğu yine anlaşılır.
+Vardiya giriş çıkışında trafik ve ışık artar. Gece mesaisinde cam karanlık aynaya dönüşür; çalışan dışarıdaki sahayı değil kendini görür. Koyu film bu etkiyi güçlendirebilir. Saha izlenen odada lambayı kısmak ve ekranı cama yan çevirmek ilk adım olmalı, ürün ancak bundan sonra denenmelidir.
+## Çarşı ve sahil
+Ereğli’nin çarşısında çilek, hediyelik ve giyim ürünü satan dükkânlar yan yanadır. Ürün rengi dışarıdan doğru görünmelidir. Dükkân güneşi yalnız sabah alıyorsa açılıştan önce vitrini değiştirmek mümkündür. Film istediğiniz bölümü bir kâğıtla kapatıp müşterinin hâlâ içeri bakıp bakmadığını izleyin.
+## Denizi gören daireler
+Gemi izlemeyi seven bir aile için camın rengi önemlidir. Koyu örneğin arkasından gemi gövdesindeki kırmızı ve mavi seçilebiliyor mu? Hava kapalıyken ufuk çizgisi kayboluyor mu? Bu sorular size teknik tablodan daha anlaşılır gelebilir. Cevaplar olumsuzsa bir kademe açık ürün isteyin.
+! canli-cam-cepheli-plaza|Cam cepheli plaza
+# Çaycuma, Filyos ve Alaplı
+## Çaycuma
+Kâğıt, yoğurt ve ticaretle bilinen ilçede ofis, imalathane ve ev aynı cadde üzerinde olabilir. Her birinin camı için ayrı satır açın. İmalathanede buhar, ofiste ekran, evde komşu penceresi konuşulur. Tek “cam filmi” başlığı altında toplanan sipariş, sonradan hangi parçanın nereye ait olduğunu unutturur.
+## Filyos
+Uzun kumsal, yeni liman yolu ve antik kalıntılar arasında kalan evler mevsimlik kullanılabilir. Kum, kapı ve pencere rayında birikir. Filmden önce rayı fırçalayın. İnşaat trafiği olan dönemde cam birkaç günde kirlenir. Her kirlenmede ovmak yerine suyla durulamak, hem camı hem çerçeveyi korur.
+## Alaplı
+Kıyıdan içeri girdikçe fındık bahçeleri ve sis başlar. Sahildeki evde tuz, köydeki evde polen ve böcek izi görülür. Dış temizliği aynı ürünle yapamayabilirsiniz. Film iç yüzde olduğunda bu kirin çoğundan uzak kalır. Yine de pencere açıkken içeri giren tozu hesaba katmak gerekir.
+# Devrek ve Gökçebey
+## Baston ve ahşap ustaları
+Devrek’te el işi bastonun cila ve kakma rengi vitrinde doğru görünmelidir. Ustanın tezgâhı cam önündeyse gün ışığı onun en iyi lambasıdır. O pencereyi koyulaştırmayın. Güneşe maruz kalan hazır ürünleri çekmeceye alın. Zımpara tozu bulunan atölyede uygulama, işin durduğu temiz bir güne bırakılır.
+Dükkânın arkasında paketleme ve cila bölümü varsa araya konacak mat yüzey düzen sağlar. Cila buharının filmle uyumunu ürün sorumlusuna sorun. Kokunun yoğun olduğu yerde cam değil havalandırma önceliklidir. Ziyaretçi ustayı çalışırken görmek istiyorsa ön bölümü bütünüyle açık bırakmak satışa da yardımcı olur.
+## Vadi evleri
+Gökçebey ve Devrek vadisinde sabah sisi uzun sürer. Sis kalkınca parlak bir öğle gelir. İki saat içinde bambaşka bir odaya girmiş gibi olursunuz. Hareketli perde bu hızlı değişime daha kolay uyar. Cam filmi düşünüyorsanız sisli sabahta da rahat kalacağınız kadar açık bir örnekle başlayın.
+# Zonguldak aynalı, buzlu, güneş kontrol ve kumlama filmi uygulaması
+## Zonguldak aynalı cam filmi uygulaması
+Üst yol güneşteyken siz gölgede kalıyorsanız gündüz etkisi iyi olabilir. Yol da gölgedeyse zayıflar. Deneme parçasını tam geçiş noktasından izleyin. Parlak yüzeyin alt evin terasına ışık düşürmesi yamaçta sık karşılaşılan bir durumdur. Komşunuzun penceresinden bakmadan büyük cephe için karar vermeyin.
+## Zonguldak buzlu cam filmi uygulaması
+Merdiven yanı pencere, giriş katı, sağlık merkezi ve banyo ilk sıradadır. Bakış birden çok yükseklikten geliyorsa dar bant yeterli olmaz. Camı tam kapatmak gerektiğinde açık mat bir seçenek seçmek odanın karanlık görünmesini azaltır. İçeriden dışarının da seçilmeyeceğini unutmayın.
+## Zonguldak güneş kontrol cam filmi uygulaması
+Denize ve batıya açılan üst katlarda konuşulur. Camın altı deniz yansımasıyla, üstü güneşle parlayabilir. Çift camlı, kaplamalı ya da çatlak cam bilgisini gizlemeyin. Uygunluk kontrolü bunun içindir. Yaz boyunca yalnız birkaç gün rahatsız oluyorsanız dıştan küçük tenteyi de seçeneklere ekleyin.
+## Zonguldak kumlama cam filmi uygulaması
+Ofis kapısına isim, kliniğe yön ve dükkâna el işi motifi hazırlanabilir. [Kumlama cam filmi](kumlama-cam-filmi) yazısında uzun cümle kullanmayın. Merdivenden gelen kişi yazıyı eğimli açıyla okuyacaktır. Deneme kâğıdını onun durduğu basamaktan kontrol etmek, harfin yeterince büyük olup olmadığını anlatır.
+! buzlu-serit-ofis-bolme|Ofis bölmesinde buzlu şerit
+# Ev içinde oda oda seçim
+## Salon
+Manzara geniş, duvar az olduğunda televizyon pencerenin karşısına kalır. Ekranın yerini değiştiremiyorsanız yalnız yansıyan camı bulun. Televizyonu kapatıp siyah ekrana bakın; hangi pencere görünüyorsa odur. [Ev cam filmi](ev-cam-filmi) için bu kadar basit bir yöntem bile birçok gereksiz camı listeden çıkarır.
+## Yatak odası
+Limandaki projektör ya da sokak lambası gece tavana ışık vurabilir. Film bunu tamamen kesmez, karartma perdesi keser. Üst yoldan görünme ise ayrı sorundur. Gece perde çekiyor, gündüz odayı kullanmıyorsanız hiçbir uygulama gerekmeyebilir. Alışkanlığınızı yazmak doğru cevaba en kısa yoldur.
+## Mutfak
+Malay, mancarlı pide ve balık kokusu güzel olsa da buharı cama işler. Perdeyi yıkamaktan yorulduysanız mat bir alt bölüm düşünebilirsiniz. Ocakla pencere arası yakınsa bu fikri uygulamadan önce mesafeyi bildirin. Camı eskiden kalma is ve yağdan arındırmak ayrı bir hazırlık gerektirir.
+## Banyo
+Yamaç evinde banyo penceresi bazen doğrudan merdivene açılır. Açık kanattan görünmemek için yalnız cam kaplamak yetmez; kanadın açıldığı yön de önemlidir. Vasistas açık duruyorsa dışarıdan hangi aralığın göründüğünü kontrol edin. Gerekirse küçük bir panjurla filmi birlikte kullanmak düşünülebilir.
+#### Kömürlük ve depo camı
+Az kullanılan bölümün camını temizlemek ve örtmek çoğu zaman yeterlidir. Film bütçesini gün boyu yaşadığınız odaya ayırmak daha büyük fark yaratır.
+# Montaj ve uygulama için ulaşım planı
+## Aracın durduğu yer
+Navigasyon evi gösterir ama merdiveni göstermez. Aracın son ulaşabildiği noktadan kapınıza kaç dakika yürünüyor? Dar dönüş, basamak ve tırabzan uzun ruloyu zorlayabilir. Bu bilgiyi fotoğrafla paylaşırsanız malzeme buna göre kesilmiş ya da daha kısa paketlenmiş olarak planlanabilir.
+- Araçtan eve giden yolu tarif edin
+- Kaygan basamağı temizleyin
+- Yağmurda kuru giriş alanı bırakın
+- İsli camları önceden yıkayın
+- Üst kat için ek merdiven gerekip gerekmediğini yazın
+## Nem ve is temizliği
+Camı bir kez silip temiz sanmayın. Beyaz bezin köşesi hâlâ kararıyorsa işlem bitmemiştir. Kenar ve üst fitil ayrı temizlenir. Son silmeden sonra bir saat bekleyip yeniden bakın. İçeride soba yanıyorsa o gün baca çekişini kontrol edin; dumanlı odada uygulama yapmak doğru değildir.
+## Küçük işi kendiniz yapmak
+Dik sokakta ekip beklemek istemeyenler kargoyla gelen filmi kolay erişilen banyo camında deneyebilir. Cam dışarıda boşluğa bakıyorsa pencereye tırmanmayın. İçeriden rahatça yetiştiğiniz düz bölümle sınırlı kalın. Bol su ve sabır gerekir; aceleyle çekilen filmde oluşan kırık sonradan düzelmez.
+# Zonguldak’tan üç örnek karar
+Bu hikâyeler tamamen örnektir ve gerçek müşteri anlatımı içermez.
+## Üst yoldan görünen salon
+Aile alt bandı seçmek üzereyken bir kişi yola çıkıp fotoğraf çekiyor. Alt bant kapansa bile koltuk üstten görünüyor. Koltuk iç duvara alınınca sorun tek köşeye kalıyor. Üst bölümde dar bir uygulama yeterli oluyor. Alttan liman manzarası açık kalıyor, herkes yerinden memnun oturuyor.
+## Ereğli’de gece çalışan büro
+Nakliye bürosu, gündüz yapılan ayna denemesini beğeniyor. Gece vardiyası başlayınca ekranın dışarıdan okunduğu ortaya çıkıyor. Monitör çevriliyor ve masa hizasına mat bölüm konuyor. Kapı ile park alanı açık bırakılıyor. Çözüm tek vardiyaya göre değil, yirmi dört saatlik kullanıma göre kuruluyor.
+## Devrek’te usta
+Usta güneşten bastonların soluyor olabileceğini düşünüyor. Aynı ağaçtan iki parça üç hafta karşılaştırılıyor. Fark yalnız boyalı parçada görülüyor. Boyalı ürünler geri rafa geçiyor. Tezgâhın önündeki cam açık kalıyor, çünkü ustanın her gün ihtiyaç duyduğu ışık filmden daha değerli bulunuyor.
+# Deniz havasında ve yamaçta cam bakımı
+Yüksek cephede dış camı silmek tehlikeli olabilir. Uzun saplı aparatla yetişilemeyen yere pencere dışına sarkarak uzanmayın. Filmli iç yüzü temiz tutmak kolaydır; dış yüz için güvenli erişim gerekir. Profesyonel cam temizliği isterken hangi tarafta film bulunduğunu mutlaka söyleyin.
+Yağmurun götürdüğünü sandığınız is, kuruyunca çizgi halinde geri görünür. Alt pervazı da temizleyin, yoksa ilk rüzgârda aynı kir cama döner. Kenarda açılma varsa yağmur mevsimi başlamadan fotoğraf gönderin. Küçük sorunu beklemeden ele almak, suyun altına ilerlemesini önleyebilir.
+# Zonguldak siparişinde ölçü, fiyat ve kargo
+## Ölçü
+Yamaç evlerinde cam boyutları odadan odaya değişebilir. Her pencereyi sokak adıyla değil oda adıyla yazın. En ve boyu üçer kez alıp [metraj hesaplama](#metraj) ile gereken filmi görün. Duvar eğimliyse köşegen ölçüsünü de ekleyin. Kesilecek parça kadar taşınacak yolun genişliği de bilinmelidir.
+## Fiyat
+Film satış tutarı tabloda yazar. Kargo ücreti alıcıya aittir ve montaj ayrı konuşulur. Zor erişim, sökülecek eski film ya da yüksek cam fiyatı değiştirebilir. Bunları sonradan söylemek yerine ilk mesajda paylaşın. Böylece verilen rakam ile yapılacak iş birbirine daha yakın olur.
+## Teslim
+Kurye merdivenin başında durabilir. Paketi alacak ikinci bir kişi bulunması taşımayı kolaylaştırır. Yağmur varsa kutuyu basamağa dayamayın. Dar evde rulo için yatak altı ya da dolap üstü değil, düz ve güvenli bir zemin ayırın. Çocukların üstüne basmayacağı bir yer seçin.
+# Zonguldak’ta okul, hastane ve ortak binalar
+## Eğimli arsadaki okul
+Bir cephesi üç, diğeri beş kat görünen okullarda alt sınıfın penceresi bahçe duvarına, üst sınıfınki yola bakar. Aynı binada biri loş, öteki parlak olabilir. Öğretmenlerin lambayı ne zaman yaktığını sorun. Lamba hiç sönmüyorsa oraya koyu ürün değil, açık renkli perde ve temiz cam gerekir.
+## Sağlık kuruluşu
+Yokuş yukarı çıkan yaya, bekleme salonunu yürürken adım adım görür. Koltukların hepsi aynı açıda değildir. Bir görevli salonda farklı yerlere otursun, diğeri kaldırımda yürüsün. En çok görünen iki koltuğu taşımak mümkünse cama yapılacak bölüm küçülür. Acil giriş tarafında ise dışarıyı görmek korunmalıdır.
+## Apartmanın iki girişi
+Alt ve üst sokağa açılan binalarda iki ayrı kapı, iki ayrı cam vardır. Kapı numarasını ikisinde de okunur bırakın. Kaygan havada hızlı girilen kapıda camın fark edilmesi için belirgin şerit düşünülebilir. Gizlilik bölümü bu işaretin yerine geçmez; biri görünmeyi azaltır, diğeri çarpmayı önlemeye yardım eder.
+# Zonguldak’ta filmi yenilemek ya da sökmek
+## Eski koyu film
+Yıllar önce yapılmış film mora dönmüşse yalnız görüntü değil, yapışkan da eskimiştir. Parça parça koparıp camı kazımak çizik bırakabilir. Önce tek camda sökümün nasıl ilerlediğine bakılır. Alttaki cam sağlam çıkarsa yeni ihtiyaç konuşulur. Belki karşı bina yıkılmış ya da yol değişmiştir; aynı ürünü otomatik olarak yeniden istemeyin.
+## Yenilenen doğrama
+Camı değiştirmeye hazırlanıyorsanız eski filmi kurtarmaya çalışmayın. Film sökülüp başka cama takılacak bir malzeme değildir. Yeni cam siparişinde mat ya da kontrol camı seçeneğini camcıdan öğrenin. İki çözümün fiyatını ve sonradan değiştirme kolaylığını karşılaştırın. Ev sahibiyle kiracının farklı düşünmesi en çok bu aşamada görülür.
+## Tamir edilebilir küçük sorun
+Köşede bir parmak ucu kadar açılma her zaman baştan yapım gerektirmez. Ancak üzerine bant çekip unutmak da çözüm değildir. Altına su girip girmediğine bakın, fotoğrafla sorun. Darbe izi, kalemle yazı ya da yanlış temizleyici lekesi varsa nedenini de söyleyin. Aynı hata tekrarlanırsa yeni film de eskir.
+# Zonguldak’ta kiracı ve ev sahibi için kısa rehber
+## Öğrenci ve işçi evleri
+Yıl içinde taşınma sık olduğundan perde yatırımı yapmak istenmez. Cama gazete yapıştırmak ise hem kötü görünür hem iz bırakır. Ev sahibine banyo ve giriş camının fotoğrafını göstermek yerinde bir başlangıçtır. Ortak kabul edilen sade mat ürün, sonraki kiracıların da aynı sorunla uğraşmasını önler.
+## Depozito konusu
+Kalıcı bir uygulama için sözlü onaya güvenmeyin. “Şu cama şu ürün yapılacak, çıkarken kalacak” cümlesi yeterlidir. Kırık cam ve çizik varsa iş başlamadan tarihli fotoğraf çekin. Böylece taşınma günü eski bir hasar yeni yapılmış gibi görünmez. Bu kayıt, karşılıklı güvenin en basit yoludur.
+#### Masrafı paylaşmak
+Ev sahibi malzemeyi, kiracı uygulama gününü üstlenebilir. Kim neyi ödeyecekse kargo ve montaj satırı da unutulmasın. Küçük bir camda bile sonradan eklenen ücret tatsızlık yaratabilir.
+# Zonguldak’ta hangi durumda hangi soruyu sormalı?
+Güneş için “hangi odada, hangi saatte” diye sorun. Gizlilik için “kim, nereden görüyor” sorusunu kullanın. Ofis için “ne görünmesin, ne açık kalsın” deyin. Dükkânda ise “müşteri dışarıdan ilk neyi görmeli” sorusu öne geçer. Dört sorunun cevabı farklıysa dört ayrı cam için farklı düşünmek gerekir.
+Dışarıdan görünmeme konusunda emin değilseniz [dışarıdan içeriyi göstermeyen film](disaridan-iceriyi-gostermeyen-cam-filmi) yazısındaki ışık açıklamasını okuyun. Yazıdaki denemeyi üst yoldan ve alt merdivenden tekrarlamak Zonguldak evlerinde özellikle öğreticidir. Bir açıda çalışan çözümün öbür açıda yetersiz kalması şaşırtıcı değildir.
+## Akşam sokaktan bakınca
+Perdeyi açın, lambayı yakın ve iki ayrı basamaktan bakın. Gördüğünüzü evdekilere anlatmak yerine fotoğraf çekin. Çünkü herkes görünme derecesini başka sözlerle tarif eder. Fotoğraf, “biraz görünüyor” ile “rahatça seçiliyor” arasındaki farkı ortadan kaldırır ve doğru ürünü seçmeyi hızlandırır. Dükkân ve büro sahipleri için [iş yeri cam filmi](isyeri-cam-filmi) sayfasında vitrin ile çalışma bölümünü ayırmanın başka örnekleri de bulunur.
+# Zonguldak’taki pencerenizi iki açıdan gösterin
+Bir fotoğraf içeriden, bir fotoğraf sizi gören yoldan gelsin. Oturduğunuz yeri ve gün içindeki saati yazın. Kargo ya da montaj isteğinizi ekleyin. Komşu illerdeki başka bir adres için [kargo ile gönderim](kargo-ile-gonderim) sayfasındaki listeden ilerleyebilirsiniz.

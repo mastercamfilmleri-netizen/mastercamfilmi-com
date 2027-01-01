@@ -1,0 +1,111 @@
+@Ordu|ordu|Karadeniz|cam-korkuluklu-teras
+T Ordu Cam Filmi | Aynalı, Buzlu, Balkon ve Güneş Kontrol Cam Filmi
+D Ordu cam filmi: aynalı, buzlu, balkon ve güneş kontrol film. Altınordu, Fatsa, Ünye, Perşembe, Gölköy için montaj ve kargo.
+H aynalı, buzlu, balkon ve güneş kontrol filmi uygulaması
+L Altınordu’da sahil dairesi, Fatsa’da iş yeri, yaylada ahşap ev. Camınızı yazın; filmi Ordu’ya gönderelim ya da gelip uygulayalım.
+N Sahil apartmanları ve fındık bahçeleri|Aynalı, balkon
+K Giresun,Samsun,Tokat,Sivas
+C Altınordu sahilinde salon|Yürüyenler gündüz içeriyi kolay göremez.|aynali
+C Fatsa’da muayenehane|Bekleyen kişi camdan tanınmaz.|buzlu
+C Ünye’de kapalı balkon|Akşamüstü çay saati daha rahat geçer.|balkon
+C Gölköy’de belediye bürosu|Masa güneşte kalmaz, oda ışık alır.|gunes-kontrol
+? Ordu’nun hangi ilçelerine cam filmi gönderiyorsunuz?|Altınordu, Fatsa, Ünye, Perşembe, Gölköy, Mesudiye, Korgan, Kumru, Aybastı, Ulubey, Gürgentepe, Kabadüz, Kabataş, Akkuş, Çamaş, Çatalpınar, Çaybaşı, Gülyalı ve İkizce için yazabilirsiniz.
+? Ordu’da montaj hizmeti var mı?|Evet, Ordu’nun merkez ve ilçeleri için montaj hizmetimiz var. Yayla ve köy adreslerinde yol durumunu, aracın çıkıp çıkamadığını ve cam sayısını ayrıca belirtin.
+? Kapalı balkona yapılan film nemlenir mi?|Kenara sürekli su gelirse her filmin ömrü kısalabilir. Ray tahliyesi ve havalandırma çalışıyorsa daha rahat kullanılır. Önce yağmur sonrası panellerin altını kontrol edin.
+? Fındık zamanı uygulama yapmak doğru mu?|Ağustosta kurutma, çuval taşıma ve toz varsa beklemek daha temiz olur. Ayrı ve kapalı bir odada çalışılacaksa planlanabilir.
+? Boztepe’den görünen çatı katına ne yapılır?|Mesafe uzunsa gerçekten görünüp görünmediğinizi dürbünsüz kontrol edin. Gündüz bakış varsa aynalı, yakın teras sorunu varsa mat ürün ya da perde değerlendirilebilir.
+? Yayla evinde tek cam için kargo olur mu?|Olur. Kargonun yaylaya çıkmadığı dönemde ilçe merkezinde teslim noktası seçin. Camı iki kez ölçüp uygulama yapacağınız güne kadar filmi kuru yerde saklayın.
+# Ordu’da sahil ile yayla aynı filmi istemez
+Ordu’da sabah denizi gören, akşam bulutların üstündeki yaylada uyuyan aileler vardır. İki evin camı aynı günde başka havaya bakar. Sahilde tuz ve nem, yukarıda sis ve rüzgâr bulunur. Aynı rulodan iki eve film yapmak hesaplı görünse de her zaman doğru ihtiyacı karşılamaz.
+Sahil evinde önce gelip geçen kişiyi, yayla evinde ise içeri alınan ışığı düşünün. Deniz kenarında perde gündüz kapalı kalıyorsa gizlilik önemlidir. Yaylada haftalarca bulut varsa koyu cam içeriyi kasvetli yapabilir. Ölçü kâğıdının başına şehir adı yerine “sahil” ve “yayla” yazmak bile ayrımı kolaylaştırır.
+## Boztepe’nin iki tarafı
+Yamaçta oturan evlerden biri şehir ışıklarını, diğeri orman tarafını görür. Şehre bakan camda gece manzarası değerlidir. Koyu ürün, içerideki lambayı cama yansıtarak bu görüntüyü azaltabilir. Denemeyi gündüz bitirmeyin. Lamba açık ve kapalıyken iki kez bakın, çünkü bu evin en güzel saati akşamdır.
+! cam-korkuluklu-teras|Cam korkuluklu teras
+## Kuzeye açılan deniz
+Ordu’nun denizi kuzeydedir. Bu nedenle sahile bakan her cam gün boyu doğrudan güneş almaz. Parlaklık gökyüzünden ya da yan cepheden gelebilir. Yalnız deniz var diye [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) sipariş etmeyin. Önce güneşin evin hangi odasına düştüğünü öğrenin; arka mutfak daha öncelikli olabilir.
+## Nemin gösterdiği eksik
+Pencere kenarındaki siyah nokta küf, alt fitildeki göl ise su kaçağı olabilir. Filmi bunların üstünü örtmek için kullanmayın. Sorun gizlenir ama büyür. Kısa havalandırma, çalışan aspiratör ve açık su deliği ilk üç adımdır. Kuru kalan cam için görünüm ve güneş seçenekleri rahatlıkla konuşulur.
+# Altınordu’da ev ve sahil iş yerleri
+## Yürüyüş yoluna yakın daireler
+Sahil boyunda spor yapan, oturan ve fotoğraf çeken insanlar günün çoğunda oradadır. Birinci katta [aynalı cam filmi](aynali-cam-filmi) gündüz rahatlık sağlayabilir. Akşam konser ya da etkinlik varsa dışarısı aydınlansa bile yüzeyin nasıl davranacağını deneme yapmadan bilemezsiniz. Tül, bu evlerde hemen kaldırılacak bir eşya değildir.
+Dördüncü kata çıkıldığında sokaktaki yüzler uzaklaşır, karşı bina öne çıkar. Evinizi görebilecek gerçek pencereyi bulun. Bir pencere yüzünden bütün cepheyi değiştirmek istemiyorsanız yalnız o hizayı ölçün. Bina görünümü bozulacaksa iç stor, dışarıdan daha az dikkat çeken bir seçenek olarak masada kalmalıdır.
+## Kafe ve lokanta
+Denizi izleyen müşteri için pencere kenarı ayrılmış bir yer gibidir. Öğlen o masalar boşsa gölgeyi, kokuyu ve kapı akımını kontrol edin. Sorun güneşse masa düzenini değiştirmek bir günlük denemedir. Film ise yağmurlu ve kalabalık akşamda da güzel görünmelidir; yalnız fotoğraf çekilen güneşli öğlen için seçilmemelidir.
+## Büro ve danışmanlık
+Merkezde sahile yakın büronun sessizliği yoktur, üstelik ekranı da dışarıdan seçilebilir. Cam filmi sesi çözmez. Masayı koridordan uzaklaştırmak ve kapıyı ayarlamak yararlı olabilir. Kalan gizlilik için [ofis cam filmi](ofis-cam-filmi) yalnız çalışma seviyesinde düşünülürse danışan kişi kendini kapalı bir kutuda hissetmez.
+#### Karşıdaki ağaç ve palmiye
+Yaprak rüzgârla oynadıkça ekranda gölgeler gezer. Film sürekli hareket eden bu gölgeyi tamamen kaldırmaz. Ekranın yönünü değiştirmek bazen en kestirme çözümdür.
+# Fatsa ve Ünye’de mağaza, klinik ve balkon
+## Fatsa çarşısı
+Hareketli caddede vitrin sabah temiz başlar, öğlene kadar tozlanır. Müşteri içeri bakmak için elini cama siper ediyorsa iki neden olabilir: dış yansıma ya da içeride zayıf ışık. Önce lambayı ve kirli camı düzeltin. Daha parlak bir film, aynı hareketi azaltmak yerine çoğaltabilir.
+Giyim dükkânında kabinin kapısı, sağlık yerinde ise bekleme köşesi kapatılır. [Buzlu cam filmi](buzlu-cam-filmi) iki yerde de kullanılabilir ama çizgi aynı değildir. Kabinde içerideki gölge bile istenmeyebilir, bekleme alanında ise doğal ışık önemli olabilir. Ürünü kullanıma göre anlatmanız bu yüzden önem taşır.
+## Ünye’de kapalı balkon
+Kale yönüne ya da sahile açılan balkonda güneş farklı saatte gelir. Yan komşunun kullandığı panel sizin balkonunuzda gereksiz olabilir. [Balkon cam filmi](balkon-cam-filmi) almadan önce yemek saatinde sandalyenize oturun ve ışığın hangi panelden geçtiğini parmağınızla takip edin. O paneli numarayla işaretleyin.
+Balkonun tamamı çamaşır kurutmak için kullanılıyorsa koyu cam kurutmayı yavaşlatabilir. Oturma ve kurutma köşesini ayırmak daha anlaşılır bir plan sunar. Panelin dış yüzüne erişmek güvenli değilse işi kendiniz yapmaya çalışmayın. Kolay açılan sistem bile yüksekte uzanmak için uygun bir çalışma yeri sayılmaz.
+## Diş ve göz klinikleri
+Göz muayenesinde ışığın kontrollü olması, diş tedavisinde ise renk seçimi için doğal ışık istenebilir. Hekimle konuşmadan muayene odasını koyulaştırmak doğru değildir. Bekleme salonu ayrı ele alınır. Cam kapıdaki işaret, çocukların fark etmeden çarpmasını önleyecek kadar görünür ve sade olmalıdır.
+! mat-camli-surme-kapi|Mat camlı sürme kapı
+# Perşembe, Gülyalı ve kıyı yolu
+## Yason ve koy evleri
+Açık denize yakın evde camın dışı, şehir içindeki camdan daha çabuk tuzlanır. Kuruyan tuzun puslu görüntüsünü eskiyen film sanmayın. Suyla durulayıp aynı ışıkta yeniden bakın. Pencerede yalnız dış leke varsa yeni ürün almak için neden yoktur. Çerçeve paslanmışsa onu ayrıca kontrol ettirin.
+## Balıkçı ve pansiyon işletmesi
+Ağ, tekne ve misafir girişi aynı sokakta olabilir. Sabah çok erken başlayan hareket, sokak odasını etkiler. Karartma perdesi uykuya, mat bölüm gündüz görünmeye yardım eder. İkisini aynı ürün gibi fiyatlandırmayın. Hangi odanın yola, hangisinin kıyıya baktığını kroki üzerinde renklerle gösterin.
+## Havaalanı yönü
+Gülyalı çevresinde işletmenin gece çalışması mümkündür. Uçuş saatine göre gelen müşteri karanlık bir cephe yerine açık kapı ve güçlü ışık görmelidir. İç ofisi gizlemek için cepheyi kapatmanız gerekmez. Bekleme alanından ekranın görünmediğini akşam kontrol etmek, gündüz yapılan plan kadar önemlidir.
+# Gölköy, Mesudiye ve yüksek ilçelerde
+## Fındık işleme ve kurutma
+Kapının önünde çuval taşınırken ince kabuk ve toz havaya karışır. Islak film bu parçaları yakalar. İşin bittiği, yerin süpürüldüğü ve camın ikinci kez silindiği günü seçin. Çuvalların bulunduğu depoyu tamamen karartmak ürün saklama şartının yerine geçmez; nem ve hava düzeni ayrıca sağlanmalıdır.
+Üreticinin evinde büyük cam bahçeyi görür. Bu görüntü çalışma sırasında kimin geldiğini anlamaya da yarar. Mahremiyet gerekiyorsa aracın yaklaştığı yönü açık bırakıp yalnız oturulan köşeyi kapatın. Yaprak döküldüğünde yolun yeniden görünür hale gelip gelmediğini de sonbahar için not edin.
+## Mesudiye ve Akkuş
+Kış süresi uzun, yerleşim aralıkları geniş olabilir. Şehirdeki karşı pencere sorunu burada yoktur. Güneş gören tek odayı koyulaştırmak soğuk günlerin en sevilen köşesini zayıflatır. Ahşap doğramada yalıtım eksikse önce onarım yapın. Gizlilik için yalnız yol kıyısındaki küçük banyo camı yeterli olabilir.
+## Çambaşı ve Perşembe Yaylası
+Haftalık kullanılan evde film kutusu da soğukta bekleyebilir. Uygulama yapılacak odayı önceden ısıtın ve ruloyu içeri alın. Sis sırasında nem yükselir; kenar gerçekten kuru mu diye kontrol edin. Hava açar açmaz hazırlıksız başlamaktansa bir gün bekleyip temiz ve dengeli koşulda çalışmak daha doğrudur.
+# Ordu aynalı, buzlu, balkon ve kumlama cam filmi uygulaması
+## Ordu aynalı cam filmi uygulaması
+Sahilde parlayan gökyüzü gündüz etkisini destekler. Fakat hava kapanıp lamba açılınca sonuç değişir. Ofisler mesai bitiminde, evler akşam yemeğinde deneme yapmalıdır. Karşı binanın ya da teknenin gözüne yansıma gidip gitmediğini de kontrol edin. Cephede izin gerekiyorsa küçük örnekle yönetime başvurun.
+## Ordu buzlu cam filmi uygulaması
+Giriş katı, banyo, sağlık yeri ve ortak kapılarda kullanılabilir. Küçük parça ucuz diye ölçüyü göz kararı almayın. Dar camın iki tarafındaki çıtaların eşitliğini kontrol edin. Mat film, pencerenin açılmasını engellemeyecek ve acil çıkış işaretini örtmeyecek biçimde kesilmelidir.
+## Ordu güneş kontrol cam filmi uygulaması
+Güneşin arka cepheye vurduğu evlerde deniz değil mutfak ya da çocuk odası ürün isteyebilir. Cam türü ve kaplama bilgisini belirtin. Yarısı saçak altında kalan geniş cam ile tamamen güneşteki cam aynı risk taşımaz. Uygunluk konuşulmadan ekranda görülen renge göre seçim yapmayın.
+## Ordu kumlama cam filmi uygulaması
+Fındık yaprağı, işletme adı ya da oda numarası mat cam üzerinde hazırlanabilir. [Kumlama cam filmi](kumlama-cam-filmi) tasarımında ince damarları artırmak her zaman daha güzel sonuç vermez. Küçük kapıda sade yaprak daha iyi seçilir. Gerçek boy çıktıyı nemli olmayan cama yapıştırıp karşıdan bakın.
+# Evin odaları için sade karar listesi
+## Salon
+Her gün oturulan yer ile yalnız misafir geldiğinde açılan salonu ayırın. Ev halkı küçük odada yaşıyorsa büyük cepheyi kaplatmak önceliğiniz olmasın. [Ev cam filmi](ev-cam-filmi) kararına en çok geçirilen saati ekleyin. Kullanılmayan güzel görünümlü salon, rahatsız edici ama sürekli kullanılan odadan önce gelmemelidir.
+## Mutfak
+Hamsi, mısır ekmeği ve turşu kavurması sırasında cam buğulanır. Uygulama bu buharı dışarı çıkarmaz. Davlumbazın çıkışı açık mı, filtre temiz mi kontrol edin. Komşuya çok yakın pencerede mat bölüm düşünülebilir. Yemek kokusuna karşı cam kaplama istemek ise yanlış ürüne para harcamaktır.
+## Yatak odası ve çatı
+Yağmur sesi sevilse de çatıdan gelen ısı yazın rahatsız edebilir. Tavan sıcaksa pencere filmi tek başına yeterli değildir. Çatı penceresi bulunuyorsa üreticisine gölgelik ve ürün uygunluğunu sorun. Karşı evin yüksek terasından görünmek için alınan karar ile sabah ışığını kesme kararı ayrı satırda durmalıdır.
+## Banyo
+Kurutulmuş gibi görünen cam ertesi sabah yeniden terleyebilir. İki gün bekleyip kenarı gözleyin. Duştan önce kapıyı açık bırakma, sonra aspiratör çalıştırma alışkanlığı değişmeden ürün takılmasın. Mat uygulama ihtiyacı küçükse yalnız dışarıdan gerçekten görünen bölümde kalması hem ışığı hem bakımı rahatlatır.
+#### Alt kattaki akraba evi
+Aynı binada yaşayan aileler camları bir arada konuşur. Yine de üst katın manzarası, alt katın sokakla yakınlığı için ayrı karar verin. Aile birliği, cam ihtiyacının da aynı olduğu anlamına gelmez.
+# Montaj ve uygulama yolunu hazırlamak
+## Merkezde
+Sahil yolunda araç bekletmek zor olabilir. Binaya yaklaşma saati, asansör ölçüsü ve kapı şifresi için önceden haber verin. Kutu asansöre girmiyorsa çapraz zorlamayın. Merdivenden iki kişiyle indirmek daha güvenlidir. Filmi balkonda beklettiğiniz her saat nem ve sıcaklık açısından yeni bir risk yaratır.
+## Köy ve yaylada
+Navigasyon tarlaya ya da eski patikaya götürebilir. Canlı konum yerine yolun adını ve bilinen bir noktayı da gönderin. Yağmurdan sonra toprak yol kapanıyorsa yedek tarih bırakın. Evde elektrik yoksa bunu söylemeniz gerekir; yapılacak işi yalnız gün ışığına göre planlamak mümkün olabilir.
+- Pencerenin önünü bir gün önceden açın
+- Cam kenarında bekleyen suyu alın
+- Fındık çuvallarını başka alana taşıyın
+- Çıplak elektrik kablosu bırakmayın
+- Çalışma bitene kadar evcil hayvanı uzak tutun
+## Kendiniz yapacaksanız
+Uygulamayı yağmurlu bir günde boş zaman bulunca değil, hazırlık tamamlanınca yapın. Küçük parça için bile yardımcı yararlıdır. Koruyucuyu açtığınız elinizde fındık yağı ya da krem bulunmasın; parmak izi yapışmayı etkileyebilir. İlk parçada boşluk kalırsa kalan camlara geçmeden nedenini araştırın.
+# Ordu’dan üç örnek durum
+Aşağıdaki anlatımlar kurguludur ve herhangi bir müşteriyi temsil etmez.
+## Sahilde iki farklı saat
+Bir çift gündüz yürüyüş yolundan rahatsız oluyor, akşam ışıkları söndürüp denizi izliyor. Aynalı örnek gündüz işe yararken akşam lambasız salonda da görünümü koruyor. Lambalı denemede perde gerekiyor. Evdeki alışkanlık açıkça yazıldığı için tek üründen her şeyi beklemek yerine ikisini birlikte kullanıyorlar.
+## Fatsa’da mağaza
+Çalışanlar güneşten şikâyet ediyor. Yöneticiler bütün vitrini kaplatmaya karar veriyor. Küçük ölçüm sonunda güneşin kasaya yalnız yan camdan geldiği görülüyor. Kasa kaydırılıyor, yan camda tek örnek deneniyor. Ürünlerin bulunduğu ön cephe açık kalıyor ve ayrılan paranın çoğu ışıklandırmaya gidiyor.
+## Yaylada perde seçen aile
+Banyoya mat film almak istiyorlar, ama kışın evde kimse kalmıyor ve pervaz ıslanıyor. Ahşap onarılana kadar perdeyle bekliyorlar. Kuruyan cam yazın ölçülüyor. Küçük siparişi aceleye getirmemek hem malzemenin boşa gitmesini hem de aynı işi ikinci kez yapmayı önlüyor.
+# Ordu siparişinde ölçü, fiyat ve kargo
+## Ölçü
+Sahil ve yayla evini aynı listeye koyacaksanız iki ayrı başlık açın. Her camı en az üç noktadan ölçün, fotoğrafına numara verin. [Metraj hesaplama](#metraj) toplamı gösterir. Gerçek parçanın adresi karışmasın diye etikette oda adından önce evin adını yazmak iyi bir yöntemdir.
+## Fiyat
+Tablo film bedelini içerir, alıcının kargo ödemesi ve isteğe bağlı montaj ayrı hesaplanır. Uzak yaylaya tek küçük cam için gitmek yerine yazın toplanacak işleri aynı tarihe almak düşünülebilir. Bekletmek, ihtiyacı olmayan camı sırf yolu doldurmak için eklemek anlamına gelmemelidir.
+## Teslim
+Sahilde nem, yaylada hava değişimi vardır. Kutuyu kapı önünde açık bırakmayın. Yatay ve kuru saklayın. Dağıtım köye ulaşmıyorsa telefonu sürekli açık bir teslim kişisi seçin. Ürünün uçlarını ve parça sayısını kontrol edin; eksik fark edilirse uygulama yapılmadan haber vermek gerekir.
+# Ordu’daki evinizin ya da iş yerinizin yerini anlatın
+Sahil mi, şehir içi mi, köy ya da yayla mı? İlk cümlede bunu yazın. Ardından ölçü, yön ve sizi rahatsız eden saati ekleyin. Kargo ya da montaj seçin. Başka illerdeki yakınınız için [kargo ile gönderim](kargo-ile-gonderim) sayfasını açabilirsiniz.
