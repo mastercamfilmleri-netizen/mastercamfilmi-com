@@ -85,3 +85,10 @@ for _f in _g.glob(_O+'**/*.html',recursive=True):
   _t=_t.replace(_m.group(0),f'<link rel="icon" href="{_a[:-7]}favicon.ico" sizes="48x48"><link rel="icon" type="image/png" href="{_a}simge-96.png" sizes="96x96"><link rel="icon" type="image/png" href="{_a}simge-192.png" sizes="192x192"><link rel="icon" type="image/svg+xml" href="{_a}ada-simge.svg"><link rel="apple-touch-icon" href="{_a}apple-touch-icon.png">',1)
   _t=_r.sub(r'("logo": ?"[^"]*?)ada-simge\.svg"',r'\1simge-512.png"',_t)
   open(_f,'w').write(_t)
+# eski betigin onbellekte kalmamasi icin surum eki
+import hashlib as _h,glob as _g
+_v=_h.md5(open(S+'ada-son/assets/ada.js','rb').read()).hexdigest()[:8]
+for _p in _g.glob(S+'ada-son/**/*.html',recursive=True):
+  _t=open(_p).read();_y=re.sub(r'(assets/ada\.js)(\?v=\w+)?"',r'\1?v='+_v+'"',_t)
+  if _y!=_t:open(_p,'w').write(_y)
+print('betik surumu',_v)

@@ -11,7 +11,7 @@ for p,t in T.items():
   L=re.findall(r'(?:href|src)="([^"]+)"',t)+[x.split()[0] for s in re.findall(r'srcset="([^"]+)"',t) for x in s.split(',')]
   for l in L:
     if re.match(r'(https?:|tel:|mailto:|data:)',l):continue
-    n+=1;f,_,h=l.partition('#');q=os.path.normpath(os.path.join(os.path.dirname(p),f)) if f else p
+    n+=1;f,_,h=l.partition('#');f=f.split('?')[0];q=os.path.normpath(os.path.join(os.path.dirname(p),f)) if f else p
     if os.path.isdir(q):q+='/index.html'
     if not os.path.exists(q) or (h and f'id="{h}"' not in T.get(q,'')):br+=1;print('KIRIK',p[len(O):],l)
   for x in re.findall(r'(?:https://adacamfilmi.com/)(assets/[^"]+)',t):assert os.path.exists(O+x),x

@@ -64,3 +64,8 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Google simgesi: simge/ klasörü (favicon.ico, 48-512 PNG), hiz.py bütün sayfalara ekler.
 - Balıkesir ve Manisa taslakları mim/il içinde, 2500 kelimeye tamamlanacak; yayında değil.
 - Hızlı teklif il sayfalarından ve kargo sayfasından kaldırıldı, yalnız metraj hesaplama kaldı (kullanıcı kararı bana bıraktı).
+
+## 1 Ocak 2027 gece - ikinci il grubu
+- 25 il yayında. Yeni: Balıkesir, Manisa, Aydın, Muğla, Hatay, Diyarbakır, Şanlıurfa, Malatya, Erzurum, Tekirdağ. Kalan 55 il.
+- Düzeltildi: "Hızlı teklif" formu il sayfalarından kalkınca ada.js duruyordu; il ve kargo sayfalarında metraj hesabı, il araması çalışmıyordu. Betik artık formu olmayan sayfada devam ediyor.
+- hesap.js bütün sayfalarda hesaplayıcıyı ve WhatsApp mesajını dener; yayinla.sh bu test geçmeden yayınlamaz. ada.js bağlantısında sürüm eki var.
