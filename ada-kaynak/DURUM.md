@@ -15,8 +15,8 @@ Betiklerdeki `S=` yolu bu klasörü göstermeli. Yayın deposu `S/uzak/` içine 
 ## Sürüyor
 39 ilçe makalesi en az 2500 kelimeye çıkarılacak: `mim/ilceuzun/*.txt` (`@İlçe` ya da ek için `@+İlçe`, `#` H2, `##` H3, `###` H4).
 `mim/ilce_uzun.py` metni sayfaya bağlar; 2500 kelimeye ulaşmayan ilçe kısa hâliyle kalır ve eksik kelime sayısı `kur4.py` çıktısında yazar.
-Bitti ve yayında (16): Kağıthane, Şişli, Kadıköy, Beylikdüzü, Beşiktaş, Sarıyer, Beyoğlu, Fatih, Bakırköy, Üsküdar, Ataşehir, Ümraniye, Maltepe, Kartal, Pendik, Tuzla.
-Kalan 23 ilçeye başlanmadı.
+Bitti ve yayında (18): Kağıthane, Şişli, Kadıköy, Beylikdüzü, Beşiktaş, Sarıyer, Beyoğlu, Fatih, Bakırköy, Üsküdar, Ataşehir, Ümraniye, Maltepe, Kartal, Pendik, Tuzla, Bahçelievler, Bağcılar.
+Kalan 21 ilçeye başlanmadı.
 Yayın: `bash yayinla.sh "mesaj"`.
 
 ## Bekleyen
