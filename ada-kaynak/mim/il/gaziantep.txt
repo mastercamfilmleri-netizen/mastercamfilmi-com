@@ -146,5 +146,7 @@ Yenileme yapacak evde sırayı karıştırmayın. Önce doğrama ve cam, sonra p
 ## Kararı küçük bir tabloyla verin
 Kâğıda üç satır açın: panjur, yeni cam, film. Yanlarına tahmini fiyatı, kaç gün süreceğini ve çıkarırken ne olacağını yazın. Kiracı için son sütun çok şey değiştirir. Ev sahibi için ise on yıl sonraki görünüm önemlidir.
 Tabloyu eşinizle ya da ortağınızla birlikte doldurun. Birinin “ışık gitmesin”, diğerinin “yeter ki serin olsun” dediği yerde doğru ürün, iki cümlenin de altına yazılabilen üründür. Hâlâ kararsızsanız en ucuz adım olan perdeyle başlayıp bir ay izleyin.
+#### Karar değişirse
+Panjur yaptırmaya sonradan karar verirseniz filmi baştan sökmek gerekmez. Panjur kasası takılırken cam kenarına matkap tozu gelir, o gün filmli yüzü örtmeniz yeterli olur. Ustaya camda film bulunduğunu işe başlamadan söyleyin.
 # Gaziantep’ten sipariş vermek için
 Camın yönünü, hangi saatte rahatsız olduğunuzu ve odanın nasıl kullanıldığını yazın. Hesaplayıcıdan çıkan sonucu tek dokunuşla WhatsApp’a aktarabilirsiniz. Uygun filmi birlikte netleştirip paketinizi hazırlayalım. Komşu illerdeki işleriniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasına bakabilirsiniz.

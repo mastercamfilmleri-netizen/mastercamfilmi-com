@@ -54,3 +54,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Yazılan 9 il: İzmir, Bursa, Denizli, Ankara, Antalya, Konya, Adana, Mersin, Kocaeli. Kalan 71.
 - Kargo ücretini müşteri öder (kullanıcı söyledi, tabloya ve sorulara yazıldı).
 - YAYIN İZNİ: Kullanıcı bu iş için "hazırladıktan sonra direkt yayınla ve bana haber ver" dedi. 80 il bitip testler geçince yayınla, canlıyı kontrol et, haber ver, üç fiyat sorusunu (KDV, rulo ölçüleri) hatırlat.
+- Yazılanlara eklendi: Gaziantep, Eskişehir, Samsun (12 il). Kalan 68.

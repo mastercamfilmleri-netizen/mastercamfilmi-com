@@ -137,5 +137,13 @@ Pencere pervazı kedinin en sevdiği yerdir. Tırnak izi genelde alt yirmi santi
 # Yanlış film seçtiğinizi nasıl anlarsınız?
 İlk işaret, lambayı eskisinden erken yakmanızdır. Gün ortasında odada okumakta zorlanıyorsanız ton fazla koyudur. İkinci işaret, perdenin hâlâ her gün aynı saatte kapanmasıdır. Bu durumda film sorununuza uymamış demektir. Üçüncüsü, dışarıdan gelen ilk yorumun “çok parlıyor” olmasıdır.
 Bu üç sonucu küçük bir örnekle sipariş öncesinde görebilirsiniz. Örneği cama suyla tutturup iki gün bırakın. Gece, sabah ve öğleden sonra aynı yerden bakın. Örnek küçükse gözünüzü yaklaştırıp yalnız o parçanın arkasından dışarıyı izleyin.
+# Eskişehir’de hafta sonu kendiniz uygulayacaksanız
+Cumartesi sabahını hazırlığa, pazar sabahını uygulamaya ayırın. Cumartesi günü perdeyi yıkayın, pervazı boşaltın ve camı bir kez kabaca silin. Böylece pazar günü yalnız son temizlik kalır. Aynı gün hem temizleyip hem kesmek, acele yüzünden köşe hatası doğurur.
+## İlk kesimi kâğıtla deneyin
+Filmin arkasındaki folyo kaygandır, metre kayabilir. Önce gazete kâğıdından camın şablonunu çıkarın. Şablon çerçeveye oturuyorsa aynı ölçüyü filme geçirin. Her kenara küçük bir fazlalık bırakın ve fazlalığı cam üzerinde, çekçekten sonra alın.
+## Yardımcınız yoksa
+Küçük bir camı tek başınıza yapabilirsiniz. Üst kenarı iki parmakla tutup suyun üzerinde yavaşça indirin. Kapıdan içeri giren biri hava akımı yaratmasın diye odanın kapısını kapatın. Telefonu başka odada bırakmak bile işe yarar; ıslak elle bölünmek en çok yapılan yanlıştır.
+#### Artan parçayı atmayın
+Kalan şeridi rulo halinde sarıp üzerine ürün adını yazın. Kapı gözü, ecza dolabı ya da küçük havalandırma camı için daha sonra kullanabilirsiniz. Kırışmış parçayı ise saklamayın. Katlanan film düzelmez ve yeni camda da aynı iz görünür.
 # Eskişehir adresinize gönderelim
 Pencerenin sokağa uzaklığını, katı ve sizi rahatsız eden saati yazmanız iyi bir başlangıçtır. Öğrenciyseniz evde ne kadar kalacağınızı da belirtin, belki kalıcı ürüne gerek yoktur. Uygun filmi seçince paketinizi hazırlarız. Ailenizin bulunduğu şehir için [kargo ile gönderim](kargo-ile-gonderim) sayfasına bakın.

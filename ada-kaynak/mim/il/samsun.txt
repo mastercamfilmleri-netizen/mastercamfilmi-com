@@ -1,0 +1,142 @@
+@Samsun|samsun|Karadeniz|bulut-yansitan-cephe
+T Samsun Cam Filmi | Aynalı, Buzlu, Ofis ve Güneş Kontrol Cam Filmi
+D Samsun cam filmi: aynalı, buzlu, ofis ve güneş kontrol filmi. Atakum, İlkadım, Canik, Bafra için öneriler, uygulama ve kargo ile gönderim.
+H aynalı, buzlu, ofis ve güneş kontrol filmi uygulaması
+L Atakum sahilinde deniz gören salon, Çiftlik Caddesi’nde mağaza, Tekkeköy’de ofis. Ölçünüzü gönderin, uygun filmi Samsun’a kargolayalım.
+N Bulutlu gökyüzü ve sahil kalabalığı|Buzlu, aynalı
+K Ordu,Amasya,Sinop,Çorum
+C Atakum’da sahil yolu|Yürüyüş yapanların bakışı alt katta kesilir.|buzlu
+C Çiftlik’te muayenehane|Gündüz karşı apartmandan içerisi zor seçilir.|aynali
+C Tekkeköy’de sanayi ofisi|Masa üstü gizlenir, hangar görünür kalır.|ofis
+C Kurupelit’te yamaç daire|Açık günlerde denizden gelen parlaklık azalır.|gunes-kontrol
+? Samsun’un tüm ilçelerine kargo var mı?|Var. İlkadım, Atakum, Canik, Tekkeköy, Bafra, Çarşamba, Terme, Vezirköprü, Havza, Kavak, Ladik, Alaçam, Ondokuzmayıs, Asarcık, Ayvacık, Salıpazarı ve Yakakent’e gönderiyoruz.
+? Bulutlu havada aynalı film işe yarar mı?|Yarar ama etkisi değişir. Dışarısı içeriden daha aydınlık olduğu sürece görüntü azalır. Kapalı günde içeride lamba yakarsanız gizlilik zayıflar. Bunu kabul edemiyorsanız mat film düşünün.
+? Nemli havada film kalkar mı?|Doğru temizlenmiş, kuru kenarlı camda nem tek başına filmi kaldırmaz. Kenarda sürekli su bekliyorsa sorun başlar. Önce sızıntı, buğu ya da conta sorununu giderin.
+? Deniz manzarasını koruyan film var mı?|Açık tonlu güneş filmleri dışarıyı görmeye izin verir. Renk az da olsa değişir. Karadeniz’in gri günlerinde de örneğe bakıp odanın karanlık hissedilmediğinden emin olun.
+? Fındık deposu ya da serada kullanılır mı?|Bu sayfadaki filmler bina camı içindir. Sera naylonuna ya da plastik levhaya uygulanmaz. Depo penceresinde de ürünün saklama koşulu film ile sağlanmaz.
+? Samsun’da uygulamayı kim yapacak?|Filmi biz gönderiyoruz. Uygulama ekibimiz İstanbul’dadır. Samsun’daki bir uygulayıcıyla anlaşabilir, küçük camları adımları izleyerek kendiniz yapabilirsiniz.
+# Samsun’da cam filmi seçerken güneşten önce gökyüzüne bakın
+Samsun’da yıl boyunca bulutlu gün çoktur. Denizin üstünden gelen ışık yumuşaktır, sonra bir anda bulut açılır ve salon parlar. Bu değişkenlik, Akdeniz’de doğru olan koyu tonu burada gereksiz kılabilir. Filmin en güneşli günde değil, sıradan bir salı günü de odaya yakışması gerekir.
+Bu yüzden ilk soru “ne kadar karartsın?” değildir. Önce “yılda kaç gün perdeyi güneş yüzünden kapatıyorum?” diye sorun. Cevap bir iki haftaysa hareketli perde yeterlidir. Cevap bütün yazsa ya da oda batıya bakıyorsa [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneklerine geçebilirsiniz.
+## Gizlilik burada daha sık konuşulur
+Atakum sahili yaz kış yürünen bir yerdir. Evlerin önünden geçen kalabalık, güneşten daha düzenlidir. Alt katta oturan kişi için bakışın hangi saatte olduğu değil, neredeyse bütün gün sürdüğü önemlidir. Sürekli gizlilikte mat yüzey, gündüz gizliliğinde aynalı yüzey konuşulur.
+! bulut-yansitan-cephe|Bulutları yansıtan cam cephe
+## Kapalı günde ayna etkisi
+Ayna görünümü ışık farkıyla çalışır. Gökyüzü griyken ve siz salonda lamba yakmışken bu fark küçülür. Filmi güneşli bir öğlen fotoğrafına bakarak seçmek hayal kırıklığı yaratır. Yağmurlu bir günün öğleden sonrasında, bütün lambalar açıkken deneme yapın.
+## Nem ve cam kenarı
+Deniz havası ile mutfak buharı birleşince cam kışın terleyebilir. Alt kenarda su bekliyorsa film uygulamayı erteleyin. Kısa ve sık havalandırma, çamaşırı odada kurutmamak ve radyatörün önünü açmak çoğu evde belirgin fark yaratır. Kenar kuru kaldığında film de yerinde kalır.
+# Atakum, İlkadım ve Canik’te ev cam filmi
+## Atakum sahili
+Sahile paralel blokların ilk katları yürüyüş yoluna çok yakındır. [Buzlu cam filmi](buzlu-cam-filmi) ile alt bölümü kapatıp üstten denizi görmek mümkün olabilir. Bunun için koltukta otururken ufuk çizgisinin camın neresine denk geldiğini işaretleyin. Film bu çizginin altında biterse deniz kaybolmaz.
+Yukarı katlarda bakış sorunu azalır, balkon camı ve rüzgâr öne çıkar. Kapalı balkonu yalnız rüzgârdan korunmak için kullanıyorsanız film gerekmez. Güneşli günlerde oturulamıyorsa [balkon cam filmi](balkon-cam-filmi) düşünülebilir. Önce panelleri açıp havalandırarak bir hafta deneyin.
+## Kurupelit ve Körfez
+Üniversiteye yakın yamaçta bloklar basamak gibi yükselir. Arkadaki binanın balkonu öndekinin salonuna yukarıdan bakar. Yalnız alt yarıyı kapatan film bu bakışı kesmez. Hangi kattan göründüğünüzü bulmak için karşı binadaki en yakın ışığı akşam sayın.
+Öğrencilerin çok olduğu binalarda daireler sık el değiştirir. Ev sahibi için nötr görünümlü, temizliği kolay bir film uzun ömürlü bir seçimdir. Kiracı için ise izin ve sökme konusu önce gelir. Bu iki kişi aynı ürünü farklı sebeple isteyebilir.
+## İlkadım ve eski merkez
+Çiftlik, Bahçelievler ve Mecidiye çevresinde apartmanlar yan yana, pencereler karşı karşıyadır. Muayenehane ile ev aynı binada olabilir. Gündüz bekleme salonundan görünmek istemeyen ev sahibi için [aynalı cam filmi](aynali-cam-filmi) konuşulur. Akşam aynı salon perdesiz kullanılamaz.
+## Canik ve Gazi
+Yamaç mahallelerinde bir evin çatısı diğerinin penceresi hizasındadır. Güneş yukarıdaki evi uzun süre aydınlatırken aşağıdaki evi erken bırakır. Komşunuzun memnun kaldığı koyu film sizin odanızı gündüz lambaya mahkûm edebilir. Kendi pencerenizde deneme yapmadan karar vermeyin.
+#### Şehir hastanesi ve yeni yollar
+Yeni açılan yol ya da büyük bina, sessiz bir pencereyi kısa sürede kalabalık yapabilir. Çevrede inşaat varsa bitince nasıl görüneceğinizi düşünün. Bugün gerekmeyen gizlilik gelecek yıl gerekebilir; bu durumda da acele etmek yerine yolun açılmasını beklemek daha doğru ölçü sağlar.
+# Samsun’da evin odalarına göre öneriler
+## Denize bakan salon
+Karadeniz kuzeydedir. Denize tam dönük bir cam çoğu saat doğrudan güneş görmez. Parlaklık sudan ve gökyüzünden gelir. Bu, “deniz görüyorum, öyleyse güneş filmi lazım” düşüncesini her zaman doğru kılmaz. Işığı azaltmak istiyorsanız en açık tonla başlayın.
+Köşe dairede batıya dönen ikinci bir cam varsa asıl ısınma oradan olabilir. İki camı aynı ürünle kaplamak zorunda değilsiniz. Denize dönük olanı açık bırakıp batıdakini ele almak, hem manzarayı hem bütçeyi korur.
+## Mutfak ve kiler
+Pide, turşu ve kışlık hazırlığın yapıldığı mutfakta buhar eksik olmaz. Davlumbaz çalışmıyorsa cam her akşam ıslanır. Bu koşulda film uygulamadan önce havalandırmayı düzeltin. Karşı daire çok yakınsa küçük mutfak penceresinde mat film sürekli çekilen tülün yerini alabilir.
+## Yatak odası
+Yaz sabahı deniz tarafı erken aydınlanır. Uyku için karartma perdesi, gündüz görünmemek için film gerekir. İkisini tek ürüne yüklemek memnuniyetsizlik doğurur. Yatak odasında akşam ışık yandığı için aynalı filmin gece zayıflayacağını da unutmayın.
+## Banyo
+Nemli şehirde banyo camı geç kurur. Uygulamayı evde kimsenin duş almayacağı bir güne koyun. Kapıyı açık bırakıp havalandırmayı çalıştırın. Camın çevresindeki siyahlaşmış silikon yenilenmeden film yapılırsa yeni yüzeyin yanında eski leke daha çok göze batar.
+! banyo-buzlu-pencere|Buzlu filmli banyo penceresi
+# Samsun iş yeri, ofis ve mağaza camları
+## Çiftlik Caddesi ve Mecidiye
+Yaya trafiği yüksek caddede vitrin sürekli çalışan bir reklamdır. Camın yarısını kapatan yoğun yazı bu reklamı susturur. Kapatılması gereken yalnız depo ya da kasa arkasıysa orayı mat filmle ayırın. [İş yeri cam filmi](isyeri-cam-filmi) sayfasında vitrini açık bırakmanın yollarını anlattık.
+Karadeniz’de gri geçen günlerde vitrin lambası gündüz de yanar. Koyu film bu ışığı dışarıya daha az geçirir. Ürünü uzaktan gösteremediğinizde elektrik boşa gitmiş olur. Açık tonu seçip lambanın açısını düzeltmek daha kârlı olabilir.
+## Muayenehane ve tıp merkezi
+Hastanelerin çevresinde çok sayıda muayenehane vardır. Bekleme odası camında oturan kişinin yüzü, muayene odasında ise işlem alanı gizlenir. İki odanın camını aynı yükseklikte kaplamak şart değildir. Muayene masası alçaksa bant aşağı iner, bekleme koltuğu yüksekse yukarı çıkar.
+## Tekkeköy ve organize sanayi
+İdari ofis çoğu zaman hangarın içinde camlı bir kutudur. Yaz sıcağında kutunun havası değişmezse film rahatlık vermez; önce havalandırma gerekir. Masanın üstü gizlenecekse [ofis cam filmi](ofis-cam-filmi) bandı düşünülür. Forklift yolunu gören bölüm açık bırakılır.
+## Liman ve lojistik
+Gece çalışan ofiste içerisi aydınlık, dışarısı karanlıktır. Aynalı film bu saatte ters çalışır: dışarıdan içerisi görünür, içeriden dışarısı zor seçilir. Gelen aracı izlemesi gereken görevli için bu sakıncalı olabilir. Böyle bir odada önce iç lambanın yönünü değiştirin.
+## Kapıda isim ve saat
+Klinik, hukuk bürosu ve kuaför kapısında [kumlama cam filmi](kumlama-cam-filmi) ile isim yazılabilir. Karadeniz’de kapı önünde ıslak şemsiye ve palto çok olur. Yazının alt satırını bu sürtünmeden uzak, elin değmediği yüksekliğe almak ömrünü uzatır.
+# Bafra, Çarşamba, Terme ve iç ilçeler
+## Bafra
+Kızılırmak deltasına yakın geniş ovada evler bahçelidir ve rüzgâr serbest dolaşır. Tütün, çeltik ve sebze işleriyle uğraşan ailelerin çizmeli girip çıktığı kapıda film alt bölümde çabuk yıpranır. Kapının tekme hizasını boş bırakmak, yalnız göz hizasını kapatmak daha uzun ömürlüdür.
+## Çarşamba ve Terme
+Yeşilırmak ovasında nem yüksektir, fındık bahçeleri evin dibine kadar gelir. Ağaçların gölgesi yazın camı korur. Aynı gölge kışın odayı karartıyorsa bir de koyu film eklemek istemezsiniz. Burada en çok sorulan cam, yola bakan giriş ve banyo camıdır.
+## Havza, Ladik ve Kavak
+İçeri doğru gidildikçe kış sertleşir. Havza’da kaplıca çevresindeki otellerde buhar alan camlar için ürün uygunluğunu ayrıca sorun. Ladik’te göl ve dağ manzaralı evlerde film yerine iyi bir çift cam önce gelebilir. Kavak’ta ana yola bakan pencerede far ışığı perdeyle çözülür.
+## Vezirköprü
+Şahinkaya kanyonuna gelen misafirleri ağırlayan pansiyonlarda oda banyosu ve zemin kat öne çıkar. Konuk manzarayı görmek için geldiğinden nehre bakan camı kapatmayın. Ahşap evlerde kanat mevsime göre şişer; filmi kesmeden önce kanadın rahat kapandığını kontrol edin.
+## Alaçam, Yakakent ve Ondokuzmayıs
+Kıyı boyunca yazlık ile yıl boyu oturulan ev yan yanadır. Yazlık için ilk iş eşyayı örtmek, evde oturuluyorsa mahremiyet sorununu çözmektir. Kumla gelen rüzgâr dış cama çizik bırakabileceği için filmi iç yüzde düşünmek daha uygundur.
+# Samsun aynalı, buzlu ve güneş kontrol cam filmi uygulaması
+## Samsun aynalı cam filmi uygulaması
+Siparişten önce üç denemeyi yapın: güneşli öğle, bulutlu öğleden sonra ve akşam. Üçünde de dışarıdan fotoğraf çekin. Samsun’da yılın büyük bölümünü temsil eden kare ikincisidir. O görüntü sizi tatmin ediyorsa ürün size uygundur.
+## Samsun buzlu cam filmi uygulaması
+Mat yüzey gri günde odaya düşen ışığı dağıtır ve mekân ferah kalır. Çok kalın desenli film ise ışığı daha fazla tutabilir. Az ışıklı odada sade ve açık bir mat film seçin. Camın tamamı yerine gerekli yüksekliği kaplamak burada iki kat değerlidir.
+## Samsun güneş kontrol cam filmi uygulaması
+Açık havanın yakalandığı günler sayılı olduğundan bazı aileler güneşi azaltmak istemez. Evde kim, hangi saatte rahatsız oluyor, bunu netleştirin. [Ton seçimi](gunes-kontrol-filminde-ton-secimi) yazısında aynı pencerede iki ton karşılaştırmanın kolay yolunu bulabilirsiniz.
+## Samsun dekoratif cam filmi uygulaması
+Kapı, dolap ve ara bölme camında [dekoratif cam filmi](dekoratif-cam-filmi) kullanılabilir. Desenin tekrar aralığı iki kapıda farklı başlarsa göz bunu hemen fark eder. Yan yana kapıların fotoğrafını ve ölçüsünü birlikte gönderin, desenin başlayacağı yeri önceden konuşalım.
+! cam-bolmeli-ofis-koridoru|Cam bölmeli ofis
+# Nemli şehirde film uygulaması nasıl yapılır?
+## Doğru günü seçmek
+Yağmurun yana doğru vurduğu günlerde doğramadan sızan su uygulamayı bozar. Hava durumunda iki gün üst üste yağış görünmüyorsa işe başlayın. Evdeki nem ölçer yüzde altmışın çok üstündeyse önce havalandırın ya da nem alma ayarını çalıştırın.
+## Camı gerçekten kurutmak
+Cam kuru görünse de conta kanalında su kalabilir. Kanalın köşesine kâğıt havlu bastırın; havlu ıslanıyorsa bekleyin. Filmi suyla uygularsınız ama kenardan sürekli gelen kirli su istemezsiniz. Bu küçük kontrol, sonradan kalkan köşelerin çoğunu önler.
+## Kuruma süresi
+Nemli havada film daha geç kurur. Birkaç hafta süren hafif bulanıklık sizi telaşlandırmasın. Odayı düzenli ısıtın ve günde iki kez kısa havalandırın. Kabarcığı iğneyle delmek, suyun çıkmasını sağlasa bile yüzeyde kalıcı delik bırakır.
+#### Kapı camında bekleme
+Giriş kapısı her gün kullanılır ve hemen kapatılamaz. Filmi uyguladığınız gün kapıyı yavaş kapatın, çocuklara haber verin. Kolun çevresine havlu asmayın. Mümkünse işi evden çıkılmayacak bir pazar gününe alın.
+# Samsun’dan üç örnek
+Örnekler kurgudur ve yalnız seçimin nasıl yapıldığını gösterir.
+## Atakum’da zemin kat kafe
+Kafe sahibi yağmurda cam kenarının boş kaldığını söylüyor. Sebep güneş değil, kapıdan gelen soğuktur. Kapıya rüzgârlık düşünülür, film siparişi verilmez. Yaz geldiğinde aynı masalar öğlen boşalıyorsa konu yeniden ele alınır.
+## İlkadım’da iki çocuklu aile
+Karşı apartman on metre uzakta. Çocuk odası perdesi hep kapalı, oda karanlık. Camın alt yarısına mat film konur, perde açılır. Çocuk ders çalışırken lamba yakmaz. Güneş filmi bu odada hiç konuşulmaz, çünkü cephe kuzeydedir.
+## Tekkeköy’de servis bürosu
+Müşteri beklerken usta ile yapılan fiyat konuşmasını camdan izliyor. Masa camdan uzaklaştırılır, kalan bölüm için bant düşünülür. Usta aracı görebildiği, müşteri evrakı okuyamadığı anda yükseklik doğrudur. Cam kapının tutamağı bandı böldüğü için çizim ona göre kaydırılır.
+# Samsun’a film siparişi, metraj ve kargo
+## Ölçüyü yazarken
+Salonun büyük camı için “yaklaşık iki metre” demek rulo yerleşimini belirsiz bırakır. 149 ile 153 santimetre arasında bile önemli fark vardır, çünkü rulo 152 santimetredir. Kesim payını da düşününce biri tek parça, diğeri ekli olabilir. Bu ayrıntı için [metraj hesaplama](#metraj) bölümüne gerçek sayıları girin.
+## Kargoyu beklerken
+Yağmurlu günde paketin kapı önünde bırakılmasını istemeyin. Karton ıslanırsa rulonun ucuna nem ulaşabilir. Teslim edecek kişiye komşu adı verin. Islanmış kutuyu kurutmak için kaloriferin üstüne koymayın; açıp iç koruma kılıfını kontrol edin ve fotoğraflayın.
+## Hangi paket daha uygun?
+Bir iki cam için metrekare, aynı ende çok sayıda cam için rulo fiyatına bakın. Apartmandan birkaç komşuyla ortak rulo almak kulağa hoş gelir, fakat kimin camına hangi parça yerleşecek önceden çizilmelidir. Çizim yoksa son daireye kısa parça kalabilir.
+# Samsun’da yeni daire, kiralık ev ve site yaşamı
+## Yeni daire teslim alanlar
+Atakum’da her yıl yeni bloklar yükseliyor. Dairenizi yazın teslim aldıysanız kışın camın terleyip terlemediğini henüz bilmezsiniz. İlk kışı görmeden bütün pencerelere film yaptırmak yerine gizlilik gereken banyo ve giriş camıyla yetinin. Salon kararını ilk yağmurlu mevsimden sonra verin.
+Cam etiketini ve pencere garanti belgesini teslim günü fotoğraflayın. Camın hangi yüzünde kaplama bulunduğunu firma bilir. Bu bilgi elinizdeyse film sorduğunuzda cevap daha hızlı ve daha güvenilir olur. Etiketi söküp atan temizlik ekibini önceden uyarmanız iyi olur.
+## Kiracı ve ev sahibi
+Rutubetli bir odada kabaran boyayı ve kalkan filmi kimin düzelteceği tartışma yaratabilir. Film yapmadan önce duvar ile pencere çevresinin fotoğrafını çekin. Ev sahibi yazılı olarak onay verdiğinde sökme koşulunu da eklesin. Birkaç satırlık mesaj iki tarafı da rahatlatır.
+## Site kuralları
+Sahildeki sitelerin çoğu cepheden görünen değişikliği yönetim kararına bağlar. Mat film iç yüze uygulansa da dışarıdan beyazımsı görünür. Yöneticiye yalnız “iç taraf” demek yetmez. Hangi camda ne kadarlık bölüm kapanacak, bunu cephe fotoğrafı üzerinde çizerek gösterin.
+#### Asansör ve taşıma
+Uzun rulo bazı asansörlere dik sığmaz. Merdivenden çıkarılacaksa köşelerde bükülmemesi için iki kişi taşısın. Kutunun ucunu yere vurmak, ilk metrelerde kırık çizgi oluşturabilir.
+# Samsun’da okul, otel ve kamu binası camları
+## Okul
+Bahçeye bakan sınıfta teneffüs saatleri camın önünü hareketlendirir. Oturan çocuğun göz hizasında bir bant dikkati toparlamaya yardım eder. Camın tamamını kapatmak ise kış boyu az olan gün ışığını keser. Renkli kâğıt ve çizimlerle kaplı camı da temizleyip yeniden değerlendirin; bazen yeterli ışık zaten oradadır.
+## Otel
+Atatürk’ün Samsun’a çıkışını anmaya gelen gruplar mayısta şehri doldurur. Otel, uygulamayı bu yoğunluğun dışına koymalıdır. Yan binaya bakan odalarda gizlilik, denize bakan odalarda açıklık istenir. Oda numarasını değil, pencerenin baktığı yeri esas alan bir liste hazırlayın.
+Banyosu odaya camla açılan odalarda mat film misafirlerin en çok beklediği düzenlemedir. Cam duş duvarında ise su değmeyen yüz seçilir. Kat görevlilerine kullandıkları kireç çözücünün filmli yüze sıkılmayacağını yazılı bildirin.
+## Kamu binası ve banka
+Gişe arkasındaki ekranların sıradan görünmemesi için bant gerekebilir. Güvenlik kamerasının cam arkasından gördüğü alan kapanmamalıdır. Kamera kaydını izleyen kişiyle birlikte deneme yapın. Kurumun renk ve yazı kuralı varsa çizimi göndermeden önce bunu belirtin.
+# Samsun’da filmli camı temizlemek
+Yağmurdan sonra dış camda toz ve tuz damlaları kalır. Dış yüzü kolayca yıkayabilirsiniz. İç yüzde film varsa yalnız yumuşak bez ve çok az sabunlu su kullanın. Gazete kâğıdıyla silme alışkanlığını filmli camda bırakın; mürekkep ve sert kâğıt iz yapabilir.
+## Küf görürseniz
+Siyah noktalar çoğu zaman filmde değil, silikonda ve contadadır. Çamaşır suyunu doğrudan cama sıkmayın. Silikonu yenilemek gerekiyorsa önce filmin kenarını koruyun ve ustaya camda film olduğunu söyleyin. Küfün geri gelmemesi için nemin kaynağı bulunmalıdır.
+## Fırtınadan sonra
+Kuvvetli poyrazda kapı ve pencere çarpabilir. Ertesi gün köşeleri yandan inceleyin. Filmde küçük bir ayrılma varsa üzerine basıp yapıştırmaya çalışmadan önce altına kum girip girmediğine bakın. Kum varken bastırmak camı da filmi de çizer.
+# Samsun’da film yerine ne işe yarar?
+## Bahçe ve saksı
+Alt kat balkonunda yola karşı dizilen saksılar sıcak mevsimde doğal bir perde olur. Karadeniz’in bol yağışı bitkiyi kolay büyütür. Kışın yaprak dökmeyen türler gizliliği yıl boyu sürdürür. Bu yöntem camın ışığını hiç azaltmaz, yalnız bakımı düzenli ister.
+## Tül ve stor
+Gündüz görünmemek için ince tül bazen yeterlidir. Akşam kalın perde eklenir. Evde perdeyi açıp kapamak sizi yormuyorsa masraf yapmayın. Film, aynı perdeyi her gün sabahtan akşama kapalı tutmaktan sıkılan kişi için anlam kazanır.
+## Aydınlatmayı değiştirmek
+Akşam dışarıdan görünmenizin sebebi tavandaki güçlü lambadır. Işığı pencereden uzak bir ayaklı lambaya almak görünürlüğü azaltır. Bu küçük değişiklik aynalı ya da mat film seçiminden önce denenmelidir. Sonuç yeterli değilse elinizde daha doğru bir şikâyet tanımı olur ve film konuşması kısalır.
+Bir akşam evin önünden siz yürüyün. Kendi pencerenize yabancı gözüyle bakmak, en iyi katalogdan daha açık bilgi verir.
+# Samsun için camınızı bize anlatın
+İlçenizi, denize mi yola mı baktığınızı ve sizi rahatsız eden şeyin güneş mi bakış mı olduğunu yazın. Bulutlu günde çekilmiş bir fotoğraf da ekleyin. Uygun filmi seçip kargoya hazırlayalım. Karadeniz’deki diğer iller ve bütün liste [kargo ile gönderim](kargo-ile-gonderim) sayfasında.
