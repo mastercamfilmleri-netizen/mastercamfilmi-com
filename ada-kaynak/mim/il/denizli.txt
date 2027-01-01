@@ -1,0 +1,149 @@
+@Denizli|denizli|Ege|gunes-alan-salon
+T Denizli Cam Filmi | Güneş Kontrol, Aynalı, Buzlu ve Ev Cam Filmi
+D Denizli cam filmi: güneş kontrol, aynalı ve buzlu film. Ev, otel ve mağaza için öneriler, uygulama bilgisi ve Denizli’ye kargo ile gönderim.
+H güneş kontrol, aynalı ve buzlu film uygulaması
+L Yazın geç saate kadar ısınan salon, tekstil mağazasının vitrini ya da otelin termal banyosu. Camı anlatın, uygun filmi seçip Denizli’ye kargolayalım.
+N Uzun yaz güneşi|Güneş kontrol, buzlu
+K Aydın,Muğla,Burdur,Uşak
+C Çamlık’ta üst kat daire|İkindi sıcağı hafifler, pencere önü yeniden kullanılır.|gunes-kontrol
+C Tekstil mağazası vitrini|Ev tekstilinin güneş gören katı daha yavaş solar.|isyeri
+C Karahayıt’ta otel banyosu|Işık girer, içerisi gece de seçilmez.|buzlu
+C Kınıklı’da giriş kat|Sokaktan bakan kişi ayrıntı göremez.|iceriyi-gostermeyen
+? Denizli’de hangi ilçelere kargo yapılıyor?|Merkezefendi ve Pamukkale ile birlikte Acıpayam, Buldan, Çivril, Honaz, Sarayköy, Serinhisar, Tavas ve ilin diğer ilçelerinden sipariş verebilirsiniz.
+? Cam filmi Denizli sıcağında odayı ne kadar serinletir?|Kesin bir derece söylemek doğru olmaz. Sonuç camın büyüklüğüne, yönüne, gölgeye ve havalandırmaya bağlıdır. Film camdan giren güneş ısısını azaltır, klimanın yerini tutmaz.
+? Termal banyoda buzlu film kullanılır mı?|Buharın sürekli değdiği yerde önce yüzeyin kuruyup kurumadığına bakılır. Devamlı ıslak kalan camda kenar kalkabilir. Camın banyo içindeki yerini fotoğrafla gösterin.
+? Vitrindeki havluların solmasını film durdurur mu?|Yavaşlatır, durdurmaz. Ürünleri belirli aralıkla değiştirmek ve doğrudan güneşten geri çekmek de gerekir.
+? Filmi uygulayacak ekip gönderiyor musunuz?|Uygulama ekibimiz İstanbul’dadır. Denizli’ye film kargolanır. Küçük düz camları kendiniz yapabilir, büyükleri için yerel bir uygulayıcıdan destek alabilirsiniz.
+? Hangi bilgileri yazarsam daha hızlı cevap alırım?|Camın eni, boyu, adedi, yönü ve sizi rahatsız eden saat. Yanına içeriden ve dışarıdan çekilmiş birer fotoğraf ekleyin.
+# Denizli’de cam filmi denince ilk konu yaz güneşidir
+Denizli denizden uzakta, çevresi dağlarla sarılı bir ovadadır. Yazın öğleden sonra kıyıdaki gibi düzenli bir deniz esintisi beklenmez. Beton ve cam gün boyu ısınır, akşam geç soğur. Evde klimayı kapattıktan yarım saat sonra pencere kenarının yine sıcak olması bu yüzdendir.
+Film bu tabloda camdan giren güneşi azaltmak için kullanılır. Duvarın ve çatının sakladığı ısıya etkisi yoktur. Üst kat dairede asıl ısı tavandan geliyorsa bütün camları kaplamak beklentinizi karşılamaz. Karar vermeden önce elinizi öğleden sonra camın önüne, sonra tavana yakın bir yere tutun.
+## Batı ve güney cepheyi ayırın
+Güneyden gelen yaz güneşi yüksektir, balkon döşemesi onu kısmen keser. Batıdan gelen ikindi güneşi alçaktır, içeri kadar uzanır. Evin yalnız bir odası yanıyorsa çoğunlukla batıdaki odadır. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) siparişini bütün eve değil, o cepheye göre planlamak bütçeyi korur.
+! gunesli-oturma-odasi|Güneş alan oturma odası
+## Kışı unutmayın
+Denizli’de kışın geceler soğuktur ve güney camından giren gündüz güneşi odayı ısıtır. Güney cepheye çok koyu film uygularsanız bu kazancı da azaltırsınız. Yazın sorun yaratmayan bir güney odası varsa ona dokunmamak en doğru seçim olabilir.
+# Merkezefendi ve Pamukkale’de evler
+## Çamlık, Servergazi ve Bağbaşı tarafı
+Yükselen mahallelerde manzara ovaya açılır. Pencereyi kapatmak istemezsiniz. Orta tonlu film, ovayı görmeye devam ederken akşam parlamasını azaltır. Hangi tonu seçeceğiniz odanın derinliğine de bağlıdır. Dar ve uzun salonda koyu ton, kapıya yakın bölümü gündüz bile loş bırakır.
+Müstakil evlerde bahçeye açılan sürgülü kapılar bulunur. Kapı kanadının üst üste bindiği yerde boşluğu ölçün. Evin gündüz yansıtan bir görünüme sahip olmasını istiyorsanız [aynalı cam filmi](aynali-cam-filmi) sayfasındaki gerçek uygulamaya bakın. Gece aynı görüntünün olmayacağını bilerek karar verin.
+## Kınıklı’da kiralık daireler
+Üniversite çevresinde giriş kat ve bodrum üstü daireler çoktur. Kaldırımdan geçen kişi başını çevirdiğinde masanızı görür. Gündüz yeterli olsun derseniz aynalı, gece ders çalışırken de görünmek istemezseniz buzlu film gerekir. Farkı [dışarıdan içeriyi göstermeyen cam filmi](disaridan-iceriyi-gostermeyen-cam-filmi) yazısında örneklerle anlattık.
+Ev arkadaşlarıyla ortak karar alın. Birinin mahremiyet isteği, diğerinin ışık isteğiyle çakışabilir. Camın alt üçte ikisini kaplamak çoğu evde uzlaşma sağlar.
+## Apartmanda klima dış ünitesi olan balkon
+Kapatılmış balkonun içinde dış ünite çalışıyorsa sorun güneş değildir. Ünite sıcak havayı kapalı alana üfler. Hiçbir film bunu düzeltmez. Önce ünitenin yeri değişmeli ya da panel açık tutulmalıdır. Bu soruyu baştan sormamızın nedeni, boşuna sipariş vermenizi önlemektir.
+# Denizli’de tekstil mağazası ve fabrika satış yeri
+Denizli’de vitrinde çoğu zaman havlu, bornoz ve nevresim durur. Katlanmış üründe solma bir çizgi halinde görülür, çünkü yalnız en üst kat ya da dışa bakan kenar güneş alır. Ürün açıldığında renk farkı ortaya çıkar ve satılamaz.
+## Vitrin için üç adımlı plan
+Önce güneşin en uzun kaldığı rafı bulun. İkinci olarak o rafta açık renkli ürün sergileyin, koyu renk solmayı daha çabuk belli eder. Üçüncü adımda cama film düşünün. Sıra bu olduğunda daha açık tonlu bir film yeterli kalabilir ve vitrin karanlık görünmez.
+Camın üstüne yazı ya da indirim duyurusu da asılacaksa filmle birlikte planlayın. Filmin üzerine yapıştırılan kampanya etiketi sökülürken filmi kaldırabilir. Kalıcı logo ile geçici duyurunun yerini ayırın. [Dükkân cam kaplama](dukkan-cam-kaplama) yazısında bu ayrımı ayrıntılı ele aldık.
+## Çınar Meydanı ve Bayramyeri çevresindeki küçük dükkânlar
+Yaya yoğun yerde içerinin görünmesi satıştır. Bütün camı kapatan koyu kaplama, açık olan dükkânı kapalı gösterebilir. Yalnız üst bölüme ışığı azaltan film, alt bölüme ise sade bir logo daha dengeli durur. Tente varsa önce tentenin gölgesini görün, sonra film ihtiyacını tartın.
+## Organize sanayide idari bina
+İdari katta toplantı odası, muhasebe ve numune odası yan yanadır. Hepsinin camı aynı ürünü istemez. Numune odasında renk doğruluğu önemlidir, buraya renkli film uygulanmaz. Toplantı odasına [kumlama cam filmi](kumlama-cam-filmi) ile firma adı, muhasebeye göz hizasında mat bant düşünülebilir.
+### Üretim bölümünün camları
+Kazan, kurutma ve boya bölümlerinde yüksek ısı ve buhar olur. Bu alanların camına ev tipi film önermeden önce ortam bilgisi gerekir. Yüzey sürekli nemliyse film kenarından kalkar. Mesajınıza bölümün ne iş yaptığını mutlaka yazın.
+# Pamukkale ve Karahayıt’ta otel, pansiyon ve termal alan
+## Oda banyoları
+! mavi-banyo-buzlu-cam|Banyoda buzlu cam örneği
+Otelde buzlu film seçerken her odanın aynı görünmesi önemlidir. Bir örnek odada deneyin, beğenirseniz kalanını aynı üründen isteyin. İlk siparişte yedek bir parça eklemek, sonradan farklı parti nedeniyle oluşabilecek ton farkını önlemeye yardım eder.
+## Termal su buharı
+Sıcak havuzun hemen yanındaki cam sürekli terler. Islak yüzeye film uygulanmaz, uygulanmış film de her gün buhar altında kalırsa ömrü kısalır. Havuzdan uzak cam ile havuza bitişik camı ayrı sorular olarak düşünün. Kapalı havuz için camı hazır buzlu olarak değiştirmek bazen daha doğru karardır.
+## Lobi ve kahvaltı salonu
+Tur otobüsünün geldiği sabah saatlerinde güneş alçaktır ve kahvaltı masalarına gelir. Perde kapandığında salon kasvetli olur. Güneş kontrol filmi bu iki durumun arasını bulur. Lobideki karşılama bankosu dışarıdan görünmeye devam etmelidir, bu nedenle koyu aynalı film girişte önerilmez.
+# İlçelerde ihtiyaç nasıl değişir?
+## Buldan ve Babadağ
+Dokuma yapılan ev ve atölyelerde ışık çalışmanın parçasıdır. Tezgâhın önündeki camı karartmak işi zorlaştırır. Parlama varsa camın bütününü değil, göze vuran üst bölümü hedefleyin. Babadağ’ın yamacında karşılıklı evlerde ise gizlilik öne çıkar.
+## Sarayköy ve ova köyleri
+Ova alçaldıkça yaz daha bunaltıcı olur. Tek katlı evlerde pencerenin dışına gölgelik eklemek kolaydır. Gölgelik ile orta tonlu film birlikte kullanılırsa çok koyu filme gerek kalmayabilir.
+## Çivril, Acıpayam ve Tavas
+İlçe merkezindeki eczane, muayenehane ve kuaförlerin camı doğrudan kaldırıma bakar. Burada en çok istenen şey oturan kişinin görünmemesidir. [İş yeri cam filmi](isyeri-cam-filmi) olarak mat bant çoğu zaman yeterlidir. Kışı sert geçen yüksek kesimlerde uygulamayı bahara bırakmak kurumayı kolaylaştırır.
+## Honaz ve dağ yamaçları
+Kirazlıkların arasındaki evlerde komşu uzaktadır. Sorun gizlilik değil, geniş camdan giren güneştir. Kar yağdığında yerden yansıyan ışık da gözü yorabilir. Ev yalnız hafta sonu kullanılıyorsa mobilyanın solmasını da hesaba katın.
+# Odalara göre Denizli için pratik seçim
+Salonda önce saat sorulur. Yalnız akşam rahatsız oluyorsanız perdenin yeri ve koltuğun yönü de değiştirilebilir. Yatak odasında ışık kadar gece görünürlüğü önemlidir. [Ev cam filmi](ev-cam-filmi) sayfasında odaların farkını tek tek anlattık.
+Mutfakta ocağın arkasındaki cama film uygulamayın. Banyo için buzlu, çocuk odası için desenli film sorulabilir. [Dekoratif cam filmi](dekoratif-cam-filmi) seçerken desenin perdeyle ve duvar kâğıdıyla yan yana nasıl duracağını düşünün. Küçük bir pencerede büyük desen yarım kalır.
+# Kargo ile sipariş: Denizli’den mesajınızı nasıl yazmalısınız?
+İyi bir mesaj üç satırdır. “Merkezefendi’de dördüncü kat. Batıya bakan iki cam, 140’a 160. Saat dörtten sonra televizyon görünmüyor.” Bu kadarı, doğru soruları sormamız için yeterlidir. Ardından fotoğrafı ekleyin.
+## Ölçüde yapılan üç hata
+Birincisi pervazı ölçmektir. Oysa film yalnız görünen cama uygulanır. İkincisi bir camı ölçüp diğerlerini aynı saymaktır. Yan yana duran iki pencere arasında bir santimetre fark olabilir. Üçüncüsü en ve boyu ters yazmaktır. Her ölçünün yanına “en” ya da “boy” diye yazın.
+Toplam ihtiyacı görmek için [metraj hesaplamayı](#metraj) kullanabilirsiniz. Sonuç yaklaşık bir rakamdır. Desenli üründe yön önemli olduğu için daha çok fire çıkabilir.
+## Yazın gelen paketi sıcakta bekletmeyin
+Temmuz ayında ruloyu otomobilin bagajında ya da güneş alan balkonda unutmayın. Serin ve kuru bir odada, yatay zeminde ezilmeden bekletin. Kutuyu uygulama gününden önce açıp ölçüleri listenizle karşılaştırın.
+# Denizli güneş kontrol, aynalı ve buzlu cam filmi uygulaması
+Filmi seçtikten sonra sonucu belirleyen şey uygulamadır. Aynı ürün, tozlu bir odada kötü, hazırlanmış bir odada temiz görünür. Aşağıda türlere göre nelere bakılacağını bulacaksınız.
+## Denizli güneş kontrol cam filmi uygulaması
+Sıcak camda acele edilir, acele edilen yerde kabarcık kalır. Çamlık’ta batıya bakan bir salonu öğleden sonra yapmaya kalkmayın. Sabah başlayın, öğlene kadar bitirin. Cam kaplamalıysa ya da hangi cam olduğu bilinmiyorsa önce etiket fotoğrafına bakılır.
+Oda içinde tek cama film uygulayıp yanındakini boş bırakmak dışarıdan dama görüntüsü verir. Aynı cephede yan yana duran camlar birlikte planlanır. Bütçe yetmiyorsa bir odayı eksiksiz bitirmek, her odada bir cam yapmaktan daha iyi sonuç verir.
+## Denizli aynalı cam filmi uygulaması
+Aynalı film gündüz işe yarar, gece içerideki lamba onu etkisiz bırakır. Uygulama öncesinde küçük bir örneği cama ıslatıp tutun. Kaldırıma inip bakın. Sonra akşam aynı örneğe lamba yanarken yeniden bakın. Bu beş dakikalık deneme, siparişi değiştirmenize yol açabilir.
+! aynali-cam-filmi-uygulamasi|Bahçeyi yansıtan aynalı cam filmi
+Parlak yüzün karşı binaya ışık yansıtabileceğini de düşünün. Dar sokakta karşı komşunun penceresine vuran yansıma şikâyet konusu olabilir. Böyle bir yerde daha az yansıtan seri sorulur.
+## Denizli buzlu cam filmi uygulaması
+Otel banyosunda ya da muayenehanede bütün camların aynı hizada görünmesi beklenir. İlk camda bulunan yükseklik bir şablona yazılır ve diğerlerinde tekrar ölçülmez, şablon kullanılır. Kınıklı’daki bir öğrenci evinde ise hizadan çok, kaldırımdan geçen kişinin boyu önemlidir.
+# Denizli’de üç farklı cam, üç farklı çözüm
+Aşağıdaki üç durum gerçek müşteri öyküsü değildir. Karar verirken hangi bilginin sonucu değiştirdiğini göstermek için hazırladığımız örneklerdir.
+## Servergazi’de dubleks salon
+Salonun camı iki kat yüksekliğinde. Ev sahibi üst bölümün güneşinden, alt bölümde ise komşudan şikâyetçi. Tek film ikisini de çözmeye çalışırsa oda kararır. Üst bölüme güneş kontrol, alt bölüme gündüz gizliliği sağlayan bir seri konuşulabilir. Yüksekteki bölüm için iskele gerektiğinden iş mutlaka deneyimli bir ekibe verilir.
+## Delikliçınar’da muayenehane
+Bekleme salonu caddeye bakıyor. İstenen şey hastanın yüzünün görünmemesi, ama tabelanın okunmaya devam etmesi. Göz hizasını kapatan mat bant ile üstte bırakılan boşluk yeterli olur. Bandın yüksekliği, koltukta oturan değil ayakta bekleyen kişiye göre belirlenir.
+#### Bant mı, tam kaplama mı?
+Tam kaplama caddeyle bağı koparır ve gündüz lamba gerektirebilir. Bant, ışığı yukarıdan almaya devam eder. Karar veremiyorsanız iki gün boyunca cama kâğıt yapıştırıp deneyin.
+## Honaz yolunda depo ofisi
+Ofis camı hem yola hem yükleme alanına bakıyor. Yola bakan cam güneş alıyor, yükleme alanına bakan cam ise personelin kamyonları görmesi için gerekli. İlk cama güneş kontrol filmi, ikincisine hiçbir şey önerilir. Her cama film satmak yerine gerekmeyeni söylemek bizim için daha doğru bir başlangıçtır.
+# Dört gerçekçi beklenti, dört yanlış inanış
+## “En koyusu en iyisidir”
+Koyuluk ile ısı azaltma aynı ölçü değildir. Açık görünen bazı seriler de güneş enerjisinin bir bölümünü azaltır. Renge değil, ürün bilgisindeki toplam güneş enerjisi değerine bakın.
+## “Film takınca perdeye gerek kalmaz”
+Gündüz için bazen doğrudur. Gece aynalı ve renkli filmler içeriyi gizlemez. Buzlu film gizler ama manzarayı da kapatır. Perdeyi atmadan önce bir hafta filmle yaşayın.
+## “Bir kez takılan film çıkmaz”
+Mimari film sökülebilir. Yaşı, güneş gördüğü süre ve camın durumu işi kolaylaştırır ya da zorlaştırır. Kalan yapışkan ayrıca temizlenir. Kiracıysanız bunu baştan hesaba katın.
+## “Bütün eve aynı film yakışır”
+Kuzeydeki çalışma odası ile batıdaki salon aynı ışığı almaz. Dışarıdan tek renk görünmesini istiyorsanız aynı ürün ailesinden iki ton seçilebilir. Böylece cephe birbirine yakın durur, oda da karanlıkta kalmaz.
+# Sıcak havada film uygulamanın püf noktaları
+Denizli’de yaz uygulaması için en iyi zaman güneşin cama vurmadığı sabah saatidir. Kızgın camda sabunlu su hemen uçar ve film istediğiniz yere kaydırılamadan tutunur. Batı cephesini sabah, doğu cephesini öğleden sonra yapın.
+- Camı önce gölgelendirin ve serinlemesini bekleyin
+- Suyu her zamankinden bol püskürtün
+- Büyük parçada koruyucu folyoyu kademeli ayırın
+- Vantilatörü kapatın, cereyan tozu filmin altına taşır
+- Kenarlarda küçük bir boşluk bırakın, filmi fitilin altına zorlamayın
+Uygulamadan sonra birkaç gün camı silmeyin. İnce su izi kuruyunca kaybolur. Filmin köşesi kalkmışsa yapıştırıcı ile tutturmaya çalışmayın, fotoğrafını gönderin. Büyük vitrin ve yüksek camda ise işi deneyimli birine bırakmak filmi ve camı korur.
+# Denizli ofis ve iş yeri cam filmi seçerken
+Merkezdeki bürolarda cam genellikle iki farklı sorun taşır. Dışarı bakan pencere ısınır, içerideki bölme ise konuşulanı değil ama görüneni açığa çıkarır. Bu iki camı aynı satıra yazmayın.
+## Muhasebe ve hukuk büroları
+Masadaki dosyanın koridordan okunması istenmez. [Ofis cam filmi](ofis-cam-filmi) olarak mat bir alan, oturan kişinin omzundan masanın altına kadar inebilir. Kapının camını da unutmayın. Bölme kapalı, kapı açık kalırsa yapılan iş yarım olur.
+## Kuaför ve güzellik salonu
+Müşteri aynanın karşısında otururken kaldırımdan görünmek istemeyebilir. Öte yandan salonun açık olduğu anlaşılmalıdır. Alt bölümde buzlu film, üst bölümde açık cam bu dengeyi kurar. Aynaların arkasındaki aydınlatma akşamları içeriyi daha görünür yapar, denemeyi bu saatte yapın.
+## Eczane ve market vitrini
+Güneş alan rafta ısıya duyarlı ürün varsa film tek önlem değildir. Ürünün saklama koşulu her zaman önce gelir, raf yeri değiştirilir. Film, kasadaki kişinin gözünü alan parlamayı ve vitrinin ısınmasını azaltmak için düşünülür.
+#### Tabela ışığı ile uyum
+Camın iç tarafındaki ışıklı yazı, koyu filmin arkasında sönük kalabilir. Yazıyı açıp dışarıdan bakmadan ton seçmeyin.
+# Denizli ev cam filmi için bütçeyi bölmek
+Bütün evi bir defada yapmak zorunda değilsiniz. Önce yazın en çok kaçtığınız odayı bitirin. Bir ay yaşayın, sonra diğer odalara karar verin. Böylece tonun size uyup uymadığını gerçek kullanımda görürsünüz.
+## Sıralama nasıl yapılır?
+Birinci sıraya uykuyu ya da çalışmayı bölen camı koyun. İkinci sıraya gün içinde en uzun oturulan oda gelir. Misafir odası ve antre en sona kalabilir. Aynı cephede yan yana duran camları ise aynı sıraya yazın.
+## Artan parçaları değerlendirmek
+Büyük camdan kalan parça, kapı yanındaki dar cama ya da banyo penceresine yetebilir. Bunun için bütün ölçüleri tek listede görmek gerekir. Küçük camları “sonra yazarım” diye ayırmayın, listeye şimdiden ekleyin.
+#### Saklanan film bozulur mu?
+Kısa süre kuru ve serin yerde bekleyebilir. Uzun süre sıcakta kalan parçada yapışkan özelliği değişebilir. Yedek parçayı güneş gören depoda tutmayın.
+# Apartman yöneticisine göndereceğiniz kısa not
+Denizli’de site ve apartmanlarda izin konusu sık sık son güne kalır. Yöneticiye ürünün rengini, hangi camlara uygulanacağını ve dışarıdan nasıl görüneceğini yazın. Varsa örnek fotoğraf ekleyin. Cevabı yazılı saklayın. Böyle bir not, hem sizi hem komşuları sonradan çıkacak tartışmadan korur.
+# Denizli cam filmi fiyatı nasıl hesaplanır?
+Önce her camın eni ile boyu çarpılır, sonra adetle çoğaltılır. Bu rakam net camdır. Film rulodan kesildiği için gerçek ihtiyaç bundan fazladır. Otel gibi aynı ölçünün çok kez tekrarlandığı yerlerde yerleşim kolaylaşır, her penceresi farklı olan evde fire artabilir.
+## Fiyatı değiştiren dört bilgi
+- Film türü ve serisi
+- Camların eni, boyu ve adedi
+- Desen ya da logo bulunması
+- Teslimat adresi
+Uygulamayı yerel bir ustaya yaptıracaksanız onun ücretini ayrıca sorun. Film bedeli ile işçilik ayrı kalemlerdir. Karşılaştırma yaparken iki teklifin de aynı şeyi içerip içermediğine bakın. Yalnız metrekare rakamına bakmak, eski film sökümü ya da iskele gibi işleri gözden kaçırmanıza neden olabilir.
+## Otel ve mağaza siparişinde örnek isteyin
+Çok sayıda camı olan işletmelerde küçük bir örnek, bütün siparişin kaderini değiştirebilir. Örneği gerçek camın üzerinde, müşterinin durduğu yerden inceleyin. Gündüz ve gece ayrı ayrı bakın. Beğendiğiniz ürünün tam adını yazılı olarak saklayın, sonraki şubede ya da yeni odada aynı filmi istemeniz kolaylaşır.
+# Denizli’de cam filminin bakımı
+Yazın toz, kışın ise kireçli su izi camda daha çok görünür. Filmli yüzeyi kuru bezle ovalamayın, önce ıslatın. Kireç sökücü, tel ve aşındırıcı krem kullanmayın. Yumuşak bez, temiz su ve birkaç damla sabun yeterlidir. Temizlik personeliniz varsa filmli camları ona gösterin. Otel ve mağazada en sık çizik, hangi camda film olduğunu bilmeyen kişinin kazıyıcı kullanmasıyla oluşur.
+# Beklentiyi doğru kurun
+Film güneşin bir bölümünü azaltır, parlamayı yumuşatır ve türüne göre gizlilik sağlar. Duvarı yalıtmaz, sesi kesmez, çatlağı onarmaz. Eski tek camlı pencerede kış konforu istiyorsanız önce doğramayı değerlendirin. [Cam filmi nedir](cam-filmi-nedir) yazısı, hangi sonucun gerçekçi olduğunu baştan anlamanıza yardımcı olur.
+Kaplamalı çift cam varsa koyu film siparişinden önce cam etiketini gönderin. Bazı camlarda film, yüzeyin fazla ısınmasına ve çatlama riskinin artmasına yol açabilir. Emin olmadığımız camda “olur” demek yerine bilgiyi isteriz.
+## Fotoğrafı doğru ışıkta çekin
+Güneş tam karşıdan vururken çekilen kare yalnız parlaklık gösterir. Camı hafif yandan çekin, odanın ışığını kapatın. Dışarıdan çekerken karşı binayı da kadraja alın. Gece görünmekten yakınıyorsanız bir kareyi lambalar açıkken, kaldırımdan çekin. Bu üç fotoğraf, uzun bir açıklamadan daha çok bilgi verir ve yanlış film önermemizin önüne geçer. Çıtadaki yazıyı da yakından çekmeyi unutmayın. Camda eski film, çizik ya da çatlak varsa onu da ayrı bir karede gösterin, parmağınızla yerini işaret edin.
+# Denizli’ye film gönderelim
+İlçenizi, ölçünüzü ve şikâyetinizi yazın. Birkaç seçeneği farklarıyla birlikte anlatalım, kararı siz verin. Filminiz Denizli’deki ev, otel ya da iş yeri adresinize kargolansın. Diğer iller [kargo ile gönderim](kargo-ile-gonderim) sayfasında bölgelere göre sıralı.

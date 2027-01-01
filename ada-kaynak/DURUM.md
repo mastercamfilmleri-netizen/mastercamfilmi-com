@@ -48,3 +48,5 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Kullanıcı: menüde "Kargo ile Gönderim", tıklanınca bütün iller, her il için uzun SEO makalesi ve iç link. Fiyatları sonra kendisi verecek; film kargo fiyatı YAZILMADI. Önce tasarım onayı.
 - `mim/kargo.py` il listesi sayfası (kargo-ile-gonderim) ve il sayfalarını kurar; `mim/il/<il>.txt` varsa il otomatik linklenir. En az 2000 kelime kontrolü var. İstanbul #ilceler'e gider.
 - Bütün iller yazılmadan yayinla.sh çalıştırmayın (il listesinde linksiz iller kalır).
+- Kullanıcı: "İstanbul'u çıkar, 80 il olarak aynı mantıkta hazırla hepsini." Başlık "<İl> Cam Filmi | Aynalı, Buzlu, ..." (il aramasından trafik), sayfa üstünde kargo ile gönderim + fiyat tablosu. Fiyatlar kullanıcıdan gelecek: kargo.py KFIYAT / KNOT; boşken "Fiyat sor" çıkar.
+- Her il en az 2500 kelime, H2-H4, 3 görsel, 10+ iç link, başka illerle ortak cümle yok: `python3 ilkontrol.py`. Kalan iller: BOLGE listesinde olup mim/il/ içinde dosyası olmayanlar.

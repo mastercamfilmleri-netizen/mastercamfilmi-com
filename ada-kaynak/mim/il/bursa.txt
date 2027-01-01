@@ -1,0 +1,149 @@
+@Bursa|bursa|Marmara|cam-balkon-manzarali
+T Bursa Cam Filmi | Aynalı, Buzlu, Güneş Kontrol ve Ofis Cam Filmi
+D Bursa cam filmi: aynalı, buzlu, güneş kontrol ve ofis filmi. Nilüfer, Osmangazi, İnegöl için öneriler, uygulama ve kargo ile gönderim.
+H buzlu, aynalı ve güneş kontrol filmi uygulaması
+L Uludağ’a bakan salon, Nilüfer’de cam bölmeli ofis ya da İnegöl’de mobilya vitrini. Ölçünüzü gönderin, camınıza uyan filmi seçip Bursa’ya kargolayalım.
+N Yakın bloklar ve vitrin güneşi|Aynalı, buzlu
+K Balıkesir,Kütahya,Bilecik,Yalova
+C Nilüfer’de yeni site|Karşı blok yakınsa gündüz bakışı azalır, oda ışığını korur.|aynali
+C İnegöl’de mobilya mağazası|Vitrindeki kumaş ve ahşap daha az güneş alır.|isyeri
+C FSM Bulvarı’nda ofis|Toplantı odası koridordan okunmaz, ışık kesilmez.|ofis
+C Mudanya’da kapalı balkon|Öğle güneşi yumuşar, deniz görünmeye devam eder.|balkon
+? Bursa’nın ilçelerine de cam filmi gönderiyor musunuz?|Evet. Nilüfer, Osmangazi ve Yıldırım gibi merkez ilçelerin yanında İnegöl, Gemlik, Mudanya, Mustafakemalpaşa, Karacabey ve İznik için de sipariş verebilirsiniz.
+? Bursa kışın sisli, yine de güneş kontrol filmi gerekir mi?|Karar yaz günlerindeki şikâyete göre verilir. Camınız yazın bile güneş almıyorsa gerek yoktur. Güney ya da batı cephede yaz sıcağı rahatsız ediyorsa orta ton uygundur.
+? Mobilya vitrini için hangi film uygundur?|Ürünün rengini değiştirmeyen açık tonlu bir film önerilir. Koyu film güneşi azaltır ama kumaşın rengini vitrinde farklı gösterebilir.
+? Ölçü gönderirken nelere dikkat etmeliyim?|Görünen camı fitilden fitile ölçün, eni ve boyu santimetre olarak yazın. Kapı kolu, menfez ya da delik varsa yerini fotoğrafta işaretleyin.
+? Tarihi evin küçük bölmeli camlarına film uygulanır mı?|Cam sağlam ve düzse uygulanabilir. El yapımı dalgalı camlarda film iyi tutunmayabilir. Koruma altındaki yapılarda dış görünüşü değiştirmeden önce ilgili kurumdan izin sorulmalıdır.
+? Filmi siz mi uygulayacaksınız?|Uygulama ekibimiz İstanbul’da çalışır, Bursa’ya film gönderiyoruz. Küçük camları kendiniz yapabilir, büyük camlar için yerel bir uygulayıcıyla anlaşabilirsiniz.
+# Bursa’da cam filmi neden ovada ve yamaçta farklı seçilir?
+Bursa, Uludağ’ın kuzey eteğinden ovaya doğru yayılır. Yamaçtaki evin arkası dağa, önü şehre bakar. Ovadaki sitelerde ise dört yan açıktır, güneşi kesen şey çoğu zaman karşıdaki bloktur. Bu yüzden Çekirge’de oturan birinin sorusu ile Görükle’de oturanın sorusu aynı değildir.
+Yamaçta manzara kuzeye, ovaya açılır. Kuzey camı az güneş alır, koyu film orada odayı boşuna karartır. Ovada güneye dönük salonlar ise kışın güneşi sever, temmuzda ondan kaçar. Filmi seçmeden önce pencerenin hangi tarafa baktığını telefonun pusulasından kontrol edin.
+## Uludağ manzarası varsa
+Nilüfer’in güneye bakan dairelerinde salon penceresi dağı görür. Güneş de aynı yönden gelir. Yani manzarayı koruyup ısıyı azaltmak istersiniz. Burada buzlu film seçenek dışıdır. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) içinden orta tonlu bir seri düşünülür. Kışın karlı dağdan gelen parlaklığı da bir miktar yumuşatır.
+## Kışın sis ve loş günler
+Ovada kış sabahları sisli geçebilir. Yazın çok beğenilen koyu film, böyle bir sabah mutfakta lamba yaktırır. Evde bütün gün biri varsa bir ton açık seçmek daha rahat bir karardır. Ton farkının odada nasıl hissedildiğini [ton seçimi rehberinde](gunes-kontrol-filminde-ton-secimi) anlattık.
+## Lodos günleri ve cam kenarı
+Bursa’da lodos sert eser. Film rüzgârı, sesi ya da doğramadan giren havayı kesmez. Camın kenarından esinti geliyorsa önce fitil ve kapı ayarı yapılmalıdır. Aksi halde film yenidir, oda yine soğuktur.
+# Nilüfer: siteler, ofisler ve kafe camları
+## Özlüce, Ataevler ve İhsaniye’de karşılıklı bloklar
+Yeni mahallelerde bloklar arasında düzenli ama kısa bir mesafe vardır. Karşıdaki mutfak sizin salonunuzu görür. Gündüz için [aynalı cam filmi](aynali-cam-filmi) akla gelir. Ancak site kuralları parlak görünüme izin vermeyebilir. Yönetime ürünün rengini sormadan sipariş vermek, kargosu gelmiş filmi dolapta bırakabilir.
+! aynali-camli-apartman|Gökyüzünü yansıtan apartman camları
+Akşam lamba yandığında aynalı etkinin tersine döndüğünü de unutmayın. Gece için stor ya da perde gerekir. Yalnız banyo ve soyunma alanı için konuşuyorsak çözüm zaten buzlu filmdir.
+## FSM Bulvarı ve çevresindeki ofisler
+Cam bölmeli ofislerde iki ayrı istek vardır. Yönetici görüşmenin görünmemesini, çalışan ise odanın boğucu olmamasını ister. Oturma hizasında mat bir bant ikisini birlikte karşılar. Bandın alt ve üst çizgisini belirlemek için sandalyeye birini oturtun, koridordan bakın ve cam üzerine kâğıt bant yapıştırın.
+Tam kaplama mı bant mı diye kararsızsanız [buzlu cam ofis karşılaştırmasına](buzlu-cam-ofis-bant-mi-tam-kaplama-mi) göz atın. Logo eklenecekse çizim dosyasını en baştan gönderin.
+## Görükle’de öğrenci evi
+Dönem sonunda taşınacaksanız en pahalı filmi aramayın. Giriş kattaki tek pencere için buzlu film yeterli olabilir. Ev sahibine haber verin, cama zarar vermeden sökülebildiğini ama yapışkanın temizlenmesi gerektiğini belirtin. Çalışma masasındaki yansıma için önce masanın yönünü değiştirmeyi deneyin.
+# Osmangazi ve Yıldırım: eski dokuda cam filmi
+## Hanlar Bölgesi ve Kapalı Çarşı çevresi
+Dar geçitlerde dükkânın önüne doğrudan güneş az gelir. Buradaki camda amaç güneşi kesmek değil, tabelaya ve ürüne dikkat çekmektir. Kumlama ile cam kapıya ad ve çalışma saati yazmak, koyu filmden daha çok işe yarar. Harflerin yerini [kumlama cam filmi](kumlama-cam-filmi) sayfasındaki örneklere bakarak seçebilirsiniz.
+## Çekirge ve Muradiye’de yamaç evleri
+Üst sokaktan geçen kişi alt sıradaki evin salonunu görebilir. Bakış yukarıdan geldiğinde camın altını kapatmak yetmez. Üst yarısı buzlu, altı açık bir düzen ilk bakışta tuhaf gelse de böyle bir pencerede daha işlevli olabilir.
+## Cumalıkızık gibi korunan yerlerde
+Ahşap doğramalı, küçük bölmeli pencereler film için zahmetlidir. Her göz ayrı ayrı ölçülür ve kesilir. Dış görünüş korunuyorsa parlak ya da renkli film uygun olmaz. İç tarafa, neredeyse fark edilmeyen açık bir film düşünülüyorsa bile önce izin konusunu netleştirin.
+# İnegöl’de mobilya vitrini ve atölye camı
+İnegöl’de vitrinin arkasında çoğu zaman bir oturma odası kuruludur. Kumaş, deri ve ahşap aynı ışığın altında yan yana durur. Birkaç ay sonra güneş gören kol ile gölgede kalan kol arasında renk farkı oluşabilir. Film bu farkı geciktirir, tamamen ortadan kaldırmaz.
+! magaza-vitrini|Cam cepheli mağaza vitrini
+## Önce güneşin gezdiği yeri çizin
+Mağazanın zeminine sabah, öğle ve akşamüstü güneşin geldiği sınırı kâğıt bantla işaretleyin. Çoğu vitrinde sorun yaratan alan sanıldığından küçüktür. Takımı elli santimetre geriye almak ve camın yalnızca güneş alan yüzüne film uygulamak birlikte iyi sonuç verir. Solmanın nedenlerini [eşyalar neden solar](esyalar-neden-solar) yazısında bulabilirsiniz.
+## Renk doğruluğu ticari bir konudur
+Müşteri kumaşı vitrinde bej görüp evinde gri bulursa sorun size döner. Bu yüzden vitrine belirgin renkli film önerilmez. Mümkünse kumaş kartelasını camın önünde ve dışarıda ayrı ayrı görün. Aradaki fark kabul edilebilirse siparişi tamamlayın.
+### Atölye yazıhanesi
+Üretim alanına bakan yazıhane camında güneşten çok talaş tozu vardır. Film uygulanacak gün kesim makineleri durmalıdır. Aynı odada çalışan makine, filmin altına toz girmesine yol açar. Hafta sonu sabahı çoğu atölye için en uygun zamandır.
+# Mudanya, Gemlik ve İznik: su kenarında cam
+Mudanya kıyısı kuzeye, denize bakar. Sahile dönük camda öğle güneşi yoktur, buna karşılık balkonun yan panelleri batı güneşini alır. Bütün balkonu aynı koyulukta kaplamak yerine yan panelleri ayrıca değerlendirin. [Balkon cam filmi](balkon-cam-filmi) sayfasında panelli sistemlerde ölçü almayı anlattık.
+Gemlik’te yamaçtaki evlerin balkonu birbirini görür. Zeytinliklerin arasındaki müstakil evlerde ise kimse yakın değildir, sorun yazın ikindi sıcağıdır. İznik’te göl kenarındaki camda parlama öne çıkar. Aynı ilin üç kıyısında üç farklı film konuşulabilir.
+## Nemli yerde uygulama
+Deniz ve göl kenarında hava nemlidir, film daha geç kurur. Uygulamadan sonra pencereyi ıslak bezle silmeyin. Kenardaki su kabarcığı birkaç gün kalırsa telaşlanmayın, kuruma ilerledikçe küçülür. Küçülmeyen sert nokta varsa o büyük olasılıkla toz tanesidir.
+# Karacabey ve Mustafakemalpaşa: çiftlik evi, işletme ve ofis
+Ova ilçelerinde bina seyrek, güneş açıktır. Tek katlı işletme ofisinde pencere bütün gün ışık alabilir. Burada gizlilik genellikle ikinci sıradadır. Camın önüne yapılacak küçük bir saçak ile orta tonlu film birlikte düşünüldüğünde, tek başına koyu film almaktan daha dengeli olur.
+Depo ya da paketleme alanındaki yüksek pencerelere kendi başınıza çıkmayın. Ölçüyü inşaat projesinden alın, uygulama için merdiven yerine uygun iş platformu kullanan bir ekip bulun.
+# Bursa’da sık görülen beş soruna uygun film
+## Karşı blok salonumu görüyor
+Gündüz aynalı, gece perde. Site izin vermiyorsa tül ile birlikte açık tonlu film denenebilir. Geniş bilgi [mahremiyet cam filmi](mahremiyet-cam-filmi) yazısında.
+## Banyo penceresi apartman boşluğuna bakıyor
+[Buzlu cam filmi](buzlu-cam-filmi). Boşluk zaten loş olduğu için en mat seçeneği değil, ışığı daha çok geçireni sorun.
+## Çocuk odası sokaktan görünüyor ama ışık da istiyorum
+Camın alt bölümüne desenli ya da mat film, üst bölüme boşluk. Desen seçenekleri [dekoratif cam filmi](dekoratif-cam-filmi) sayfasında.
+## Ofis öğleden sonra ısınıyor
+Güneş kontrol filmi. Klimanın üfleme yönünü de kontrol edin. Soğuk hava doğrudan cama vuruyorsa önce o düzeltilir.
+## Evin girişindeki cam kapı içeriyi gösteriyor
+Kapı camı küçük bir iştir. [İçeriyi göstermeyen cam filmi](iceriyi-gostermeyen-cam-filmi) seçeneklerinden gece de işe yarayanı seçin, çünkü girişte lamba akşamları hep yanar.
+# Bursa’dan kargo siparişi için hazırlık listesi
+Ölçüyü bir kişi alsın, başka bir kişi okusun. Rakamı yüksek sesle söylemek basit görünür ama en sık yapılan hatayı, yani en ile boyu karıştırmayı önler. Her cama bir numara verin ve numarayı fotoğrafta da gösterin.
+- Camın numarası, eni, boyu ve adedi
+- Baktığı yön ve rahatsız eden saat
+- Tek cam ya da çift cam olduğu
+- Üzerinde eski film, çatlak ya da çizik bulunup bulunmadığı
+- Teslimat ilçesi ve gündüz ulaşılabilecek telefon
+Kaç metrekare film gerektiğini merak ediyorsanız [metraj hesaplama aracını](#metraj) kullanın. Rulo eni 152 cm olduğu için bazı camlarda parçayı döndürmek fireyi azaltır. Desenli filmde döndürmek mümkün olmayabilir, bu yüzden desenli siparişte ölçüyü ayrıca kontrol ederiz.
+## Paket elinize ulaştığında
+Ruloyu dik durumda ve ezilmeyecek bir yerde bekletin. Üzerine ağır bir şey koymayın. Uygulama gününden önce açıp parçaları numaralarla eşleştirin. Eksik bir parça varsa camı ıslattıktan sonra değil, o anda fark etmiş olursunuz.
+## Uygulamayı başkası yapacaksa
+Bulduğunuz ustaya filmin türünü ve camın bilgisini önceden iletin. Kesim payını kimin alacağını konuşun. Filmin iç yüzeye mi dış yüzeye mi uygulanacağını da yazılı olarak netleştirin. Ürün buna göre seçilir, sonradan yüzey değiştirmek doğru değildir.
+# Bursa aynalı, buzlu ve güneş kontrol cam filmi uygulaması nasıl yapılır?
+Türü değişse de uygulamanın ilk kuralı aynıdır: temiz cam, doğru ölçü, sabırlı kuruma. Yine de her filmin ayrı bir hassas noktası vardır. Aşağıdaki notlar ister kendiniz yapın ister bir ustaya verin, neyi denetleyeceğinizi gösterir.
+## Bursa aynalı cam filmi uygulaması
+Aynalı yüzey en küçük toz tanesini bile belli eder. Bu yüzden oda temizliği buzlu filme göre daha önemlidir. Özlüce’deki bir salonda uygulama yapılacaksa halıyı bir gün önceden kaldırın ve o gün süpürmeyin. Havaya kalkan toz birkaç saat içinde yeniden cama iner.
+Bitmiş işi bir kez gündüz dışarıdan, bir kez de akşam lambalar yanarken kontrol edin. İki görüntü farklı olacaktır. Akşamki halini ilk gün görmek, sonradan yaşanan şaşkınlığı önler. Yan yana iki camda renk farkı görürseniz aynı rulodan kesilip kesilmediğini sorun.
+## Bursa buzlu cam filmi uygulaması
+Buzlu filmde en çok göze batan şey çizginin eğriliğidir. Bant uygulanıyorsa yükseklik yerden değil, doğramanın alt çizgisinden ölçülür. Eski Osmangazi apartmanlarında döşeme hafif eğimli olabilir. Yerden ölçtüğünüz düz çizgi, pencerede yamuk görünür.
+! banyo-buzlu-pencere|Banyoda buzlu pencere camı
+Duş alanındaki camda film suyun sürekli vurduğu yüze değil, mümkünse kuru yüze uygulanır. Kenar kurumadan duş kullanılırsa köşe kalkar. Evde tek banyo varsa uygulama gününü buna göre seçin.
+## Bursa güneş kontrol cam filmi uygulaması
+Bu türde önce camın yapısı öğrenilir. Nilüfer’deki yeni binalarda cam kaplamalı gelebilir. Kaplamanın hangi yüzde olduğu bilinmeden iç tarafa koyu film eklemek doğru değildir. Uygulamadan sonra camda yeni bir çıt sesi ya da kenardan başlayan ince bir çatlak fark ederseniz filmi bekletmeden bildirin.
+Büyük salon camında iki parçanın birleşmesi gerekiyorsa ek yerini göz hizasına getirmeyin. Doğramadaki bir çizgiye yaklaştırmak ek izini daha az belli eder. Rulo eninin yettiği camda ise ek yapılmaz.
+## Bursa ofis ve mağaza camında uygulama günü
+Ofiste mesai dışında, mağazada açılıştan önce çalışılır. Vitrindeki ürünler en az bir metre geri çekilir, üzerleri örtülür. Su zemine damlayacağı için parke ve halı korunur. İnegöl’deki bir mobilya mağazasında bu hazırlık, filmin kendisinden uzun sürebilir. Bu süreyi plana ekleyin.
+# Uygulama bittikten sonraki ilk hafta
+İlk gün camı ellemeyin. Üçüncü günden sonra köşelere yalnız bakın, tırnakla yoklamayın. Hafif sis görüntüsü kuruyan sudan kaynaklanır. Ovada kış nemi yüksek olduğu için bu görüntü yaza göre daha uzun kalabilir. Odayı ara ara havalandırmak yardımcı olur.
+Bir hafta sonunda hâlâ aynı yerde duran parlak bir nokta varsa fotoğrafını yandan ışıkla çekin. Su ile tozun farkı bu açıdan daha iyi görünür. Silmeye ilk kez başlarken yumuşak bez ve sabunlu su kullanın, kâğıt havlu film yüzeyinde ince çizgi bırakabilir.
+# Mimari film ile araç filmi aynı şey değildir
+Oto camı için satılan film ev penceresi için uygun olmayabilir. Ev ve ofis camı daha kalın, daha geniş ve çoğu zaman çift katmanlıdır. Isıyı farklı biriktirir. Elinizde kalan araç filmini salon camında denemek yerine, cam tipine uygun mimari film isteyin. Bu sayfadaki bütün öneriler bina camı içindir.
+# Bursa ofis, ev ve mağaza camında doğru film için beş adımlı karar
+Bu adımları sırayla izlerseniz ürün adını bilmeden de doğru yere varırsınız. Her adımda seçeneklerin bir bölümü elenir. Sonunda genellikle iki film kalır ve karar kolaylaşır.
+## 1. adım: camın önünde ne var?
+Yol, bahçe, karşı blok ya da dağ. Karşınızda kimse yoksa gizlilik sorusunu silebilirsiniz. Görükle’de yurda bakan bir odada ise ilk soru budur. Uzaklığı göz kararı değil adımla ölçün, yirmi adımdan yakın pencere içeriyi rahatça görebilir.
+## 2. adım: hangi saatte perdeyi çekiyorsunuz?
+Perde çekme saati size filmin ne zaman çalışması gerektiğini söyler. Sabah çekiyorsanız doğu, ikindi çekiyorsanız batı güneşi konuşulur. Akşam çekiyorsanız konu güneş değil, içerideki ışıktır ve aynalı film bu soruya cevap vermez.
+## 3. adım: cam ne kadar görünür kalmalı?
+Mağazada vitrinin arkasını göstermek istersiniz, muayenehanede istemezsiniz. Evde ise cevap odadan odaya değişir. “Tamamen kapalı”, “yarı kapalı” ve “tamamen açık” diye üç seçenekten birini her camın yanına yazın.
+#### Kararsız kalınan camlar
+Merdiven boşluğu ve antre camı için acele etmeyin. Bu camlar genellikle sizi rahatsız etmez, yalnızca boş görünür. Desenli film ile perde arasındaki seçimi diğer camlar bittikten sonra yapın.
+## 4. adım: dış görünüş kime ait?
+Cadde katındaki dükkânda belediyenin ve binanın tabela kuralları, sitede yönetim planı geçerlidir. İç bölmede ise karar sizindir. Dış cephedeki camlar için onayı yazılı alın. İnegöl ve Nilüfer’de birden fazla şubeniz varsa aynı görünümü korumak için ürün adını not edin.
+## 5. adım: bütçeyi cama değil soruna ayırın
+Evdeki en büyük cam her zaman en sorunlu cam değildir. Küçük bir yatak odası penceresi, geniş salondan daha çok uykunuzu bölebilir. Listenin başına metrekareyi değil, şikâyeti yazın. Metrekare hesabı ikinci iştir ve [metraj aracıyla](#metraj) birkaç saniyede yapılır.
+# Bursa’da mevsime göre planlama
+İlkbahar çoğu ev için rahat bir dönemdir. Cam ne buz gibi ne kızgındır, polen ise artabilir. Bu aylarda uygulamadan önce pencereyi uzun süre açık tutmayın. Yazın talep edilen film için ölçüyü sıcaklar bastırmadan göndermek karar vermeye zaman bırakır.
+Sonbaharda okulların açılmasıyla birlikte öğrenci evleri ve kurslar hazırlanır. Kışın ise ofis bölmeleri gibi iç mekân işleri öne çıkar, çünkü dış hava bu camları az etkiler. [Ofis cam filmi](ofis-cam-filmi) ile ilgili sorunuz varsa yıl sonu tadilatını beklemeden ölçüleri hazırlayabilirsiniz.
+# Bursa’da filmi kendiniz uygularken
+Yamaçta sabah, ovada sis dağıldıktan sonraki saatler uygundur. Cam buz gibi soğuksa su geç kurur, çok sıcaksa hemen kurur. İkisi de işi zorlaştırır. Odadaki kaloriferi kısın ve perdeyi tamamen çıkarın, perde kumaşından dökülen tüy en sık karşılaşılan kirdir.
+Püskürtme suyunu hem cama hem filmin yapışkan yüzüne bolca sıkın. Koruyucu folyoyu iki kişi ayırın. Film yerine oturduktan sonra suyu ortadan kenarlara doğru çekçekle atın. Fazlalığı keserken bıçağı bir kez ve tek hamlede ilerletin. Körelen uç filmi tırtıklar, ucu sık sık yenileyin.
+# Bursa cam filmi siparişinde sık yapılan altı yanlış
+## Filmi renginden seçmek
+Gri, bronz ya da gümüş bir görünüştür, tek başına ısı bilgisi vermez. Önce sorunu, sonra ürün değerini, en son rengi konuşun. Aynı renkte iki film çok farklı sonuç verebilir.
+## Komşunun filmini aynen istemek
+Komşunuzun penceresi başka yöne bakabilir. Üst katta oturan için iyi olan ton, üçüncü kattaki dairede fazla koyu kalabilir. Komşunuza ürün adını değil, günün hangi saatinde memnun olduğunu sorun.
+## Yalnız en büyük camı ölçmek
+Diğer camlar sonra hatırlanır ve ikinci sipariş gerekir. Yan yana duran camları tek seferde planlamak hem görünümü hem kargoyu sadeleştirir.
+## Eski filmi unutmak
+Camda yıllar önce yapılmış film varsa önce o sökülür. Üst üste film uygulanmaz. Sökülecek alanı ayrıca yazın, çünkü yapışkan temizliği yeni uygulamadan uzun sürebilir.
+#### Eski film nasıl anlaşılır?
+Camın köşesine tırnağınızı hafifçe sürün. Kenardan birkaç milimetre içeride ince bir basamak hissediyorsanız büyük olasılıkla film vardır. Mor renge dönmüş cam da eski filmin işareti olabilir.
+## Uygulama gününü misafir gününe denk getirmek
+Mobilya çekilir, perde iner, zemin ıslanır. Camın kurumasını beklemek gerekir. Kalabalık bir günün sabahını seçmeyin.
+## Yönetimden sonradan izin istemek
+Film takıldıktan sonra gelen uyarı, işi iki kez yapmak demektir. Site kurallarını sipariş öncesinde sormak tek mesajlık bir iştir.
+# Bursa cam filmi fiyatını neler belirler?
+Aynı metrekare iki evde farklı tutabilir. Film türü ilk etkendir, ikincisi rulodan çıkan firedir. 152 cm enindeki ruloda 70 santimlik iki cam kesim payıyla yan yana sığar, 80 santimlik iki cam sığmaz. Birkaç santimetre, gereken film boyunu değiştirebilir.
+## Fireyi azaltmanın kolay yolu
+Ölçüleri yuvarlamayın ve tek listede gönderin. Küçük camları listeye eklemek çoğu zaman artan parçayı değerlendirir. Desenli ve yazılı işlerde parçayı çevirmek mümkün olmadığından fire daha yüksek olabilir.
+#### Tahmini ölçüyle fiyat sorulur mu?
+Sorulur. Yaklaşık ölçü ilk karar için yeterlidir. Kesim yapılmadan önce ölçü mutlaka yeniden kontrol edilir.
+# Ne zaman film almamalısınız?
+Cam çatlaksa, çift camın arası buğuluysa ya da doğrama yakında değişecekse bekleyin. Yalıtımı zayıf bir pencerede kış soğuğunu film çözmez. [Isı yalıtımlı cam filmi](isi-yalitimli-cam-filmi) yazısında hangi beklentinin gerçekçi olduğunu açıkladık. Yönetimin dış görünüş kararını da filmden önce öğrenin.
+## Son bir kontrol
+Ölçü listesini ertesi gün bir kez daha okuyun. Dinlenmiş gözle bakınca unutulan kapı camı ya da yanlış yazılan rakam hemen fark edilir.
+# Bursa siparişinizi bize yazın
+Fotoğrafı, ölçüyü ve şikâyetinizi gönderin. Camınıza uyan iki ya da üç seçeneği, farklarını da açıklayarak yazalım. Kararınızı verdiğinizde siparişiniz Bursa’daki adresinize kargolansın. Başka bir ildeki eviniz ya da şubeniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasındaki listeye bakabilirsiniz.

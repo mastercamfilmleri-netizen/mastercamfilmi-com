@@ -1,7 +1,7 @@
 @İzmir|izmir|Ege|temsili-4
-T İzmir Cam Filmi | Kargo ile Aynalı, Buzlu, Güneş Kontrol Cam Filmi
-D İzmir’e kargo ile cam filmi: aynalı, buzlu, güneş kontrol ve dekoratif film. Ölçü alma, film seçimi ve ilçelere göre öneriler bu sayfada.
-H kargo ile aynalı, buzlu ve güneş kontrol filmi
+T İzmir Cam Filmi | Aynalı, Buzlu, Güneş Kontrol ve Ofis Cam Filmi
+D İzmir cam filmi: aynalı, buzlu, güneş kontrol ve ofis filmi. Uygulama bilgisi, ilçelere göre öneriler ve İzmir’e kargo ile gönderim.
+H aynalı, buzlu ve güneş kontrol filmi uygulaması
 L Batı güneşi alan salon, caddeye bakan vitrin ya da karşı apartmana yakın pencere. Camın ölçüsünü gönderin, uygun filmi birlikte seçip İzmir’e kargolayalım.
 N Batı güneşi ve akşam parlaması|Güneş kontrol, buzlu
 K Manisa,Aydın,Balıkesir,Muğla
@@ -20,6 +20,7 @@ C Çeşme’de yazlık|Kapalı kaldığı aylarda eşyanın aldığı güneş az
 Bu yüzden “İzmir için en iyi cam filmi” diye tek bir ürün yoktur. Önce pencerenin yönüne, sonra sizi rahatsız eden saate bakılır. Sıcaklık, parlama ve gizlilik üç ayrı konudur. Birini çözen film diğerini çözmeyebilir.
 ## Batıya bakan camlar: Kordon, Mavişehir ve Bostanlı
 Yazın akşam saatlerinde güneş alçalır, balkonun gölgesi işe yaramaz. Işık cama karşıdan gelir, televizyon görünmez, koltuğun kolu ısınır. Denizden yansıyan parlaklık da buna eklenir. Burada [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) ilk bakılacak üründür.
+! temsili-9|Batı güneşi alan cam cephe
 Ton seçerken acele etmeyin. Çok koyu film yazın hoş gelir, aralık ayında salonu karartır. İzmir’de kış günleri de sık sık güneşlidir ama ışık kısadır. Orta ton, çoğu evde iki mevsim arasında daha rahat bir dengedir. Ayrıntısı için [ton seçimi yazımıza](gunes-kontrol-filminde-ton-secimi) bakabilirsiniz.
 ## Kuzeye bakan camlar: Göztepe, Karataş ve Güzelyalı kıyısı
 Kıyı boyunca körfeze bakan cephelerde doğrudan güneş azdır. Koyu film bu camlarda ısıyı belirgin biçimde değiştirmez, yalnızca odayı karartır. Şikâyet sıcaksa önce arka odalara bakın. Çoğu zaman sorun yaratan pencere deniz tarafında değil, güneye açılan mutfakta ya da yatak odasındadır.
@@ -40,10 +41,12 @@ Film cama yapıştırıldıktan sonra kenarlardan düzeltilir. Bunun için her y
 Film rulo halinde, uzun bir paketle taşınır. Gündüz evde kimse yoksa iş yeri adresi daha rahat olabilir. Çeşme, Karaburun ya da Foça’daki yazlığa sipariş veriyorsanız orada bulunacağınız tarihi belirtin. Paketi teslim alırken rulonun uçlarına bakın. Ezilme varsa kurye gitmeden tutanak isteyin.
 # İzmir’in ilçelerine göre cam filmi önerileri
 ## Konak ve Alsancak: büro, muayenehane ve cadde katları
+! seritli-cam-film|Ofis bölmesinde şeritli cam filmi
 Alsancak’ın eski apartmanlarında birinci kat çoğu zaman bürodur. Karşı kaldırımdaki kafeden masanın üstü okunur. Burada [ofis cam filmi](ofis-cam-filmi) olarak mat bir bant yeterli olabilir. Bandı oturan kişinin baş hizasına göre yerleştirin, üstten gökyüzü görünmeye devam etsin.
 Muayenehanede bekleme alanı ile görüşme odası arasındaki cam için kararınızı sesle karıştırmayın. Film görüntüyü kapatır, konuşmayı kesmez.
 ## Karşıyaka, Bostanlı ve Çiğli: balkon ve çarşı
 Karşıyaka’da kapatılmış balkon çok yaygındır. Cam balkon yazın serada bekleyen bir odaya döner. Katlanan panellerde film, panelin hareketini engellemeyecek biçimde kenardan biraz içeride biter. Sipariş verirken panelleri tek tek sayın ve numaralandırın. Ayrıntıları [balkon cam filmi](balkon-cam-filmi) sayfasında anlattık.
+! cam-korkuluklu-balkonlar|Cam korkuluklu balkonlar
 Çarşıdaki dükkânda vitrinin önünden sürekli insan geçer. Bütün camı kaplamak yerine ürünün durduğu saatlerde güneşi kesen açık tonlu bir film, içerinin görünmesini korur.
 ## Bornova ve Buca: öğrenci evi ve giriş katlar
 İki ilçede de kiralık daire çoktur. Kiracıysanız film yaptırmadan önce ev sahibine yazılı olarak haber verin. Giriş katta [buzlu cam filmi](buzlu-cam-filmi) gece gündüz gizlilik sağlar. Camın alt üçte ikisini kaplamak, yukarıdan ışık almaya devam etmek için iyi bir yoldur.
@@ -64,13 +67,13 @@ Yazın gün erken doğar. Doğuya bakan odada film ışığı yumuşatır, karan
 Banyo penceresinde buzlu film en sade çözümdür. Mutfakta ocağın hemen arkasındaki cama film önermeyiz, ısı ve yağ kenarları zorlar. Merdiven boşluğunda desenli film, düz camı tek başına bırakmaktan daha hoş durabilir. Örnekler [dekoratif cam filmi](dekoratif-cam-filmi) sayfasında.
 # İzmir’e gönderilen cam filmi türleri arasında nasıl seçim yapılır?
 Ürün adları birbirine benzer, yaptıkları iş ise farklıdır. Aşağıdaki kısa anlatım, siparişe yanlış filmle başlamanızı önler.
-## Aynalı film: gündüz karşı daireye karşı
+## İzmir aynalı cam filmi: gündüz karşı daireye karşı
 Aydınlık tarafı yansıtır, loş tarafı saklar. Karşıyaka’da iki blok arasındaki dar boşlukta gündüz iyi sonuç verir. Evde akşamları perde açık oturuyorsanız tek başına yeterli değildir. Gece ne olduğunu [aynalı film gece gösterir mi](aynali-cam-filmi-gece-gosterir-mi) yazısında adım adım anlattık.
-## Buzlu film: ışık kalsın, görüntü gitsin
+## İzmir buzlu cam filmi: ışık kalsın, görüntü gitsin
 Banyo, giriş kat ve muayenehane için ilk akla gelen türdür. Işığı yayar, arkasındaki şekli belirsizleştirir. Deniz gören pencerede kullanılırsa manzara da kaybolur. Bu yüzden Kordon’da salona değil, aydınlık boşluğuna bakan cama yakışır.
-## Kumlama ve desenli film: cam boş kalmasın
+## İzmir kumlama cam filmi: cam boş kalmasın
 Alsancak’taki bir stüdyonun kapısına isim, Bornova’daki bir kursun camına çalışma saati eklemek için kullanılır. Yazılı işlerde harf yüksekliğini ve camın zeminden ölçüsünü de gönderin. Karşı kaldırımdan okunmasını istediğiniz yazı, kapının önünden okunacak yazıdan daha büyük olmalıdır.
-## İçeriyi göstermeyen film: önce saati sorun
+## İzmir içeriyi göstermeyen cam filmi: önce saati sorun
 [İçeriyi göstermeyen cam filmi](iceriyi-gostermeyen-cam-filmi) denince aynalı ve buzlu türler birlikte düşünülür. Aradaki farkı belirleyen şey saattir. Yalnız gündüz gizlenmek isteyen aynalıya, gece de gizlenmek isteyen buzluya bakar.
 # İzmir’de dükkân ve kafe camı için ayrı düşünün
 Kemeraltı’nda sokak dar ve çoğu yerde üstü gölgelidir. Oradaki dükkânın sorunu güneşten çok, camın arkasındaki ürünün fark edilmemesidir. Karanlık film vitrini daha da geri çeker. Bu sokaklarda açık renkli bir şerit ya da sade bir logo daha doğru olur.
@@ -82,6 +85,12 @@ Yeni açılan yerde film, tadilatın son işlerinden biridir. Boya, alçı ve ah
 # Siteler ve apartman yönetimi: dış görünüş izni
 Mavişehir’deki yüksek bloklarda ya da Narlıdere ve Güzelbahçe’deki sitelerde bütün cepheler aynı renkte görünür. Tek daireye takılan parlak aynalı film karşıdan hemen belli olur. Yönetim planında cepheyi değiştirmeye ilişkin bir madde bulunabilir. Filmi sipariş etmeden önce yöneticiye hangi rengi düşündüğünüzü yazın.
 İzin çıkmazsa seçenek bitmez. Dışarıdan belirgin olmayan açık tonlu bir güneş kontrol filmi ya da içeriden takılan stor, aynı rahatlığın bir bölümünü sağlayabilir. Yönetimin kabul ettiği tonu bize iletirseniz seçenekleri ona göre daraltırız.
+# İzmir ofis cam filmi için ekip kararı
+Açık ofiste tek kişinin şikâyetiyle karar verilirse diğerleri karanlıktan yakınabilir. Cam kenarında oturanlarla koridor tarafında oturanlara ayrı ayrı sorun. Birinin sorunu ekran parlaması, ötekininki gün ışığı eksikliği olabilir. Bu iki istek, bütün camı koyulaştırmak yerine masaların önündeki bölümü seçerek birlikte karşılanır.
+## Numune ile iki günlük deneme
+Küçük bir film parçasını cama suyla tutturun, sabah ve ikindi aynı masadan fotoğraf çekin. Fotoğrafları ekiple paylaşın. Herkesin aynı görüntü üzerinden konuşması, renk adlarıyla tartışmaktan daha kolaydır. Yönetim onayı gerekiyorsa bu fotoğraflar başvuruya da eklenir.
+#### Kimse memnun değilse
+Sorun camda olmayabilir. Aydınlatmanın ekrana düşen yansımasını ve klima menfezinin yerini kontrol edin. Sebep oradaysa film siparişini bekletin.
 # Deniz havasında filmin bakımı
 Körfeze ya da açık denize yakın evlerde cam daha sık kirlenir. Kirin çoğu dış yüzeydedir, film ise genellikle içeridedir. Bu sayede dış camı her zamanki gibi yıkayabilirsiniz. İç yüzeyde yumuşak bez ve birkaç damla sabunlu su yeterlidir.
 Tel, kazıyıcı ve aşındırıcı krem filmi çizer. Mutfaktaki yağlı buharı da bekletmeden silin. Kenarda kalkan küçük bir nokta görürseniz üzerine yapıştırıcı sürmeyin. Önce kurulayın, sonra fotoğrafını çekip bize sorun.
@@ -98,7 +107,17 @@ Ev yılın yedi ayı boş. Parke kapının önünde belirgin biçimde açılmı�
 Çıtanın üzerinde yazan kodu fotoğraflayın. Camın ne zaman takıldığını biliyorsanız ekleyin. Buğu iki camın arasındaysa yalıtım bozulmuş demektir. Film bu buğuyu gidermez, önce camın değişmesi gerekir.
 ## Güneşlik, panjur ve film birlikte kullanılır mı?
 Kullanılır. Panjur güneşi camın dışında durdurduğu için en sıcak saatlerde çok etkilidir. Film ise panjur açıkken devreye girer, siz dışarıyı görürken ışığı yumuşatır. Panjuru olan bir evde daha açık tonlu film çoğu zaman yeterli gelir.
-# Filmi İzmir’de kendiniz uygulayacaksanız
+# İzmir cam filmi uygulaması öncesi ev turu
+Siparişten önce evi bir kez cam cam dolaşın. Bu tur on dakika sürer ve hem gereksiz film almanızı hem de eksik parça kalmasını önler. Yanınıza kâğıt, kalem ve metre alın.
+## Giriş kapısından başlayın
+Kapı yanındaki dar cam çoğu zaman unutulur. Apartman koridorundan evin içi buradan görünür. Küçük bir buzlu parça yeterlidir ve çoğunlukla salon camından artan filmden çıkar. Bu yüzden küçük camları da aynı listeye yazmak fireyi azaltır.
+## Balkon ve mutfak geçişi
+İzmir’de mutfak sık sık balkona açılır. Yemek yaparken kapı açık, perde kenara itilmiş olur. Karşı balkonda oturanlar sizi görüyorsa kapının yalnız üst camını değil, açık durduğu konumu da düşünün. Kanat duvara dayandığında film neye sürtüyor, bakın.
+#### Kapı kolunun arkası
+Kol ile cam arasındaki dar yerde çekçek çalışmaz. Kolu sökmeniz gerekip gerekmediğini uygulamadan önce kontrol edin. Sökülemiyorsa bu bölüm için küçük plastik bir spatula hazırlayın.
+## Turun sonunda listeyi ikiye ayırın
+Bir tarafa “hemen gerekli”, öbür tarafa “sonra da olur” yazın. Yaz başında batı camını bitirip kalanını sonbahara bırakabilirsiniz. Aynı cephede kalan camları ise bölmeyin. İki sipariş arasında üretim partisi değişirse yan yana duran camlarda ton farkı oluşabilir.
+# İzmir cam filmi uygulaması: kendiniz yapacaksanız
 Küçük bir pencereyle başlayın. İlk denemeyi salonun en büyük camında yapmak çoğu zaman filmi ziyan eder. Banyo ya da mutfak camı elinizi alıştırmak için daha uygundur.
 ## Rüzgârı ve saati hesaba katın
 İmbat öğleden sonra güçlenir. Açık pencereden gelen rüzgâr, ıslak filmin üzerine toz taşır. Uygulamayı sabah yapın, pencereleri kapatın ve vantilatörü durdurun. Güneşin doğrudan vurduğu sıcak camda su çabuk kurur, film daha düzeltilmeden tutunur.
@@ -121,6 +140,8 @@ Cam iki metreden uzunsa, dışarıdan çalışmak gerekiyorsa ya da cam çatlaks
 - Gece de gizlilik istiyor muyum?
 - Site ya da apartman yönetimi dış görünüşe karışıyor mu?
 Bu soruların cevabı mesajınızda varsa doğru filmi bulmak kısa sürer. Emin olmadığınız yerde boş bırakın, fotoğraftan birlikte bakarız.
+# İzmir cam filmi fiyatını neler değiştirir?
+Filmin türü, toplam metrekare ve rulodan çıkan fire tutarı belirler. Küçük ama çok sayıda cam, tek büyük camdan daha fazla parça demektir. Desenli ürünlerde yön korunacağı için fire artabilir. Ölçüleri tek listede gönderirseniz parçaları rulo üzerinde daha verimli yerleştirmek mümkün olur. Sayfanın başındaki kargo bölümünden film türünü seçip doğrudan sorabilirsiniz.
 # Yanlış beklentiye girmeyin
 Cam filmi klimanın yerini tutmaz, onun yükünü azaltmaya yardım eder. Ses yalıtımı yapmaz. Rüzgâr alan eski doğramayı onarmaz. Ağustos ayında kapalı kalan bir odayı tek başına serin tutamaz. Gölgelik, havalandırma ve film birlikte düşünüldüğünde sonuç daha iyi olur.
 Çatlak camın üzerine film sipariş etmeyin, önce camı değiştirin. Telli ya da çok eski camlarda da koyu film risklidir. Böyle bir camınız varsa mesajınıza mutlaka yazın.
