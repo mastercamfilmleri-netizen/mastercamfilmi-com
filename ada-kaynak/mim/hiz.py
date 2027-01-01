@@ -66,4 +66,5 @@ open(O+'sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset
 for e,h in {'is-yeri-cam-filmi':'isyeri-cam-filmi'}.items():
   assert os.path.exists(O+h);os.makedirs(O+e);open(O+e+'/index.html','w').write(f'<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>İş yeri cam filmi | Ada Cam Filmi</title><link rel="canonical" href="{ALAN}/{h}/"><meta http-equiv="refresh" content="0;url=../{h}/"></head><body><a href="../{h}/">İş yeri cam filmi sayfasına git</a></body></html>')
 for x in('CNAME','robots.txt','404.html','.nojekyll'):shutil.copy(S+'uzak/'+x,O)
+open(O+'google72cfa6d64d70bbd7.html','w').write('google-site-verification: google72cfa6d64d70bbd7.html')  # Search Console dogrulama, silmeyin
 print(len(P_),'sayfa; css',len(c2),'font',[os.path.getsize(x) for x in glob.glob(O+'assets/font/*')])
