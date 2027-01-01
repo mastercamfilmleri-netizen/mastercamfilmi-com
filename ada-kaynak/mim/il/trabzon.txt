@@ -1,0 +1,137 @@
+@Trabzon|trabzon|Karadeniz|cam-korkuluklu-balkonlar
+T Trabzon Cam Filmi | Buzlu, Aynalı, Balkon ve Ofis Cam Filmi
+D Trabzon cam filmi: buzlu, aynalı, balkon ve ofis filmi. Ortahisar, Akçaabat, Yomra, Of için öneriler, uygulama ve kargo ile gönderim.
+H buzlu, aynalı, balkon ve ofis filmi uygulaması
+L Yokuşta üst üste dizilen apartmanlar, denize bakan balkon, yaylada küçük pansiyon. Camınızı gösterin, uygun filmi Trabzon’a kargolayalım.
+N Yamaçtan gelen bakış ve nem|Buzlu, aynalı
+K Giresun,Rize,Gümüşhane,Bayburt
+C Boztepe eteğinde daire|Üst sokaktan bakan kişi salonu zor seçer.|aynali
+C Beşirli’de sahil katı|Yürüyüş yolundaki kalabalık içeriyi görmez.|buzlu
+C Yomra’da yeni site balkonu|Açık günlerde parlama azalır, deniz görünür.|balkon
+C Uzungöl’de pansiyon banyosu|Işık girer, komşu bungalov içeriyi görmez.|buzlu
+? Trabzon’un hangi ilçelerine film geliyor?|Ortahisar, Akçaabat, Yomra, Arsin, Araklı, Sürmene, Of, Vakfıkebir, Beşikdüzü, Çarşıbaşı, Maçka, Tonya, Çaykara, Köprübaşı, Hayrat, Dernekpazarı, Düzköy ve Şalpazarı’na kargo çıkıyor.
+? Yokuştaki evde aşağı kat için ne önerirsiniz?|Bakış üst sokaktan geliyorsa camın alt yarısını kapatmak yetmez. Önce hangi yükseklikten görüldüğünüzü bulun. Sürekli gizlilik için camın tamamına yakın mat film gerekebilir.
+? Trabzon’da güneş filmi gerekli mi?|Her evde değil. Yılın büyük bölümü bulutlu geçtiği için güneşi azaltmak istemeyebilirsiniz. Batıya açık ve uzun süre parlayan bir cam varsa o cam ayrıca değerlendirilir.
+? Yayla evinde film kışın dayanır mı?|Ev ısıtılmıyorsa cam donup çözülür ve doğramadan su sızabilir. Filmden önce doğrama ve çatı suyu kontrol edilmelidir. Yalnız birkaç hafta kullanılan evde perde çoğu zaman yeterlidir.
+? Kargo köy adresine gelir mi?|Bu, kargo firmasının dağıtım alanına bağlıdır. Köy ya da yayla adresiniz varsa ilçe merkezindeki bir adresi veya şubeden teslimi baştan belirtin.
+? Uygulamayı siz mi yapıyorsunuz?|Trabzon’da biz uygulama yapmıyoruz; uygulama ekibimiz İstanbul’da. Filmi adresinize gönderiyoruz. Küçük camları kendiniz yapabilir, yüksek cephe için yerel uzman çağırabilirsiniz.
+# Trabzon’da cam filmi kararını yokuş belirler
+Trabzon düz bir şehir değildir. Deniz kıyısından birkaç dakika yukarı yürüdüğünüzde apartmanlar basamak basamak yükselir. Bir binanın beşinci katı, arkadaki sokağın kaldırımıyla aynı hizada olabilir. Yani “beşinci kattayım, beni kimse görmez” cümlesi burada her zaman doğru değildir.
+Bu yüzden film sormadan önce evinize dışarıdan bakın. Üst sokağa çıkın, kendi pencerenizi bulun ve salonda bir lamba yakılmasını isteyin. Koltuğu, televizyonu ve kapıyı seçebiliyor musunuz? Gördüğünüz kare, katalogdaki bütün renklerden daha çok bilgi verir.
+## Bakış yukarıdan geliyorsa
+Yukarıdan bakan kişi camın üst bölümünden içeri görür. Düz şehirde işe yarayan “alt yarıyı kapatalım” önerisi burada boşa çıkabilir. Camın ne kadarının kapanacağını bulmak için pencereye kâğıt asın ve üst sokaktan tekrar bakın. Kâğıdı indirip kaldırarak doğru yüksekliği belirleyin.
+! cam-korkuluklu-balkonlar|Cam korkuluklu balkonlar
+## Bakış aşağıdan geliyorsa
+Sahil yolundan yukarı bakan kişi tavanınızı ve duvarınızın üstünü görür, oturanı görmez. Bu durumda gizlilik için film almanız gerekmeyebilir. Pencereye yaklaşıp dışarı baktığınızda sizi görenler ise zaten siz istediğiniz için görür. Gereksiz kaplama, denizi kaybettirmekten başka sonuç vermez.
+## Bulut ve aydınlık
+Gökyüzünün günlerce kapalı kaldığı haftalar olur. Evin içi bu günlerde zaten loştur. Koyu bir film lambayı öğlen yaktırabilir. Trabzon’da film seçerken ilk ölçü, en bulutlu günde odanın hâlâ rahat kullanılabilmesidir. Örneği böyle bir günde deneyin.
+# Ortahisar, Beşirli ve Boztepe’de ev cam filmi
+## Meydan ve çevresi
+Meydan’a yakın apartmanlarda ev, büro ve muayenehane iç içedir. Karşı cephe yakın, sokak hareketlidir. Gündüz evde olanlar için [aynalı cam filmi](aynali-cam-filmi) düşünülebilir. Ancak kapalı günde içeride ışık yandığında etkisi zayıflar. Trabzon’da bu, kışın neredeyse her gün demektir.
+Bu sebeple merkezde sürekli gizlilik isteyenlere daha çok [buzlu cam filmi](buzlu-cam-filmi) anlatırız. Mat yüzey bulutlu ışığı odaya yayar ve lamba yansa da içeriyi gizler. Manzarası zaten karşı duvar olan bir pencerede kaybedeceğiniz görüntü de yoktur.
+## Beşirli ve sahil şeridi
+Sahil boyunca yürüyen kalabalık akşamüstü artar. Zemin ve birinci katta balkona çıkmak bile rahat olmayabilir. Camın alt bölümünü kapatıp üstten denizi görmek için oturma yüksekliği ölçülür. Koltuk alçaksa deniz çizgisi daha yukarıda kalır ve bant için daha çok yer açılır.
+## Boztepe yamacı
+Manzaranın en geniş olduğu yerdir. Aşağıda deniz, yukarıda yeni evler vardır. Ön cepheyi açık bırakıp üst sokağa bakan arka odaları ele almak doğru sıradır. Arka odada çoğu zaman yatak odası ve banyo bulunur; gizlilik ihtiyacı da tam oradadır.
+## Kalkınma ve üniversite çevresi
+Öğrencilerin yoğun olduğu binalarda kısa süreli kiracı çoktur. Ev sahibinin izni olmadan kalıcı ürün yapıştırmayın. Kiracı yalnız bir yıl kalacaksa kalın tül ve perde yeterli olabilir. Ev sahibi ise banyo ile giriş camına bir kez film yaptırıp uzun süre kullanabilir.
+#### Sis bastığında
+Sis odanın içini daha görünür yapmaz ama camın dışını beyaz bir perde gibi aydınlatır. Böyle bir günde çekilen fotoğraf filmin gerçek görünüşünü göstermez. Örneğin fotoğrafını sis dağıldıktan sonra yeniden çekin.
+# Balkon, teras ve cam korkuluk
+## Denize bakan kapalı balkon
+Balkon burada yağmurdan korunarak oturmak için kapatılır. Yılın çoğunda güneş aranır, şikâyet edilmez. Yazın birkaç hafta yoğun parlama varsa önce panelleri açın. Sorun sürüyorsa [balkon cam filmi](balkon-cam-filmi) yalnız güneş alan iki panel için düşünülebilir.
+## Yan balkonla aramızda
+Bitişik balkonlarda komşunun çay masası bir metre ötededir. Araya mat filmli tek bir cam panel koymak iki aileyi de rahatlatır. Bütün balkonu kapatmaya gerek kalmaz. Komşunuzla önceden konuşun; cam ortaksa onun da onayı gerekir.
+## Yağmurla yaşayan ray
+Sağanakta su raydan içeri taşıyorsa filmden önce tahliye açılmalıdır. Karadeniz yağmuru yana doğru da vurur. Camın iç yüzünü bile ıslatan bir doğrama film için uygun yer değildir. Conta değişimi küçük bir masrafla hem suyu hem rüzgârı azaltır.
+! mavi-banyo-buzlu-cam|Buzlu camlı banyo
+# Yomra, Akçaabat, Of ve yayla yolu
+## Yomra ve Arsin
+Yeni siteler sahile ve yamaca birlikte yayılıyor. Geniş salon camı, açık mutfak ve cam korkuluk aynı dairede bulunur. Taşınmadan önce yönetimin dış görünüş kuralını öğrenin. Arsin’deki sanayi bölgesinde ise camlı ofis ve toz konusu öne çıkar.
+## Akçaabat
+Köftecilerin bulunduğu sahil yolunda restoran camı hem manzara hem tabela taşır. Cam kenarındaki masa akşam güneşinde zorlanıyorsa saatini not edin. Yarım saatlik bir sorun için camı koyulaştırmak yerine hareketli stor kullanın. Orta Mahalle’nin eski evlerinde dış görünüm korunmalıdır.
+## Of, Sürmene ve Araklı
+Çay bahçeleri arasındaki evlerde komşu, bahçeden geçerken içeri bakabilir. Yola ya da patikaya bakan tek cam yeterli olabilir. Yurt dışında yaşayan ailelerin yazın geldiği evlerde uygulama tarihini izin dönemine değil, gelmeden önceki haftaya ayarlamak rahatlık sağlar.
+## Maçka ve Sümela yolu
+Vadi dar ve ormanlıktır, güneş geç gelir erken gider. Konaklama yerlerinde kimse ışığı azaltmak istemez. Dere kenarındaki bungalovlarda asıl soru, karşı bungalovdan banyonun görünmesidir. Küçük bir mat parça bu sorunu çözer ve odanın geri kalanı ormana açık kalır.
+## Çaykara ve Uzungöl
+Göl çevresinde otel ve pansiyonlar birbirine yakındır. Misafir gölü görmek için pencereyi açar, karşı odadaki kişi de onu görür. Göle bakan camda açık ton, yan odaya bakan camda mat yüzey ayrı ayrı düşünülür. Sürekli nemli ahşap doğramada yapışma yüzeyini önce küçük bir köşede deneyin.
+## Tonya, Düzköy ve Şalpazarı
+Yaylaya çıkan ailelerin evi aylarca boş kalır. Boş evde gizlilik değil, su sızıntısı ve küf önemlidir. Bahar geldiğinde pencereyi açıp kurutun, filmi bundan sonra düşünün. Tek bir banyo camı için ilçe merkezinden teslim almak yeterli ve hesaplı olur.
+# Trabzon’da iş yeri, ofis ve mağaza
+## Uzun Sokak ve Kunduracılar
+Dar ve kalabalık çarşıda vitrin gölgede kalır, lambalar gün boyu yanar. Burada güneş filmi vitrini söndürür. Depo kapısı ya da soyunma bölümü için mat film ayrı düşünülür. Kuyumcu bileziği, kazaziye işi ve tekstil ışıkla satılır; ana cama dokunmayın.
+## Avukat ve muhasebe bürosu
+Üst katlardaki bürolarda pencere karşı binaya değil, bazen arka yokuşun kaldırımına bakar. Yoldan geçen biri masanızdaki dosyayı görebilir. [Ofis cam filmi](ofis-cam-filmi) ile alt ya da üst bölümden hangisinin kapanacağını yokuşun yönü belirler. Masayı çevirmek de mümkünse önce onu deneyin.
+## Liman, havalimanı ve turizm ofisi
+Yurt dışından gelen misafirle çalışan acentelerde kapı camındaki yazı birkaç dilde hazırlanabilir. [Kumlama cam filmi](kumlama-cam-filmi) ile yazılan metni o dili bilen birine okutun. Arapça yazının yönü ve harflerin birleşimi çizimde bozulabilir. Kesimden önce onay almak şarttır.
+## Kafe ve çay evi
+Yağmurlu günde cam kenarı en çok istenen yerdir, çünkü insanlar yağmuru izlemek ister. Bu camı kapatmak işletmenin en iyi masasını alır. Tuvalet koridoru, mutfak geçişi ya da bulaşık bölümü görünüyorsa yalnız onları gizleyin. Ana cam açık ve temiz kalsın.
+# Trabzon buzlu, aynalı ve güneş kontrol cam filmi uygulaması
+## Trabzon buzlu cam filmi uygulaması
+En sık kullanılan yer banyo, kapı ve yokuşa bakan alt kat camıdır. Mat yüzeyin açık tonunu seçmek gün ışığını korur. Kapının iki yanındaki sabit camları da listeye ekleyin. Çizgiyi belirlerken hem aşağıdaki hem yukarıdaki sokaktan bakmak bu şehre özgü bir zorunluluktur.
+## Trabzon aynalı cam filmi uygulaması
+Güneşli bir günde çok iyi görünen örnek, üç gün sonra bulut gelince başka davranır. Kararı iki havada da gördükten sonra verin. [Gece görünüp görünmediğini](aynali-cam-filmi-gece-gosterir-mi) anlatan yazımızda ışık farkının nasıl çalıştığı sade dille yer alıyor.
+## Trabzon güneş kontrol cam filmi uygulaması
+Batıya açık, denizden yansıma alan salonlarda düşünülebilir. En açık tonla başlamak burada iyi bir kuraldır. Isıtma süresi uzun olduğu için kış güneşini fazla azaltmak istemezsiniz. Odada çiçek yetiştiriyorsanız bitkinin yerini de bu hesaba katın.
+## Trabzon kumlama cam filmi uygulaması
+Nemli kapı önünde ince harfler daha çabuk yıpranır. Yazıyı biraz kalın ve sade seçin. Kapının ıslak elle itilen bölümüne desen gelmesin. Uzaktan okunması gereken tek şey firma adıysa diğer bilgileri küçük bir tabelaya taşıyın.
+! cam-balkon-manzarali|Manzaralı cam balkon
+# Nemli ve yağmurlu şehirde uygulama
+## Kuru gün beklemek
+Hava durumunda yağışsız en az bir gün arayın. Sabah sis varsa öğleni bekleyin. Cam kenarındaki contaya parmağınızla bastırın; su çıkıyorsa o gün başlamayın. Acele edilen uygulamada köşe altında kalan nem, sonraki haftalarda kenarı kaldırabilir.
+## Odanın nemini düşürmek
+Uygulama öncesinde çamaşırı başka yere alın, çaydanlığı kaynatmayın ve kısa bir havalandırma yapın. Nem alma cihazınız varsa bir saat çalıştırın. Cam kenarı kâğıt havluyu ıslatmıyorsa yüzey hazırdır. Bu hazırlık uygulamanın kendisinden uzun sürebilir ve buna değer.
+## Kururken
+Birkaç hafta boyunca küçük su kabarcıkları görebilirsiniz. Üzerlerine tırnakla bastırmayın. Ev düzenli ısınıyorsa kendiliğinden küçülürler. Büyüyen, içinde koyu nokta olan ya da kenara doğru ilerleyen kabarcığın fotoğrafını gönderin.
+#### Küçük parçayla başlayın
+İlk denemeyi banyo penceresi gibi az görünen bir yerde yapın. Nemli havanın size ne kadar çalışma süresi verdiğini görürsünüz. Salon camına geçtiğinizde eliniz suyun miktarına alışmış olur.
+# Üç Trabzon örneği
+Burada anlatılanlar örnektir, gerçek kişi ya da iş kaydı değildir.
+## Dördüncü kat, ama kaldırım hizasında
+Aile dördüncü katta oturuyor, arka odaları üst sokağın kaldırımına üç metre uzakta. Güneş filmi sormuşlar, fakat asıl sorun yürüyenlerin bakışı. Arka odaların camı için mat film, ön salon için hiçbir şey önerilmez. Deniz manzarası olduğu gibi kalır.
+## Sahilde küçük kafe
+İşletmeci camın tamamını koyulaştırmak istiyor, çünkü temmuzda iki masa boş kalıyor. Yılın geri kalanında aynı masalar dolu. İki masanın üstüne hareketli stor takılır. Film için ayrılan bütçe kapı girişindeki rüzgârlığa gider. Müşteri kışın da oturmaya devam eder.
+## Yayla pansiyonu
+Yedi odalı pansiyonda yalnız iki banyo birbirini görüyor. İki küçük cam ölçülür, toplam alan bir metrekareyi bulmaz. Sipariş aynı işletmenin kahvaltı salonundaki kapı camıyla birleştirilir. Böylece tek kargoyla üç ihtiyaç karşılanır.
+# Trabzon için ölçü, fiyat ve kargo
+## Küçük sipariş verirken
+Kargo ücretini alıcı ödediği için tek bir küçük cam için bedel, filmden daha çok hissedilebilir. Evdeki diğer küçük camları da aynı listeye ekleyin. Komşu ya da akrabayla ortak sipariş verirken her adresin parçasını ayrı numaralandırın. [Metraj hesaplama](#metraj) bölümü birden fazla ölçüyü tek seferde toplar.
+## Adres tarifi
+Yokuşlu sokaklarda bina numarası ile giriş kapısı farklı yollarda olabilir. Kuryenin hangi sokaktan geleceğini ve asansör bulunup bulunmadığını yazın. Yağmurda uzun kartonu merdivenden taşımak zordur. Evde olacağınız saat aralığını belirtmek iki taraf için de kolaylık sağlar.
+## Islak kutu
+Kutunun dışı ıslak geldiyse önce fotoğraf çekin, sonra açın. İç kılıf kuruysa film büyük olasılıkla zarar görmemiştir. Ruloyu sobanın ya da peteğin yanına koymayın. Oda sıcaklığında yatay bekletin ve uygulamadan önce uçlarını kontrol edin.
+# Trabzon evlerinde oda oda öneriler
+## Salon
+Deniz gören salonda ilk iş koltuğun yerini belirlemektir. Manzarayı yandan gören koltuk hem parlamayı azaltır hem televizyonu rahat izletir. Film bu düzenden sonra konuşulur. Salonun ikinci penceresi yokuşa bakıyorsa o cam için ayrı karar verin; iki pencere aynı odada diye aynı ürünü istemek zorunda değildir.
+Kuzeye bakan salonda güneş filmi istemeden önce bir kez daha düşünün. Kuzey ışığı gözü yormaz ve odayı eşit aydınlatır. Parlaklık denizden geliyorsa açık tül yeterli olabilir. [Ev cam filmi](ev-cam-filmi) sayfasında odaların yönüne göre başka örnekler bulabilirsiniz.
+## Mutfak
+Hamsi kızartılan, lahana kaynatılan mutfakta yağ ve buhar cama yerleşir. Filmli camı da bu kir kaplar ve temizlenmesi gerekir. Ocağın hemen yanındaki camı film için uygun saymadan önce sıcaklığını gözleyin. Karşı binaya bakan küçük kanatta mat film, hiç açılmayan tülün yerini alır.
+## Yatak odası
+Arka sokağa bakan yatak odasında lamba açılınca içerisi sahne gibi görünür. Gece gizliliği için mat yüzey ya da kalın perde seçilir. Aynalı film bu saatte işe yaramaz. Sabah ezanından önce kalkan, ışığı erken yakan evlerde bu ayrım daha da önemlidir.
+## Banyo ve aydınlık
+Yamaçtaki binalarda banyo penceresi bazen toprağa ya da istinat duvarına bakar. Oradan kimse geçmiyorsa film gerekmez. Duvarın üstünde yol varsa durum değişir. Pencereyi açıp yukarı bakın; gökyüzünden başka şey görüyorsanız birisi de sizi görebilir.
+#### Küf kokusu alıyorsanız
+Banyoda sürekli küf kokusu varsa filmi bekletin. Havalandırma çalışmıyor ya da duvar su alıyor olabilir. Yeni film bu sorunu örtmez, yalnız görünmesini geciktirir.
+# Trabzon’da otel, yurt, okul ve sağlık yapısı
+## Yaz sezonuna hazırlanan otel
+Yaylalara gelen kalabalık haziranla birlikte artar. Uygulamayı mayıs sonuna bırakmayın. Her oda tipinden birini seçip kapıyı kapatın, banyo ışığını yakın ve karşı odadan bakın. Misafirin yaşayacağı görüntü budur. Mahremiyete önem veren ailelerin bu konuyu sıkça sorduğunu da göz önünde tutun.
+## Yurt
+Karşılıklı bloklarda öğrenciler birbirinin odasını görür. Her odaya ayrı perde almak ile camın alt bölümünü kaplamak arasında hesap yapın. Perde yıkanır, sökülür, kaybolur; film ise kira değişse de kalır. Yangın çıkışı ve havalandırma kanadı açık bırakılmalıdır.
+## Okul ve kurs
+Yokuşun altındaki sınıfın penceresi kaldırımla aynı hizada olabilir. Geçen çocuklar camı tıklatıyorsa dikkat dağılır. Oturma hizasını değil, kaldırımdakinin göz hizasını kapatmak gerekir. Bulutlu günde sınıfın karanlık kalmaması için üst bölümü açık bırakın.
+## Muayenehane
+Merkezdeki eski binalarda bekleme salonu dardır, koltuk cama çok yakındır. Hastanın yüzü yerine yalnız gölgesi görünüyorsa amaç gerçekleşmiştir. Muayene odasında hekimin doğal ışığa ihtiyacı sorulur. Kapı camı, ara bölme ve dış pencere üç ayrı satır olarak yazılır.
+# Trabzon’da filmli camın ömrünü uzatmak
+Nemin yüksek olduğu evde en zayıf nokta alt kenardır. Sabahları camın dibinde su görüyorsanız yumuşak bezle alın ve pencereyi birkaç dakika açın. Her gün tekrarlanan bu iki dakika, kenarın yıllarca yerinde kalmasına yardımcı olur.
+## Dış yüzde yosun ve kir
+Gölgede kalan cephede çerçeve ve conta yeşerebilir. Dışarıyı yıkarken suyu çerçevenin içine doğru sıkmayın. Yumuşak fırça ile conta çevresini temizleyin. İç filmin kenarına su yürüyorsa temizlikten önce su alan noktayı bulmak gerekir.
+## Karadeniz yazında toz
+Kuru geçen kısa dönemde inşaat ve yol tozu cama konar. İlk yağmurla birlikte çamur izine döner. Bu iz dışarıdadır ve filmle ilgisi yoktur. İçeriden silmeye çalışmak gereksiz yere filmi yıpratır. Önce parmağınızla hangi yüzde olduğunu anlayın.
+## Evden uzun süre ayrılırken
+Yurt dışına ya da yaylaya gidecekseniz peteği tamamen kapatmak yerine düşük ayarda bırakın. Perdeyi cama yapışık değil, biraz açık tutun ki hava dolaşsın. Döndüğünüzde önce pencereleri açın, sonra camı temizleyin. Nemli yüzeyi sert ovmak kenarı kaldırabilir.
+# Trabzon’da film almamanız gereken durumlar
+Cam çatlaksa, doğrama su alıyorsa ya da bina yakında dış cephe yalıtımı görecekse beklemek en doğrusudur. Cephe işinde iskele, harç ve matkap tozu bütün pencereleri etkiler. Yalıtım sonrası denizlikler değişir, cam ölçüsü bile birkaç santimetre oynayabilir.
+Komşu arsada inşaat başlamışsa bakış ve ışık tamamen değişebilir. Bugün açık olan cephe bir yıl sonra duvara bakabilir. Acil bir gizlilik sorunu yoksa binanın yükselmesini bekleyin. Geçici olarak perde kullanmak, bir yıl içinde gereksizleşecek bir filmden daha mantıklıdır.
+# Trabzon’daki camınızı anlatın
+Kaçıncı katta olduğunuzdan çok, hangi sokaktan göründüğünüzü yazın. Mümkünse üst yoldan pencerenize bakan bir fotoğraf ekleyin. Gereken yüksekliği ve filmi birlikte bulup paketinizi hazırlayalım. Karadeniz’in diğer illeri [kargo ile gönderim](kargo-ile-gonderim) sayfasında yer alıyor.
