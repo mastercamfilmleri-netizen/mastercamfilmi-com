@@ -41,3 +41,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Aynalı görseli kullanıcı isteğiyle bulutları yansıtan modern plazaya çevrildi (aynali-cam-filmi-plaza).
 - Aynalı görseli 'yapay durdu' denince doğal renkli gerçek plaza fotoğrafına çevrildi (aynali-cam-filmi-is-merkezi).
 - Aynalı görseli kullanıcının gönderdiği görselle değişti (aynali-cam-filmi-uygulamasi).
+- Hız: yazı tipi yalnızca kullanılan kalınlık/genişlik aralığına indirildi (53 KB -> 34 KB, hiz.py), ana görsel hafifletildi. Ana sayfa mobil 100. Lighthouse'u tek tek çalıştırın; paralel ölçüm 98-99 gösterebilir.

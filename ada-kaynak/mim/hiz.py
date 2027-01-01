@@ -2,6 +2,7 @@
 import re,os,glob,shutil,json
 from concurrent.futures import ThreadPoolExecutor
 from fontTools import subset
+from fontTools.varLib import instancer
 from fontTools.ttLib import TTFont
 from PIL import Image,ImageOps
 S='/tmp/claude-0/s/583914717325/scratchpad/';G=S+'ada-site2/';O=S+'ada-son/';ALAN='https://adacamfilmi.com';GEN=[200,360,480,660,860,1100]
@@ -14,7 +15,7 @@ def kc(n):
   i=Image.open(S+'g/'+n+'.webp').convert('RGB');w,h=i.size
   for x in gn(n):
     p=FX+f'{n}-{x}.webp'
-    if not os.path.exists(p):(i if x==w else i.resize((x,round(h*x/w)),Image.LANCZOS)).save(p,quality=60,method=6)
+    if not os.path.exists(p):(i if x==w else i.resize((x,round(h*x/w)),Image.LANCZOS)).save(p,quality=46 if n=='gunesli-cam-cepheli-bina' and x<800 else 60,method=6)
     shutil.copy(p,O+'assets/img/')
   p=FX+n+'.jpg'
   if not os.path.exists(p):ImageOps.fit(i,(1200,630),Image.LANCZOS).save(p,quality=80,optimize=True,progressive=True)
@@ -25,7 +26,7 @@ css=open(G+'assets/ada.css').read();fc=''
 for x,ur in(('latin','U+0-FF,U+131,U+2010-2030'),('latin-ext','U+100-130,U+132-17F,U+20BA')):
   f0=TTFont(S+'mim/'+x+'.woff2');c=[a for a in CH if ord(a) in f0.getBestCmap()]
   if x=='latin-ext':c=[a for a in c if ord(a)>255 and a!='ı']
-  o=subset.Options();o.flavor='woff2';o.layout_features=['kern','mark','mkmk','ccmp','locl'];o.hinting=False;s_=subset.Subsetter(o);s_.populate(text=''.join(c));s_.subset(f0);f0.flavor='woff2';f0.save(O+f'assets/font/{x}.woff2')
+  o=subset.Options();o.flavor='woff2';o.layout_features=['kern','mark','mkmk','ccmp','locl'];o.hinting=False;s_=subset.Subsetter(o);s_.populate(text=''.join(c));s_.subset(f0);f0=instancer.instantiateVariableFont(f0,{'wght':(400,400,700),'wdth':(100,100,125)});f0.flavor='woff2';f0.save(O+f'assets/font/{x}.woff2')
   if x=='latin' and 'ı' not in c:raise SystemExit('ı latin icinde yok')
   fc+=f"@font-face{{font-family:Archivo;font-weight:400 700;font-stretch:100% 125%;font-display:swap;src:url(@assets/font/{x}.woff2) format('woff2');unicode-range:{ur}}}"
 fc+="@font-face{font-family:Yedek;src:local('Arial');size-adjust:101%}"
