@@ -23,7 +23,7 @@ Kitaplığı pencerenin karşısına değil, yanındaki duvara kurun. Aynı oda 
 ### Renk örneğini saklayın
 Yeni koltuktan kalan küçük kumaş parçasını atmayın. Zarfa koyup üzerine tarih yazın ve çekmecede tutun. Birkaç yıl sonra koltuğun yanına getirdiğinizde değişimi kendi gözünüzle ölçersiniz. Film yaptırdıysanız bu parça, yavaşlamanın size yetip yetmediğini de gösterir.
 @+gunes-kontrol-filminde-ton-secimi
-# Mevsim değişince aynı ton nasıl görünür?
+# Mevsim değişince aynı film tonu nasıl görünür?
 Temmuzda rahatlatan cam, aralıkta size kapalı hava hissi verebilir. Film mevsime göre açılıp koyulmaz. Kışın güneşin odanın içine daha derin girdiğini ve gün ışığının kısa sürdüğünü düşünün. Örneği yalnızca yazın denediyseniz kış fotoğraflarınıza bakın. Gündüz lambayı ne sıklıkta yaktığınız size iyi bir ipucu verir.
 ## Yaprağını döken ağaç
 Pencerenin önündeki ağaç yazın gölge, kışın güneş verir. Bu düzen zaten iyi çalışıyorsa açık bir ürün bile gereksiz olabilir. Yaprakların olmadığı aylarda güneş gözünüzü alıyorsa hareketli bir perde daha uygundur. Ağacın kesilmesi ya da budanması planlanıyorsa kararı ondan sonraya bırakın.
@@ -32,7 +32,7 @@ Karla kaplı teras ya da ıslak çatı, güneşi aşağıdan yukarıya yollar. B
 ### Yaz saati, kış saati
 Çalıştığınız saat aynı kalsa bile güneşin yeri değişir. Mart ve ekim aylarında batı camını yeniden izleyin. Bahar sonunda sizi yoran ışık, sonbaharda daha erken bir saatte gelebilir. İki mevsimin notu yan yana geldiğinde ton kararı çok daha sağlam olur.
 @+kumlama-logo-icin-dosya-hazirlama
-# Mevcut logonuz camda çalışmıyorsa ne yapmalı?
+# Logonuz cam filmine uymuyorsa ne yapmalı?
 Bazı logolar renkleriyle tanınır. Renk kalkınca geriye anlamsız bir leke kalabilir. Logonuzu siyah beyaz bastırıp tanımayan birine gösterin. Firma adını okuyabiliyorsa camda da büyük ihtimalle okunur. Okuyamıyorsa tek renkli bir sürüm hazırlatmak, filmi daha büyük kestirmekten daha doğru olur.
 ## Geçişli renkler
 Maviden yeşile dönen bir daire kumlama filmde tek bir mat alana dönüşür. Dairenin içindeki çizgi de kaybolabilir. Çizgiyi boşluk olarak bırakmak şekli geri getirir. Renk mutlaka kalsın istiyorsanız baskılı film sorun. Kumlama ile baskının aynı camda nasıl duracağını küçük bir örnekte görmeden karar vermeyin.

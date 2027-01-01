@@ -1,6 +1,6 @@
 # metin ici linkler: her sayfada her hizmete en cok bir kez, toplam en cok 6
 KL=[(r'içeriyi göstermeyen (?:cam )?film\w*','iceriyi-gostermeyen'),(r'güneş kontrol (?:cam )?film\w*','gunes-kontrol'),(r'aynalı (?:cam )?film\w*','aynali'),(r'buzlu (?:cam )?film\w*|buzlu bant\w*','buzlu'),(r'kumlama (?:cam )?film\w*|kumlama (?:şerit|logo)\w*','kumlama'),(r'dekoratif (?:cam )?film\w*','dekoratif'),(r'cam balkon\w*','balkon'),(r'toplantı oda\w*','ofis'),(r'vitrin\w*','isyeri'),(r'yatak odası\w*','ev'),(r'cam cephe\w*','bina')]
-KLX=KL+[(r'metraj hesaplama\w*','#metraj'),(r'500 TL \+ KDV’den başlar','#fiyatlar'),(r'mat (?:film|yüzey)\w*','buzlu'),(r'güneş film\w*','gunes-kontrol'),(r'(?:mat )?desen\w*','dekoratif'),(r'logo\w*','kumlama'),(r'(?:mağaza|dükkân|iş yeri)\w*','isyeri'),(r'balkon\w*','balkon'),(r'ofis\w*','ofis'),(r'(?:apartman|plaza|cephe)\w*','bina'),(r'gizlilik\w*','iceriyi-gostermeyen'),(r'(?:salon|banyo)\w*','ev'),(r'ton(?:u|lu)? seç\w*','gunes-kontrol-filminde-ton-secimi/'),(r'solma\w*','esyalar-neden-solar/')]
+KLX=[(r'gece (?:testi|gizliliğ|görünürlüğ)\w*|ışık fark\w*','aynali-cam-filmi-gece-gosterir-mi/'),(r'(?:orta|mat) bant\w*|tam kaplama\w*','buzlu-cam-ofis-bant-mi-tam-kaplama-mi/'),(r'vektör\w*|(?:çizim|logo) dosya\w*','kumlama-logo-icin-dosya-hazirlama/'),(r'çift cam\w*|low-e cam\w*|kaplamalı cam\w*|cam tipi\w*','cam-filmi-nedir/'),(r'ışık geçirgen\w*|koyu (?:film|ton)\w*','gunes-kontrol-filminde-ton-secimi/'),(r'kumaş\w* sol\w*|rengi sol\w*','esyalar-neden-solar/')]+KL+[(r'metraj hesaplama\w*','#metraj'),(r'500 TL \+ KDV’den başlar','#fiyatlar'),(r'mat (?:film|yüzey)\w*','buzlu'),(r'güneş film\w*','gunes-kontrol'),(r'(?:mat )?desen\w*','dekoratif'),(r'logo\w*','kumlama'),(r'(?:mağaza|dükkân|iş yeri)\w*','isyeri'),(r'balkon\w*','balkon'),(r'ofis\w*','ofis'),(r'(?:apartman|plaza|cephe)\w*','bina'),(r'gizlilik\w*','iceriyi-gostermeyen'),(r'(?:salon|banyo)\w*','ev'),(r'ton(?:u|lu)? seç\w*','gunes-kontrol-filminde-ton-secimi/'),(r'solma\w*','esyalar-neden-solar/')]
 def iclink(t,self,d,mx=6,KL=KL):
   var=set();say=0
   def par(m):
@@ -34,7 +34,7 @@ for s in ['']+[h['s'] for h in HZ]+EK:
   elif s=='iletisim':continue
   else:
     me=s[:-10] if s.endswith('-cam-filmi') else None
-    i=t.index('<article>');j=t.index('</article>',i);a,n=iclink(t[i:j],me or (s+'/' if s in BB else None),d,14 if me or s in BB else 6,KLX if me or s in BB else KL);t=t[:i]+a+t[j:]
+    i=t.index('<article>');j=t.index('</article>',i);a,n=iclink(t[i:j],me or (s+'/' if s in BB else None),d,18 if me or s in BB else 6,KLX if me or s in BB else KL);t=t[:i]+a+t[j:]
     if me:
       kt='<div><h3>Birlikte düşünün</h3><ul>'+''.join(f'<li>{ic("ok")}<a href="{d}{x}-cam-filmi/">{AD_[x]}</a></li>' for x in BD[me].split())+'</ul></div>'
       i=t.index('</aside>');t=t[:i]+kt+t[i:]

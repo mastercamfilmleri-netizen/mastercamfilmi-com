@@ -22,3 +22,8 @@ Yayın: `bash yayinla.sh "mesaj"`.
 ## Bekleyen
 - Yayınlandı (1 Ocak 2027): ana sayfa Google başlığı ve açıklaması, telefonda hizmetler alt alta, 6 blog yazısı 2000+ kelime (`mim/bloguzun/`, `mim/blogs.py`).
 - HTTPS sertifikası çıkınca kontrol ve "Enforce HTTPS".
+
+## 2027-01-01: iç link ve SEO denetimi
+- `mim/seo.py` (kur4.py sonunda çalışır): ilçelere dengeli link (her ilçe 7-9 kutu linki), okuma önerileri, ana sayfadaki tekrar blog metinlerinin kaldırılması, görsel açıklamaları, FAQPage/ItemList/Blog verisi, yayın ve değişim tarihi.
+- `mim/tarih.json`: sitemap `lastmod` kaynağı; yalnızca sayfa metni değişince yenilenir. Silmeyin.
+- `denet.py`: iç link ve başlık denetimi.

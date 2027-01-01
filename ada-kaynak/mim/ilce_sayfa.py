@@ -11,7 +11,7 @@ for no,x in enumerate(sorted(ILCE,key=lambda x:(AVR+AND_).index(x['a']))):
       if g[0] not in [z[0] for z in hav]:hav.append(g)
   k=no%len(hav);hav=hav[k:]+hav[:k];hero=hav[0];ft=hav[1:4]
   mt=uzun_ilce(x,ft)
-  mt,n=iclink(mt,None,'@',14,KLX);say_+=n
+  mt,n=iclink(mt,None,'@',18,KLX);say_+=n
   kn=''.join(f'<div><dt>{p}</dt><dd>{q}</dd></div>' for p,q in zip(['Yaka','Yapılar','Sık görülen istek','m² fiyatı'],[x['y']+' Yakası',x['n'][0],x['n'][1],TABAN+'’den başlar']))
   cs=''.join(f'<li><h3>{p}</h3><p>{q}</p><a href="@{l}-cam-filmi/">{HS[l]["a"]} cam filmi</a></li>' for p,q,l in x['c'])
   dg=''.join(f'<a href="@{h["s"]}/">{im(h["g"],"")}<span>{h["a"]} cam filmi</span></a>' for h in HZ)

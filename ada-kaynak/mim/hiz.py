@@ -32,7 +32,7 @@ fc+="@font-face{font-family:Yedek;src:local('Arial');size-adjust:101%}"
 css=re.sub(r'@font-face\s*\{.*?\}','',css,flags=re.S);css=re.sub(r'/\*.*?\*/','',css,flags=re.S)
 css=css.replace('Archivo,sans-serif','Archivo,Yedek,sans-serif')+EK_CSS if 'EK_CSS' in globals() else css.replace('Archivo,sans-serif','Archivo,Yedek,sans-serif')
 c2=re.sub(r'\s+',' ',fc+css);c2=re.sub(r'\s*([{};,])\s*',r'\1',c2);c2=re.sub(r';}','}',c2).strip();os.remove(O+'assets/ada.css')
-SM=[]
+SM=[];TAR=json.load(open(S+'mim/tarih.json'))
 for p,t in zip(P_,T_):
   r=os.path.relpath(p,O)[:-10];d='../' if r else '';u=f'{ALAN}/{r}'
   i=t.index('<main');kes=t.index('</section>',i);kes=kes if '<img' in t[i:kes] or r in('hizmetler/','blog/')else t.index('>',t.index('<img',i))+1 if r=='uygulamalar/' else kes;ilk=[1]
@@ -41,6 +41,7 @@ for p,t in zip(P_,T_):
     sz='(max-width:700px) 46vw,84px' if t.rfind('class="dg"',0,m.start())>t.rfind('</section>',0,m.start()) else '(max-width:1000px) calc(100vw - 40px),'+('570px' if hero else '690px' if t[:m.start()].endswith('<figure class="ar">') else '390px')
     if not hero and 'class="bl"' in t[max(0,t.rfind('<section',0,m.start())):m.start()]:sz='(max-width:700px) 80vw,(max-width:1000px) calc(100vw - 40px),390px'
     if '<div class="gx"' in t[max(0,t.rfind('<section',0,m.start())):m.start()]:sz='(max-width:1000px) 46vw,390px'
+    if 0:pass
     y=f'<img src="{d}assets/img/{n}-{next((x for x in L if x>=560),L[-1])}.webp" srcset="'+','.join(f'{d}assets/img/{n}-{x}.webp {x}w' for x in L)+f'" sizes="{sz}" alt="{re.search(chr(97)+"lt=.([^"+chr(34)+"]*)",q)[1]}" width="{w}" height="{h}"'
     if hero:ilk[0]=0;ilk.append((n,re.search('srcset="([^"]*)',y)[1],sz));return y+' fetchpriority="high">'
     return y+' loading="lazy" decoding="async">'
@@ -59,7 +60,7 @@ for p,t in zip(P_,T_):
   for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>',t,re.S):json.loads(x)
   open(p,'w').write(t)
   im_=[jp]+[f'{ALAN}/assets/img/{n}-{gn(n)[-1]}.webp' for n in list(dict.fromkeys(re.findall(r'<img src="[^"]*?img/([\w-]+?)-\d+\.webp',t[t.index('<main'):t.index('</main>')])))[:6]]
-  SM.append(f'<url><loc>{u}</loc>'+''.join(f'<image:image><image:loc>{x}</image:loc></image:image>' for x in im_)+'</url>')
+  SM.append(f'<url><loc>{u}</loc><lastmod>{TAR[r][1]}</lastmod>'+''.join(f'<image:image><image:loc>{x}</image:loc></image:image>' for x in im_)+'</url>')
 open(O+'sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+'\n'.join(SM)+'\n</urlset>\n')
 for e,h in {'is-yeri-cam-filmi':'isyeri-cam-filmi'}.items():
   assert os.path.exists(O+h);os.makedirs(O+e);open(O+e+'/index.html','w').write(f'<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>İş yeri cam filmi | Ada Cam Filmi</title><link rel="canonical" href="{ALAN}/{h}/"><meta http-equiv="refresh" content="0;url=../{h}/"></head><body><a href="../{h}/">İş yeri cam filmi sayfasına git</a></body></html>')
