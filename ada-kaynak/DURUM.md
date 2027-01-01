@@ -53,3 +53,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Fiyatlar geldi: kargo.py KTUR (m² + rulo). İl ve kargo sayfalarında metraj hesaplama var, sonuç "Kargo ile almak istiyorum" ile WhatsApp'a gidiyor (denetim: kmt.js). Sorulacak: 300 TL ve 10.000 TL'ye KDV dahil mi, kargo ücretini kim öder, 8.000 TL rulonun ölçüsü.
 - Yazılan 9 il: İzmir, Bursa, Denizli, Ankara, Antalya, Konya, Adana, Mersin, Kocaeli. Kalan 71.
 - Kargo ücretini müşteri öder (kullanıcı söyledi, tabloya ve sorulara yazıldı).
+- YAYIN İZNİ: Kullanıcı bu iş için "hazırladıktan sonra direkt yayınla ve bana haber ver" dedi. 80 il bitip testler geçince yayınla, canlıyı kontrol et, haber ver, üç fiyat sorusunu (KDV, rulo ölçüleri) hatırlat.
