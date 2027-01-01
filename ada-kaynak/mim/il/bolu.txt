@@ -1,0 +1,137 @@
+@Bolu|bolu|Karadeniz|cam-temizligi-cekcek
+T Bolu Cam Filmi | Otel, Dağ Evi, Aynalı, Buzlu ve Ofis Filmi
+D Bolu cam filmi: otel, dağ evi, aynalı, buzlu ve ofis film. Merkez, Gerede, Mudurnu, Abant, Kartalkaya için montaj ve kargo ile gönderim.
+H otel, dağ evi, aynalı, buzlu ve ofis filmi uygulaması
+L Abant yolunda otel, Gerede’de mağaza, merkezde üniversite çevresinde daire. Camınızı anlatın; filmi Bolu’ya gönderelim ya da montajını yapalım.
+N Dağ otelleri ve karlı kış|Buzlu, aynalı
+K Düzce,Sakarya,Zonguldak,Karabük,Çankırı,Ankara,Bilecik,Eskişehir
+C Kartalkaya’da otel odası|Banyo bölmesi gölge göstermeden ışık alır.|buzlu
+C Merkezde avukatlık bürosu|Dosyalar karşı kaldırımdan seçilmez.|ofis
+C İzzet Baysal Caddesi’nde daire|Gündüz karşı pencereler içeriyi zor görür.|aynali
+C Gerede’de deri mağazası|Güneşli rafta renk daha yavaş değişir.|gunes-kontrol
+? Bolu’nun hangi ilçelerine cam filmi gönderiyorsunuz?|Merkez, Gerede, Mudurnu, Göynük, Mengen, Yeniçağa, Dörtdivan, Kıbrıscık ve Seben ilçelerinden sipariş verebilirsiniz.
+? Abant ve Kartalkaya’da otel montajı yapılıyor mu?|Evet, Bolu’da montaj hizmetimiz var. Oda sayısını, boş günleri ve kışın yol durumunu yazın. Önce tek odada deneme yapılması önerilir.
+? Ahşap evde cam filmi uygulanır mı?|Cam düz, sağlam ve çerçeve kuruysa uygulanabilir. Ahşabın boyası dökülüyorsa önce onarılmalıdır; kopan parçalar filmin altında kalır.
+? Kar yansımasına karşı film işe yarar mı?|Açık tonlu bir ürün parlamayı hafifletebilir. Karın ne kadar süre yerde kaldığını ve aynı camdan kışın ne kadar ışık almak istediğinizi birlikte düşünün.
+? Otel camında güvenlik işaretleri kapanır mı?|Kapanmamalıdır. Acil çıkış yazısı, kaçış yönü ve cam üzerindeki zorunlu işaretler açık bırakılır. Otelin güvenlik sorumlusu çizimi görüp onaylamalıdır.
+? Filmi kışın sipariş edip baharda uygulayabilir miyim?|Ruloyu kuru, yatay ve oda sıcaklığında saklarsanız bekletebilirsiniz. Teslimde ürünü kontrol edin ve üreticinin saklama süresi bilgisini sorun.
+# Bolu’da cam, orman ile oda arasındaki en ince duvardır
+Bolu’da pencerenin dışında çoğu zaman yeşil ya da beyaz vardır. Yazın çam gölgesi odayı serin tutar, kışın kar ışığı içeriyi aydınlatır. Bu iki görüntüyü de kaybetmeden konfor sağlamak gerekir. Film seçerken “en koyusu olsun” demek burada diğer birçok şehirden daha az doğru bir başlangıçtır.
+Kararı iki soruya bölün. Birincisi, doğrudan güneş gerçekten içeri giriyor mu? İkincisi, birileri sizi görebiliyor mu? Orman içindeki evde ikisinin cevabı da hayır olabilir. O zaman yapılacak en iyi şey camı temiz tutmaktır. Cevaplardan biri evetse yalnız o pencere üzerinde çalışılır.
+! cam-temizligi-cekcek|Çekçek ile cam temizliği
+## Yüksekliğin etkisi
+Merkez ile Kartalkaya arasında yükseklik iki katından fazladır. Aynı gün merkezde yağmur, yukarıda kar görülebilir. Film için hava planını bulunduğunuz yere göre yapın. Ekip merkeze kadar rahat gelip dağ yolunda beklemek zorunda kalabilir. Adresi yazarken rakımı ve kar lastiği gerekip gerekmediğini belirtin.
+## Sis ve kısa kış günü
+Yeniçağa ve Gerede yönünde sis sabahı uzatır. Loş geçen saatlere bir de koyu cam eklenirse lamba öğlene kadar yanar. Güneş ürünü düşünüyorsanız sisli bir günde örneğin arkasında kitap okumayı deneyin. Satırları rahat seçemiyorsanız ton fazla koyudur ya da o pencere yanlış seçilmiştir.
+## Dört mevsim misafir
+Yedigöller’de sonbahar, yaylada yaz, kayakta kış kalabalığı olur. İşletmeler yıl boyu boş gün bulmakta zorlanır. Uygulamayı bütün otelde tek haftaya sıkıştırmak yerine her sezon arasında bir kat tamamlamak düşünülebilir. Ürün adını kaydederseniz katlar arasında görünüm farkı oluşmaz.
+# Abant, Kartalkaya ve Gölcük çevresinde oteller
+## Manzaralı oda
+Misafir göl ya da pist manzarası için oda seçer. O camı koyulaştırmak odanın fotoğrafıyla gerçeği arasında fark yaratır. Güneşli kar gününde parlama varsa hafif bir tül ilk seçenektir. Yine de ürün denenecekse aynı koridorda iki odayı yan yana, biri filmli biri filmsiz olarak misafire sormak öğreticidir.
+## Banyo camı ve şömineli suit
+Cam duvarlı banyolarda [buzlu cam filmi](buzlu-cam-filmi) gövde hizasını kapatıp üstten ışık bırakır. Jakuzi kenarında su sürekli çarpıyorsa o bölüm uygun olmayabilir. Şöminenin yakınındaki cam da ayrı konudur: ısınan kapak camına film yapılmaz. Hangi camın sıcak kaldığını listeye açıkça yazın.
+Suitlerin kapısı koridora camla bakıyorsa misafirin odada olup olmadığı ışıktan anlaşılır. Mat yüzey ayrıntıyı gizler ama ışığı tamamen saklamaz. Işığın da görünmemesi istenirse içeriden perde gerekir. Beklentiyi bu kadar açık konuşmak, iş bittikten sonra duyulacak “ama ışık belli oluyor” cümlesini önler.
+## Restoran ve lobi
+Kar yağışını izlemek için lobide oturan misafirin önünü kapatmayın. Akşam içerideki avizeler cama yansır; lamba sayısını azaltmak yansımayı da azaltır. Mutfak servis kapısında ise sürekli açılan kanadın görüntüsünü kesmek istenir. Çarpışmayı önlemek için göz hizasında küçük bir açıklık bırakılmalıdır.
+#### Kayak malzemesi bölümü
+Islak kayak ve bot taşınan yerde metal uçlar cama çarpar. Burada önce koruyucu bariyer gerekir. Gizlilik filmi darbeye karşı dayanıklılık sözü vermez.
+# Bolu merkezde ev ve iş yerleri
+## İzzet Baysal Caddesi
+Şehrin en hareketli caddesinde ikinci kat bile karşıdan rahatça görünür. Gündüz çalışan büroda [aynalı cam filmi](aynali-cam-filmi) bakışı azaltabilir. Kışın dörtten sonra hava karardığında lambanın altındaki masa yeniden belirir. Mesai altıya kadar sürüyorsa bu iki saati çözmeden karar tamamlanmış sayılmaz.
+Avukat ve muhasebe bürolarında kapı ile masa arasındaki çizgiye bakın. [Ofis cam filmi](ofis-cam-filmi) iç bölmede kullanılırsa dış cepheye dokunmadan dosya gizliliği sağlanır. Bekleyen müvekkil içeride biri olduğunu anlar, yüzünü seçemez. Böyle bir düzen apartman yönetiminden ayrıca izin istenmesini de çoğu zaman gerektirmez.
+## Üniversite çevresindeki daireler
+Gölköy yönünde öğrenci evleri yoğundur. Kışın ısınma gideri yüksek olduğu için ilk soru hep “soğuğu keser mi” olur. Bu ürünlerden böyle bir söz beklemeyin. Parayı önce fitil ve kapı altı süpürgesine ayırın. Banyo camı karşı bloktan görünüyorsa küçük bir mat parça yine de alınabilir.
+## Sanayi ve E-5 kıyısındaki işletmeler
+Yol boyunda satış yapanlar hızla geçen araca görünmek ister. Ürünü cama yaklaştırmak, tabelayı büyütmek ve geceyi aydınlatmak film kararından önce gelir. İdari oda ikindi güneşi alıyorsa o cam ayrı ele alınır. Cephenin tamamını tek renk yapmak müşteriye kapalı izlenimi verebilir.
+# Gerede, Mengen ve Yeniçağa
+## Gerede’de deri ve mağaza
+Deri çanta ve mont güneşte renk atabilir. Ürünü haftalık değiştirmek ve güneşli mankenin yerini kaydırmak ilk önlemdir. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) solmayı yavaşlatmaya yardım edebilir, tamamen durdurmaz. Renk değişimini izlemek için aynı deriden iki küçük parçayı güneşte ve gölgede bekletip karşılaştırın.
+Panayır günlerinde ilçe dolup taşar. Uygulamayı bu haftaya denk getirmeyin; vitrin boşaltmak zorlaşır. Deri tozu ve tiftik de ıslak filme yapışır. Atölye ile satış bölümü aynı mekândaysa araya geçici bir örtü gerilmeli, makineler işten birkaç saat önce durdurulmalıdır.
+## Mengen’de aşçılar ve mutfak
+Aşçılarıyla bilinen ilçede mutfak camı ciddiye alınır. Buhar, yağ ve sık temizlik filmin zor koşullarıdır. Ocak tarafını değil, bulaşıkhane ile salon arasındaki kuru bölmeyi düşünün. Aşçının servis tezgâhını görmesi gerekiyorsa açık bir pencere aralığı bırakın. Mutfakta kullanılan kimyasalı önceden söyleyin.
+## Yeniçağa ve Dörtdivan
+Göl ve düz ova çevresinde rüzgâr camın dışını kurutur, kar ise üst üste yığabilir. Alçak evde kar alt camı kapattığında film değil kürek gerekir. Ahır ya da depo yanındaki evde koku ve sinek nedeniyle cam sık silinir. Böyle yerlerde kolay temizlenen düz yüzey tercih edin.
+! modern-villa-bahce|Bahçeli modern villa
+# Mudurnu, Göynük ve Seben’de eski evler
+## Ahşap konaklar
+Mudurnu ve Göynük’te evlerin güzelliği küçük bölmeli ahşap pencerelerdedir. Her bölme ayrı cam olduğu için film de küçük parçalara ayrılır ve işçilik artar. Koruma altındaki cephede parlak ya da renkli görünüm uygun olmayabilir. Sokak tarafında ahşap kafes ve perdeyi korumak çoğu konağa daha çok yakışır.
+Konukevi olarak kullanılan konakta sonradan yapılan banyo, eski odanın içine yerleşmiş olabilir. Bu bölmenin camı dıştan görünmez. Sade mat bir yüzey misafire rahatlık verir, yapının görünümünü değiştirmez. Çivi ya da vida gerektirmemesi de eski duvar ve ahşap için ayrı bir kolaylıktır.
+## Termal tesisler
+Mudurnu ve Seben yönündeki kaplıcalarda buharlı alan ile dinlenme alanı ayrılmalıdır. Yoğuşan camda film kenardan ayrılabilir. Soyunma ve bekleme bölümündeki kuru camlar için ürün düşünülebilir. Her camın yanına “ıslanır” ya da “kuru kalır” yazmanız teklif hazırlarken en çok işe yarayan nottur.
+## Yayla evi
+Haziranda açılıp eylülde kapanan evde güneş değil nem ve fare gibi dertler vardır. Camda film istemeden önce çerçevenin kışı atlatıp atlatmadığına bakın. Yol kenarındaki pencere dışında kimse içeriyi görmüyorsa kumaş perde yeterlidir. Yaylada en sağlam çözüm çoğunlukla en sade olandır.
+# Bolu aynalı, buzlu, ofis ve kumlama cam filmi uygulaması
+## Bolu aynalı cam filmi uygulaması
+Karlı günde dış ışık artar ve gündüz etkisi güçlenir, sisli günde ise zayıflar. İki havada da bakmadan söz vermek doğru olmaz. Merkezdeki apartmanlarda yönetimin cephe kararını sorun. Orman kenarındaki evde parlak yüzeyin kuşları yanıltabileceğini düşünüp büyük camda daha az yansıtan ürünü değerlendirin.
+## Bolu buzlu cam filmi uygulaması
+Otel, banyo, konukevi ve muayenehane için ilk akla gelen seçenektir. Camın iki yüzünü de fotoğraflayın; hangi yüzün sabun, hangisinin el temas ettiğini görmek gerekir. Kapalı alan kadar açık kalacak alanı da çizin. Ölçüyü halıdan değil zeminden almak, odalar arasında aynı çizgiyi korur.
+## Bolu ofis cam filmi uygulaması
+Kamu binası, üniversite ve hukuk bürolarında içerideki kişinin rahat çalışması istenir. Odanın kapı camı, yan panel ve koridor penceresi tek çizim üstünde gösterilmelidir. Biri unutulunca bütün gizlilik oradan kaybolur. Çalışma odasında doğal ışığın kalması için üst bölümü açık bırakmak iyi bir alışkanlıktır.
+## Bolu kumlama cam filmi uygulaması
+Otel kapılarına oda adı, konağa küçük bir çam dalı, büroya logo hazırlanabilir. [Kumlama cam filmi](kumlama-cam-filmi) ahşap ve taşla sade bir bütün oluşturur. Kar ve ağaç çizimlerini çok ince yapmayın. Kapıya bir metre mesafeden bakınca dal seçilemiyorsa desen leke gibi görünür.
+# Ev içinde karar sırası
+## Salon ve şömine
+Şöminenin karşısına oturulan evde pencere ikinci plandadır. Yine de gündüz ışığı koltuğun kumaşını etkileyebilir. Önce koltuğu yarım metre içeri çekin. [Ev cam filmi](ev-cam-filmi) kararını bir kış, bir yaz fotoğrafına bakarak vermek Bolu gibi mevsimi keskin yerlerde çok daha güvenilirdir.
+## Yatak odası
+Ormana bakan pencerede perdeyi açık bırakıp uyumak isteyen çok olur. Karşıda ev yoksa bu keyfi bozmayın. Sitede ya da köy içindeyseniz alt yarıyı kapatıp üstte ağaçların ucunu görmek mümkün olabilir. Yatak yüksekliğinden çekilen fotoğraf, açık bırakılacak çizginin yerini gösterir.
+## Banyo ve sauna
+Ev tipi saunanın cam kapısı yüksek sıcaklığa ulaşır, film için uygun kabul edilmemelidir. Banyo penceresi ise genellikle küçük ve kuzeydedir. Mat ürün burada ışığı koruyarak görüntüyü keser. Ahşap pencere kullanıyorsanız buharın çerçeveyi şişirip kapanmayı zorlaştırdığını da kontrol edin.
+#### Sera gibi kış bahçesi
+Camla çevrili kış bahçesi yazın ısınır, kışın çabuk soğur. Tavan camı, yan cam ve bitkiler birlikte düşünülmelidir. Tek bir ürün bütün yüzeye aynı şekilde uymayabilir.
+# Montaj, uygulama ve kış hazırlığı
+## Otel için çalışma planı
+Çıkış saatinden giriş saatine kadar kalan süre kısadır. Aynı koridorda iki odayı boş bırakmak ekibin beklemeden ilerlemesini sağlar. Malzeme arabası için asansör, su için banyo kullanılır. Oda satışa açılmadan önce misafire ilk günlerde görülebilecek küçük su izleri hakkında kısa bir not bırakılabilir.
+- Oda boşaltma saati belirlensin
+- Örnek kapı yüksekliği onaylansın
+- Kat hizmetleri bakım bilgisini alsın
+- Kaçış işaretleri açık kalsın
+- Kullanılacak asansör ayrılsın
+## Evde çalışma planı
+Kışın ekip ayakkabısını değiştirirken kar suyu girişte birikir; kalın bir paspas koyun. Camın önündeki sobayı ya da elektrikli ısıtıcıyı uzaklaştırın. Pencere dışında buz varsa oda yavaşça ısındıktan sonra başlayın. Ahşap pervazı koruyan emici havlu, suyun boyaya işlemesini önler.
+## Kendiniz yapmayı düşünüyorsanız
+Küçük bölmeli ahşap pencere kolay görünür, oysa her köşe ayrı kesim ister. İlk deneme için düz bir kapı camı daha uygundur. Film parçalarını sıraya dizip hangi bölmeye ait olduğunu arkasına yazın. Birbirine çok yakın ölçüler karışınca son pencerede eksik parça kalabilir.
+# Bolu’dan üç örnek
+Bu kısa hikâyeler öğretici amaçla uydurulmuştur, gerçek bir otel ya da kişiyi anlatmaz.
+## Dağ otelinde otuz iki oda
+Yönetim bütün banyo camları için teklif istiyor. Ölçüye gidildiğinde odaların yarısında camın zaten mat üretildiği fark ediliyor. Kalan on altı odadan ikisinde deneme yapılıyor. Kat görevlisi kapı kolunun arkasını silmekte zorlanınca çizgi birkaç santimetre yukarı alınıyor. Sipariş ancak ondan sonra veriliyor.
+## Gerede’de çanta satan kardeşler
+Kardeşlerden biri vitrini koyulaştırmak, diğeri aydınlık tutmak istiyor. Güneşli tarafta iki ay duran çanta ile depodaki eşini yan yana koyuyorlar. Renk farkı yalnız bir rafta belirgin. O raf için ürünler haftalık değiştiriliyor, yanındaki tek cama açık tonlu örnek takılıyor.
+## Orman köyünde emekli çift
+Karlı günlerde mutfak çok parlak diye film istiyorlar. Sayınca yılda yirmi gün ediyor. Masayı pencerenin yanından karşısına alıp ince bir perde asıyorlar. Kalan üç yüz kırk gün ormanı eskisi gibi görüyorlar. Banyoda yola bakan küçük cam ise mat ürünle kapatılıyor.
+# Karlı iklimde filmli cam bakımı
+Çatıdan düşen kar ve buz cama çarpabilir; saçak altındaki geniş pencereyi koruyacak kar tutucuya önem verin. Camın iç yüzünde oluşan buzu kazımayın. Isıyı yavaş artırın, eriyen suyu alttan alın. İç yüze sert fırça, bulaşık süngeri ya da bıçak değdirmemek temel kuraldır.
+Bahar temizliğinde çam poleni sarı bir tabaka bırakır. Kuru bezle sildiğinizde çamur gibi yayılır. Dışını bol suyla yıkayın, içini az nemli bezle geçin. Otelde cam bakımını odanın genel temizlik kartına ekleyin. Personel değişse bile hangi üründen uzak durulacağı yazılı kalsın.
+# Bolu siparişi için ölçü, bütçe ve gönderim
+## Ölçü
+Otel odaları aynı planda olsa da bitiş farkı bulunur; en az birkaç odayı ayrı ayrı ölçün. Evde her camı satır satır yazıp [metraj hesaplama](#metraj) ile toplamı görün. Ahşap pencerede çıta altında kalan bölümü değil, gözle görünen camı ölçü olarak bildirin.
+## Bütçe
+Tabloda film satış fiyatları vardır. Kargo bedelini alıcı karşılar, montaj için ayrıca fiyat verilir. Otel gibi çok tekrarlı işlerde rulo uygun olabilir, tek evde kesilmiş film daha az artık bırakır. Yedek için saklanan küçük parça, kapı camı değişirse aynı görünümü yakalamaya yardım eder.
+## Gönderim
+Dağ yolunda kar varsa paketi merkez şubede teslim almak daha güvenlidir. Otel girişinde teslim alan kişi ürünü kat görevlisine değil, işi takip eden yöneticiye haber versin. Ruloyu kazan dairesinde ya da dış depoda tutmayın. Çok sıcak ve çok soğuk ortamlar saklama için uygun değildir.
+! cam-bolmeli-toplanti-odasi|Cam bölmeli toplantı odası
+# Bolu’da bungalov ve kiralık dağ evi sahipleri için
+## Boydan boya cam
+Ormana açılan büyük cam, bungalovun en çok fotoğraflanan yeridir. Gündüz misafir ağaçları, akşam ise kendi yansımasını görür. Yan bungalov yakınsa akşam perdesi şarttır. Aynalı yüzeyle bu ihtiyacı çözmeye çalışmak yanlış umut verir. Perde rayını baştan doğru kurmak, sonradan cam değiştirmekten daha kolaydır.
+Camın önünde jakuzi varsa buhar her gün aynı noktaya dokunur. Kenar sürekli ıslak kalacağı için film orada tercih edilmeyebilir. Gizlilik gereken yön yalnız patikaysa dışarıya dikilen sık yapraklı bitki ya da ahşap çit daha doğal bir çözüm olur. Misafir de evden çıkmadan yeşili görmeye devam eder.
+## Temizlik aralığı kısa olduğunda
+Her gün giriş çıkış yapılan evde temizlik için iki saat kalır. Görevli parmak izini hızlıca çıkarmak isterken sert ürüne yönelebilir. Dolaba “filmli cam için bu bez” yazan ayrı bir kutu koyun. Küçük bir işaret, yabancı birinin bile doğru malzemeyi seçmesini sağlar ve çizilme riskini düşürür.
+## İlan fotoğrafı
+Film uygulandıktan sonra odanın rengi biraz farklı çıkabilir. Eski ilan fotoğrafını kullanmayı sürdürmeyin. Sabah, öğlen ve akşam üç yeni kare çekin. Misafir camın dışarıdan nasıl göründüğünü de merak eder; yan bungalovla arasındaki mesafeyi gösteren dürüst bir fotoğraf daha az soruya yol açar.
+#### Evcil hayvan kabul eden evler
+Kedi ve köpek patisi camın alt bölümünü çizebilir. Mat bandı yerden biraz yukarıda başlatmak hem patiden hem paspastan korur. Alt bölümü açık bırakmak küçük misafirlerin de dışarıyı izlemesine imkân verir.
+# Bolu’da okul, yurt ve sağlık binaları
+## Fizik tedavi ve kaplıca hastanesi
+Hasta egzersiz yaparken koridordan görülmek istemez, fizyoterapist ise salonu izlemek zorundadır. Camı baştan sona kapatmak güvenliği zayıflatır. Yatakta uzanan hastanın hizası ile ayakta çalışan görevlinin bakışı ayrı çizilir. Bölümün sorumlusu bu çizimi onaylamadan kesim yapılmamalıdır; hazır yükseklik kullanmak burada doğru değildir.
+## Öğrenci yurdu
+Kış akşamları uzun olduğundan odalar saatlerce lamba altında görünür. Alt katta perdeyi hep kapalı tutan öğrenci gündüz de ışıksız kalır. Mat alt bölüm gündüzü kazandırır, akşam perdesi yine kullanılır. Yurt boşken yapılan tek odalık deneme, yöneticinin elindeki en sağlam karar belgesidir.
+## Köy okulu
+Az öğrencili sınıfta masaları güneşe göre yerleştirmek kolaydır. Yer varken cam koyulaştırmaya gerek olmayabilir. Kar parlaması birkaç hafta sürüyorsa çocukların yaptığı renkli bir kumaş perde bile işe yarar. Kalan bütçe pencere fitiline harcanırsa sınıf hem daha sıcak hem daha sessiz bir yer haline gelir.
+# Bolu’da karar vermeden önce tartılacak konular
+## Manzara mı, mahremiyet mi?
+İkisini aynı anda tam olarak istemek çoğu zaman mümkün değildir. Mat yüzey görüntüyü her iki yönde azaltır. Aynalı ürün gündüz dışarıyı gösterir ama gece başka davranır. Hangisinden vazgeçemeyeceğinizi baştan söyleyin. İki seçeneğin farkını [mahremiyet cam filmi](mahremiyet-cam-filmi) yazısındaki gündüz ve gece örnekleriyle karşılaştırabilirsiniz.
+## Bugünkü orman yarın da orada mı?
+Kesim, yeni yol ya da komşu inşaat görünümü değiştirebilir. Arkanızdaki parselin durumunu muhtara veya belediyeye sormak beş dakikanızı alır. Yakında yapılaşma bekleniyorsa bugün açık duran cam için hazırlık yapabilir, kararı inşaat yükseldikten sonra verebilirsiniz. Ölçünüzü saklamanız yeterlidir.
+## Isınma gideri
+Kışın güneş alan cam, gündüz birkaç saatliğine eve ücretsiz ısı getirir. Koyu ürün bu katkıyı azaltabilir. Yazın ağaç gölgesi zaten varsa kaybınız kazancınızdan fazla olur. Yakıt faturası önem taşıyorsa güney penceresini film listesinin dışında tutmak akıllıca olabilir. Konunun ayrıntısı için [ısı yalıtımlı cam filmi](isi-yalitimli-cam-filmi) yazısını okuyabilirsiniz.
+# Bolu’daki camınız için bize yazın
+Ev mi, otel mi, iş yeri mi olduğunu belirtin; oda ya da cam sayısını ekleyin. Karlı ve güneşli günlerden birer fotoğrafınız varsa ikisini de gönderin. Montaj için uygun dönemi yazın. Diğer adresleriniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasında iller listelenir.
