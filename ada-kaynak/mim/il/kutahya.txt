@@ -1,0 +1,136 @@
+@Kütahya|kutahya|Ege|desenli-toplanti-odasi-cami
+T Kütahya Cam Filmi | Porselen Showroomu, Ofis, Aynalı ve Buzlu Filmi
+D Kütahya cam filmi: showroom, ofis, aynalı ve buzlu film. Merkez, Tavşanlı, Simav, Gediz, Emet için montaj ve kargo ile gönderim.
+H showroom, ofis, aynalı ve buzlu cam filmi uygulaması
+L Porselen mağazasında doğru renk, Tavşanlı’da idari ofis, Simav’da termal oda. Camınızı yazın; filmi Kütahya’ya gönderelim ya da montajını yapalım.
+N Çini, porselen ve soğuk kış|Ofis, buzlu
+K Eskişehir,Afyonkarahisar,Uşak,Manisa,Balıkesir,Bursa,Bilecik
+C Çini atölyesi|Renk bozulmaz, paketleme köşesi görünmez.|isyeri
+C Tavşanlı’da mühendislik bürosu|Planlar bekleme alanından seçilmez.|ofis
+C Germiyan çevresinde konukevi|İç kapı mat olur, sokak yüzü değişmez.|buzlu
+C Merkezde öğrenci dairesi|Karşı blok gündüz içeriyi zor görür.|aynali
+? Kütahya’nın hangi ilçelerine gönderim yapıyorsunuz?|Merkez, Tavşanlı, Simav, Gediz, Emet, Altıntaş, Domaniç, Hisarcık, Aslanapa, Çavdarhisar, Dumlupınar, Pazarlar ve Şaphane adreslerine film gönderebiliriz.
+? Kütahya’da cam filmi montajı istiyorum, ne yazmalıyım?|Montaj hizmetimiz Kütahya’da da var. Cam ölçüsü, kat, yapının eski ya da yeni olduğu ve uygun günleriniz ilk bilgi için yeterlidir.
+? Çini vitrininde film renkleri değiştirir mi?|Değiştirebilir. Mavi, turkuaz ve kırmızıyı örneğin arkasında, hem gün ışığında hem mağaza lambasında karşılaştırmadan seçim yapmayın.
+? Eski konakta cam filmi yapılabilir mi?|Cam sağlam ve çerçeve uygunsa iç mekânda yapılabilir. Tescilli yapının dış görünümünü etkileyecek uygulamada önce yetkili kurumdan bilgi alınmalıdır.
+? Porselen fırınının yanındaki cama film olur mu?|Isınan yüzeye bu ürünleri önermeyiz. Camın ulaştığı sıcaklık, fırına uzaklığı ve güvenlik koşulu bilinmeden uygulama yapılmaz.
+? Öğrenci evinde sökülebilir çözüm var mı?|Kısa süreli kullanımda perde ya da panel daha uygun olabilir. Yapışkanlı film için ev sahibinin onayını ve çıkışta ne yapılacağını önceden yazın.
+# Kütahya’da camın arkasındaki renk önemlidir
+Kütahya’da bir tabağın mavisi, fincanın beyazı, karonun sırı satışın kendisidir. Bu yüzden vitrine eklenecek her katman renk üzerinde iz bırakabilir. Güneşten korumak isterken ürünü yanlış göstermek doğru bir çözüm olmaz. Filmi seçmeden önce en açık ve en koyu parçayı örnek camın arkasına yan yana koyun.
+Evde ve ofiste renk kadar saat de konuşulur. Dağların arasındaki şehirde kış sabahı geç aydınlanır, lamba uzun süre yanar. Yazın birkaç saat rahatlatan koyuluk, kışın masayı karanlıkta bırakabilir. Aynı örneğe bir güneşli öğlen ve bir bulutlu sabah bakmak bu çelişkiyi erkenden gösterir.
+## Renk denemesi nasıl yapılır?
+Beyaz fincanı, turkuaz tabağı ve siyah yazılı etiketi cama elli santimetre uzağa dizin. Dışarı çıkıp fotoğraf çekin, sonra örneği kaldırıp aynı kareyi tekrarlayın. Telefon renkleri kendince düzeltebilir; son kararı gözünüzle verin. Beyaz sarıya dönüyorsa müşterinin güveneceği görüntü bozulmuş demektir.
+! desenli-toplanti-odasi-cami|Desenli toplantı odası camı
+## Kırılan ürün, sağlam cam
+Porselenin düştüğünde cama çarpabileceği raflarda güvenlik ayrı düşünülür. Güneş ya da gizlilik filmi bu darbeye karşı söz vermez. Rafı geriye almak ve kenarlık eklemek daha doğrudur. Vitrine dayanan ağır vazo varsa film uygulamasından önce rafın sabitlendiğinden emin olmak gerekir.
+## Soğuk günler
+Porsuk yönünden gelen sis ve ayaz, tek camlı eski pencerede yoğuşma yapabilir. Camın altına konan havlu sorunu çözmez, yalnız suyu saklar. Kaynağı bulun: çay suyu, çamaşır, çalışmayan fan ya da bozuk fitil. Kuruyan pencerede film konuşmak daha sağlam bir başlangıçtır.
+# Porselen, çini ve seramik mağazalarında
+## Satış bölümü
+Turist otobüsü durduğunda müşteriler önce dışarıdan bakar, ardından içeri yönelir. Ön yüzü koyulaştırmak renk cümbüşünü kapatır. Güneş bir rafa vuruyorsa oraya daha dayanıklı bir ürün koymak ve aydınlatmayı düzeltmek denenmelidir. Kalan sorun için yalnız o bölümün camı ölçülür.
+## Atölye bölümü
+Fırça tutan ustanın gölgesi deseninin üstüne düşüyorsa masa pencereye göre yanlış duruyordur. Gün ışığı soldan ya da sağdan, elin gölgesini uzaklaştıracak yönden gelmelidir. Bu camı karartmak yerine masa açısını değiştirmek işi kolaylaştırır. Ziyaretçinin ustayı izlediği bölümü kapatmak da satış hikâyesini eksiltir.
+Hamur ve sır tozu, ıslak filmin altında küçük kabartılar oluşturur. Uygulama yapılacaksa bölüm ayrılmalı, çalışma bir gün önce bitmelidir. Basınçlı havayla temizlik yapmayın; toz yeniden yükselir. Nemli paspas, kapalı kapı ve temiz kıyafet, pahalı bir alet kadar önemli üç hazırlıktır.
+## Paketleme ve depo
+Kargo kutuları, balonlu naylon ve kırık ürünler müşterinin önünde durmasın isteniyorsa iç bölmeye mat yüzey uygulanabilir. [İş yeri cam filmi](isyeri-cam-filmi) burada satış vitrininden ayrı bir iş yapar. Görevlinin müşteriyi fark etmesi için bir göz hizası aralığı bırakmak servis hızını korur.
+#### Fotoğraf çekim köşesi
+İnternetten satış yapan mağazada ürün fotoğrafı pencere yanında çekiliyorsa o camın rengi değişmemelidir. Kararı fotoğrafı çeken kişiye sormadan vermeyin.
+# Kütahya merkezde ofis ve konut
+## Zafer Meydanı ve Cumhuriyet Caddesi
+Cadde üstündeki danışmanlık bürosunda masa dışarıya dönükse gelen geçen, çalışanla göz göze gelebilir. [Aynalı cam filmi](aynali-cam-filmi) parlak günlerde bunu azaltır. Kışın erken yanan lamba sonucu değiştirir. Gece nöbeti ya da etüt yapılan yerde mat bölüm veya perde de plana girmelidir.
+## İç bölmeler
+Mimarlık, avukatlık ve muhasebe aynı katta çalışıyorsa bekleme koltuğu herkesin kapısına bakar. [Ofis cam filmi](ofis-cam-filmi) ile yalnız evrakın bulunduğu yüksekliği kapatmak mümkündür. Kapıdaki isim okunur kalmalı, odanın boş mu dolu mu olduğu anlaşılmalıdır. Aksi halde her gelen kapıyı açıp bakar.
+## Öğrenci mahalleleri
+Yeni açılan stüdyo dairelerde yatak, mutfak ve masa aynı penceredendir. Bir kişi ders çalışırken diğeri uyumak isteyebilir. Film iki farklı anı aynı anda yönetemez. Üstten ışık alan kısa bir perde, yatağı ayıran kumaş ve yalnız banyo için mat cam birlikte daha esnek bir düzen kurar.
+## Germiyan Sokağı ve eski konaklar
+Ahşap cumbadan bakan ev, cephesiyle değerlidir. Dışarı parlayan bir cam bu bütünlüğü bozar. Konukevinin banyosu, ara kapısı ya da ofisi içinse dıştan görünmeyen uygulama mümkün olabilir. Çerçevenin kırılganlığı sebebiyle macunu dökülen camı bastırarak çalışmak doğru değildir; önce marangoz görmelidir.
+! mat-camli-gorusme-odasi|Mat camlı görüşme odası
+# Tavşanlı, Emet ve maden çevresi
+## Tavşanlı’da idari ofis
+Servis saatlerinde avlu kalabalıktır. Plan ve vardiya çizelgesi bekleyenlerin gözü önündeyse panoyu karşı duvara alın. Bölme camı hâlâ içeriyi açıyorsa dar bir kuşak yeterlidir. Amirin dışarıdaki aracı, çalışanın ise kapıya gelen kişiyi görmesi işin güvenli akışı için korunmalıdır.
+## Kömür tozu
+Siyah toz cam üstünde güneş filmi varmış gibi bir görüntü yaratabilir. Küçük bir alanı temizleyip yanındaki kirli bölümle karşılaştırın. Fark büyükse önce bütün cephe yıkanır. Uygulama günü rüzgâr ocağın tarafından esiyorsa ertelemek, tozu filmin altına almaktan daha doğru bir karar olur.
+## Emet ve Hisarcık
+Bor ve termal yönündeki işletmelerde temizlik için kullanılan su mineral bırakabilir. Camda kalan beyaz halka zamanla sertleşir. Filmi bunun üstüne yapıştırmayın. Lekenin kimyasını bilmiyorsanız rastgele asit denemeyin. Camcıdan uygun temizleyiciyi öğrenip durulamadan sonra yüzeyin kuruduğunu görmek gerekir.
+# Simav, Gediz ve termal tesisler
+## Simav’da konaklama
+Eynal yönünde misafir, oda içinde termal su kullanabilir. Banyo camı uzun süre ıslak kalıyorsa dış yüzün uygunluğuna bakın. [Buzlu cam filmi](buzlu-cam-filmi) görünmeyi azaltır, nemi azaltmaz. Aspiratörü çalışmayan odada yeni film denemek yerine önce fanın gerçekten hava çektiğini ince bir kâğıtla kontrol edin.
+Çekirdek aile odasında banyoyla yatak karşı karşıyaysa cam çizgisini yatan kişinin baş hizasından da görmek gerekir. Ayakta belirlenen yükseklik, yatakta yetersiz kalabilir. Örnek odada biri uzansın, biri banyo kapısında dursun. Bu kısa prova, misafirin yaşayacağı görüntüyü plandan daha iyi anlatır.
+## Gediz ve Murat Dağı
+Yüksek yerdeki dinlenme evinde yaz güneşi kısa, kış uzun olabilir. Vadiye bakan camı koyulaştırmadan önce mart ayını hatırlayın. Yan bungalov yakınsa yalnız o cephe mahremiyet ister. Kar yükü altında kalan ahşap doğrama zorlanıyorsa ölçü almak için baharı beklemek daha doğru sonuç verir.
+## Çavdarhisar ve Aizanoi
+Antik alanın çevresinde işletme cephesini değiştirmeden önce izin durumu öğrenilmelidir. Küçük konukevinde oda bölmesi ve servis kapısı dışarıdan görünmeden çözülebilir. Gelen kişi eski taşları izlemek için cam kenarını seçer. Orada gerekli olan şey koyuluk değil, temiz bir pencere ve ayarlanabilir gölgedir.
+#### Domaniç yaylaları
+Orman kenarında güneşten çok nem ve reçine vardır. Hafta sonu kullanılan evde camı reçineden arındırmak, yeni ürün almadan önce yapılacak ilk iştir.
+# Kütahya film türleri ve uygulama
+## Kütahya aynalı cam filmi uygulaması
+Gündüz bakışı olan daire ve ofislerde denenir. Karşı dükkânın ışığı camınıza vuruyorsa akşam üstü görüntüsü karmaşık olabilir. Parlaklığı yalnız içeriden değil kaldırımdan da değerlendirin. Cephede çini pano ya da tarihî süsleme varsa onunla yan yana nasıl durduğunu görmeden onay vermeyin.
+## Kütahya buzlu cam filmi uygulaması
+Banyo, konukevi, klinik ve depo bölmesi için kullanılır. Porselen tozu ya da termal nem varsa yüzey hazırlığı uzar. Camı beyaz bezle silip köşesine bakın. Bez renkleniyorsa biraz daha emek gerekir. Mat çizgi ile çini desenli kapıyı birleştirmek istiyorsanız desenin yoğun bölümünü açık bırakmak görüntüyü rahatlatır.
+## Kütahya güneş kontrol cam filmi uygulaması
+Güneş gören masa ve satış rafı ayrı değerlendirilir. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) masada işe yararken ürün rafında renk sorunu çıkarabilir. Aynı binada iki farklı ton gerekebilir. Cam üreticisinin etiketini, güneşin kaldığı süreyi ve fırın gibi ısı kaynaklarının uzaklığını birlikte bildirin.
+## Kütahya kumlama cam filmi uygulaması
+Lale, rozet ya da firma adı için çizim sade tutulmalıdır. Elle boyanmış çininin bütün ayrıntısını filmde küçültmek çizgileri boğar. Ana biçimi alıp boşluk bırakın. Kâğıt örneği hem kapı kapalıyken hem açıkken görün. Özel tasarım siparişi öncesi yazım ve ölçü için yazılı onay isteyin.
+# Evinizde hangi camdan başlamalı?
+## Salonda
+Babaannenizin çini tabağı duvarda duruyorsa pencerenin gün içindeki gölgesi tabağın üstünden geçebilir. Değerli parçayı güneşten uzak bir duvara asmak filmden daha güvenilirdir. Aile sürekli aynı köşeyi terk ediyorsa o pencere için [ev cam filmi](ev-cam-filmi) yazısındaki deneme adımlarını izleyin.
+## Mutfakta
+Cimcik, sini mantısı ve börek hazırlarken un havaya yayılır. Uygulama gününde mutfakta hamur açmayın. Komşu balkona bakan küçük cam mat olabilir, ama yemek yaparken dışarıdaki çocuğu izlemeniz gerekiyorsa bütün yüzeyi kapatmayın. Oturarak çalıştığınız yükseklik ile ayakta baktığınız yükseklik farklıdır.
+## Yatak odasında
+Kışın sisli, yazın erken aydınlanan sabah için hareketli perde kullanışlıdır. Film sabit durur. Gündüz evde çalışan biri masasını yatak odasına koyduysa gizlilik isteyebilir. O zaman yalnız masanın önündeki alanı değerlendirin. Yatağın bulunduğu tarafı karartmak için ayrı bir kumaş gerekir.
+## Banyoda
+Kireçli suyun damla izi, şeffaf camda daha belirgin görünür. Mat yüzey lekeyi yok etmez, yalnız farklı gösterir. Duştan sonra çekçek kullanma alışkanlığı kazanmak önemlidir. Uygulama yapılacak camın kenarında silikon küflenmişse yenileyin. Yeni silikonun kürlenme süresini öğrenmeden üstüne ürün yaklaştırmayın.
+# Montaj ve uygulama hazırlığı
+## Mağazada
+Vitrin boşaltılırken her porseleni numaralı kutuya koyun. Rafta kalan tek parça bile çalışma sırasında risk taşır. Elektrikli vitrin ışığını kapatıp soğumasını bekleyin. Önce temiz cam, sonra temiz raf, en son ürün yerleşmelidir. Böylece film kururken ağır eşya altta su bırakmaz ya da kenara yaslanmaz.
+- Ürün rengi örnekle karşılaştırıldı
+- Cam çevresi ve raf boşaldı
+- Fırın ve kompresör kapatıldı
+- Eski etiket yapışkanı temizlendi
+- Kapı ve vitrin ayrı ölçüldü
+## Eski evde
+Ahşap pervazın altını kapatın, suyu kontrollü kullanın. Kapıyı zorlayarak açmak yerine nereden sıkıştığını öğrenin. Küçük cam bölmelerinin köşesi dik değilse düz parça kesmeden önce kâğıt kalıp çıkarın. Bu kalıp, ustaya gönderilecek fotoğraftan daha açık bir ölçü bilgisi verebilir.
+## Kendiniz uygulayacaksanız
+Renkli porselen bulunan raf camında deneme yapmayın. Banyo kapısı gibi düz, boş ve küçük bir alan seçin. Koruyucuyu çıkarmadan önce elinizi yıkayın. Bir parça eğri başladıysa suyu artırıp kaldırın. Islakken düzeltmek, kuruduktan sonra camda görünen çizgiyle yaşamaktan çok daha kolaydır.
+# Kütahya’dan üç örnek seçim
+Örneklerdeki insanlar ve mağazalar gerçek değildir, karar sırasını anlatmak için yazılmıştır.
+## Mavisi kaybolan tabak
+Mağaza sahibi yazın sıcak diye koyu örnek getiriyor. Turkuaz tabak kaldırımdan gri görünüyor. Ön camdan vazgeçilip arka depodaki güneşli pencere ölçülüyor. Satış rafındaki tabaklar ışığın geldiği saate göre değiştiriliyor. Müşterinin gördüğü renk korunurken çalışan daha az sıcakta paket hazırlıyor.
+## Konukevinde küçük kapı
+Dört oda için dış cephe teklifi isteniyor. Misafirlerin yalnız ara kapıdan rahatsız olduğu öğreniliyor. Bir kapıya düz mat bölüm yapılıyor. Eski pencereler, ahşap çizgileriyle yerinde kalıyor. Sonra diğer üç kapı aynı yükseklikte hazırlanıyor ve dışarıdan bakan kişi değişiklik olduğunu anlamıyor.
+## Ofiste üç meslek
+Mimar ışığı, avukat gizliliği, muhasebeci ekranını koruyor. Tek tam kaplama üçünü de memnun etmiyor. Her odanın masası ayrı ölçülüyor. Birinde üst bölüm açık, diğerinde dar kuşak, üçüncüde yalnız kapı camı kullanılıyor. Koridordan bakıldığında çizgi aynı hizada kaldığı için görüntü karışmıyor.
+# Filmli camın günlük bakımı
+Mağazada yapışkan etiketleri filme değil ürün standına koyun. Porselen yıkanırken sıçrayan su camda kurumasın. İç yüzü nemli ve yumuşak bezle silin. Sert sünger, asit, jilet ve toz kömür aynı temizlik kovasında bulunmasın. Küçük bir ayrılma görürseniz üzerine çini sırası dizip saklamaya çalışmayın.
+Evde kış buğusunu elle yaymak yerine havalandırın. Konukevinde misafirden sonra camı nasıl sildiğinizi personele gösterin. Açılan kenar, renk değişmesi ya da kireç halkası için önce yakın fotoğraf çekin. Nedeni bilmek, aynı yere yapılacak yeni parçanın da kısa sürede bozulmasını önler.
+# Kütahya siparişinde ölçü, fiyat ve kargo
+## Ölçü
+Porselen rafının arkasında kalan cam kenarını da ölçün. Yalnız görünen bölüm yetmez, ürün taşındığında açık çizgi oluşabilir. En ve boyu [metraj hesaplama](#metraj) alanına girip yaklaşık toplamı bulun. Eğri eski pencere varsa kalıbın üst ve sağ kenarını mutlaka işaretleyin.
+## Fiyat
+Film bedelleri tabloda yer alır, kargo size aittir ve montaj ayrı değerlendirilir. Desenli özel çizim hazırlanacaksa bunu hazır düz film fiyatıyla karıştırmayın. Önce kullanılacak bölümün küçük olup olmadığını düşünün. Bazen sade mat bir kuşak, büyük ve karmaşık desenden daha iyi sonuç verir.
+## Gönderim
+Ruloyu porselen koli yığınının altına koymayın. Uzun kutuyu ayrı ve düz bir yerde saklayın. Teslim alan kişi kırılacak ürünle film paketini aynı sesle kontrol edemez; film için uç ve kenarlarına bakması gerekir. Köy adreslerinde ilçe şubesi seçmek gecikme ihtimalini azaltabilir.
+! cam-cepheli-dukkan|Cam cepheli dükkân
+# Kütahya’da okul, yurt ve kamu binaları
+## Derslik ve resim atölyesi
+Çini ya da resim dersinde öğrencinin renkleri doğru görmesi gerekir. Koyu film, palette karıştırılan rengi farklı gösterir. Atölye camını açık bırakıp ışığı dağıtan beyaz bir perde deneyin. Yazı tahtası parlıyorsa tahtanın açısı değişebilir. Aynı okulda bilgisayar sınıfı ile atölye için iki ayrı karar vermek normaldir.
+## Öğrenci yurdu
+Porsuk boyunda ya da yerleşke çevresinde bloklar birbirine yaklaştıkça perdeler kapanır. Gündüz uyanan öğrenci için karanlık oda can sıkıcıdır. Alt yarıda mat yüzey kullanıldığında gökyüzü görünmeye devam eder. Pencerenin açılan bölümü havalandırma için serbest kalmalı, film kilit ve menteşeye takılmayacak biçimde kesilmelidir.
+## Danışma masası
+Dilekçe doldurulan masada kişisel bilgiler başkalarının önünde açık kalabilir. Sırayı geri çekmek, masaya küçük bir ayraç koymak ve ekranı çevirmek önce denenir. Görevlinin yüzünü kapatan mat cam, yaşlı birinin sesini duymasını da zorlaştırabilir. Sadece evrakın hizası için düzenleme yapmak daha insani bir çözümdür.
+# Kütahya’da ev sahibi, kiracı ve işletme arasında karar
+## Konukevi kiralayan işletmeci
+Bina sizin değilse çıkarken cam nasıl teslim edilecek? Bunu sözleşmeye yazmadan iç kapılarda bile işlem yapmayın. Eski camın çatlağını, macunun eksik yerini ve çerçevenin boyasını tarihli fotoğraflayın. Mal sahibi bu kaydı görürse sonradan oluşan zarar ile yıllardır duran iz birbirinden kolayca ayrılır.
+## Öğrenci ile ev sahibi
+Bir yıllık kirada masraf yapmak istememek anlaşılır bir şeydir. Ev sahibine “banyo karşı binadan görünüyor” diye fotoğrafla yazın. Kalıcı bir mat çözüm sonraki öğrencinin de işine yarar. Masrafı paylaşırsanız kimin ürünü seçeceğini, kimin paketi teslim alacağını ve uygulamayı kimin yapacağını aynı mesajda belirtin.
+## Mağazada iki ortak
+Biri ürün solmasın ister, diğeri vitrin parlak kalsın. Tartışmayı uzatmak yerine aynı tabaktan iki adet alın; birini güneşli, diğerini gölgeli rafta bir ay bekletin. Fark yoksa vitrine dokunmayın. Fark varsa hangi rafta oluştuğu bellidir. Tek raf için verilen karar, bütün mağazayı değiştirmekten daha kolay kabul görür.
+#### Kampanya dönemleri
+Bayram öncesi vitrine yapıştırılan indirim yazısını filmin üstüne koymayın. Camın dışında duran ayaklı pano hem daha kolay kaldırılır hem çizgi ve yapışkan lekesi bırakmaz.
+# Kütahya’da filmden önce yapılacak ücretsiz kontroller
+Masayı pencereye dik koyun, çini tabağı gölgeye alın, camı iki taraftan temizleyin ve perdeyi sorunlu saatten on dakika önce kapatın. Her değişiklikten sonra bir gün bekleyin. Hangisinin işe yaradığını not edin. Dördünden sonra rahatsızlık sürüyorsa geriye gerçekten cam üzerinde çözülmesi gereken bir iş kalmış olur.
+Kontrolün son adımında gece dışarı çıkıp kendi pencerenize bakın. Işık açıkken eşyanın yalnız gölgesi mi, rengi de mi seçiliyor? Cevaba göre kapalı ya da yarı açık yüzey konuşulur. Dışarıdan görünmeme üzerine ayrıntılı bilgi için [mahremiyet cam filmi](mahremiyet-cam-filmi) yazısını okuyabilirsiniz. Logonuzu kapıya işletmek istiyorsanız [dosya hazırlama](kumlama-logo-icin-dosya-hazirlama) adımları da işinizi hızlandırır.
+## Gözden kaçan iki cam
+Merdiven penceresi ve servis kapısı listeye en son girer. Oysa biri akşam evin içini aydınlatıp gösterir, diğeri müşterinin önünde sürekli açılıp kapanır. Binayı bir kez içeriden, bir kez dışarıdan dolaşın. İki turda da dikkatinizi çeken küçük camı, büyük salon penceresinden önce ölçmeniz gerekebilir.
+# Kütahya’daki camınızın gerçek rengini görelim
+İçeriden ve dışarıdan birer fotoğraf, ölçü ve güneşin geldiği saati gönderin. Mağazanızdaysa satılan ürünün rengini de yazın. Montaj ya da gönderim tercihinizi belirtin. Başka bir şehre ürün götürüyorsanız [kargo ile gönderim](kargo-ile-gonderim) sayfasındaki il listesine bakabilirsiniz.

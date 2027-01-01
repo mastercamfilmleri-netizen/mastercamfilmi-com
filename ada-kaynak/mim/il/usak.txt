@@ -1,0 +1,111 @@
+@Uşak|usak|Ege|canli-cam-cepheli-plaza
+T Uşak Cam Filmi | Tekstil Ofisi, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Uşak cam filmi: tekstil ofisi, aynalı, buzlu ve güneş kontrol film. Merkez, Banaz, Eşme, Sivaslı, Ulubey için montaj ve kargo.
+H tekstil ofisi, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Organize sanayide iplik ofisi, İsmetpaşa Caddesi’nde mağaza, Ulubey’de bahçeli ev. Camınızı yazın; filmi Uşak’a gönderelim ya da montajını yapalım.
+N Battaniye, deri ve sanayi ofisleri|Ofis, güneş kontrol
+K Afyonkarahisar,Kütahya,Manisa,Denizli
+C Organize sanayide yönetim|Numune masası parlamaz, ekran saklı kalır.|ofis
+C Deri mağazası|Güneşli askıda renk kaybı yavaşlayabilir.|gunes-kontrol
+C Merkezde karşılıklı apartman|Gündüz salon karşıdan zor görünür.|aynali
+C Banaz’da sağlık birimi|Bekleyen kişi yoldan tanınmaz.|buzlu
+? Uşak’ın hangi ilçelerine hizmet veriyorsunuz?|Merkez, Banaz, Eşme, Sivaslı, Ulubey ve Karahallı için hem film gönderimi hem montaj talebinizi yazabilirsiniz.
+? Uşak’ta fabrika ofisine montaj olur mu?|Olur, Uşak’ta montaj hizmetimiz var. Lif ve toz durumunu, vardiyanın ne zaman durduğunu, cam sayısını ve giriş kurallarını gönderin.
+? Cam filmi kumaşın solmasını bitirir mi?|Bitirmez, yavaşlatmaya yardımcı olabilir. Görünen ışık, ısı ve boyanın türü de etkilidir. Numuneyi güneşten çekmek her zaman ilk önlemdir.
+? Deri kokusu ya da boya buharı filme zarar verir mi?|Kimyasalın türü bilinmeden söz verilmez. Kullanılan maddeyi yazın. Buharın yoğun olduğu bölümde önce havalandırma ve ürün uyumu kontrol edilmelidir.
+? Uşak’ta yazın hangi saatte uygulama yapılmalı?|Güneş alan cam serin olduğu saatte yapılmalıdır. Doğu cephe öğleden sonra, batı cephe sabah daha uygundur. Kesin plan camın yerinde belirlenir.
+? Tek oda için rulo almam gerekir mi?|Hayır, ihtiyacınız kadar metrekareyi sorabilirsiniz. Rulo, aynı üründen çok sayıda cam yapılacaksa anlamlı hale gelir.
+# Uşak’ta cam filmi, kumaşın rengiyle birlikte düşünülür
+Uşak’ta battaniye, iplik, halı ve deri hem üretilir hem satılır. Bu ürünlerin ortak düşmanı uzun süre aynı yere vuran güneştir. Yine de camı hemen karartmak doğru cevap değildir. Müşteri rengi gün ışığında görmek ister. İlk iş, korunacak ürün ile gösterilecek ürünü iki ayrı masaya koymaktır.
+Evlerde durum daha sadedir: yazın öğleden sonra boşalan bir köşe, kışın güneş gelsin diye açılan bir perde. İkisi aynı pencereyse hareketli çözüm öne çıkar. Yıl boyu aynı saatte rahatsız eden başka bir pencere varsa film orada anlam kazanır. Odanın adından çok kullanıldığı saat önemlidir.
+## Numune odasında ışık
+Satın almacı kumaşı pencereye götürüp bakıyorsa o camın renksiz kalması gerekir. Toplantı ekranı başka duvardaysa yalnız onu etkileyen pencereyi bulun. Bir odanın iki camı farklı işler yapabilir. Dışarıdan aynı görünmesi isteniyorsa en az renk değiştiren seçenekle cephe denemesi yapılmalıdır.
+! canli-cam-cepheli-plaza|Cam cepheli plaza
+## İç Ege’nin gündüzü ve gecesi
+Kıyıya göre yükseklik fazladır, akşam serinliği çabuk gelir. Gündüz kapalı duran camı gece açmak odada biriken sıcaklığı çıkarabilir. Güneş lekesinin en son hangi duvara ulaştığını izleyin. Filmi düşünmeden önce bu duvarın önündeki masayı ya da yatağı taşımak çoğu evde mümkündür.
+## Rüzgârla gelen lif
+Sanayi çevresinde pencere kenarında pamuk gibi ince bir tabaka birikebilir. Camı silmek bunu yalnız yerinden oynatır. Çerçevenin üst çıtasını da temizlemek gerekir. Film yapılacak odada bir gece bekledikten sonra elektrik süpürgesi değil, nemli bez kullanmak lifin yeniden uçmasını azaltır.
+# Organize sanayide fabrika ofisleri
+## İplik ve battaniye tesisi
+Makine salonuna bakan müdür odasında cam hem gözetim hem vitrin gibidir. Ziyaretçi üretimi izlerken masadaki sipariş kâğıdını da görebilir. [Ofis cam filmi](ofis-cam-filmi) yalnız evrak ve ekran hizasında kullanıldığında makineler görünür kalır. Kararı müdür ayakta, sonra oturarak iki kez kontrol etmelidir.
+Çalışma saatleri kesintisizse uygulama için bakım gününü bekleyin. Ofis kapısının altını kapatmak lif girişini azaltır. Klimanın filtresini de temizleyin, çünkü üretimden çekilen hava masanın üstüne üfleniyor olabilir. Film yerleşirken çalışan klima, temiz sanılan odaya yeniden toz taşıyabilir.
+## Geri dönüşüm ve ham madde alanı
+Depo önünde rüzgârla uçuşan parça çoksa dış cam kısa sürede kirlenir. Dışarıdan film yapmak bakım yükünü artırabilir. Masadaki parlama içeriden çözülebiliyorsa önce o yol seçilir. Uygulanacak cam forklift manevrasına çok yakınsa gizlilikten önce darbe bariyeri düşünülmelidir.
+## İhracat toplantıları
+Görüntülü görüşmede arkanızdaki pencere yüzünüzü karartabilir. Sandalyeyi çevirmek bir dakikada sonuç verir. Masa sabitse kısa perde kullanılabilir. Her gün aynı saatte toplantı varsa o camın ürün denemesi yapılabilir. Karşı taraf kumaşın rengini ekrandan değerlendiriyorsa odanın ışığını da doğru ayarlamak gerekir.
+#### Kumaş kartelası dolabı
+Kartelayı cam kenarındaki açık rafta tutmayın. Kapaklı dolap hem toz hem ışık için daha güvenilirdir. Camı değiştirmek, kartelanın yanlış saklanmasını telafi etmez.
+# Deri, battaniye ve halı mağazalarında
+## Deri mont ve çanta
+Aynı askıdaki üründe omuz bölümü açılıyor, etek bölümü koyu kalıyorsa ışığın izi belli olmuştur. Ürünü haftada bir çevirin ve güneş alan askıyı azaltın. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) ek önlem olabilir. Müşterinin siyah ile koyu kahverengiyi kaldırımdan ayırabildiğinden de emin olun.
+## Halı ve kilim
+Kök boyalı parçaların değeri renktedir. Onları yerden tavana asıp aylarca bırakmak yerine dönüşümlü sergileyin. Açık pencereden gelen kuru rüzgâr da tozu ilmeğe taşır. Film bu tozu kesmez. Kıymetli parçayı küçük bir güneş alanına bağlamadan önce arka duvara ikinci bir sergi yeri açmayı deneyin.
+## Çeyiz ve ev tekstili
+Gelin adayı ve ailesi renkleri birlikte seçerken içerisi aydınlık olmalıdır. Camın önüne yığılan paketler hem ışığı keser hem ürünün tek yüzünü güneşe bırakır. Raf yüksekliğini düşürmek camı değiştirmeden dükkânı ferahlatabilir. Arka depoyu gizlemek içinse sade mat yüzey yeterli olabilir.
+! magaza-vitrini|Mağaza vitrini
+# Uşak merkezde apartman ve büro
+## İsmetpaşa Caddesi
+Yürüyenlerin yavaşladığı bölümde birinci kat pencereleri dikkat çeker. [Aynalı cam filmi](aynali-cam-filmi) güneşli saatlerde bu ilgiyi azaltabilir. Aynı oda akşam çalışıyorsa bir de lambayla bakın. Muhasebeci mesaiyi uzattığında karşıdan evrak okunuyorsa iç perde ya da mat bölüm planda kalmalıdır.
+## Yeni konutlar
+Kemalöz ve çevresindeki sitelerde güneş, ağaçlar büyüyene kadar engelsiz gelir. Apartmanın güney duvarındaki sıcaklığı pencereyle karıştırmayın. Camın önü rahat, duvarın yanı sıcaksa film az katkı sağlar. Yalıtım ve havalandırma konusunu site yönetimine taşımak, yalnız kendi camınızı kaplatmaktan önce gelebilir.
+## Danışmanlık ve hukuk
+Görüşmeye gelen kişinin ağlaması, belge imzalaması ya da çocukla oturması mümkündür. Bekleme alanının gözü bu odada olmamalıdır. [Buzlu cam filmi](buzlu-cam-filmi) ile yapılan yarım bölüm, odanın dolu olduğunu gösterirken yüzü saklar. Sesin dışarı çıkması için ise kapı fitili ayrıca kontrol edilmelidir.
+## Öğrenci evleri
+Bir odada iki kişi kalıyorsa sabah dersi olmayan kişi karanlık, diğeri ışık ister. Filmle bu isteği değiştiremezsiniz. Yatakların arasına perde, masaya lamba koymak daha kullanışlıdır. Banyo camı sokaktan görünüyorsa ev sahibine fotoğraf gönderip küçük ve sade bir mat ürün için izin istenebilir.
+# Banaz, Eşme, Sivaslı ve Ulubey
+## Banaz
+Ankara ve İzmir yönündeki yolun işletmeleri gece de görünür kalmalıdır. Termal tesise yaklaşan misafir kapıyı ve resepsiyonu kolay bulmalıdır. Mutfağın hazırlık camını kapatmak bunun için yeterlidir. Bütün cepheyi karartmadan önce tesisi karşı şeritten gece fotoğraflayın; açık olduğunuz gerçekten anlaşılıyor mu?
+## Eşme
+Kilim dokunan evde tezgâhın ışığı doğru yerden gelmelidir. Usta ipin tonunu ayırt etmek için pencereye ihtiyaç duyar. O camı koyulaştırmak işi zorlaştırır. Bitmiş kilimi güneşten çekin, çalışılan pencereyi açık bırakın. Yola bakan başka bir cam varsa gizlilik için yalnız onu ayrı ölçün.
+## Sivaslı ve Karahallı
+Çilek bahçesi, kapı önü ve yol arasındaki evde hasat günü kalabalık artar. Bir haftalık hareket yüzünden yıl boyu mat salon istemeyebilirsiniz. Bahçeyi görmek çalışmayı da kolaylaştırıyorsa üst bölümü açık bırakın. Çocuğun camın önünde uyuduğu köşeyi ise hareketli bir perdeyle gölgeleyin.
+## Ulubey
+Kanyon yönündeki dinlenme yeri manzarasıyla seçilir. Misafirin ilk isteği fotoğraf çekmektir. Koyu cam, fotoğrafta mavi ya da gri bir ton bırakabilir. Gün ışığını terasta gölgelikle yönetin. Banyo ve servis kapısında mat yüzey kullanmak, manzaranın bulunduğu cepheyi olduğu gibi korur.
+# Uşak film türleri ve uygulama
+## Uşak aynalı cam filmi uygulaması
+Karşı binaya yakın daire için gündüz denemesi yapın. Battaniye fabrikasının büyük cephesinde ise tek parça numune yanıltabilir. En az birbirine bakan iki camda görünmek gerekir. Yoldaki sürücüye ışık gidiyorsa daha az yansıtan seçenek isteyin. Akşam vardiyasında dışarıdaki sahayı görebildiğinizi de kontrol edin.
+## Uşak buzlu cam filmi uygulaması
+Danışmanlık odası, banyo, numune deposu ve sağlık biriminde kullanılır. Ürün paketinin üzerindeki yazıyı koridordan okuyabiliyorsanız kapatılacak yükseklik bellidir. Yalnız o bölümü örtmek yeterli olabilir. Depoda yangın dolabının ve çıkış yolunun görünürlüğünü azaltacak bir çizim yapılmamalıdır.
+## Uşak güneş kontrol cam filmi uygulaması
+Kumaş rafı ve çalışma masası için iki ayrı hedef vardır: birinde renk değişimini yavaşlatmak, diğerinde gözü rahatlatmak. Bu hedefleri aynı ürün karşılamayabilir. Cam bilgisi, güneş saati ve kumaş örneğini birlikte değerlendirin. Renk kararını telefondaki fotoğrafla değil, gerçek kartelayla verin.
+## Uşak kumlama cam filmi uygulaması
+Firma logosu, oda adı ya da sade kilim motifi hazırlanabilir. [Kumlama cam filmi](kumlama-cam-filmi) üzerinde çok renkli dokuma deseni tek tonda görünür. Motifi bu yüzden sadeleştirmek gerekir. Fotoğrafı gönderirken hangi çizginin vazgeçilmez olduğunu işaretleyin. Çizim onaylanmadan büyük kapı için kesim istemeyin.
+# Evde oda oda kararlar
+## Salon
+El dokuması halı seriliyse güneş lekesinin her saat nereden geçtiğini bantla işaretleyin. Halıyı ters çevirmek ya da yerini değiştirmek mümkün olabilir. [Ev cam filmi](ev-cam-filmi) seçimini bu denemeden sonra yapın. Halının rengi ile camın üzerindeki film rengi yan yana güzel dursa bile oda akşam loş kalmamalıdır.
+## Mutfak
+Tarhana kurutan aile için güneş gereklidir. O köşenin camını koyulaştırmayın. Tarhana başka yerde kuruyorsa yalnız yemek masasını rahatsız eden bölümü inceleyin. Unun ve ipliksi bezin aynı masada bulunduğu gün uygulama yapmayın. Küçük parçalar filmin altında kaldığında yüzey düzgün görünmez.
+## Yatak odası
+Battaniye kalın diye cam daha az önemli değildir. Kışın pencere önünde nem birikiyorsa yatağı çekin, perdeyi sabah açın. Gizlilik için gündüz kapalı tuttuğunuz perdeyi mat bölümle rahatlatmak mümkün olabilir. Uykunuz sokak lambasıyla bölünüyorsa karartma kumaşı ayrı bir ihtiyaç olarak yazılmalıdır.
+## Banyo
+Halı ve havludan kopan lif bile ıslak filme yapışabilir. Uygulamadan önce havluları çıkarın, kapıyı kapatın ve camın kurumasını bekleyin. Lavabo suyu kenarı sürekli ıslatıyorsa musluk yönü ya da cam korunumu değişmelidir. Mahremiyet çözümünü suyla sürekli savaşan bir kenara bırakmayın.
+# Montaj ve uygulama öncesi lif kontrolü
+## Fabrika ve mağaza
+Kumaş topunu, kartonu ve açık naylonu çalışma alanından uzaklaştırın. Makineyi durdurun, çökmeyi bekleyin. Bir beyaz bezi çerçeve boyunca gezdirip ipliği kontrol edin. Mağazada ürünleri aynı gün yerine koymayın; paket kenarı ya da askı yeni filme sürtünebilir. Ertesi güne bir kontrol saati ayırın.
+- Kumaş ve kartela kapalı dolapta
+- Klima filtresi temiz
+- Makine ve forklift yolu güvenli
+- Vitrin lambası kapalı
+- Ölçü listesi oda adıyla hazır
+## Evde
+Battaniyeyi silkmek, filmi uygulamadan bir saat önce yapılacak iş değildir. Yumuşak eşyaları başka odaya alın. Cam çevresine temiz ve tüy bırakmayan bez koyun. Çocuğa “yapışkan kâğıt” gibi görünen koruyucu tabakayı oyuncak diye vermeyin; ayağın altında kayabilir ve düşmeye neden olabilir.
+# Uşak’tan üç örnek olay
+Aşağıdaki insanlar, şirketler ve sonuçlar hayal ürünüdür.
+## Kartela masası
+Tasarımcı güneşten rahatsız olup bütün numune odasını karartmak istiyor. Müşteri gelince renkler yanlış anlaşılıyor. Kartela masası pencerenin öbür ucuna alınıyor. Yalnız ekrana vuran camda açık örnek deneniyor. Renk seçimi yapılan yer doğal ışığını koruyor, satış konuşması da daha rahat ilerliyor.
+## Battaniye mağazası
+Vitrindeki pembe ürün bir kenardan açılıyor. Çalışan filmi suçlamak yerine ürünü hiç çevirmediklerini hatırlıyor. Çevirme günü belirleniyor. En güneşli rafa katlanmış açık renk ürün, duvar tarafına koyu ürün alınıyor. Cama ürün takma kararı, bu düzenin iki ay sonucunu görünceye kadar erteleniyor.
+## Merkezde avukat
+Dışarıdan sadece saçları görünen avukat bütün camı kapatmak istiyor. Masaya oturup yeniden bakınca evrakın hiç görünmediği anlaşılıyor. Asıl sıkıntı bekleme odasına bakan kapı. Küçük mat kuşak oraya yapılıyor. Dış cephe aynı kalıyor ve doğal ışık gereksiz yere azaltılmıyor.
+# Uşak’ta bakım ve yenileme
+Lif, tozdan farklı biçimde cama tutunur. Kuru sünger sürterseniz top haline gelip çizik yapabilir. Önce nemli bezle toplayın, sonra temiz bezle geçin. Ürünün üstüne kumaş bandı ya da iğneli askı yaslanmasın. Filmi ürün rafının arkasında unutup yıllar sonra renk değişimini suç olarak görmeyin.
+Mağazada sezon değiştiğinde camı ve filmi birlikte kontrol edin. Kalkan köşe varsa üstüne yeni battaniye paketini yaslamayın. Evde perde halkası sürekli aynı yere vuruyorsa önce halkayı değiştirin. Küçük sürtünmenin kaynağını kaldırmadan filmi yenilemek aynı izi birkaç ay sonra geri getirir.
+# Uşak siparişinde ölçü, bütçe ve gönderim
+## Ölçü
+Kumaş rafının kapattığı cam kenarını atlamayın. Raf taşınırsa kaplanmayan bölüm görünür. Her camı eni ve boyuyla yazıp [metraj hesaplama](#metraj) alanında toplayın. Fabrikada ölçüyü ofis adıyla, mağazada vitrin numarasıyla kaydedin. Aynı ölçü görünen parçaları ezberden çoğaltmayın.
+## Fiyat
+Tabloda film satış bedeli yazar; kargo alıcıdan, montaj ise işin özelliklerine göre ayrı hesaplanır. Numune odasına hızlı karar verip fabrikada aynı üründen rulo almak pahalı bir hata olabilir. Önce kartelayla renk testi yapın. Kumaşın doğru görünmesi, rulodaki küçük fiyat farkından daha değerlidir.
+## Gönderim
+Kutuyu battaniye kolilerinin altında bırakmayın. Yumuşak yük bile uzun rulonun ucunu bükebilir. Teslim kişisine kumaş paketi beklemediğinizi, ince ve uzun bir kutunun geleceğini söyleyin. Açınca ürün rengini, parça sayısını ve kenarı kontrol edin; şüpheli parçayı cama yapıştırmadan fotoğraf gönderin.
+# Uşak’taki camınızı ve ürününüzün rengini yazın
+Mağaza ya da fabrika ise hangi kumaşın görüneceğini, ev ise hangi odanın kullanıldığını belirtin. Ölçü, yön ve fotoğraf ekleyin. Gönderim mi montaj mı istediğinizi seçin. Başka adresler için [kargo ile gönderim](kargo-ile-gonderim) sayfasından ilgili ili açın.
