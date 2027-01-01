@@ -138,5 +138,9 @@ Organize sanayide kiralık bir binadaysanız cephe camına dokunmak için mal sa
 Yansıyan ışık karşı balkonda rahatsızlık yaratabilir. Örneği camınıza tutarken komşunuzdan kendi balkonundan bakmasını isteyin. Beş dakikalık bu incelik, aylar sürecek bir tatsızlığın önüne geçer. Komşu rahatsız oluyorsa yansıtması az olan bir ürüne dönmek için henüz vakit vardır.
 #### Ortak sipariş
 Aynı binadan birkaç daire birlikte karar verdiğinde ölçüler tek listede ama daire numarasıyla yazılmalıdır. Böylece her parça doğru kapıya gider ve kimse başkasının camını uygulamaya kalkmaz. Listeyi hazırlayan kişinin telefonunu da ekleyin ki eksik bir ölçü için bütün apartmanı aramayalım.
+## Dükkân sahibi ile kiracı
+Çarşıda tabela, tente ve film aynı cephede yer alır. Kira sözleşmesi tabelaya izin veriyor diye camı da değiştirebileceğinizi varsaymayın. Mal sahibine uygulanacak bölümü gösteren basit bir çizim gönderin ve cevabını saklayın. Taşınırken camın eski hali istenirse söküm için bir gününüzü ayırın.
+#### Ustanın bilmesi gereken
+Kilitli odaları ve çalışılamayacak saatleri baştan yazın.
 # Manisa’daki ev ya da fabrikanız için ilk bilgi
 Bize camın yönünü, en zor saati ve odada ne yapıldığını yazın. Fotoğrafa bir kapı ya da masa girerse ölçeği daha kolay anlarız. Montaj ya da yalnız film seçeneğini belirtin. Diğer şehirlerde şubeniz varsa [kargo ile gönderim](kargo-ile-gonderim) sayfası bütün illeri bir arada gösterir.
