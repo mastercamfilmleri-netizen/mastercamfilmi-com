@@ -40,3 +40,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Kullanıcı diğer görselleri onayladı. İlk görsel güneşli binaya, aynalı görseli ayna gibi yansıtan binaya çevrildi; Google/paylaşım görselleri eşitlendi. hiz.py yeni boylar: 200/360/480/660/860/1100. gz.py: gzip veren yerel ölçüm sunucusu.
 - Aynalı görseli kullanıcı isteğiyle bulutları yansıtan modern plazaya çevrildi (aynali-cam-filmi-plaza).
 - Aynalı görseli 'yapay durdu' denince doğal renkli gerçek plaza fotoğrafına çevrildi (aynali-cam-filmi-is-merkezi).
+- Aynalı görseli kullanıcının gönderdiği görselle değişti (aynali-cam-filmi-uygulamasi).
