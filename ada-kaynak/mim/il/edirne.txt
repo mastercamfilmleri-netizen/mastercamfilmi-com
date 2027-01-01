@@ -1,0 +1,142 @@
+@Edirne|edirne|Marmara|cam-kapida-yazi
+T Edirne Cam Filmi | Vitrin, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Edirne cam filmi: vitrin, aynalı, buzlu ve güneş kontrol film. Merkez, Keşan, Uzunköprü, İpsala, Havsa, Enez için montaj ve kargo.
+H vitrin, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Saraçlar Caddesi’nde vitrin, Karaağaç’ta bahçeli ev, Keşan’da klinik, Erikli’de yazlık. Ölçüyü yazın; filmi Edirne’ye gönderelim ya da gelip uygulayalım.
+N Sert kış, açık ova güneşi|Vitrin, buzlu
+K Kırklareli,Tekirdağ,Çanakkale
+C Saraçlar’da mağaza|Güneş alan raf rahatlar, vitrin açık kalır.|isyeri
+C Keşan’da diş kliniği|Bekleme koltukları yoldan seçilmez.|buzlu
+C Merkezde yeni daire|Gündüz karşı apartmandan bakış zorlaşır.|aynali
+C Erikli’de yazlık|Öğleden sonra salon daha rahat kullanılır.|gunes-kontrol
+? Edirne’de hangi ilçelere hizmet veriyorsunuz?|Merkez, Keşan, Uzunköprü, İpsala, Havsa, Meriç, Enez, Süloğlu ve Lalapaşa için kargo ve montaj talebinizi alabiliriz.
+? Edirne’ye montaj için geliyor musunuz?|Evet, Edirne’de montaj hizmetimiz var. Cam sayısını, katı ve adresi yazın. Birkaç küçük işi aynı güne toplamak planlamayı kolaylaştırır.
+? Tarihî çarşıdaki dükkâna film yapılabilir mi?|Yapının koruma durumuna göre değişir. Dış görünüm değişecekse önce izin sorulmalıdır. Dükkân içindeki bölme ve depo camı çoğu zaman ayrı değerlendirilebilir.
+? Ciğerci camındaki buğu filmle geçer mi?|Hayır. Buğu, pişirme buharı ve kalabalığın nemidir. Davlumbaz ve taze hava girişi düzeltilmelidir. Yağlı ve ıslak cama zaten film yapışmaz.
+? Nehir kenarındaki evde film nemden etkilenir mi?|Cam içeriden kuru tutulabiliyorsa sorun olmaz. Kışın her sabah su biriken doğramada önce havalandırma ve conta ele alınmalıdır.
+? Yurt dışından gelen müşteri için camda iki dilli yazı olur mu?|Olur. Kumlama ya da kesim yazı için metni harf harf gönderin. Kısa metin, büyük harf ve tek satır daha rahat okunur.
+# Edirne’de cam filmi kararı nereden başlar?
+Edirne’de iş yeri camı şehrin en önemli camlarından biridir. Hafta sonu sınırın öte yanından ve çevre illerden gelen ziyaretçi, çarşıyı yürüyerek gezer ve dükkânı önce vitrinden tanır. Bu yüzden film konuşurken ilk soru “ne kadar kapatalım” değil, “neyi mutlaka göstermeliyiz” olmalıdır.
+Evlerde tablo farklıdır. Açık ova, kışın sert ayaz, yazın uzun ikindi demektir. Kalın perde kış alışkanlığıdır, yazın aynı perde güneşi keserken odayı karartır. Camı iki mevsimde de kullanılabilir tutmak istiyorsanız denemeyi yalnız temmuzda değil, bulutlu bir günde de yapmalısınız.
+## Üç nehir arasında
+Meriç, Tunca ve Arda sabah sisini şehre taşır. Sisli günlerde gün ışığı zaten azdır, öğlene doğru ise birden parlar. Nehre yakın evlerde koyu film sabahı daha da karanlık yapabilir. Ölçüyü aldıktan sonra perdenin hangi saatlerde kapandığını bir hafta boyunca not etmek iyi bir hazırlıktır.
+! cam-kapida-yazi|Cam kapıda yazı uygulaması
+## Ova rüzgârı ve ayaz
+Kuzeyden gelen soğuk, eski doğramanın her açığını bulur. Elinizi camın değil çerçevenin kenarına götürün. Orada hava hissediyorsanız ilk para contaya gider. Güneş ve gizlilik filmi ısıtma yapmaz; sızdıran pencerede film yaptırıp sıcak oda beklemek hayal kırıklığıyla sonuçlanır.
+# Saraçlar Caddesi ve çarşı vitrinleri
+## Hediyelik ve sabun dükkânları
+Meyve biçimli sabun, badem ezmesi kutusu ve aynalı süpürge rengiyle satılır. Koyu ya da renkli cam bu ürünleri soluk gösterir. Önce güneşin vurduğu rafı bulun ve sergiyi orada sık değiştirin. Güneşli rafı boşaltmak mümkün değilse en açık tonla küçük bir bölümde deneme yapın.
+Bir çalışan ürünü vitrine koyarken diğeri kaldırımda dursun. Dışarıdan “rengi değişti mi” sorusuna verilecek cevap, içeriden yapılan her değerlendirmeden daha doğrudur. [İş yeri cam filmi](isyeri-cam-filmi) sayfasında, vitrinle arka bölümün neden ayrı düşünülmesi gerektiğini de anlattık.
+## Giyim mağazaları
+Hafta sonu kalabalığında müşteri birkaç saniyede karar verir. Manken, fiyat ve ışık ilk bakışta görünmelidir. Parlak dış yüzey, cadde kalabalığını mankenin üstüne yansıtabilir. Deneme kabininin camlı kapısı ya da depo bölmesi içinse mat ürün tercih edilir; orada göstermek değil gizlemek gerekir.
+## Kampanya yazıları
+İndirim döneminde cama yapıştırılan bant ve kâğıtlar iz bırakır. Her ay değişecek metin için film yerine ayaklı pano daha uygundur. Kalıcı olan dükkân adı, çalışma saati ve kapı yönü ise [kumlama cam filmi](kumlama-cam-filmi) ile temiz biçimde hazırlanabilir. Yabancı ziyaretçi için saatleri rakamla yazmak yeterlidir.
+#### Kepenk kapalıyken
+Gece kepenk inince cam görünmez. Sizin için önemli olan saat, kepengin kalktığı andan akşama kadardır. Örneği bu aralıkta izleyin.
+# Edirne’de lokanta, kafe ve ciğerci camları
+## Cam kenarındaki masa
+Cadde üzerindeki ciğercide müşteri hem ustayı hem kalabalığı görmek ister. Öğleden sonra iki masa boş kalıyorsa nedenine bakın: güneş mi, kapı cereyanı mı, servis yolu mu? Güneşse hareketli tente yeterli olabilir. Filmi ancak tentenin yetişemediği alçak güneş saatleri için düşünmek daha isabetlidir.
+## Mutfağı göstermek
+Açık mutfak güven verir. Bulaşık ve hazırlık bölümü ise görünmemelidir. İkisi aynı cam duvarın arkasındaysa tek bir mat kaplama yanlış olur. Ustanın çalıştığı bölüm açık bırakılır, sağdaki ya da soldaki bölüm kapatılır. Sınırı tezgâh çizgisine denk getirmek görüntüyü toparlar.
+## Nehir kenarı kafeler
+Meriç kıyısında gün batımı izlemeye gelen müşteri için o ışık rahatsızlık değil, geliş sebebidir. Bu masaların önünü koyulaştırmak işletmenin en güzel yanını azaltır. Yarım saatlik parlama için hafif bir stor bulundurun. Gün batınca kaldırılan stor, camı yeniden müşteriye bırakır.
+! magaza-vitrini|Mağaza vitrini
+# Merkez mahallelerinde ve Karaağaç’ta evler
+## Yeni daireler
+Binevler, Şükrüpaşa ve çevresindeki yeni sitelerde balkonlar birbirine bakabilir. Gündüz bakışı azaltmak için [aynalı cam filmi](aynali-cam-filmi) akla gelir. Kış akşamları uzun olduğundan lambanın erken yandığını unutmayın. Günün yarısından fazlası karanlıkken yalnız gündüz çalışan bir çözüm tek başına eksik kalır.
+Öğrenci sayısının çok olduğu bloklarda ışık geç saate kadar söner yanar. Karşı binadan gelen bu ışık uyku sorunuysa karartma perdesi gerekir. Film ile perdeyi rakip gibi düşünmeyin. Biri gündüz camı açık tutmanızı, diğeri gece odayı tamamen kapatmanızı sağlar.
+## Karaağaç’ta bahçeli evler
+Eski ağaçların altındaki evde yazın gölge vardır, kışın dallar çıplak kalır. Mahremiyet sorunu çoğu zaman yapraklar dökülünce başlar. Kasım ayında dışarıdan bakmadan yazın verilen karar eksik olabilir. Yola bakan tek pencere için küçük bir bölüm, bütün evin cephesini değiştirmekten daha doğaldır.
+## Kaleiçi’nin eski yapıları
+Ahşap pencereli eski evlerde cam ince, macun eski olabilir. Böyle bir yüzeye su ve baskı uygulamadan önce camın sağlam durduğundan emin olun. Tescilli yapıda dıştan görünen değişiklik için izin gerekir. Dantel perde ve iç kepenk, bu evlerin zaten bildiği mahremiyet çözümüdür.
+# Keşan, Uzunköprü ve İpsala
+## Keşan’da klinik ve büro
+İlçe merkezinde muayenehaneler çoğunlukla cadde üstündedir. Bekleyen hastanın omuz ve yüz hizası [buzlu cam filmi](buzlu-cam-filmi) ile kapatılırken üstten ışık alınabilir. Koltuk yeniyse oturunca baş hizası değişebilir. Ölçüyü boş odada değil, biri koltukta otururken almak bu hatayı önler.
+Muhasebe ve sigorta bürosunda ise müşteri kapıdan girince ekranı görmemelidir. [Ofis cam filmi](ofis-cam-filmi) bölme camında dar bir bant olarak yeterli olabilir. Bütün bölmeyi kapatmak içerideki çalışanı gün ışığından ayırır ve kapıya gelen kişinin fark edilmesini geciktirir.
+## Uzunköprü
+Taş köprünün çevresinde eski ve yeni yapılar yan yanadır. Ana yola bakan dükkânda toz ve egzoz kiri vitrini matlaştırır. Film istemeden önce camı iyice yıkayıp bir gün bekleyin. Bazen “içerisi loş” şikâyetinin nedeni ne film eksikliği ne lamba, yalnızca aylarca birikmiş dış kirdir.
+## İpsala’da çeltik mevsimi
+Su basılmış tarla güneşi ayna gibi yansıtır. Mayıs ve haziranda ovaya bakan pencerede ışık aşağıdan gelebilir; ekin boy verince bu parlaklık kaybolur. Birkaç haftalık durum için kalıcı koyu cam seçmeyin. Kantar bürosunda yıl boyu güneş varsa o oda ayrıca değerlendirilir.
+# Enez, Erikli, Havsa ve sınır yolu
+## Saros kıyısında yazlık
+Erikli, Mecidiye ve Yayla sahilinde evler temmuzda dolar, eylülde boşalır. Plaj yoluna bakan giriş katında mahremiyet, üst katta ikindi güneşi konuşulur. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) almadan önce balkon tentesinin açılıp açılmadığına bakın. Bozuk bir tenteyi onarmak bazen bütün sorunu çözer.
+## Enez
+Kale, lagün ve deniz arasında rüzgâr eksik olmaz. Kum ince bir zımpara gibi cama vurur. Dış yüz uygulaması burada daha çok yıpranır, bu yüzden uygun camda iç yüz tercih edilir. Kışın kapalı kalan evin anahtarını bırakacağınız kişi ayda bir doğramanın kuru olduğuna baksın.
+## Havsa ve kara yolu işletmeleri
+Yol üstündeki dinlenme yerinde sürücü bir saniyede karar verir: açık mı, dolu mu, temiz mi? Karartılmış cephe bu kararı olumsuz etkileyebilir. Tuvalet, mescit ve personel bölümünün camı mat olabilir. Yemek salonu ile tabela ise gece uzaktan rahatça seçilmelidir.
+## Gümrük ve lojistik büroları
+Kapıkule yönündeki bürolarda ekranda plaka, yük ve kimlik bilgisi bulunur. Bekleyen sürücü bankoya eğildiğinde ne görüyor? Önce monitörü çevirin, sonra bant yüksekliğini konuşun. Gece de çalışılan yerde içerisi aydınlık olacağından yansımaya güvenmek yerine ışık yönünden etkilenmeyen mat bir yüzey seçin.
+# Edirne aynalı, buzlu, güneş kontrol ve kumlama uygulaması
+## Edirne aynalı cam filmi uygulaması
+Karşı apartmana yakın dairelerde gündüz sonucu belirgindir. Örneği öğlen ve akşam yemeği saatinde iki ayrı fotoğrafla karşılaştırın. Tarihî çevrede parlak cam istenmeyebilir; önce bulunduğunuz sokağın durumunu öğrenin. Site içindeyseniz yönetimin daha önce onayladığı bir renk varsa onunla başlayın.
+## Edirne buzlu cam filmi uygulaması
+Klinik, banyo, giriş kapısı ve lokanta hazırlık bölümü için uygundur. Kapıda iki kanat varsa çizgi aynı yükseklikte devam etmelidir. Eski binada kanatlardan biri zamanla birkaç milimetre düşmüş olabilir. Bu farkı uygulamadan önce görmek, bittiğinde göze batan kırık bir çizgiyi önler.
+## Edirne güneş kontrol cam filmi uygulaması
+Batıya bakan ova cephesinde ikindi uzun sürer. Yeni yapılardaki kaplamalı çift cam her filmle uyumlu değildir. Köşedeki üretici yazısını yakından çekin. Cam çatlaksa ya da kenarı yosun tutmuşsa önce cam ünitesi değişir; yıpranmış cama film eklemek hasarı gizler ama durdurmaz.
+## Edirne kumlama cam filmi uygulaması
+Dükkân adı, lale ya da çini esintili sade bir çizgi mat zeminde hoş durur. Çok ayrıntılı süslemeler küçük boyda birbirine karışır. Çizimi bastırıp cama asın, karşı kaldırımdan bakın. Kapı kolunun arkasında kalan harf varsa tasarımı birkaç santimetre kaydırmak yeterlidir.
+# Oda oda ev planı
+## Oturma odası
+Kışın herkes pencereye, yazın pencereden uzağa oturur. Bu hareketi bir haftalığına izleyin. Yalnız temmuzda boş kalan koltuk için bütün yıl ışığı azaltmak istemeyebilirsiniz. [Ev cam filmi](ev-cam-filmi) kararında en çok kullanılan oda öne alınır, misafir için bekleyen salon sonraya bırakılabilir.
+## Mutfak ve kiler
+Tava ciğeri, kızartma ve uzun süren reçel mutfağı buharla doldurur. Filmi ocak tarafına yaklaştırmayın. Lavabonun karşısındaki pencere apartman boşluğuna bakıyorsa mat yüzey komşuyla göz göze gelmeyi bitirir. Kilerde güneş gören turşu ve konserve için en kısa yol, rafı karanlık duvara taşımaktır.
+## Banyo
+Kışın sıcak duş sonrası cam kenarında su toplanır. Uygulama öncesinde bu kenar kuruyabiliyor mu, iki gün izleyin. Kurumuyorsa aspiratörü çalıştırın ya da kapı altına hava geçecek aralık bırakın. Kuruyan camda mat ürün uzun süre sorunsuz kullanılabilir; sürekli ıslak camda kenardan ayrılır.
+! mat-camli-cift-kapi|Mat camlı çift kapı
+## Çocuk odası
+Ödev masasına gelen ışık göz almamalı ama odayı da karartmamalıdır. Masayı pencereye yan çevirmek ilk denemedir. Ranza cama yakınsa çocuğun filmin kenarıyla oynayabileceğini düşünün. Gerekirse filmi yalnız elin yetişmeyeceği yükseklikte uygulamak hem bakımı hem günlük kullanımı kolaylaştırır.
+# Okul, yurt ve kamu binaları
+## Sınıf ve amfi
+Projeksiyon kullanılan amfide karartma perdesi, günlük derste ise ışık gerekir. Kalıcı koyu cam bu iki kullanımdan birini zorlaştırır. Hangi salonda haftada kaç saat sunum yapıldığını yazın. Az kullanılan salon için perde yeterliyken, her gün ekran açılan bilgisayar sınıfında film denemesi anlamlı olabilir.
+## Yurtlar
+Giriş katındaki odalarda öğrenci perdeyi hiç açmıyorsa havalandırma da yapılmıyor demektir. Alt bölümün mat olması perdeyi açmayı kolaylaştırır. Uygulama yaz tatilinde, odalar boşken daha hızlı ilerler. Her pencerenin açılma yönünü plana işaretlemek filmin kanat kenarına takılmasını önler.
+# Uygulama ve montaj günü
+## Kışın çalışmak
+Ocak ayında cam kenarı buz gibi olabilir. Odayı bir gün önceden ısıtın, yoğuşma bittikten sonra başlayın. Vitrin uygulamasında kapının sürekli açılması sıcaklığı düşürür. İşi açılıştan önce ya da kapanıştan sonra yapmak hem müşteriyi hem filmi korur. Kuruma süresi kışın uzun olabilir.
+## Çarşıda araç ve saat
+Yaya caddesine araç girişi belirli saatlerle sınırlı olabilir. Malzemenin nereden taşınacağını ve hangi saatte boşaltma yapılabildiğini önceden yazın. Vitrindeki ürünleri akşamdan kaldırın. Cam çevresinde yalnız çalışma alanı kalırsa iki saatlik iş bütün güne yayılmaz.
+- Vitrin içi boşaltılmış olsun
+- Eski yazı ve bantlar sökülsün
+- Cam üreticisinin etiketi fotoğraflansın
+- İzin belgesi varsa hazır bulunsun
+- Anahtar ve alarm sorumlusu belli olsun
+## Küçük camı kendiniz yapmak
+Kargoyla aldığınız filmi önce düz bir banyo camında deneyin. Ölçüden birkaç santimetre fazla kesip fazlalığı yerinde almak yeni başlayan için daha kolaydır. Keskin bıçak kullanın, körelen ucu değiştirin. Camın ıslak kalması hatayı düzeltmenize zaman tanır; kuruyan yüzeyde film bir daha kaymaz.
+# Edirne’den üç örnek
+Bu bölümdeki kişiler ve olaylar kurgudur, yaşanmış bir iş olarak okunmamalıdır.
+## Sabun satan dükkân
+Güneş alan sepetteki sabunlar iki ayda açık renge dönüyor. Sahibi vitrini kaplatmaya hazırlanıyor. Önce sepet arka rafa alınıyor, yerine seramik tabak konuyor. Vitrin eskisi kadar canlı duruyor. Film yalnız depoya bakan arka cama, paketleme masası görünmesin diye yapılıyor.
+## Karaağaç’ta kışın görünen ev
+Yazın hiç rahatsız olmayan aile, kasımda yoldan salonun göründüğünü fark ediyor. Ağaçlar çıplak kalmış. Bütün pencere yerine alt üçte birlik bölüm kapatılıyor. Yaz geldiğinde bahçe yine görünüyor. Doğru yüksekliği bulmak için iki gün boyunca cama yapıştırılan beyaz kâğıt yeterli oluyor.
+## Havsa’da yol lokantası
+İşletmeci güneş yüzünden bütün cepheyi karartmak istiyor. Sayım yapılınca boş kalan masanın üç, güneşli sürenin bir buçuk saat olduğu görülüyor. Masalar içeri çekiliyor, tente uzatılıyor. Cephe açık kalıyor ve yoldan geçen sürücü içerideki kalabalığı görmeye devam ediyor.
+# Bakım ve yenileme
+Vitrini her sabah silen esnaf için bez seçimi önemlidir. Dış cam için kullanılan kaba bezi filmli iç yüze değdirmeyin. Sprey deterjanı doğrudan filme sıkmak yerine beze alın. Kenarlara sıvı birikmesin. Fiyat etiketi yapıştırma alışkanlığını bırakın; söküldüğünde altında kalan yapışkan filmi matlaştırır.
+Yolların tuzlandığı kış günlerinde alt cam beyaz lekeyle dolar. Bu leke kazınmaz, suyla çözülür. Evde ise soba isi ya da mutfak yağı ince bir tabaka oluşturabilir. Yılda iki kez yapılan nazik temizlik yeterlidir. Renk değişmiş ve kenar açılmışsa filmi yenilemek gerekip gerekmediğini fotoğrafla sorun.
+# Edirne için ölçü, fiyat ve gönderim
+## Ölçü listesi
+Vitrinde cam birleşimlerini, kapıyı ve üst sabit camı ayrı satırlara yazın. [Metraj hesaplama](#metraj) alanı fireyle birlikte yaklaşık film miktarını gösterir. Eski binada üst ve alt genişlik farklı çıkabilir; ikisini de belirtin. Fotoğrafa küçük bir kâğıtla numara koymak karışıklığı önler.
+## Fiyat
+Tablo yalnız film satışını gösterir. Kargo alıcıya aittir, montaj bedeli ise cam sayısı ve adrese göre ayrıca bildirilir. Birden fazla şubeniz varsa önce birinde deneyip sonucu görün. Sonradan aynı ürünü isteyebilmek için film adını ve sipariş tarihini faturayla birlikte saklayın.
+## Teslim
+Yaya caddesindeki dükkâna kurye elle taşıyarak gelir. Uzun rulo için açık olduğunuz saati ve yan sokak girişini tarif edin. Yazlık adresinde kimse yoksa şubeden teslim daha güvenlidir. Paketi aldığınızda uçlarının ezilmediğine bakın, sonra serin ve kuru bir odada yatırın.
+# Edirne’de vitrin için yedi adımlı deneme
+## Hafta içi ve hafta sonu farkı
+Salı sabahı sakin geçen cadde, cumartesi öğlen dolup taşar. Vitrininizin önünde kaç kişinin durduğunu iki ayrı günde on beşer dakika sayın. Ardından güneşli rafı değiştirin ve yeniden sayın. Filmi bu küçük ölçümden sonra düşünürseniz, yapılan değişikliğin satışa etkisini de daha dürüst değerlendirirsiniz.
+Sayım sırasında insanların nereye baktığını da not edin. Gözler üst rafa gidiyorsa alt bölümdeki mat bir şerit kimseyi rahatsız etmez. Herkes alttaki küçük kutulara eğiliyorsa tam tersini yapmak gerekir. Müşterinin bakışı, dükkân sahibinin tahmininden çoğu zaman farklı çıkar; kısa bir gözlem bunu ortaya koyar.
+## Işık ve cam birlikte
+Karanlık görünen vitrinin sorunu lamba olabilir. Öğlen dışarısı çok parlakken zayıf iç ışık ürünü gölgede bırakır. Filmle camı daha da koyulaştırmadan önce lambanın yönünü ürüne çevirin. Akşam ise aynı lamba göz alabilir. İki saat için iki ayrı düğme kullanmak basit ama etkili bir düzendir.
+#### Ürün etiketleri
+Fiyat kartının beyaz yüzü güneşte parlar ve okunmaz. Kartı hafifçe yatırmak ya da mat kâğıda bastırmak çoğu zaman yeterlidir. Camı değiştirmeden önce bu kadar küçük bir ayrıntıyı denemek para kazandırır.
+# Edirne’de ev sahibi, kiracı ve apartman kararı
+## Öğrenci dairesi
+Ev sahibi uzaktaysa kiracı küçük bir banyo camı için günlerce cevap bekleyebilir. Ölçü, fotoğraf ve ürün adını tek mesajda gönderin; karar vermek kolaylaşır. Çıkarken filmin yerinde kalacağı baştan yazılırsa iki taraf da rahat eder. Masrafı kiradan düşmek gibi bir anlaşma varsa onu da yazıya dökün.
+## Kat maliklerinin görüşü
+Aynı cepheye bakan dairelerden biri parlak, biri koyu, biri açık görünürse bina yamalı durur. Yönetim toplantısına üç renk götürmek tartışmayı uzatır. Dışarıdan en az fark edilen tek örneği götürüp gündüz ve akşam fotoğrafını göstermek daha hızlı sonuç verir. Kararı tutanağa ürün adıyla geçirin.
+## İşletme devri
+Dükkân el değiştirirken camdaki yazı ve film de devredilir. Yeni işletmeci eski logoyu istemez, ama arka bölmedeki mat bölümü kullanabilir. Hangisinin söküleceğini devir listesine ekleyin. Eski yazıyı kazıyarak değil, yumuşatarak çıkarmak camın çizilmesini önler; çizilen vitrin yeni sahibin ilk masrafı olmasın.
+# Filme gerek olmayan durumlar
+Her cam için ürün önermek istemeyiz. Güneş haftada bir iki gün rahatsız ediyorsa perde, dışarıdan yalnız tek noktadan görünüyorsanız saksı ya da koltuk düzeni yetebilir. Cam kırık, doğrama çürük ya da bina yenilenmek üzereyse beklemek doğrudur. Böyle bir durumda bize yazsanız da aynı cevabı alırsınız.
+İhtiyaç gerçekse çoğu zaman kendini tekrar eder: her gün aynı saatte kapanan perde, hep boş kalan masa, sürekli kâğıtla örtülen cam gibi. Bu işaretlerden biri varsa ölçü almaya başlayabilirsiniz. Dükkân sahipleri kararını vermeden önce [dükkân cam kaplama](dukkan-cam-kaplama) yazısındaki açık ve kapalı vitrin karşılaştırmasına göz atabilir.
+# Edirne’deki vitrininizi ya da evinizi yazın
+Vitrinse neyin görünmesini istediğinizi, evse neyin görünmemesini istediğinizi tek cümleyle anlatın. Ölçü ve fotoğraf ekleyin. Montaj istiyorsanız uygun gün ve saati de yazın. Diğer şehirlerdeki adresleriniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasını açabilirsiniz.

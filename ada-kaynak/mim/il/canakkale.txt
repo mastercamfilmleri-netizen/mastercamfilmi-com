@@ -1,0 +1,144 @@
+@Çanakkale|canakkale|Marmara|genis-camli-yatak-odasi
+T Çanakkale Cam Filmi | Yazlık, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Çanakkale cam filmi: yazlık, aynalı, buzlu ve güneş kontrol film. Merkez, Biga, Ayvacık, Gelibolu, Bozcaada için montaj ve kargo.
+H yazlık, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Boğaza bakan salon, Assos’ta taş otel, Biga’da iş yeri, adada yazlık. Camınızı anlatın; filmi Çanakkale’ye gönderelim ya da montajını yapalım.
+N Boğaz ışığı ve sürekli rüzgâr|Güneş kontrol, buzlu
+K Balıkesir,Tekirdağ,Edirne
+C Kordon’da boğaz manzarası|Su parlaması azalır, gemiler görünür kalır.|gunes-kontrol
+C Assos’ta taş otel|Banyo kapısı ışık geçirir, görüntü vermez.|buzlu
+C Biga’da muhasebe bürosu|Gündüz kaldırımdan masa seçilmez.|aynali
+C Bozcaada’da yazlık balkon|Panel arkasında oturmak kolaylaşır.|balkon
+? Çanakkale’nin hangi ilçelerine film gönderiyorsunuz?|Merkez, Biga, Çan, Gelibolu, Ayvacık, Ezine, Bayramiç, Lapseki, Yenice, Eceabat, Bozcaada ve Gökçeada adreslerine gönderim için yazabilirsiniz.
+? Çanakkale’de cam filmi montajı var mı?|Var. Montaj hizmetimiz Çanakkale’yi de kapsıyor. Adada iseniz feribot saatini, sitede iseniz giriş kuralını ve camın katını ilk mesajda belirtin.
+? Rüzgârlı havada cam filmi yapılır mı?|İç yüze yapılan işte pencere kapalı tutulabiliyorsa yapılır. Dış yüz uygulaması için sakin gün beklenir; rüzgâr hem tozu hem filmi savurur.
+? Bozcaada ve Gökçeada’ya kargo ulaşır mı?|Adalara gönderim feribot ve kargo şubesinin çalışmasına bağlıdır. Sipariş öncesi teslim noktasını ve sizin adada olduğunuz günleri birlikte netleştiririz.
+? Taş evde dış görünüm bozulur mu?|Parlak ürün taş cephede göze batabilir. Koruma alanındaysanız önce izin durumunu öğrenin. İçerideki banyo ve kapı camlarında mat film daha kolay uyum sağlar.
+? Yazlığa hangi ay film yaptırmalıyım?|Mayıs ve haziran başı rahattır: ev kurumuş, kalabalık başlamamıştır. Sezon ortasında da yapılabilir, fakat oda boşaltmak ve gün bulmak zorlaşır.
+# Çanakkale’de camın önünden hem su hem rüzgâr geçer
+Çanakkale’de bir pencerenin karşısında yalnız manzara yoktur; akıntı, gemi ve sürekli değişen ışık vardır. Boğazın yüzeyi düz durduğunda güneşi olduğu gibi geri verir, rüzgâr çıkınca binlerce küçük parçaya böler. Aynı koltukta otururken sabah rahat, öğleden sonra rahatsız olmanızın nedeni bu olabilir.
+Rüzgâr ise işin diğer yarısıdır. Açık hava serin gelse bile kapalı cam arkasında güneş birikir. Dışarıda ceketle dolaşan biri, içeride perdeyi çekmek zorunda kalabilir. Kısacası burada termometreye değil, güneşin cama geldiği saate bakarak karar vermek daha güvenilirdir.
+## Suyun iki yakası
+Merkezden bakan pencere akşam güneşini boğazın karşısında görür. Eceabat ve Kilitbahir tarafında ise sabah ışığı sudan gelir. İki yakadaki evler aynı manzarayı paylaşır ama rahatsızlık saatleri terstir. Karşı kıyıdaki arkadaşınızın seçtiği tonu olduğu gibi almak bu nedenle yanıltıcı olur.
+! genis-camli-yatak-odasi|Geniş camlı, manzaraya bakan yatak odası
+## Poyraz ve lodos günleri
+Poyrazda kuzeye bakan doğrama ses çıkarır, lodosta cam tuzlanır. Film bu iki derdin ilacı değildir. Ses için conta ve kilit ayarı, tuz için düzenli yıkama gerekir. Bu ikisi çözüldükten sonra geriye kalan parlama ya da görünme sorunu, filmle konuşulacak asıl başlıktır.
+## Manzarayı korumak
+Boğaza bakan evi alan çoğu kişi o görüntü için ödeme yapmıştır. Çok koyu cam bu değeri azaltır. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) seçerken örneği bulutlu bir günde de deneyin. Gemilerin renkleri hâlâ seçiliyorsa ton uygundur; deniz griye dönüyorsa bir kademe açılmalıdır.
+# Çanakkale merkezde ev ve iş yeri camları
+## Kordon ve çarşı
+Kordon boyunda akşam yürüyüşü kalabalık olur. Birinci kattaki salonun ışığı yandığında içerisi vitrin gibi görünür. Gündüz etkili olan parlak yüzey bu saatte yetersiz kalır. Alt bölümde mat bant, üstte açık cam düşünülebilir. Böylece yürüyenin göz hizası kapanır, oturan kişi suyu görmeye devam eder.
+Çarşıdaki küçük dükkânda yer dardır ve vitrin aynı zamanda raftır. Seramik, kitap ya da hediyelik ürünün rengi dışarıdan doğru görünmelidir. Güneş yalnız bir köşeye vuruyorsa o köşeye solmayacak ürünü koymak ilk çözümdür. Film ancak ürün yerleri değiştikten sonra kalan ihtiyaç için seçilir.
+## Barbaros ve Esenler mahalleleri
+Yeni apartmanlarda bloklar eğimli arazide sıralanır. Alttaki binanın terası, sizin yatak odanızla aynı hizaya gelebilir. Kat numarası bu yüzden tek başına bilgi vermez. Fotoğrafı pencereden karşıya doğru çekip hangi teras ya da balkonun rahatsız ettiğini daire içine alın.
+## Öğrenci evleri
+Üniversite nedeniyle her eylülde yüzlerce ev el değiştirir. Kiracı perde alır, çıkarken söker, yerine yenisi gelir. Ev sahibi banyo ve giriş camını bir kez [buzlu cam filmi](buzlu-cam-filmi) ile çözerse bu döngü biter. Öğrenciyseniz kalıcı bir şey yapmadan önce mutlaka izin alın.
+#### Ev arkadaşlarıyla paylaşılan oda
+İki kişinin kullandığı odada biri güneş, diğeri gölge ister. Masaları pencereye farklı açıyla koymak çoğu anlaşmazlığı çözer. Film, mobilya yeri kesinleştikten sonra düşünülecek adımdır.
+# Assos, Ayvacık ve Kaz Dağları çevresi
+## Taş oteller
+Behramkale ve Kadırga çevresinde taş duvar, küçük pencere ve ahşap kepenk bir bütündür. Cepheye parlayan bir yüzey eklemek bu dokuyu bozar. Misafirin asıl şikâyeti genellikle başkadır: banyonun cam kapısından ışık ve gölge görünmesi. İç kapıya yapılacak sade mat yüzey, dışarıdan hiç fark edilmez.
+Kapıyı tamamen kapatmak yerine gövde hizasını örtmek, küçük odayı daha ferah tutar. Uygulama öncesi kapının sabun artığından arındırılması gerekir. Otelci için en iyi zaman nisan başıdır; odalar havalanmış, ilk misafir henüz gelmemiş olur. Bir odada deneyip temizlik görevlisinin fikrini almak da iyi bir adımdır.
+! banyo-buzlu-pencere|Buzlu banyo penceresi
+## Küçükkuyu ve sahil siteleri
+Zeytin ağaçlarının arasındaki sitelerde bahçe duvarı alçaktır. Denize inen patika bazen tam pencerenizin önünden geçer. Günün hangi saatinde kalabalık olduğunu izleyin. Yalnız sabah ve akşam iki dalga halinde insan geçiyorsa hareketli bir panjur, bütün yıl duran bir kaplamadan daha kullanışlı olabilir.
+## Yeşil içinde köy evleri
+Kaz Dağları’na çıkan köylerde ağaç gölgesi bol, bulutlu gün çoktur. Böyle bir evde cam koyulaştırmak içeriyi kışın lambaya mahkûm eder. Hafta sonu evi kapalı bırakıp gidiyorsanız güvenlik başka bir konudur: gizlilik filmi içeriyi göstermez ama camın kırılmasını önlemez.
+# Gelibolu, Eceabat ve yarımada
+## Ziyaretçi yoğunluğu
+Mart ve ağustosta yarımadaya büyük gruplar gelir. Yol üstündeki lokanta, pansiyon ve satış yerinin camı bu günlerde çok kişiyle karşılaşır. Dışarıdan içerinin açık ve dolu görünmesi müşteri çeker. Mutfak geçidi ve personel bölümü gizlenebilir, fakat giriş camını kapatmak kalabalığın önünüzden geçip gitmesine yol açar.
+## Gelibolu’da liman evleri
+Limana bakan dar sokaklarda ev ile tekne arasında birkaç metre vardır. Sabah erken saatte çalışan balıkçının projektörü odaya vurabilir. Bu ışık için karartma perdesi gerekir. Gündüz ise geçenlerin bakışı öne çıkar. Aynı pencerede iki ayrı çözümün bir arada bulunması şaşırtıcı değildir.
+## Tarihî alan kuralları
+Yarımadanın bazı bölümlerinde yapı görünümü özel izne bağlı olabilir. Cam renginin değişmesi küçük bir iş gibi görünse de önce yetkili kuruma sorun. Yazılı cevabı beklerken içeriden storla deneme yapabilirsiniz. Böylece izin çıktığında hangi camın gerçekten gerekli olduğunu da öğrenmiş olursunuz.
+# Biga, Çan ve Lapseki’de iş yerleri
+## Biga’da ofis ve sanayi
+Biga’da liman, fabrika ve ticaret bir aradadır. Çarşıdaki büroda masanın caddeden okunması, sanayideki idari katta ise ikindi güneşi konuşulur. [Aynalı cam filmi](aynali-cam-filmi) ilk durumda gündüz için düşünülebilir. İkincisinde ise önce güneşin hangi odada kaç saat kaldığını öğrenmek gerekir.
+Vardiyalı çalışan yerde gündüz ekibinin sevdiği ton gece ekibini rahatsız edebilir. Gece dışarısı karanlıkken koyu cam, içeridekine kendi görüntüsünü gösterir. Saha kamerası izlenen odada bu yansıma işi zorlaştırır. Karar vermeden önce iki vardiyadan da birer kişinin örneğe bakmasını sağlayın.
+## Çan’da üretim ve satış
+Seramik üretilen ilçede showroom camının görevi ürünü doğru renkte göstermektir. Karo ve lavabo, renkli cam arkasında olduğundan sarı ya da gri görünebilir. Yönetim odası ile sergi bölümünü ayrı değerlendirin. Toplantı masası sergiden görünüyorsa [ofis cam filmi](ofis-cam-filmi) ile yalnız o bölme çözülür.
+! cam-cepheli-dukkan|Cam cepheli dükkân
+## Lapseki ve köprü yolu
+Köprüyle birlikte trafiği artan güzergâhta yeni işletmeler açılıyor. Yoldan hızla geçen sürücü tabelayı ve içerideki ışığı bir bakışta görmelidir. Koyu cephe, kapalı dükkân izlenimi verebilir. Şeftali ve kiraz satan yerlerde ise meyveyi güneşten koruyan gölgelik, camdan daha önemlidir.
+# Bozcaada ve Gökçeada’da planlama
+## Feribota göre iş
+Adada unutulan bir ölçü, anakaradaki gibi aynı gün düzeltilemez. Her camı iki kişi ayrı ayrı ölçsün ve listeler karşılaştırılsın. Parçaların numaralı gelmesi, kutuyu açtığınızda nereye ne yapılacağını gösterir. Hava muhalefetinde sefer iptal olabileceği için teslim ile uygulama arasına en az iki gün koyun.
+## Bozcaada’da pansiyon ve bağ evi
+Rum mahallesindeki dar sokaklarda pencere sokağın tam kenarındadır. Dantel perde hem gelenek hem çözümdür; yeterliyse dokunmayın. Kapalı verandada öğleden sonra oturulamıyorsa [balkon cam filmi](balkon-cam-filmi) yalnız batı panelleri için denenebilir. Bağ evinde ise asma yaprağı yazın aynı işi kendiliğinden yapar.
+## Gökçeada’da taş köyler
+Zeytinliköy ve Tepeköy gibi yerlerde evler yılın çoğunda kapalı kalabilir. Aylar süren nem, film kenarını zorlar. Evi kışa bırakmadan önce pencerenin altında su birikip birikmediğine bakın. Birikiyorsa önce tahliye açılır. Kuru kalmayan bir camda en kaliteli ürün bile uzun ömürlü olmaz.
+# Çanakkale aynalı, buzlu, güneş kontrol ve kumlama uygulaması
+## Çanakkale aynalı cam filmi uygulaması
+Gündüz dışarısı parlakken karşı terastan bakış zorlaşır. Akşam ışık yandığında bu üstünlük kaybolur. Denize bakan cephede dış yansıma teknelerden de fark edilebilir; site yönetimi bu nedenle sınır koymuş olabilir. Küçük örneği önce yola bakan, sonra denize bakan camda tutup iki görüntüyü karşılaştırın.
+## Çanakkale buzlu cam filmi uygulaması
+Pansiyon banyosu, öğrenci evi, muayenehane ve giriş katı en sık konuşulan yerlerdir. Yüksekliği hazır bir rakamla belirlemeyin. Evin önündeki yol eğimliyse yukarıdan inen kişi daha fazla şey görür. Bir yakınınız yoldan yürürken siz içeride oturun ve hangi noktada göz göze geldiğinizi işaretleyin.
+## Çanakkale güneş kontrol cam filmi uygulaması
+Su yansıması aşağıdan geldiği için üstten inen perde her zaman işe yaramaz. Camın alt yarısından gelen ışığı elinizle kapatıp deneyin. Rahatsızlık azalıyorsa sebep denizdir. Cam türünü, çift cam arasındaki yazıyı ve varsa kaplama bilgisini göndermek doğru ürünü seçmek için gereklidir.
+## Çanakkale kumlama cam filmi uygulaması
+Otel kapısında oda adı, klinikte yön işareti, büroda logo hazırlanabilir. [Kumlama cam filmi](kumlama-cam-filmi) taş ve ahşapla birlikte sade bir görünüm verir. Yazıyı kapının açılan tarafına çok yakın koymayın; el izi en çok orada birikir. Çizimi önce kâğıtla cama asıp uzaktan okuyun.
+# Evde oda oda film seçimi
+## Salon
+Manzaraya dönük koltuk ile televizyona dönük koltuk farklı şey ister. Televizyon camın karşısındaysa önce yerini değiştirmeyi deneyin. Olmuyorsa yalnız ekrana vuran pencere ölçülür. [Ev cam filmi](ev-cam-filmi) sayfasında, evdeki camların neden aynı ürüne mecbur olmadığı örneklerle anlatılıyor.
+## Yatak odası
+Doğuya bakan odada yaz sabahı saat altıda başlar. Uyku için gereken şey ışığı tamamen kesmektir, bunu film yapmaz. Kalın perde ya da panjur kullanın. Karşı terastan görünmek istemiyorsanız ve perdeyi gündüz açık tutmak hoşunuza gidiyorsa o zaman cam üzerinde bir düzenleme anlam kazanır.
+## Mutfak
+Balık kızartılan mutfakta cam yağ buharıyla kaplanır. Uygulamadan önce birkaç kez yağ çözücüyle silmek ve durulamak gerekir. Ocağın hemen üstündeki küçük pencereyi listeye almayın. Bahçeye bakan pencereden komşu görünüyorsa alt yarının mat olması hem ışığı hem rahatlığı korur.
+#### Merdiven ve hol camı
+Dubleks yazlıklarda merdiven penceresi unutulur. Oysa akşam ışık yandığında kata çıkan kişi dışarıdan tam boy görünür. Dar ve uzun olan bu cam için az miktarda film yeterlidir.
+# Okul, yurt ve ortak alanlarda
+## Derslik ve kütüphane
+Kütüphanede kitap sırtları aynı rafta yıllarca durur. Güneş alan raf boşaltılabiliyorsa önce bunu yapın. Okuma masalarında parlama varsa masayı cama dik yerleştirmek birçok şikâyeti giderir. Kalan saatler için bir pencerede örnek denemek, bütün salonu kaplatmadan önce öğrencilerin tepkisini görmenizi sağlar.
+## Site sosyal tesisi
+Havuz başındaki kafeterya, mescit ve soyunma odası aynı binada olabilir. Soyunma bölümünün camı gece gündüz kapalı görünmelidir; aynalı yüzey burada güvenilir değildir. Kafeterya ise havuzu görmelidir. Yönetim toplantısında her cam için bir cümleyle görev yazılırsa gereksiz harcama kendiliğinden ortaya çıkar.
+# Montaj ve uygulama hazırlığı
+## Rüzgârı hesaba katmak
+Uygulama günü karşılıklı pencere açık kalmasın. Kapı altından giren hava bile kesilmiş filmin kenarını kaldırabilir. Islak film açıkta kalınca toz ve polen toplar. Zeytin çiçeği döneminde, mayıs sonunda ince sarı toz her yere yayılır; o hafta çalışılacaksa oda bir gün önceden kapatılmalıdır.
+- Camın önü en az bir metre boşaltılsın
+- Site ya da otel giriş izni alınsın
+- Su ve elektrik açık olsun
+- Ada için feribot saati paylaşılsın
+- Tuzlu dış cam önceden yıkansın
+## Kendiniz uygulayacaksanız
+Küçük banyo penceresi iyi bir başlangıçtır. Sabunlu suyu bol kullanın, filmi yerinde kaydırarak hizalayın ve ortadan kenara doğru suyu çıkarın. Kenarda iki üç milimetre boşluk bırakın. Boğaza bakan büyük salon camını ilk denemeniz yapmayın; geniş yüzeyde toz ve kat izi hemen belli olur.
+## Uygulamadan sonraki günler
+İlk haftalarda görülen su benekleri zamanla kaybolabilir. Deniz kenarında hava nemli olduğu için bu süre uzayabilir. Kenarı tırnakla yoklamayın ve camı silmeyi erteleyin. Yazlığı uygulamadan hemen sonra kapatıp gitmek yerine birkaç gün kalabilirseniz kuruma daha dengeli ilerler.
+# Çanakkale’den üç örnek karar
+Aşağıdaki anlatımlar konuyu açıklamak için kurgulandı, gerçek müşteri kaydı değildir.
+## Kordon’da emekli öğretmen
+Her öğleden sonra gazetesini pencere önünde okumak istiyor, fakat sudan gelen ışık sayfayı parlatıyor. Koyu film düşünürken sandalyesini yarım tur çeviriyor. Sorun bir saate iniyor. Kalan süre için tek camda açık tonlu örnek deneniyor. Diğer iki pencere boğazı olduğu gibi göstermeyi sürdürüyor.
+## Assos’ta sekiz odalı otel
+İşletmeci dış camları kaplatıp mahremiyeti çözeceğini düşünüyor. Misafir yorumlarında ise hep banyo kapısı geçiyor. Bir odanın kapısı mat yapılıp iki hafta izleniyor. Dış cepheye hiç dokunulmuyor. Sezon başlamadan kalan yedi kapı aynı yükseklikte tamamlanıyor ve taş bina eski görünümünü koruyor.
+## Biga’da iki ortak
+Ortaklardan biri caddeyi görmek, diğeri görünmemek istiyor. Masalar yer değiştiriyor: caddeye bakmak isteyen cama yaklaşıyor, diğeri içeri geçiyor. Geriye yalnız yazıcı ve dosya dolabının bulunduğu köşe kalıyor. Oraya konan dar mat bölüm, iki ortağın da istediği düzeni sağlıyor.
+# Filmli camın deniz kenarında bakımı
+Tuz kristali küçük ama serttir. Dış yüzü kuru bezle silmeyin, önce suyla akıtın. Lodosun ertesi günü kısa bir durulama, ay sonunda yapılacak sert temizlikten iyidir. İçerideki film için ayrı ve yumuşak bir bez ayırın. Amonyaklı sprey kullanmamak kenarların ömrünü uzatır.
+Yazlık kapanırken perdeyi cama yapışık bırakmayın. Arada hava dolaşmazsa nem aynı noktada kalır. İlkbaharda geldiğinizde önce pencereyi açın, sonra alt kenara bakın. Solukluk dış yüzdeki tuzsa yıkamayla gider. Filmin kendisi sararmış ya da ayrılmışsa fotoğraf gönderip yenileme konuşulabilir.
+# Çanakkale siparişinde ölçü, bütçe ve kargo
+## Ölçü almak
+Camın görünen kısmını üç yerden ölçün. Taş evlerde duvar düz olmadığından köşegenleri de yazın. Rakamları [metraj hesaplama](#metraj) alanına girince gereken film miktarını görürsünüz. Aynı boyda görünen iki pencereyi yine de ayrı ayrı yazın; eski yapılarda bir santimetre fark sık rastlanan bir durumdur.
+## Film bedeli ve montaj
+Tablodaki tutar filmin satış fiyatıdır. Kargo ücretini alıcı öder, montaj isterseniz ayrıca konuşulur. Ada ya da uzak köy için birkaç komşunun siparişini birleştirmek yol masrafını paylaştırabilir. Yalnız her evin ölçüsünü ayrı listede tutun ve parçaların üzerine ad yazdırın.
+## Teslim noktası
+Sitenin kışın görevlisi olmayabilir. Kargonun geleceği gün orada değilseniz merkezdeki bir akraba ya da esnaf adresi daha güvenlidir. Ruloyu dik koymayın, üstüne eşya yığmayın. Kutu ıslak geldiyse açıp iç ambalaja bakın ve sorun varsa uygulamadan önce fotoğraf gönderin.
+# Çanakkale’de sık yapılan dört seçim hatası
+## Denizi unutup yalnız güneşe bakmak
+Perdenin üstünü kapatıp altını açık bırakan kişi aslında sudan gelen ışıkla uğraşıyordur. Bunu fark etmeden alınan koyu film tavanı karartır, asıl parlak bölüm ise yine rahatsız eder. Cama yapıştıracağınız iki kâğıtla üst ve alt yarıyı ayrı ayrı kapatın. Hangisi gözünüzü dinlendiriyorsa ölçüye oradan başlayın.
+## Yazlığı kışlık ev gibi düşünmek
+Altı hafta kullanılan evde bütün camları kaplatmak, kalan kırk altı haftayı da hesaba katmayı gerektirir. Nem, kapalı perde ve havasızlık filmin gerçek sınavıdır. Az sayıda cam seçip ertesi yaz sonucu değerlendirin. Memnun kalırsanız aynı ürünü diğer odalar için istemek birkaç dakikalık iştir.
+## Komşunun sonucunu kopyalamak
+Yan dairenin balkonu sizinkinden bir metre uzun olabilir. O bir metre, öğleden sonra iki saatlik gölge demektir. Komşunuzun önünde oturup “ne güzel olmuş” demeden önce kendi pencerenizde gölgenin nereye kadar indiğine bakın. Aynı binada iki farklı ihtiyaç çıkması gayet olağandır.
+## Gece denemesini atlamak
+Ürünü beğenip akşamı beklemeden sipariş vermek en pahalı acelecilik olabilir. Hava karardığında lambayı açın ve sokağa inin. İçerisi görünüyorsa gündüz etkisine dayanan ürün size yetmez. Bu farkın nedenini [aynalı cam gece gösterir mi](aynali-cam-filmi-gece-gosterir-mi) yazısında sade bir dille okuyabilirsiniz.
+# Çanakkale’de evini kiraya verenler için
+## Sezonluk kiralık
+Misafir her hafta değişir, perdeyi kimse aynı özenle kullanmaz. Banyo ve giriş katı yatak odası için kalıcı bir çözüm, “dışarıdan görünüyor” şikâyetini azaltabilir. Ev kurallarının arasına camın bıçak ya da sert süngerle temizlenmemesi gerektiğini ekleyin. Kısa bir cümle, yenileme masrafından ucuzdur.
+Fotoğraflarınızda deniz manzarası varsa camın gerçek görünümünü gösterin. Koyulaştırılmış pencereden çekilen ilan, misafirin beklediği parlak görüntüyü vermeyebilir. Film yaptırdıktan sonra aynı açıdan yeni fotoğraf çekmek hem dürüst hem de yararlıdır. Gelen kişi ne göreceğini bilirse hayal kırıklığı yaşamaz.
+## Uzun dönem kiralık
+Öğrenciye ya da memura verilen evde en çok aşınan yer kapı ve banyo camıdır. Mat yüzeyi bu iki noktada sade tutun; desen yıllar içinde herkesin zevkine uymayabilir. Sözleşmenin demirbaş listesine hangi camda film olduğunu yazın. Taşınma günü fotoğrafı karşılaştırmak, kimin neyi değiştirdiği tartışmasını bitirir.
+#### Satıştan önce
+Evi yakında satacaksanız manzara camına dokunmayın. Alıcının ilk bakacağı yer orasıdır. Yalnız kırık, kirli ya da çok yakından görünen küçük camı düzeltmek çoğu zaman yeterli bir hazırlıktır.
+# Fotoğraf ve notla doğru anlatım
+Bize ulaşan en yararlı mesajlar uzun olanlar değil, açık olanlardır. Birinci karede pencerenin tamamı, ikincide karşıdaki yol ya da deniz, üçüncüde camın köşesindeki yazı görünsün. Saatini ekleyin. “Saat beşte koltukta oturulamıyor” cümlesi, “güneş çok” demekten daha fazla bilgi taşır ve öneriyi hızlandırır.
+Ada, köy ya da site adı verirken cephe yönünü de yazın. Telefonunuzun pusulası yaklaşık yönü gösterir. Rüzgârın camı titrettiği, kapının zor kapandığı gibi ayrıntıları atlamayın. Bunlar filmden önce yapılacak işleri ortaya çıkarabilir ve gereksiz bir siparişin önüne geçebilir.
+# Çanakkale’deki camınızı konuşalım
+Pencerenin baktığı yeri, rahatsız eden saati ve evi hangi aylarda kullandığınızı yazın. Gündüz bir, akşam bir fotoğraf ekleyin. Montaj mı, yalnız film mi istediğinizi belirtin. Başka iller için [kargo ile gönderim](kargo-ile-gonderim) sayfasındaki listeye bakabilirsiniz.
