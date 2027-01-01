@@ -55,3 +55,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Kargo ücretini müşteri öder (kullanıcı söyledi, tabloya ve sorulara yazıldı).
 - YAYIN İZNİ: Kullanıcı bu iş için "hazırladıktan sonra direkt yayınla ve bana haber ver" dedi. 80 il bitip testler geçince yayınla, canlıyı kontrol et, haber ver, üç fiyat sorusunu (KDV, rulo ölçüleri) hatırlat.
 - Yazılanlara eklendi: Gaziantep, Eskişehir, Samsun (12 il). Kalan 68.
+- 1 Ocak 2027: Kullanıcı gruplar halinde yayına onay verdi ("Tabii yayınlayabilirsin, sorun değil."). İlk grup 12 il yayınlandı. Sonraki gruplar (10-15 il) testler geçince aynı şekilde yayınlanır, her gruptan sonra haber verilir.
