@@ -35,3 +35,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 ## 2027-01-01: düşük kaliteli görseller değişti (YAYINLANDI)
 - Yalnızca zayıf/düşük çözünürlüklü görseller Pexels fotoğraflarıyla değişti (ücretsiz ticari kullanım). Kaynak adresleri: `g/kaynak.json`.
 - İyi olan görsellere ve Uygulamalar sayfasındaki gerçek iş fotoğraflarına dokunulmadı; üç bulanık iş fotoğrafı ile bir düşük çözünürlüklü kapı fotoğrafı galeriden çıkarıldı.
+- Kullanıcı isteğiyle dükkan cam kaplama ve mahremiyet yazılarının görselleri ayrıca yenilendi (cam-cepheli-dukkan, genis-camli-yatak-odasi).
