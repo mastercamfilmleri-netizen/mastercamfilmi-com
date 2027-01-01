@@ -9,7 +9,7 @@ for no,x in enumerate(sorted(ILCE,key=lambda x:(AVR+AND_).index(x['a']))):
   for s in hz:
     for g in HS[s]['ft']:
       if g[0] not in [z[0] for z in hav]:hav.append(g)
-  k=no%len(hav);hav=hav[k:]+hav[:k];hero=hav[0];ft=hav[1:4]
+  k=no%len(hav);hav=hav[k:]+hav[:k];hero=(HS[hz[no%len(hz)]]['g'],HS[hz[no%len(hz)]]['a']+' cam filmi örneği');ft=hav[:3]
   mt=uzun_ilce(x,ft)
   mt,n=iclink(mt,None,'@',18,KLX);say_+=n
   kn=''.join(f'<div><dt>{p}</dt><dd>{q}</dd></div>' for p,q in zip(['Yaka','Yapılar','Sık görülen istek','m² fiyatı'],[x['y']+' Yakası',x['n'][0],x['n'][1],TABAN+'’den başlar']))

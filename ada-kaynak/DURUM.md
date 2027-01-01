@@ -31,3 +31,7 @@ Yayın: `bash yayinla.sh "mesaj"`.
 ## 2027-01-01: 4 yeni blog yazısı (YAYINLANDI)
 - dukkan-cam-kaplama, mahremiyet-cam-filmi, disaridan-iceriyi-gostermeyen-cam-filmi, isi-yalitimli-cam-filmi. Metinler `mim/bloguzun/4.txt` ve `5.txt`, başlıklar `mim/blogs.py`, kart bilgisi `icerik.py` (REHBER).
 - `mim/blogtaslak/`: çift cam ve temizlik yazıları, kullanıcı istemedi, yalnızca taslak.
+
+## 2027-01-01: düşük kaliteli görseller değişti (YAYINLANDI)
+- Yalnızca zayıf/düşük çözünürlüklü görseller Pexels fotoğraflarıyla değişti (ücretsiz ticari kullanım). Kaynak adresleri: `g/kaynak.json`.
+- İyi olan görsellere ve Uygulamalar sayfasındaki gerçek iş fotoğraflarına dokunulmadı; üç bulanık iş fotoğrafı ile bir düşük çözünürlüklü kapı fotoğrafı galeriden çıkarıldı.

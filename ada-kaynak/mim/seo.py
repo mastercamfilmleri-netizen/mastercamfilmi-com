@@ -58,12 +58,14 @@ for s in SAY:
   for n,a in re.findall(r'<img src="[^"]*img/([\w-]+)\.webp" alt="([^"]+)"',oku(s)):
     if 'örneği' not in a and len(a)>len(AL.get(n,('',0))[0]) and len(a)<60:AL[n]=(a,0)
 AL.setdefault('enerji-tasaruufu-icin-cam-filmi',('Güneş alan pencerenin önünde duran kişi',0));AL.setdefault('gunes-kontrol-cam-film',('Güneş alan cam cepheli salon',0))
+YG={'aynali-cam-filmi-cephe': 'Gökyüzünü ayna gibi yansıtan cam cephe', 'buzlu-serit-ofis-bolme': 'Ofis bölmesinde buzlu şeritli cam', 'gunes-alan-cam-cephe': 'Güneş alan geniş cam cephe', 'aynali-camli-apartman': 'Gökyüzünü yansıtan apartman camları', 'balkon-aynali-surme-cam': 'Balkonda manzarayı yansıtan sürme camlar', 'cam-bolmeli-toplanti-odasi': 'Cam bölmeli modern toplantı odası', 'mat-camli-cift-kapi': 'Mat camlı çift kanatlı kapı', 'desenli-toplanti-odasi-cami': 'Geometrik desenli toplantı odası camı', 'mat-vitrin-dukkan': 'Camı mat kaplı dükkân vitrini', 'gunes-alan-salon': 'Güneş alan geniş camlı salon', 'cam-cepheli-bina': 'Çok katlı cam cepheli bina', 'cam-temizligi-cekcek': 'Çekçekle cam yüzeyi hazırlama', 'buzlu-desenli-toplanti-odasi': 'Buzlu desenli camla ayrılmış toplantı odası', 'gunesli-oturma-odasi': 'Güneş alan oturma odası', 'gece-isikli-ev-penceresi': 'Gece ışığı yanan evin dışarıdan görünümü', 'cam-kapida-yazi': 'Cam girişte showroom yazısı', 'farkli-ton-cephe-camlari': 'Farklı tonlarda cephe camları', 'magaza-vitrini': 'Aydınlatılmış mağaza vitrini', 'banyo-buzlu-pencere': 'Banyoda buzlu camlı pencere', 'yansitan-camli-ev': 'Camları bahçeyi yansıtan ev', 'gun-batimi-cam-kule': 'Gün batımında güneş alan cam kule'}
+for k_,v_ in YG.items():AL[k_]=(v_,0)
 bosal=0
 for s in SAY:
   def f(m):
     global bosal
     a=AL.get(m[2],('',))[0];bosal+=not a;return m[1]+m[2]+'.webp" alt="'+a+'"'
-  yz(s,re.sub(r'(<img src="[^"]*img/)([\w-]+)\.webp" alt=""',f,oku(s)))
+  yz(s,re.sub(r'(<img src="[^"]*img/)([\w-]+)\.webp" alt="(?:[^"]*örneği)?"',f,oku(s)))
 # kart yazisiyla ayni olan aciklama farklilastirilir
 for s in SAY:yz(s,re.sub(r'alt="([^"]+)"([^>]*>(?:</div>)?<(?:span|h3)>(?:<a [^>]*>)?)([^<]+)<',lambda m:(f'alt="{m[1]} uygulaması fotoğrafı"' if m[1].lower().strip()==m[3].lower().strip() else f'alt="{m[1]}"')+m[2]+m[3]+'<',oku(s)))
 print('aciklamasiz gorsel',bosal)
