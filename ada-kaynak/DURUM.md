@@ -63,3 +63,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Fiyat tablosunda yalnız 6 film: aynalı, güneş kontrol, buzlu, kumlama, içeriyi göstermeyen, balkon (kullanıcı seçti). Metraj tablonun hemen altında, butonu "WhatsApp'a aktar"; "Hızlı teklif" bölümü onun altında.
 - Google simgesi: simge/ klasörü (favicon.ico, 48-512 PNG), hiz.py bütün sayfalara ekler.
 - Balıkesir ve Manisa taslakları mim/il içinde, 2500 kelimeye tamamlanacak; yayında değil.
+- Hızlı teklif il sayfalarından ve kargo sayfasından kaldırıldı, yalnız metraj hesaplama kaldı (kullanıcı kararı bana bıraktı).

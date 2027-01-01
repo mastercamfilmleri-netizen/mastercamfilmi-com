@@ -5,6 +5,7 @@ IMZA="
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_019CgoM5VsLaA7YD8h6s9qRp"
+[ -f $S/ada-son/kargo-ile-gonderim/index.html ] && [ -f $S/ada-son/favicon.ico ] || { echo "derleme eksik"; exit 1; }
 cd $S/uzak; git pull -q --ff-only
 [ -f $S/ada-son/index.html ] && [ "$(cat $S/ada-son/CNAME)" = adacamfilmi.com ]
 find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +; cp -a $S/ada-son/. .
