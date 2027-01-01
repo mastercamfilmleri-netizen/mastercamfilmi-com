@@ -1,3 +1,4 @@
+import os
 # ada-site2 -> ada-son : gorsel boyutlari, kucuk yazi tipi, satir ici css, on yukleme, og/twitter, gorsel haritasi
 import re,os,glob,shutil,json
 from concurrent.futures import ThreadPoolExecutor
@@ -68,3 +69,19 @@ for e,h in {'is-yeri-cam-filmi':'isyeri-cam-filmi'}.items():
 for x in('CNAME','robots.txt','404.html','.nojekyll'):shutil.copy(S+'uzak/'+x,O)
 open(O+'google72cfa6d64d70bbd7.html','w').write('google-site-verification: google72cfa6d64d70bbd7.html')  # Search Console dogrulama, silmeyin
 print(len(P_),'sayfa; css',len(c2),'font',[os.path.getsize(x) for x in glob.glob(O+'assets/font/*')])
+
+# --- arama sonucu simgesi: favicon.ico, kare PNG'ler ve logo verisi
+import glob as _g,re as _r,shutil as _s,json as _j
+_O=next(d for d in ('../ada-son/',) if os.path.isdir(d))
+for _f in _g.glob('../simge/*.*'):_s.copy(_f,_O+('favicon.ico' if _f.endswith('.ico') else 'assets/'+os.path.basename(_f)))
+for _f in _g.glob(_O+'**/*.html',recursive=True):
+  _t=open(_f).read()
+  if 'simge-96.png' in _t:continue
+  _m=_r.search(r'<link rel="icon" href="([^"]*)ada-simge\.svg">',_t)
+  if not _m:
+    if _f.endswith('404.html'):open(_f,'w').write(_t.replace('</title>','</title><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" href="/assets/simge-96.png" sizes="96x96">',1))
+    continue
+  _a=_m.group(1)
+  _t=_t.replace(_m.group(0),f'<link rel="icon" href="{_a[:-7]}favicon.ico" sizes="48x48"><link rel="icon" type="image/png" href="{_a}simge-96.png" sizes="96x96"><link rel="icon" type="image/png" href="{_a}simge-192.png" sizes="192x192"><link rel="icon" type="image/svg+xml" href="{_a}ada-simge.svg"><link rel="apple-touch-icon" href="{_a}apple-touch-icon.png">',1)
+  _t=_r.sub(r'("logo": ?"[^"]*?)ada-simge\.svg"',r'\1simge-512.png"',_t)
+  open(_f,'w').write(_t)

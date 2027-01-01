@@ -1,0 +1,107 @@
+@Manisa|manisa|Ege|gunes-alan-cam-cephe
+T Manisa Cam Filmi | Fabrika, Ofis, Güneş Kontrol ve Aynalı Filmi
+D Manisa cam filmi: fabrika, ofis, güneş kontrol ve aynalı film. Yunusemre, Şehzadeler, Akhisar, Turgutlu için montaj ve kargo ile gönderim.
+H güneş kontrol, ofis ve aynalı film uygulaması
+L Ovada bütün gün güneş alan fabrika ofisi, Spil’e bakan daire, Akhisar’da dükkân. Ölçünüzü paylaşın; filmi kargolayalım ya da gelip uygulayalım.
+N Uzun süren ova sıcağı|Güneş kontrol, ofis
+K İzmir,Balıkesir,Aydın,Denizli,Uşak,Kütahya
+C Organize sanayide idari bina|Öğleden sonra cam kenarında çalışmak kolaylaşır.|gunes-kontrol
+C Yunusemre’de yeni daire|Komşu blok gündüz salonu net seçemez.|aynali
+C Akhisar’da diş kliniği|Bekleyen hasta kaldırımdan görünmez.|buzlu
+C Turgutlu’da üretim ofisi|Ekranlar gizlenir, saha gözden kaybolmaz.|ofis
+? Manisa’da hangi ilçelere gönderim ve montaj var?|Yunusemre, Şehzadeler, Akhisar, Turgutlu, Salihli, Soma, Alaşehir, Saruhanlı, Kula, Kırkağaç, Demirci, Sarıgöl, Gördes, Selendi, Ahmetli, Gölmarmara ve Köprübaşı için bize yazabilirsiniz.
+? Fabrikada cam filmi montajı yapıyor musunuz?|Evet. Cam sayısını, yüksekliği, vardiya saatlerini ve iş güvenliği giriş koşullarını yazın. Montaj fiyatı ve tarihi bu bilgilere göre hazırlanır.
+? Film klima faturasını düşürür mü?|Güneşten gelen yükü azaltmaya yardımcı olabilir. Ne kadar fark edeceği cam alanına, yöne, yalıtıma ve klima kullanımına bağlıdır. Ölçmeden yüzde söylemek doğru olmaz.
+? Manisa sıcağında uygulama yapılır mı?|Yapılır ama kızgın cama başlanmaz. Yazın sabah erken saat ya da gölgedeki cephe seçilir. Film kuruyup yapışmadan önce su hızla uçarsa hata düzeltmek zorlaşır.
+? Eski filmin üstüne yenisi yapıştırılır mı?|Hayır. Eski film ve yapışkanı temizlenmeli, camın çizik ya da çatlak olup olmadığı görülmelidir. Renk değiştirmiş yüzeyin üstüne konan film düzgün tutunmaz.
+? Siparişten önce örnek görebilir miyim?|Görmek istediğiniz ton ve camın yönünü yazın, örnek için bilgi verelim. Parçayı elde değil camın önünde, güneşin geldiği saatte değerlendirin.
+# Manisa’da cam filmi neden önce sıcaklıkla başlar?
+Manisa ovası yazın güneşi sabahtan akşama kadar alır. Spil Dağı’nın eteğindeki mahallelerde bile taş ve asfalt gece geç saate kadar sıcaklığını bırakmaz. Cam kenarındaki masa, serin bir odada bile bunaltıcı olabilir. Bu şehirden gelen sorularda güneş çoğu zaman gizlilikten önce gelir.
+Yine de her sıcak oda camdan ısınmaz. Çatının hemen altındaki dairede ısı tavandan iner. Kapısı üretime açılan ofiste ise makineden gelir. Elinizi öğleden sonra dörtte sırayla cama, tavana ve dış duvara yaklaştırın. Hangisi yüzünüze sıcaklık veriyorsa işe oradan başlayın.
+## Doğrudan gelen güneş
+Zemine düşen parlak dikdörtgen, içeri giren güneşin haritasıdır. Saat başı kenarına küçük bir bant yapıştırın. Akşam olduğunda güneşin odada nasıl yürüdüğünü görürsünüz. Bu yol çalışma masasının ya da yatağın üstünden geçiyorsa [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) gerçekten konuşulacak bir seçenektir.
+! gunes-alan-cam-cephe|Güneş alan cam cephe
+## Dışarıdaki gölge
+Ağaç, panjur ve saçak güneşi cama ulaşmadan karşılar. Gücünüz yetiyorsa önce bunları düşünün. Kiralık binada ya da yüksek cephede bu imkân yoktur ve film daha kolay bir yol olur. İkisini birlikte kullanan evde daha açık bir film yeterli gelebilir; böylece oda da aydınlık kalır.
+## Klimanın karşısındaki cam
+Soğuk hava doğrudan kızgın camın üstüne üfleniyorsa cihaz boşuna çalışır. Kanatçıkları odanın içine çevirin. Ardından bir hafta boyunca aynı ayarda kullanın. Fark ettiğiniz rahatlık yeterliyse film almak için acele etmeyin; yetersizse elinizde anlamlı bir gözlem vardır.
+# Manisa Organize Sanayi ve fabrika ofisleri
+## Cam cepheli yönetim binası
+Batı cephedeki çalışanlar öğleden sonra perdeyi kapatır, lambaları yakar. Böylece büyük cam hem ısı getirir hem ışık vermez. Her katın aynı sorunu yaşamadığını unutmayın. Alt katı komşu bina gölgeliyorsa film üst katlardan başlayabilir. Kat planında saat saat gölgeyi işaretlemek bütçeyi doğru yere götürür.
+Dış görünüm kurumsal kararın parçasıdır. Cephede bazı camların koyu, bazılarının açık kalması fotoğrafta belli olur. Hiç değilse aynı cephenin aynı hizadaki camlarını birlikte planlayın. [Bina cam filmi](bina-cam-filmi) sayfasında cephe bütünlüğü için bakılması gerekenleri bulabilirsiniz.
+## Üretim içindeki cam bölme
+Kalite odasından hattı görmek gerekir, ama hattan ekrandaki sonuç görünmesin istenir. Masanın arkasındaki duvara aynı boyda kâğıt asın ve vardiyadaki birinden okumasını isteyin. Hangi yükseklik okunuyorsa [ofis cam filmi](ofis-cam-filmi) bandı o bölgeye yerleştirilir. Gözetim için üst kısım açık kalır.
+## Elektronik ve hassas üretim
+Statik elektrik ya da özel temizlik kuralı bulunan alanda sıradan uygulama yöntemi izin almayabilir. Su püskürtmek, film katmanını ayırmak ve kesici kullanmak için tesisin sorumlusundan onay isteyin. İş izni gelmeden ekip çağırmak zaman kaybettirir. Mümkünse uygulama üretime kapalı bir saate alınır.
+## Yemekhane ve dinlenme alanı
+Öğle arasında güneşli masaların boş kaldığını görmek kolaydır. Önce masaları iki metre içeri çekin. Yer darlığı buna engelse yalnız o bölümün camını ölçün. Yemekhanenin bütün cephesi için karar verirken akşam vardiyasının doğal ışıktan mahrum kalıp kalmayacağını da sorun.
+#### Forklift yolu yanındaki cam
+Cam film olsa da çarpmaya dayanıklı hale gelmez. Forklift geçen yerde bariyer ve görünür işaret gerekir. Cama konacak renkli bant, yansıma yüzünden görünmeyen bölmeyi fark ettirmeye yardım edebilir.
+# Yunusemre ve Şehzadeler’de ev cam filmi
+## Yunusemre’nin yeni blokları
+Geniş balkonlar ve yakın bloklar bir arada bulunur. Karşı dairenin balkonunda oturan kişi akşam çayını sizin salonunuza bakarak içebilir. [Aynalı cam filmi](aynali-cam-filmi) gündüz bu bakışı azaltır. Yazın geç saate kadar balkonda oturulduğu için ışık açıldığında ne olacağını da önceden düşünün.
+İkinci bir seçenek, salonun tamamı yerine koltuğun görüldüğü bölümü mat yapmaktır. Koltuğa oturun, karşıdan biri sizi telefonla arasın ve neyinizi gördüğünü anlatsın. Bu küçük konuşma çoğu zaman yüksek bütçeli bir planı tek bir cama indirir.
+## Şehzadeler ve eski çarşı çevresi
+Muradiye’nin ve hanların çevresinde eski bina, dar sokak ve küçük dükkân vardır. Giriş kat evde pencere kaldırıma dokunacak kadar yakındır. Gün ışığını koruyan mat bir alt bölüm burada perde açma kapama derdini azaltır. Tarihî çevrede ise dış yüzde parlaklık yaratmamak gerekir.
+## Spil eteği
+Yukarı mahallelerde akşam dağdan serin hava iner. Öğlen bunaltan cam, gece açılıp evi ferahlatır. Açılan kanadı düşünmeden sert bir stor ya da kalın perde yapmak bu havayı keser. Film kanatla birlikte hareket eder; yalnız menteşe tarafındaki kenarın sürtmediği kontrol edilmelidir.
+## Çatı katı
+Eğimli tavandaki pencere güneşi en dik alan camdır. Burada iç film yerine dıştan gölgeleme daha güçlü sonuç verebilir. Çatı penceresi üreticisinin film için bir sınırlaması olup olmadığını öğrenin. Uygun değilse üreticinin kendi storunu seçmek camı riske atmaktan iyidir.
+# Akhisar, Turgutlu, Salihli ve diğer ilçeler
+## Akhisar
+Zeytin ve tütünle büyüyen ilçede çarşı hareketlidir. Muayenehane ve kuyumcu aynı sokakta yer alır ama ihtiyaçları birbirine zıttır. Kuyumcu parlak ve açık vitrin ister, klinik bekleyen hastanın görünmemesini. [Buzlu cam filmi](buzlu-cam-filmi) klinik için uygundur; kuyumcunun ana vitrini açık kalsın.
+## Turgutlu
+Tuğla ve toprak sanayisinin tozu cama ince bir tabaka bırakır. Uygulama öncesi yalnız camı değil, çerçevenin üstündeki tozu da almak gerekir. Yukarıda kalan toz, film yerleşirken suyla birlikte aşağı akar. Temizliği yukarıdan aşağıya doğru, iki ayrı bezle yapın.
+## Salihli ve Alaşehir
+Bağ bozumunda ilçe gece gündüz hareketlidir. Üzüm alım ofislerinde küçük camlı odalar tarım yolundan toz alır. Bu aylarda uygulama planlamak yerine hasadın bitmesini bekleyin. Evde üzüm kurutulan terasın karşısındaki pencere için ise dış camı daha sık yıkamak yeterli olacaktır.
+## Soma ve Kırkağaç
+Vardiyalı çalışan evlerde gündüz uykusu önemli bir konudur. Aynalı ya da güneş filmi odayı gece karanlığına getirmez. Karartma perdesinin yan boşluklarını kapatmak daha çok işe yarar. Yatak odasında aynı zamanda sokaktan bakış varsa perde açık kaldığı saatler için film ayrıca konuşulur.
+## Kula, Demirci ve Gördes
+Kula’nın eski evlerinde küçük pencereler ve ahşap kepenkler güneşi yıllardır kendi yöntemiyle yönetir. Kepengi onarmak, modern bir kaplamadan daha doğru olabilir. Halı dokunan evlerde ise tezgâhın renk ayırt edecek ışığa ihtiyacı vardır. Bu odaya koyu ürün önermeyiz.
+! sinanli1|Ofiste cam filmi uygulaması
+# Manisa’da mağaza, klinik ve restoran camları
+## Güneşli kaldırımda vitrin
+Giyim mağazasında kumaş, ayakkabıcıda deri sürekli aynı ışığa bakar. Solmaya yalnız ultraviyole ışın neden olmaz; görünür ışık, ısı ve süre de etkilidir. [Eşyalar neden solar](esyalar-neden-solar) yazısı bu etkenleri tek tek açıklıyor. Vitrini haftalık değiştirmek en basit korunma yoludur.
+Film örneğini vitrinin arkasına değil camına tutun ve kaldırımın karşısından bakın. Yürüyen müşteri ürünü yine fark ediyor mu? Camda yalnız kendi gölgesini görüyorsa satış için yanlış bir tondasınız. Akşam içeride lambalar yanınca aynı yerden bir kez daha bakın.
+## Poliklinik ve eczane
+Eczanenin raf camı ile bekleme bölümü bir arada düşünülmemelidir. İlaçlar için üreticinin saklama koşulu geçerlidir; film buzdolabının ya da klimanın yerine geçmez. Hastanın oturduğu köşede gizlilik isteniyorsa bankonun çalışanı görmesini engellemeyecek bir yükseklik seçin.
+## Restoran ve mesir macunu satan dükkân
+Hediyelik ürün satan dükkânda vitrin renkli ve parlak olmalıdır. Şeker, macun ve kuru üzüm sıcağa dayanıklı değilse iç raflara alınır. Restoranda ise öğlen hangi masaların boş kaldığını garsona sorun. Onun bir cümlesi, bütün gün güneş ölçmekten daha faydalı olabilir.
+## Showroom ve beyaz eşya mağazası
+Siyah cam kapaklı ürünler dışarıdaki ışığı yansıtır ve parmak izini gösterir. Camı koyulaştırmak yerine ürünlerin açısını birkaç derece değiştirmek görüntüyü toparlayabilir. Sıcak giren bölüm satış masasıysa yalnız o bölümün camını değerlendirin. Müşterinin ilk gördüğü ürün açık camın arkasında kalsın.
+# Manisa güneş kontrol, aynalı ve kumlama cam filmi uygulaması
+## Manisa güneş kontrol cam filmi uygulaması
+Cam kenarında yazan kodu, çift cam ara çıtasını ve varsa belge fotoğrafını gönderin. Kaplamalı camda yanlış film fazla ısı tutabilir. Camın bir bölümü gölgede, diğer bölümü güneşteyse bunu da yazın. Bu keskin fark, ürün uygunluğunda dikkate alınması gereken bir ayrıntıdır.
+## Manisa aynalı cam filmi uygulaması
+Ovada güneş güçlü olduğundan dışarıdaki parlaklık gün boyu yüksektir. Bu, gündüz gizliliği için elverişlidir. Fakat yansımanın yola ya da komşunun balkonuna gidip gitmediğini kontrol etmek gerekir. Küçük bir örneği farklı açılardan tutup yerdeki ışık lekesini izleyin.
+## Manisa kumlama cam filmi uygulaması
+Fabrika girişinde logo, toplantı odasında isim ve kapıda yön işareti için kullanılabilir. [Kumlama logo için dosya hazırlama](kumlama-logo-icin-dosya-hazirlama) yazısı, grafik bölümünüzün hangi dosyayı vermesi gerektiğini anlatır. Ekran görüntüsünden kesilen logo, büyük boyda pürüzlü çıkar.
+## Manisa dekoratif cam filmi uygulaması
+Düğün salonu, güzellik merkezi ve ev içindeki cam kapılarda desen istenebilir. Küçük örnekte zarif duran motif, iki metrelik kapıda kalabalık görünebilir. [Dekoratif cam filmi](dekoratif-cam-filmi) için deseni kapının fotoğrafı üzerinde görmek iyi bir adımdır. Kulp ve kilidin desenin neresine geldiğine bakın.
+! gunesli-cam-cepheli-bina|Güneşli cam cepheli bina
+# Sıcak ovada film uygulama adımları
+## Cephe sırası
+Sabah batı tarafı gölgededir, öğleden sonra doğu. Büyük bir ofiste sıra buna göre çizilir. Güneşi kovalamak yerine gölgeyi takip edin. Ekip öğlen mola verip iç bölmelere geçerse hem çalışan rahat eder hem de film erken kurumaz.
+## Su ve temizlik
+Kireçli su camda iz bırakabilir. İzler kuruduğunda filmin altında kalmasa da köşelerde görünür. Üreticinin önerdiği karışımı temiz suyla hazırlayın. Püskürtme şişesi daha önce başka bir kimyasal için kullanıldıysa yenisini alın; kalan deterjan miktarı yapışmayı etkileyebilir.
+## Montaj günü için ofis hazırlığı
+Pencereye bitişik masaları önceki akşam çekin, kabloları toplayın. Bilgisayarların üzerine hafif örtü koyun. Toplantılar başka odaya alınsın ki biri kapıyı açıp uygulamayı yarıda kesmesin. Güvenlik girişine ekip ve araç bilgisini önceden vermek sabah bekleme süresini kısaltır.
+## Son bakış
+Uygulama bitince yalnız cama yapışıp kusur aramayın. Bir metre geriden, normal ışıkta bakın. Kenar boşluğu, büyük kabarcık ya da çizik varsa işaretleyip fotoğraflayın. Küçük su izleri için birkaç hafta beklemek gerekir. Kuruyan filmi kurcalamak, kendiliğinden geçecek izi kalıcı yapabilir.
+# Manisa’dan üç örnek seçim
+Aşağıdaki sahneler örnektir ve gerçek bir müşteriyi anlatmaz.
+## Batı cephede altı masa
+Altı kişinin çalıştığı odada öğleden sonra dört kişi perdeyi kapatıyor. Diğer iki kişi karanlıktan şikâyetçi. Bütün kat yerine bu odanın iki camında açık bir örnek deneniyor. Çalışanlar bir hafta not tutuyor. Herkes perdeyi daha az kullandığını yazarsa aynı ton odanın tamamı için düşünülüyor.
+## Spil manzaralı salon
+Aile hem dağı görmek hem komşudan saklanmak istiyor. Komşu balkon yalnız sol camın karşısında. Sağdaki büyük pencereden dağ görünüyor. Sol camın alt bölümü mat yapılıyor, sağdaki pencereye dokunulmuyor. İki isteğin aynı camda çözülmesi gerekmediği böyle anlaşılıyor.
+## Turgutlu’da aile işletmesi
+Babanın masası üretimi görüyor, oğlunun ekranı ise ziyaretçi tarafında. Tek ürünle bütün cam kapatılırsa baba sahayı kaybedecek. Bant yalnız ekranın bulunduğu bölüme planlanıyor. Diğer tarafta cam açık kalıyor. Küçük bir krokide iki sandalyenin yeri işaretlenince karar beş dakikada veriliyor.
+# Manisa siparişi için ölçü, fiyat ve kargo
+## Cam listesini sadeleştirin
+Aynı ölçüde on iki cam varsa bir kez yazıp adedini belirtin. Yine de üçünü ayrı ayrı ölçün; eski binada eşit görünen camlar birkaç milimetre farklı çıkabilir. Listeyi [metraj hesaplama](#metraj) bölümüne girince fireyle birlikte ne kadar film gerektiğini görürsünüz.
+## Firma için teklif
+Fatura unvanı, teslim adresi ve sorumlu kişinin adını ayrı satırlara yazın. Montaj istiyorsanız yükseklik ve vardiya bilgisini ekleyin. Fiyat tablosunda kargo ve montaj bulunmaz. Yönetime sunacağınız dosyada film, montaj ve kargoyu üç ayrı kalem olarak göstermek soruları azaltır.
+## Sıcakta bekleyen paket
+Yazın öğle saatinde kapalı araç ya da metal depo çok ısınır. Ruloyu teslim aldıktan sonra serin odaya taşıyın. Üstüne koli koymayın, dik bırakmayın. Uygulama haftalar sonra yapılacaksa kutuyu güneş almayan bir köşede yatay saklayın ve üzerine açılacağı tarihi yazın.
+# Manisa’daki ev ya da fabrikanız için ilk bilgi
+Bize camın yönünü, en zor saati ve odada ne yapıldığını yazın. Fotoğrafa bir kapı ya da masa girerse ölçeği daha kolay anlarız. Montaj ya da yalnız film seçeneğini belirtin. Diğer şehirlerde şubeniz varsa [kargo ile gönderim](kargo-ile-gonderim) sayfası bütün illeri bir arada gösterir.

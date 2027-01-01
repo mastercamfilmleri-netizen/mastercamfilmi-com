@@ -60,3 +60,6 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Montaj: İstanbul dışındaki illerde de montaj var (kullanıcı söyledi). İl sayfası üstünde 'Montaj hizmetimiz de mevcuttur' butonu, fiyat bölümünde #montaj kutusu. Yeni il metinlerinde bunu böyle yaz. Kayseri, Trabzon, Sakarya da bu yayına girdi (15 il yayında).
 - 'Montaj hizmetimiz de mevcuttur' butonu doğrudan telefonla arama açar (tel: 0212 294 09 18), kullanıcı istedi.
 - Montaj butonu cep numarasını arar (0539 830 38 87), kullanıcı istedi.
+- Fiyat tablosunda yalnız 6 film: aynalı, güneş kontrol, buzlu, kumlama, içeriyi göstermeyen, balkon (kullanıcı seçti). Metraj tablonun hemen altında, butonu "WhatsApp'a aktar"; "Hızlı teklif" bölümü onun altında.
+- Google simgesi: simge/ klasörü (favicon.ico, 48-512 PNG), hiz.py bütün sayfalara ekler.
+- Balıkesir ve Manisa taslakları mim/il içinde, 2500 kelimeye tamamlanacak; yayında değil.
