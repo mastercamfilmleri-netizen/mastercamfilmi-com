@@ -43,3 +43,8 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Aynalı görseli kullanıcının gönderdiği görselle değişti (aynali-cam-filmi-uygulamasi).
 - Hız: yazı tipi yalnızca kullanılan kalınlık/genişlik aralığına indirildi (53 KB -> 34 KB, hiz.py), ana görsel hafifletildi. Ana sayfa mobil 100. Lighthouse'u tek tek çalıştırın; paralel ölçüm 98-99 gösterebilir.
 - Google Search Console doğrulama dosyası (google72cfa6d64d70bbd7.html) kökte; hiz.py yazar. Silinirse doğrulama düşer. HTTPS Cloudflare üzerinden açık (SSL modu Full).
+
+## 2027-01-01: Kargo ile gönderim (TASLAK, YAYINDA DEĞİL)
+- Kullanıcı: menüde "Kargo ile Gönderim", tıklanınca bütün iller, her il için uzun SEO makalesi ve iç link. Fiyatları sonra kendisi verecek; film kargo fiyatı YAZILMADI. Önce tasarım onayı.
+- `mim/kargo.py` il listesi sayfası (kargo-ile-gonderim) ve il sayfalarını kurar; `mim/il/<il>.txt` varsa il otomatik linklenir. En az 2000 kelime kontrolü var. İstanbul #ilceler'e gider.
+- Bütün iller yazılmadan yayinla.sh çalıştırmayın (il listesinde linksiz iller kalır).

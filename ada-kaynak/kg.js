@@ -1,0 +1,8 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),U='http://localhost:8123/';
+const ac=async p=>p.evaluate(async()=>{const I=[...document.images];I.forEach(i=>i.loading='eager');await Promise.all(I.map(x=>x.decode().catch(()=>0)))});
+await Promise.all([['kgm',1280,900],['kgt',390,844]].map(async([n,w,h])=>{const p=await b.newPage({viewport:{width:w,height:h},deviceScaleFactor:n=='kgm'?1:2});
+await p.goto(U+'kargo-ile-gonderim/');await ac(p);await p.screenshot({path:n+'1.png'});await p.screenshot({path:n+'1f.png',fullPage:true});
+await p.fill('#ilara','IZM');const g=await p.$$eval('.kb li:not([hidden])',l=>l.map(x=>x.innerText));await p.fill('#ilara','şan');const g2=await p.$$eval('.kb li:not([hidden])',l=>l.map(x=>x.innerText));console.log(n,g,g2,await p.evaluate(()=>document.documentElement.scrollWidth));
+await p.goto(U+'izmir-cam-filmi/');await ac(p);await p.screenshot({path:n+'2.png'});console.log(await p.evaluate(()=>document.documentElement.scrollWidth),await p.evaluate(()=>document.querySelector('header .w').scrollWidth+'/'+document.querySelector('header .w').clientWidth+' nav '+document.querySelector('header nav').offsetHeight));
+await p.goto(U);if(n=='kgt'){await p.click('.mm>summary');await p.screenshot({path:'kgt3.png'});await p.click('.mm>summary')}await p.locator('#kargo').scrollIntoViewIfNeeded();await ac(p);await p.locator('#kargo').screenshot({path:n+'4.png'})}));
+const q=await b.newPage({viewport:{width:1010,height:700}});await q.goto(U);console.log('1010',await q.evaluate(()=>document.documentElement.scrollWidth+' '+document.querySelector('header nav').offsetHeight));await b.close()})()

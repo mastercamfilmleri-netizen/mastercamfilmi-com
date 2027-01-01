@@ -1,7 +1,7 @@
 import re,glob,os,collections
 O='/tmp/claude-0/s/583914717325/scratchpad/ada-son/';P=glob.glob(O+'**/*.html',recursive=True);T={p:open(p).read() for p in P};br=0;n=0;ti=collections.Counter();de=collections.Counter();out=[]
 for p,t in T.items():
-  if '404' in p:continue
+  if '404' in p or '/google' in p:continue
   if 'http-equiv="refresh"' in t:continue
   ti[re.search('<title>(.*?)</title>',t)[1]]+=1;de[re.search('description" content="(.*?)"',t)[1]]+=1
   assert len(re.findall('<h1',t))==1,p

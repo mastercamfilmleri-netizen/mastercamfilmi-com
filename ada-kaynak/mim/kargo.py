@@ -1,0 +1,79 @@
+# Kargo ile gonderim: il listesi sayfasi + il/*.txt makaleleri. kur4 icinden, seo.py'den once calisir.
+BOLGE=[('Marmara','İstanbul Balıkesir Bilecik Bursa Çanakkale Edirne Kırklareli Kocaeli Sakarya Tekirdağ Yalova'),('Ege','Afyonkarahisar Aydın Denizli İzmir Kütahya Manisa Muğla Uşak'),('Akdeniz','Adana Antalya Burdur Hatay Isparta Kahramanmaraş Mersin Osmaniye'),('İç Anadolu','Aksaray Ankara Çankırı Eskişehir Karaman Kayseri Kırıkkale Kırşehir Konya Nevşehir Niğde Sivas Yozgat'),('Karadeniz','Amasya Artvin Bartın Bayburt Bolu Çorum Düzce Giresun Gümüşhane Karabük Kastamonu Ordu Rize Samsun Sinop Tokat Trabzon Zonguldak'),('Doğu Anadolu','Ağrı Ardahan Bingöl Bitlis Elazığ Erzincan Erzurum Hakkari Iğdır Kars Malatya Muş Tunceli Van'),('Güneydoğu Anadolu','Adıyaman Batman Diyarbakır Gaziantep Kilis Mardin Siirt Şanlıurfa Şırnak')]
+BOLGE=[(a,b.split()) for a,b in BOLGE];assert sum(len(b) for _,b in BOLGE)==81==len({x for _,b in BOLGE for x in b})
+sl_=lambda a:a.translate(str.maketrans('çğıöşüÇĞİÖŞÜI','cgiosucgiosui')).lower()+'-cam-filmi'
+IL_=[]
+for f in sorted(glob.glob(S+'mim/il/*.txt')):
+  x=dict(c=[],q=[],m=[])
+  for z in open(f).read().replace("'",'’').split('\n'):
+    z=z.strip()
+    if not z:continue
+    if z[0]=='@':x['a'],_,x['b'],x['g']=z[1:].split('|');x['s']=sl_(x['a'])
+    elif z[:2] in('T ','D ','H ','L '):x[z[0]]=z[2:]
+    elif z[:2]=='N ':x['n']=z[2:].split('|')
+    elif z[:2]=='K ':x['k']=z[2:].split(',')
+    elif z[:2]=='C ':x['c'].append(z[2:].split('|'))
+    elif z[:2]=='? ':x['q'].append(z[2:].split('|'))
+    else:x['m'].append(z)
+  assert len(x['D'])<=160 and len(x['T'])<=75 and len(x['c'])==4 and len(x['q'])>=5,(x['a'],len(x['D']),len(x['T']));IL_.append(x)
+ILV={x['a']:x for x in IL_}
+def ic_link(z,d='@'):
+  def f(m):
+    h=m[2];return f'<a class="il" href="{d}{h if h[0]=="#" else h+"/"}">{m[1]}</a>'
+  return re.sub(r'\[([^\]]+)\]\(([^)]+)\)',f,z)
+def govde(x):
+  o='';li=0;k=0;b=[]
+  for z in x['m']:
+    if z[:2]=='- ':
+      o+=('' if li else '<ul>')+f'<li>{ic_link(z[2:])}</li>';li=1;continue
+    if li:o+='</ul>';li=0
+    m=re.match(r'(#+) (.*)',z)
+    if m:
+      n=len(m[1])+1
+      if n==2:k+=1;b.append((f'b{k}',m[2]));o+=f'<h2 id="b{k}">{m[2]}</h2>'
+      else:o+=f'<h{n}>{m[2]}</h{n}>'
+    else:o+=f'<p>{ic_link(z)}</p>'
+  return '<details class="ic1" open><summary>Bu sayfada</summary><ul class="f2">'+''.join(f'<li><a href="#{i}">{t}</a></li>' for i,t in b)+'</ul></details>'+o+('</ul>' if li else '')
+P['ara']='<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>';P['kutu']='<path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/>';P['cet']='<path d="M3 16 16 3l5 5L8 21z"/><path d="m7 12 2 2m1-5 2 2m1-5 2 2"/>';P['kam']='<path d="M2 6h12v10H2zM14 9h4l4 4v3h-8z"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/>'
+ADM=[('cet','Ölçü ve fotoğraf','Camın enini, boyunu ve fotoğrafını WhatsApp’tan gönderin.'),('ok','Film seçimi','Şikâyetinize uyan filmi ve tonu birlikte seçelim.'),('kam','Kargo','Siparişiniz adresinize kargoyla gönderilsin.')]
+adm='<ol class="ka">'+''.join(f'<li>{ic(i)}<div><h3>{n+1}. {a}</h3><p>{b}</p></div></li>' for n,(i,a,b) in enumerate(ADM))+'</ol>'
+_y='<label>İlçe<input name="ilce" required placeholder="Örneğin Kadıköy"></label>';assert _y in fo;KF=fo.replace(_y,'<label>İl ve ilçe<input name="ilce" required placeholder="Örneğin İzmir, Bornova"></label>')
+def kform(ad,il=''):return re.sub(r'<h2>.*?</h2>',f'<h2>{ad}</h2>',KF,count=1).replace('name="ilce"','name="ilce"'+(f' value="{il}"' if il else ''),1)
+def say(s,ti,de,ld,ic_):
+  t=f'''<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{ti}</title><meta name="description" content="{html.escape(de)}"><link rel="canonical" href="{ALAN}/{s}/"><link rel="icon" href="@assets/ada-simge.svg"><link rel="stylesheet" href="@assets/ada.css"><script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@graph":ld},ensure_ascii=False).replace("@","&at;")}</script></head><body>
+{hd2}<main>{ic_}</main>{ft2}</body></html>'''
+  yaz(s+'/',t,'../');p=O+s+'/index.html';y=open(p).read().replace('&at;','@');open(p,'w').write(y);EK.append(s)
+bcr=lambda l:{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":ALAN+'/'+u} for i,(n,u) in enumerate([('Ana sayfa','')]+l)]}
+faq=lambda q:{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":a,"acceptedAnswer":{"@type":"Answer","text":b}} for a,b in q]}
+fqs2=lambda q:'<div class="fq">'+''.join(f'<details><summary>{a}</summary><p>{b}</p></details>' for a,b in q)+'</div>'
+# --- il listesi
+ilb=lambda a:f'<li data-i="{a}"><a href="@#ilceler">{a}<small>Uygulama var</small></a></li>' if a=='İstanbul' else f'<li data-i="{a}">'+(f'<a href="@{sl_(a)}/">{a}</a>' if a in ILV else f'<span>{a}</span>')+'</li>'
+HQ=[('Hangi illere cam filmi gönderiyorsunuz?','Türkiye’nin 81 iline kargoyla gönderiyoruz. İstanbul’da isterseniz uygulamayı da ekibimiz yapar.'),('Sipariş için ne göndermeliyim?','Her camın enini, boyunu ve adedini yazın. İçeriden ve dışarıdan birer fotoğraf ekleyin. Sizi rahatsız eden konuyu tek cümleyle anlatın.'),('Filmi kendim uygulayabilir miyim?','Küçük ve düz camlarda dikkatli bir kişi uygulayabilir. Büyük camda iki kişi çalışın. Yüksek ya da dışarıdan ulaşılan camlarda bulunduğunuz yerdeki bir uygulayıcıdan destek alın.'),('Hangi film türleri gönderiliyor?','Aynalı, buzlu, kumlama, dekoratif, güneş kontrol ve içeriyi göstermeyen film seçenekleri için bize yazabilirsiniz.')]
+TUR=['aynali','buzlu','kumlama','dekoratif','gunes-kontrol','iceriyi-gostermeyen']
+hub=f'''<section class="dk he sl kh"><div class="w"><nav class="cr" aria-label="Sayfa yolu"><a href="@">Ana sayfa</a><span>/</span><span aria-current="page">Kargo ile gönderim</span></nav><h1>81 ile kargoyla <em>cam filmi</em> gönderimi</h1><p>İlinizi seçin. Bulunduğunuz yere uygun filmi, ölçü almayı ve siparişi adım adım okuyun.</p><label class="ia">{ic('ara')}<span class="gz">İl ara</span><input id="ilara" type="search" placeholder="İl adı yazın, örneğin İzmir" autocomplete="off"></label></div></section>
+<section class="s" id="iller"><div class="w"><h2 class="gz">Cam filmi gönderdiğimiz iller</h2><div class="kb">'''+''.join(f'<div class="bg"><h3>{b}<small>{len(l)} il</small></h3><ul>{"".join(ilb(a) for a in l)}</ul></div>' for b,l in BOLGE)+f'''</div><p id="ilyok" hidden>Bu adla bir il bulunamadı. Yazımı kontrol edin.</p></div></section>
+<section class="s z"><div class="w"><div class="hd"><h2>Kargo ile cam filmi siparişi nasıl verilir?</h2></div>{adm}</div></section>
+<section class="s"><div class="w"><div class="hd"><h2>Kargoyla gönderdiğimiz cam filmi türleri</h2></div><div class="dg">{"".join(f'<a href="@{h["s"]}/">{im(h["g"],"")}<span>{h["a"]} cam filmi</span></a>' for h in HZ if h["s"][:-10] in TUR)}</div></div></section>
+{kform('Kargo siparişi için ölçünüzü gönderin')}
+<section class="s" id="sorular"><div class="w"><div class="hd"><h2>Kargo ile gönderim hakkında sorular</h2></div>{fqs2(HQ)}</div></section>'''
+say('kargo-ile-gonderim','Kargo ile Cam Filmi | 81 İle Aynalı, Buzlu, Güneş Kontrol Filmi','81 ile kargoyla cam filmi gönderimi. İlinizi seçin; aynalı, buzlu, kumlama ve güneş kontrol filmi için ölçü ve sipariş adımlarını okuyun.',[bcr([('Kargo ile gönderim','kargo-ile-gonderim/')]),faq(HQ),{"@type":"ItemList","name":"Cam filmi gönderilen iller","itemListElement":[{"@type":"ListItem","position":i+1,"name":x['a']+' cam filmi',"url":f'{ALAN}/{x["s"]}/'} for i,x in enumerate(IL_)]}],hub)
+# --- il sayfalari
+for x in IL_:
+  a=x['a'];ad=a+' cam filmi'
+  hz=list(dict.fromkeys(c[2] for c in x['c']));ft=[]
+  for s in hz+TUR:
+    g=HS[s]['ft'][0]
+    if g[0] not in [z[0] for z in ft] and len(ft)<3:ft.append(g)
+  kn=''.join(f'<div><dt>{p}</dt><dd>{q}</dd></div>' for p,q in zip(['Gönderim','Bölge','Camda öne çıkan','Sık seçilen film'],['Kargo ile',x['b'],x['n'][0],x['n'][1]]))
+  cs=''.join(f'<li><h3>{p}</h3><p>{q}</p><a href="@{l}-cam-filmi/">{HS[l]["a"]} cam filmi</a></li>' for p,q,l in x['c'])
+  km=[(sl_(k)+'/',k+' cam filmi') for k in x['k'] if k in ILV]
+  ld=[{"@type":"Service","name":ad,"serviceType":"Kargo ile cam filmi gönderimi","description":x['L'],"areaServed":{"@type":"AdministrativeArea","name":a},"url":f'{ALAN}/{x["s"]}/',"provider":{"@type":"LocalBusiness","@id":ALAN+"/#firma","name":"Ada Cam Filmi","url":ALAN+"/","telephone":"+902122940918"}},bcr([('Kargo ile gönderim','kargo-ile-gonderim/'),(ad,x['s']+'/')]),faq(x['q'])]
+  say(x['s'],x['T'],x['D'],ld,f'''<section class="dk he hz1"><div class="w"><div><nav class="cr" aria-label="Sayfa yolu"><a href="@">Ana sayfa</a><span>/</span><a href="@kargo-ile-gonderim/">Kargo ile gönderim</a><span>/</span><span aria-current="page">{a}</span></nav><h1>{a} <em>cam filmi</em>: {x["H"]}</h1><p>{x["L"]}</p><div class="cta"><a class="b" href="#teklif">{ic("wa")}Ölçümü gönder</a><a class="b w2" href="tel:+902122940918">{ic("tel")}Hemen ara</a></div></div><div class="ph">{im(x["g"],ad+" örneği").replace(' loading="lazy"','')}</div></div></section>
+<div class="z" style="border-bottom:1px solid var(--c)"><div class="w"><dl class="kn">{kn}</dl></div></div>
+<section class="s"><div class="w"><div class="hd"><h2>{a} için kargo siparişi üç adımda</h2></div>{adm}</div></section>
+<section class="s" style="padding-top:0"><div class="w mt"><article>{govde(x)}</article><aside><div><h3>{a} için uygun filmler</h3>{li_([(s+"-cam-filmi/",HS[s]["a"]+" cam filmi") for s in hz])}</div><div><h3>Fiyat ve metraj</h3>{li_([("#metraj","Metraj hesaplama"),("sorular/","Sık sorulan sorular")])}</div><div><h3>{"Yakın iller" if km else "Diğer iller"}</h3>{li_(km+[("kargo-ile-gonderim/","81 ilin tamamı")])}</div></aside></div></section>
+<section class="s z"><div class="w"><div class="hd"><h2>{a}: hangi cama hangi film?</h2></div><ul class="cs n4">{cs}</ul></div></section>
+<section class="s"><div class="w"><div class="hd"><h2>Cam filmi örnekleri</h2><p>Fotoğraflar film türlerini gösterir, ile özel çekim değildir.</p></div><div class="gx">{"".join(f"<figure>{im(g,c)}<figcaption>{c}</figcaption></figure>" for g,c in ft)}</div></div></section>
+{kform(a+' için ölçünüzü gönderin',a)}
+<section class="s" id="sorular"><div class="w"><div class="hd"><h2>{ad} hakkında sorular</h2></div>{fqs2(x["q"])}</div></section>''')
+  w=len(re.sub('<[^>]+>',' ',govde(x)).split());print('il',a,w,'kelime');assert w>=2000
