@@ -20,5 +20,5 @@ Bitti ve yayında (39): Kağıthane, Şişli, Kadıköy, Beylikdüzü, Beşikta�
 Yayın: `bash yayinla.sh "mesaj"`.
 
 ## Bekleyen
-- Ana sayfanın Google başlığı ve açıklaması kullanıcıdan gelecek.
+- HAZIR, YAYINLANMADI (kullanıcı onayı bekliyor): ana sayfa Google başlığı ve açıklaması, telefonda hizmetler alt alta, 6 blog yazısı 2000+ kelime (`mim/bloguzun/`, `mim/blogs.py`).
 - HTTPS sertifikası çıkınca kontrol ve "Enforce HTTPS".

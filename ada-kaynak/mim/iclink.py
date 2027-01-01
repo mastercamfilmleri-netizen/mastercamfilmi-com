@@ -34,7 +34,7 @@ for s in ['']+[h['s'] for h in HZ]+EK:
   elif s=='iletisim':continue
   else:
     me=s[:-10] if s.endswith('-cam-filmi') else None
-    i=t.index('<article>');j=t.index('</article>',i);a,n=iclink(t[i:j],me,d,14 if me else 6,KLX if me else KL);t=t[:i]+a+t[j:]
+    i=t.index('<article>');j=t.index('</article>',i);a,n=iclink(t[i:j],me or (s+'/' if s in BB else None),d,14 if me or s in BB else 6,KLX if me or s in BB else KL);t=t[:i]+a+t[j:]
     if me:
       kt='<div><h3>Birlikte düşünün</h3><ul>'+''.join(f'<li>{ic("ok")}<a href="{d}{x}-cam-filmi/">{AD_[x]}</a></li>' for x in BD[me].split())+'</ul></div>'
       i=t.index('</aside>');t=t[:i]+kt+t[i:]
