@@ -50,3 +50,5 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Bütün iller yazılmadan yayinla.sh çalıştırmayın (il listesinde linksiz iller kalır).
 - Kullanıcı: "İstanbul'u çıkar, 80 il olarak aynı mantıkta hazırla hepsini." Başlık "<İl> Cam Filmi | Aynalı, Buzlu, ..." (il aramasından trafik), sayfa üstünde kargo ile gönderim + fiyat tablosu. Fiyatlar kullanıcıdan gelecek: kargo.py KFIYAT / KNOT; boşken "Fiyat sor" çıkar.
 - Her il en az 2500 kelime, H2-H4, 3 görsel, 10+ iç link, başka illerle ortak cümle yok: `python3 ilkontrol.py`. Kalan iller: BOLGE listesinde olup mim/il/ içinde dosyası olmayanlar.
+- Fiyatlar geldi: kargo.py KTUR (m² + rulo). İl ve kargo sayfalarında metraj hesaplama var, sonuç "Kargo ile almak istiyorum" ile WhatsApp'a gidiyor (denetim: kmt.js). Sorulacak: 300 TL ve 10.000 TL'ye KDV dahil mi, kargo ücretini kim öder, 8.000 TL rulonun ölçüsü.
+- Yazılan 9 il: İzmir, Bursa, Denizli, Ankara, Antalya, Konya, Adana, Mersin, Kocaeli. Kalan 71.

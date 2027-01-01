@@ -48,23 +48,33 @@ def say(s,ti,de,ld,ic_):
 bcr=lambda l:{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":ALAN+'/'+u} for i,(n,u) in enumerate([('Ana sayfa','')]+l)]}
 faq=lambda q:{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":a,"acceptedAnswer":{"@type":"Answer","text":b}} for a,b in q]}
 fqs2=lambda q:'<div class="fq">'+''.join(f'<details><summary>{a}</summary><p>{b}</p></details>' for a,b in q)+'</div>'
-# KFIYAT: kullanici soyleyince doldurulur, ornek {'aynali':'300 TL + KDV'}. Bos olan satirda "Fiyat sor" cikar.
-KFIYAT={};KNOT='' # KNOT: KDV / kargo ucreti notu
-KTUR=[('aynali','Gündüz dışarıdan görünmeyi azaltır'),('buzlu','Gece ve gündüz gizler'),('gunes-kontrol','Isıyı ve parlamayı azaltır'),('iceriyi-gostermeyen','Aynalı ya da buzlu seçenek'),('kumlama','Logo, yazı ve şerit'),('dekoratif','Desenli cam görünümü')]
+# Kargo ile film satis fiyatlari (kullanici 1 Ocak 2027'de soyledi). Uygulama haric.
+# (sayfa, aciklama, m2 fiyati, rulo fiyati)
+KD=' <i>+ KDV</i>'
+KTUR=[('aynali','Rulo: 152 cm x 30 m, 45 m²','350 TL'+KD,'200 $'+KD),('gunes-kontrol','Isıyı ve parlamayı azaltır','350 TL'+KD,'8.000 TL'+KD),
+('buzlu','Rulo: 122, 137 ve 152 cm; 30 ve 50 m','300 TL','10.000 TL'),('kumlama','Rulo: 122, 137 ve 152 cm; 30 ve 50 m','300 TL','10.000 TL')]+[(s,n,'300 TL','8.000 TL'+KD) for s,n in(('iceriyi-gostermeyen','Mahremiyet için'),('dekoratif','Desenli cam görünümü'),('ev','Salon, yatak odası, mutfak'),('ofis','Bölme ve toplantı odası'),('isyeri','Vitrin ve giriş camı'),('balkon','Katlanır ve sürme camlar'),('bina','Cephe camları'))]
+KNOT='Fiyatlar film satış fiyatıdır, uygulama dahil değildir.'
 from urllib.parse import quote
-def kfy(a,ek=''):
-  def sr(s,n):
-    ad=HS[s]['a']+' cam filmi';msg=quote(f'Merhaba, {a+" için " if a else ""}kargo ile {ad.lower() if ad[0] not in "İI" else "i"+ad[1:].lower()} fiyatı öğrenmek istiyorum.')
-    f=f'<b>{KFIYAT[s]}</b>' if s in KFIYAT else f'<a class="fs" href="https://wa.me/905398303887?text={msg}">{ic("wa")}Fiyat sor</a>'
-    return f'<tr><th scope="row"><a href="@{s}-cam-filmi/">{ad}</a><small>{n}</small></th><td>{f}</td></tr>'
-  return f'''<section class="s" id="kargo-fiyat"><div class="w kf"><div><h2>{a+" için" if a else "Türkiye geneli"} kargo ile gönderim ve fiyatlar</h2>{adm}</div><div class="kt"><table><thead><tr><th scope="col">Film türü</th><th scope="col">m² fiyatı</th></tr></thead><tbody>{"".join(sr(*x) for x in KTUR)}</tbody></table>{f"<p>{KNOT}</p>" if KNOT else ""}</div></div></section>'''
+def kfy(a):
+  sr=lambda s,n,m,r:f'<tr><th scope="row"><a href="@{s}-cam-filmi/">{HS[s]["a"]} cam filmi</a><small>{n}</small></th><td><b>{m}</b></td><td><b>{r}</b></td></tr>'
+  return f'''<section class="s" id="kargo-fiyat"><div class="w kf"><div><h2>{a+" için" if a else "Türkiye geneli"} kargo ile gönderim ve fiyatlar</h2>{adm}</div><div class="kf2"><div class="kt"><table><thead><tr><th scope="col">Film türü</th><th scope="col">m²</th><th scope="col">Rulo</th></tr></thead><tbody>{"".join(sr(*x) for x in KTUR)}</tbody></table></div><p>{KNOT}</p><a class="b w1" href="#metraj">Metrajımı hesapla</a></div></div></section>'''
+def kmt(a):
+  t=METRAJ
+  def d(x,y):
+    nonlocal t
+    assert x in t,x;t=t.replace(x,y,1)
+  d('<h2>Kaç metrekare cam filmi gerekir?</h2><p>Cam ölçülerini yazın. Hesap, 152 cm enindeki film rulosuna ve fireye göre yapılır.</p>',f'<h2>{a+" için" if a else "Siparişiniz için"} kaç metrekare film gerekir?</h2><p>Filmi seçin, cam ölçülerini yazın. Çıkan sonucu WhatsApp’tan gönderip filmi kargo ile isteyin.</p>')
+  d('<div class="mg">','<div class="mg"><label class="mf">Film türü<select data-m="film"><option value="">Kararsızım</option>'+''.join(f'<option>{HS[x[0]]["a"]} cam filmi</option>' for x in KTUR)+'</select></label>')
+  d('<div class="mk"',f'<div class="mk" data-il="{a}"');d('href="#teklif"','href="#kargo-fiyat"');d('Bu metrajla teklif al','Kargo ile almak istiyorum')
+  d('Desen yönü ve yerinde kesim sonucu değiştirebilir, kesin ölçü uygulamadan önce alınır.','Desen yönü sonucu değiştirebilir, kesin ölçüyü siparişten önce sizinle kontrol ederiz.')
+  return t
 # --- il listesi
 ilb=lambda a:f'<li data-i="{a}">'+(f'<a href="@{sl_(a)}/">{a}</a>' if a in ILV else f'<span>{a}</span>')+'</li>'
 HQ=[('Hangi illere cam filmi gönderiyorsunuz?','İstanbul dışındaki 80 ilin hepsine kargoyla gönderiyoruz. İstanbul’da ise uygulamayı da ekibimiz yapar.'),('Sipariş için ne göndermeliyim?','Her camın enini, boyunu ve adedini yazın. İçeriden ve dışarıdan birer fotoğraf ekleyin. Sizi rahatsız eden konuyu tek cümleyle anlatın.'),('Filmi kendim uygulayabilir miyim?','Küçük ve düz camlarda dikkatli bir kişi uygulayabilir. Büyük camda iki kişi çalışın. Yüksek ya da dışarıdan ulaşılan camlarda bulunduğunuz yerdeki bir uygulayıcıdan destek alın.'),('Hangi film türleri gönderiliyor?','Aynalı, buzlu, kumlama, dekoratif, güneş kontrol ve içeriyi göstermeyen film seçenekleri için bize yazabilirsiniz.')]
 TUR=['aynali','buzlu','kumlama','dekoratif','gunes-kontrol','iceriyi-gostermeyen']
 hub=f'''<section class="dk he sl kh"><div class="w"><nav class="cr" aria-label="Sayfa yolu"><a href="@">Ana sayfa</a><span>/</span><span aria-current="page">Kargo ile gönderim</span></nav><h1>Türkiye’nin her yerine kargoyla <em>cam filmi</em></h1><p>İlinizi seçin. Bulunduğunuz yere uygun filmi, ölçü almayı ve siparişi adım adım okuyun.</p><label class="ia">{ic('ara')}<span class="gz">İl ara</span><input id="ilara" type="search" placeholder="İl adı yazın, örneğin İzmir" autocomplete="off"></label></div></section>
 <section class="s" id="iller"><div class="w"><h2 class="gz">Cam filmi gönderdiğimiz iller</h2><div class="kb">'''+''.join(f'<div class="bg"><h3>{b}<small>{len(l)} il</small></h3><ul>{"".join(ilb(a) for a in l)}</ul></div>' for b,l in BOLGE)+f'''</div><p class="ist">İstanbul’da mısınız? Filmi ekibimiz yerinde uygular. <a class="il" href="@#ilceler">İstanbul ilçelerine bakın</a></p><p id="ilyok" hidden>Bu adla bir il bulunamadı. Yazımı kontrol edin.</p></div></section>
-{kfy('').replace('class="s"','class="s z"',1)}
+{kfy('')}{kmt('')}
 <section class="s"><div class="w"><div class="hd"><h2>Kargoyla gönderdiğimiz cam filmi türleri</h2></div><div class="dg">{"".join(f'<a href="@{h["s"]}/">{im(h["g"],"")}<span>{h["a"]} cam filmi</span></a>' for h in HZ if h["s"][:-10] in TUR)}</div></div></section>
 {kform('Kargo siparişi için ölçünüzü gönderin')}
 <section class="s" id="sorular"><div class="w"><div class="hd"><h2>Kargo ile gönderim hakkında sorular</h2></div>{fqs2(HQ)}</div></section>'''
@@ -82,8 +92,8 @@ for x in IL_:
   ld=[{"@type":"Service","name":ad,"serviceType":"Kargo ile cam filmi gönderimi","description":x['L'],"areaServed":{"@type":"AdministrativeArea","name":a},"url":f'{ALAN}/{x["s"]}/',"provider":{"@type":"LocalBusiness","@id":ALAN+"/#firma","name":"Ada Cam Filmi","url":ALAN+"/","telephone":"+902122940918"}},bcr([('Kargo ile gönderim','kargo-ile-gonderim/'),(ad,x['s']+'/')]),faq(x['q'])]
   say(x['s'],x['T'],x['D'],ld,f'''<section class="dk he hz1"><div class="w"><div><nav class="cr" aria-label="Sayfa yolu"><a href="@">Ana sayfa</a><span>/</span><a href="@kargo-ile-gonderim/">Kargo ile gönderim</a><span>/</span><span aria-current="page">{a}</span></nav><h1>{a} <em>cam filmi</em>: {x["H"]}</h1><p>{x["L"]}</p><p class="kr2">{ic("kam")}<span><b>{a} için kargo ile gönderim</b>Filminiz adresinize gelir.</span></p><div class="cta"><a class="b" href="#teklif">{ic("wa")}Ölçümü gönder</a><a class="b w2" href="#kargo-fiyat">Kargo fiyatları</a></div></div><div class="ph">{im(x["g"],ad+" örneği").replace(' loading="lazy"','')}</div></div></section>
 <div class="z" style="border-bottom:1px solid var(--c)"><div class="w"><dl class="kn">{kn}</dl></div></div>
-{kfy(a)}
-<section class="s" style="padding-top:0"><div class="w mt"><article>{govde(x)}</article><aside><div><h3>{a} için uygun filmler</h3>{li_([(s+"-cam-filmi/",HS[s]["a"]+" cam filmi") for s in hz])}</div><div><h3>Fiyat ve metraj</h3>{li_([("#metraj","Metraj hesaplama"),("sorular/","Sık sorulan sorular")])}</div><div><h3>{"Yakın iller" if km else "Diğer iller"}</h3>{li_(km+[("kargo-ile-gonderim/","80 ilin tamamı")])}</div></aside></div></section>
+{kfy(a)}{kmt(a)}
+<section class="s"><div class="w mt"><article>{govde(x)}</article><aside><div><h3>{a} için uygun filmler</h3>{li_([(s+"-cam-filmi/",HS[s]["a"]+" cam filmi") for s in hz])}</div><div><h3>Fiyat ve metraj</h3>{li_([("kargo-ile-gonderim/#kargo-fiyat","Kargo fiyatları"),("sorular/","Sık sorulan sorular")])}</div><div><h3>{"Yakın iller" if km else "Diğer iller"}</h3>{li_(km+[("kargo-ile-gonderim/","80 ilin tamamı")])}</div></aside></div></section>
 <section class="s z"><div class="w"><div class="hd"><h2>{a}: hangi cama hangi film?</h2></div><ul class="cs n4">{cs}</ul></div></section>
 <section class="s"><div class="w"><div class="hd"><h2>Cam filmi örnekleri</h2><p>Fotoğraflar film türlerini gösterir, ile özel çekim değildir.</p></div><div class="gx">{"".join(f"<figure>{im(g,c)}<figcaption>{c}</figcaption></figure>" for g,c in ft)}</div></div></section>
 {kform(a+' için ölçünüzü gönderin',a)}

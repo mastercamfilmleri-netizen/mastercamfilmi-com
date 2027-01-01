@@ -24,6 +24,11 @@ for f in sorted(glob.glob(S+'mim/il/*.txt')):
   x=re.sub(r'\[([^\]]+)\]\([^)]+\)',r'\1',' '.join(gov));w=len(x.split())
   for c in re.split(r'(?<=[.?!])\s+',x):
     if len(c.split())>=7:R[c.strip()].add(a)
+  o=0
+  for h in re.findall('^(#+) ',t,re.M):
+    v={1:1,2:2}.get(len(h),3)
+    if v>o+1:H.append('baslik atlama')
+    o=v
   C=len(re.findall('^C ',t,re.M));Q=len(re.findall(r'^\? ',t,re.M))
   if C!=4:H.append(f'C{C}')
   if Q<5:H.append(f'?{Q}')

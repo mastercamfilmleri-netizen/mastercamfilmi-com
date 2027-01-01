@@ -1,0 +1,151 @@
+@Kocaeli|kocaeli|Marmara|canli-cam-cepheli-plaza
+T Kocaeli Cam Filmi | Fabrika, Ofis, Aynalı ve Buzlu Cam Filmi | İzmit
+D Kocaeli cam filmi: fabrika, ofis, aynalı, buzlu ve güneş kontrol filmi. İzmit, Gebze, Gölcük, Darıca için öneriler, uygulama ve kargo ile gönderim.
+H ofis, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Gebze’de üretim alanına bakan büro, İzmit’te körfez gören salon, Darıca’da giriş kat. Camınızı anlatın, uygun filmi Kocaeli’ye kargolayalım.
+N Üretim ofisleri ve körfez ışığı|Ofis, buzlu
+K Sakarya,Yalova,Bursa,Bilecik
+C Gebze’de fabrika bürosu|Ekranlar üretim alanından okunmaz, yönetici hattı görür.|ofis
+C İzmit’te yamaç daire|Körfezden gelen parlaklık televizyonu daha az etkiler.|gunes-kontrol
+C Darıca’da giriş kat|Kaldırımdaki kişi akşam da odanın içini görmez.|buzlu
+C Gölcük’te sahil mağazası|Ürünlere gelen güneş azalır, vitrin açık kalır.|isyeri
+? Kocaeli’nin bütün ilçelerine film gidiyor mu?|Evet. İzmit, Gebze, Darıca, Çayırova, Dilovası, Körfez, Derince, Gölcük, Karamürsel, Kartepe, Başiskele ve Kandıra’ya kargo yapılır.
+? Gebze İstanbul’a yakın, yerinde uygulama yapılır mı?|Bu sayfada anlattığımız hizmet Kocaeli’ye kargo ile film gönderimidir. Yerinde uygulama ekibimiz İstanbul ilçelerinde çalışır. Projeniz büyükse yine de ayrıntısını yazıp sorabilirsiniz.
+? Fabrikada vardiya durmadan uygulama yapılabilir mi?|Bölüme ve iş güvenliği kuralına bağlıdır. İdari ofiste alanı sırayla boşaltmak mümkün olabilir. Üretim hattındaki camlar için planlı duruş ve tesis izni gerekir.
+? Film kimyasal buhara dayanır mı?|Her film için geçerli tek cevap yoktur. Ortamda kullanılan maddeyi, sıcaklığı ve filmin duracağı yüzü bildirin. Uygunluğu bilinmeyen ürünü kimyasal alana önermeyiz.
+? Toplu ofis siparişinde numune istenebilir mi?|İsteğinizi baştan yazın. Ürün ve uygunluk netleşince örnek olanağını konuşuruz. Küçük parçayı gerçek camda, gündüz ve lambalar yanarken deneyin.
+? Film için fatura bilgisi ne zaman verilmeli?|Firma adına sipariş verecekseniz fatura ve teslimat bilgilerini fiyat netleşirken yazın. Fabrika adresi ile merkez adresi farklıysa ikisini karıştırmamak için açıkça ayırın.
+# Kocaeli’de cam filmi yalnız ev için düşünülmez
+Kocaeli’de sabah evden çıkan çok sayıda kişi günü fabrika, depo, liman ya da tersane çevresinde geçirir. Bu yüzden ilin cam ihtiyacında iki dünya yan yanadır. Biri denize, yeşile ve komşuya bakan ev; diğeri üretim alanına, koridora ve tır yoluna bakan ofis.
+İki yerde de “içerisi görünmesin” cümlesi kurulur ama aynı anlama gelmez. Evde aile hayatı, işte ekran ve belge korunur. Üstelik üretimi izlemek isteyen yöneticinin camı tamamen kapatması çoğu zaman doğru değildir. İlk iş, kimin neyi görmesi gerektiğini yazmaktır.
+## Görüş yönünü basit bir krokiyle çizin
+Kâğıda masa, kapı, yürüyüş yolu ve ekranı işaretleyin. Dışarıdan bakan kişinin durduğu noktadan masaya bir çizgi çekin. Çizgi camın hangi yüksekliğinden geçiyorsa [ofis cam filmi](ofis-cam-filmi) için incelenecek bölüm orasıdır. Camın her yeri aynı ölçüde önemli değildir.
+! canli-cam-cepheli-plaza|Cam cepheli iş merkezi
+## Kapalı hava, yansıma ve aydınlatma
+Körfez üzerinde bulutlu günlerde ofis lambaları erken yakılır. Aynalı filmin gündüz gizliliği, içerisi dışarıdan daha aydınlık olunca azalır. Kış vardiyasında sabah karanlıkken işe başlıyorsanız bunu öğlen çekilen bir fotoğraftan anlayamazsınız. Sabah mesaisinin başındaki görüntüyü de ekleyin.
+## Ev ile iş yeri siparişini karıştırmayın
+Aynı paketle gelsin diye fabrikanın bölme filmi ile evin güneş filmini tek ürün saymayın. Her cama ayrı kullanım amacı yazın. Teslimat birlikte yapılabilir, ama kesim listesinde oda ve tesis bölümü farklı adlarla ayrılmalıdır.
+# Gebze, Çayırova ve Dilovası’nda üretim ofisleri
+## Organize sanayide cam yönetim odası
+Yönetici oturduğu yerden hattı görmek ister. Operatör de ekrandaki yazışmayı okumamalıdır. Masa camın arkasındaysa klavye hizasında dar bir mat bant yeterli olabilir. Yönetici ayağa kalktığında üstteki açık bölümden üretimi izler.
+Uyarı ışığı, acil çıkış ve forklift yolu filmin altında kalmamalıdır. Camın yerini gösteren ön fotoğraf yetmez, arkasındaki çalışma alanını da çekin. Görülmesi zorunlu bir işaret varsa kaplama bölünür ya da başka çözüm düşünülür.
+## Laboratuvar ve kalite odası
+Renk kontrolü yapılan odada camdan gelen ışığı değiştirecek film seçmeyin. Ölçüm cihazının kullandığı aydınlatmayı sorumlu teknik kişi bilmelidir. Yalnız ziyaretçiden gizlemek istiyorsanız kapı ya da koridor camında kısmi bölüm kullanmak daha az müdahale yaratabilir.
+## Dilovası ve sanayi yollarında kir
+Yol kenarındaki dış camda toz ve siyah tabaka daha çabuk birikebilir. Filmi dışa koymak bakımı zorlaştırabilir. İç yüz uygun değilse erişim, yıkama ve çevre koşulu birlikte ele alınır. Basınçlı suyu film kenarına yaklaştırmak doğru değildir.
+#### Vardiya temizliği
+Gece temizlik yapan ekip gündüz uygulama görüşmesinde bulunmayabilir. Hangi camın filmli olduğunu dolap içine asılan kısa listeyle bildirin. Kullanılacak bezin ve temiz suyun yerini de yazın. “Dikkatli silin” cümlesi tek başına yeterince açık değildir.
+# İzmit, Derince ve Körfez’de ev cam filmi
+## İzmit’in yamaç mahalleleri
+Yukarıdaki sokak, aşağıdaki evin salonunu görebilir. Aynı odada denize bakan ana cam açık kalırken yan pencereden bakış gelir. Güneş ve gizlilik farklı yönlerden geldiği için iki ayrı ürün gerekebilir. [Dışarıdan içeriyi göstermeyen cam filmi](disaridan-iceriyi-gostermeyen-cam-filmi) sayfasında bu iki ihtiyacın ayrıldığı örnekler var.
+Kışın öğleden sonra güneşi az geliyorsa salonu gereksiz yere koyulaştırmayın. Kapatmak istediğiniz yalnız yan camsa orayı seçin. Denizi gören cam için bütün yıl perdeyle yaşamak istemiyorsanız açık bir film örneğini ayrı deneyin.
+## Yahya Kaptan ve çevresi
+Ağaçlı site içinde katlar arası görüş değişir. Ağaç alt daireyi yazın gizler, kışın yaprak dökünce açar. Temmuzda alınan karar aralıkta eksik kalabilir. Siteye yeni taşındıysanız eski yapraksız fotoğraflara bakmak ya da komşudan sormak ilk hazırlıktır.
+## Derince ve Körfez
+Liman, ana yol ve tren hattı yakınında yaşayan kişi görüntü kadar gürültüden de söz eder. Cam filmi gürültü yalıtımı için seçilmez. Gece geçen ışığı azaltmak istiyorsanız karartma perdesiyle karşılaştırın. Filmin adı ne olursa olsun yaşadığınız sorunu çözmesi önemlidir.
+## Körfez’e bakan balkonda
+Denizin parıltısı akşam alt açıdan gelebilir. Kapalı balkonun yalnız çatı tarafını gölgelemek bu ışığı kesmez. [Balkon cam filmi](balkon-cam-filmi) düşünmeden önce panelleri açtığınız ve kapattığınız iki günü karşılaştırın. Sıkıntı hava birikmesiyse yeni film havayı dolaştırmaz.
+# Darıca, Gölcük ve Karamürsel sahili
+## Darıca’da sahil ve giriş kat
+Balyanoz çevresinde hafta sonu yürüyen kişi sayısı artar. Hafta içi sakin görünen pencere pazar günü rahatsız edebilir. Alt kat için [buzlu cam filmi](buzlu-cam-filmi) düşünülürken pencerenin üst bölümünün açık kalması odanın gündüz karanlık hissedilmesini önler.
+## Gölcük
+Karşı kıyıya göre güneşin geliş yönü değişir. “Körfez manzaralı” demek tek başına güneyi, batıyı ya da kuzeyi anlatmaz. Pusula yönü ve akşam fotoğrafı birlikte gönderilmelidir. Özellikle kuzeye bakan deniz camında güneş filmi gerekip gerekmediğini önce sorgulayın.
+## Karamürsel ve Ereğli
+Yazlık görünen evlerde yıl boyu yaşayan aileler de vardır. Yaz misafiri için gölgeli istenen salon kışın ışıksız kalabilir. Odayı kullanan kişi sayısından çok hangi mevsimde, hangi saatte kullanıldığına bakın. Rüzgâr alan doğramada önce esintiyi durduracak bakımı yaptırın.
+## Değirmendere
+Kafede deniz gören masa ile caddeden görünen masa aynı cam hattında bulunabilir. Bütün cepheyi matlaştırmak müşterinin aradığı açıklığı alır. Yalnız oturanların yüzünü caddeden gösteren bölüm seçilir. Akşam ışığında aynı noktadan tekrar bakmak gerekir.
+! sinanli1|Ofis camında film uygulaması
+# Kartepe, Başiskele ve Kandıra için ayrı hesap
+## Kartepe ve Maşukiye
+Yeşile açılan büyük camda ışık azdır diye düşünülür, fakat kar üzerinde yansıyan güneş kısa süre çok parlak olabilir. Evi yılın yalnız birkaç hafta sonu kullanıyorsanız perde daha yerinde olabilir. Kar ve buzla temas eden dış yüzeye uygun olmayan film uygulanmaz.
+Şömine ya da soba camı pencere camı değildir. Yüksek sıcaklığa yakın yüzeyde bu sayfadaki ürünleri kullanmayın. Ateşten gelen kızıl ışığı azaltmak için bile olsa önce cihazın güvenlik bilgisi aranır. Film siparişinde böyle camları ayrıca belirtmek önemlidir.
+## Başiskele ve Yuvacık
+Yeni sitelerde geniş balkon ve cam korkuluk bir arada bulunur. Yol ya da komşu hangi açıdan görüyor, sandalyede oturarak bakın. Korkuluğun tamamı yerine yalnız dış merdivene bakan parça önemli olabilir. Yönetimin aynı renkte korkuluk isteyip istemediğini de sorun.
+## Kandıra ve Karadeniz kıyısı
+Kefken, Kerpe ve Cebeci yönünde kullanılan evlerde kışın rüzgâr ve nem daha belirgindir. Kapalı kalan evde kokuyu, buğuyu ve perdeyi aynı gün kontrol edin. Film evin sürekli havalandırılmasını sağlamaz. Kenarında su biriken camı onarmadan uygulamaya geçmeyin.
+# Depo, liman, tersane ve fabrikada cam filmi
+## Lojistik deposunda ofis camı
+Mal kabul odasındaki kişi dışarıyı, rampayı ve gelen aracı görmek zorunda olabilir. Tam kaplama bu işi zorlaştırır. Masadaki evrakı gizleyen alçak bant ya da kapı camında küçük bir bölüm düşünülür. İş akışını izleyecek kişi görüş noktasını bizzat kontrol etsin.
+Forkliftin geçtiği kapıda film darbe koruması sağlamaz. Kapının yerini belli eden işaret gerekiyorsa bunu iş güvenliği sorumlusu belirler. Dekoratif bandı resmi uyarı yerine kullanmayın. Kural gereken alanda ilgili rengi ve ölçüyü sorumlu kişi yazılı iletsin.
+## Liman ve tersane bürosu
+Tuzlu rüzgâr ve metal tozu dış yüzde birikebilir. Ürünü iç tarafta tutmak daha doğru olabilir, ama cam yapısı bilinmeden karar verilmez. Gemi camı ile kara yapısındaki ofis penceresi aynı ürün grubunda değerlendirilmez. Siparişte yapının türünü açık yazın.
+## Üretim alanında güneş sorunu
+Yüksek çatıya yakın pencere gün içinde bir makine ekranına ışık vuruyorsa yalnız o açı izlenir. Bütün bina camlarına film almadan önce ekran muhafazası, panjur ve makinenin yönü denenir. Hareketli parçanın önünde uygulama yapmak için üretimin durdurulması gerekir.
+#### Cam kaynakla yakınsa
+Kaynak kıvılcımı film ve cam için hasar kaynağıdır. Kaynak ışığına karşı uygun koruyucu ekipman ve perde kullanılmalıdır. Güneş filmi bu tehlikeye çözüm olarak gösterilmez. Çalışma alanını gizlemek istemek ile çalışanı korumak iki ayrı konudur.
+# Kocaeli aynalı, buzlu ve güneş kontrol cam filmi uygulaması
+## Kocaeli aynalı cam filmi uygulaması
+Kapalı ve yağmurlu günde ayna etkisinin değişebileceğini baştan bilin. [Aynalı cam filmi](aynali-cam-filmi) örneğini parlak öğleden sonra, bulutlu saat ve akşam ışığında deneyin. Tesis girişindeki gece görevlisi dışarıyı görmek zorundaysa dış aydınlatmayla içerideki lamba arasındaki farkı da kontrol edin.
+## Kocaeli buzlu cam filmi uygulaması
+Toplantı odasında boydan boya kaplama yerine kişilerin oturduğu yükseklik seçilebilir. Camların zemini aynı seviyede değilse çizgiyi yerden değil, ortak bir yatay hattan ölçün. Bir duvardan diğerine yürüyüp bandın sürekliliğini inceleyin. Kapı açıldığında hizanın nasıl göründüğü de önemlidir.
+## Kocaeli güneş kontrol cam filmi uygulaması
+Cam ünitesinin katmanları ve üzerindeki gölge bilinmeden yalnız renk seçilmez. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) uygun bulunduğunda bile iklimlendirme sorununu tek başına çözeceği söylenemez. Klima menfezinin cama nasıl üflediğini ve kapının açık kalıp kalmadığını not edin.
+## Kocaeli kumlama cam filmi uygulaması
+Tesis içindeki oda adları sık değişiyorsa değişen kısmı küçük tutun. “Toplantı 1” için kalıcı cam yazısı uygun olabilir, geçici ekip adı için değildir. Yazı ile numaranın yerleşimini önce kâğıtta görün. Kurum rengini değil, mat görünüşü esas alan örneği duvarın rengiyle birlikte değerlendirin.
+# Evde, ofiste ve tesiste uygulama planı
+## Evde
+Uygulama yapılacak odayı önceki akşam boşaltın. Pencere önünde çiçek, kablo ve perde bırakmayın. Nemli havada camı kuruladıktan sonra yeniden buğulanıp buğulanmadığını birkaç dakika izleyin. Buğu dönüyorsa önce oda koşulu düzeltilmelidir.
+## Ofiste
+Toplantı takviminde boş görünen oda aslında arşiv ya da telefon görüşmesi için kullanılıyor olabilir. Çalışanlara günü ve saati yazın. Masadaki belgeler su sıçramasından korunmalı, cihazların fişi yetkili kişi tarafından ayrılmalıdır. Uygulayıcının yalnız cam gördüğü, odadaki belgeleri karıştırmadığı bir düzen kurun.
+## Tesiste
+Baret, ayakkabı, giriş eğitimi ve çalışma izni gereken yerde uygulama günü bu belgeler eksikse iş başlamaz. Tesis yetkilisiyle uygulayıcıyı önceden konuşturun. Hangi cama hangi araçla ulaşılacağını birlikte görsünler. Film siparişi iş güvenliği izninin yerine geçmez.
+! mat-camli-gorusme-odasi|Mat camlı görüşme odası
+# Kocaeli cam filmi ölçüsü ve kargo hazırlığı
+## Birbirine benzeyen camları numaralandırın
+Fabrikada on iki bölme aynı görünebilir, ama kapının yanındaki bir santimetre daha dar olabilir. “Aynı ölçü” yazmadan önce örnekleri tek tek kontrol edin. Numarayı hem kroki hem küçük bir çıkartma üzerinde kullanın. Çıkartmayı filmin geleceği yüzeye yapıştırmayın.
+## Malzeme girişini kim yapacak?
+Kargo güvenliğe ulaştığında rulonun hangi bölüme ait olduğunu bilmek gerekir. Kutunun yanına proje adı ya da sipariş sorumlusu yazılabilir. Üretimde kullanılan sarf malzemesiyle aynı rafa koyarsanız paketi yanlışlıkla kesmeleri olasıdır. Teslim alan kişi ürün etiketini kontrol edip size haber versin.
+## Yaklaşık metraj
+[Metraj aracını](#metraj) açıp camların ölçülerini tek tek girebilirsiniz. Sonuç ilk fikir verir, ek yerleri ve kesim yönü son kontrolde netleşir. Büyük alanda küçük bir yuvarlama bile önemli miktarda fark yaratabilir. Hiçbir camı ortalama ölçüyle geçmeyin.
+## Fiyatı doğru karşılaştırın
+Yalnız ürün fiyatı, ürünle logo kesimi ve ürünle işçilik farklı tekliflerdir. Aynı metrekare yazıyor diye aynı hizmeti aldığınızı düşünmeyin. Bu sayfanın üstündeki tablo film siparişi içindir. Yerel uygulamayı sizin anlaşacağınız kişi ayrıca fiyatlandırır.
+# Kocaeli’de sipariş vermeden önce kısa karar yolu
+- Camın amacı ısıysa yönü ve güneşli saati yazın
+- Amacı gizlilikse bakan kişinin yerini gösterin
+- Gece de gizlilik gerekiyorsa bunu ayrıca belirtin
+- Çalışan hattı görecekse üst bölümü kapatmayın
+- Kimyasal ya da yüksek ısı varsa teknik bilgiyi ekleyin
+Listeyi yanıtladığınızda çoğu seçenek kendiliğinden elenir. Kalan iki ürün arasında örnek deneyebilirsiniz. Kararı satın alma bölümü veriyorsa, camın yanında çalışan kişinin görüşü de dosyada bulunsun. Kâğıtta uygun görünen ürün günlük işi zorlaştırıyorsa yeniden düşünmek gerekir.
+# Kocaeli’de küçük işletmeler için cam filmi
+## İzmit Yürüyüş Yolu’nda mağaza
+Kaldırımda yürüyen kişi vitrine birkaç saniye bakar. Camın tamamı koyuysa ürünün rengini seçemeden geçer. Güneşten etkilenen ürünü geri almak, lambayı öne taşımak ve açık tonlu film kullanmak birlikte düşünülebilir. [İş yeri cam filmi](isyeri-cam-filmi) sayfasında vitrin ile iç bölümün ayrılması gösteriliyor.
+Kampanya yazısını her ay değiştiriyorsanız kalıcı filme işletmeyin. Cam temizken yapışıp iz bırakmadan kalkabilen geçici baskı daha uygundur. Kampanya ürününü örten büyük bir yazı, gizlenmek istenen depodan daha çok dikkat çekebilir.
+## Gebze’de kuaför ve kafe
+Kuaförde yıkama bölümü, kafede mutfak kapısı gizlenmek istenebilir. İki işletmenin de ana girişi açık kalmalıdır. Kapatılacak camı müşterinin ilk gördüğü yüzle karıştırmayın. Cadde tarafından bir arkadaşınız baksın, siz içerideki asıl kullanım yerlerinde oturun.
+## Küçük büro
+Üç kişilik ofiste cam bölmenin her santimini kaplamak odayı daha dar gösterebilir. Yalnız ekran hizası, yalnız masa altı ya da kapı camı ayrı değerlendirilebilir. Kargo ve müşteri girişi aynı kapıysa bekleyen kişinin nereye baktığını da hesaba katın.
+#### Ofis düzeni değişecekse
+Masa yerleri bir ay sonra değişecekse bandı şimdiden kesmeyin. Önce yeni düzeni kurup görüş yönünü bulun. Filmle mobilya planını düzeltmeye çalışmak, aynı camı iki kez ele almanıza neden olabilir.
+# Yeni taşınan ve kirada oturan aileler
+Kocaeli’ye iş nedeniyle taşınan kişi, evin yaz güneşini görmeden film siparişi verebilir. İlk haftadaki pencere izlenimi güven vermez. Cephe yönünü, üst balkonun gölgesini ve önceki sakinin perdeyi nerede kapattığını öğrenin. Bu üç bilgi, yalnız oda ölçüsünden daha açıklayıcıdır.
+## Kira sözleşmesinde film
+Ev sahibinden yazılı onay alırken iki fotoğraf kullanın: camın şimdiki hali ve ürün örneği. “Şeffaf bir şey” gibi belirsiz ifade sonradan anlaşmazlık doğurur. Taşınırken sökülecekse sökme işinin kime ait olduğu da konuşulmalıdır.
+## Kısa süreli lojman
+İki ya da üç ay kullanılacak evde hareketli stor daha uygun olabilir. Perde deliği açılamıyorsa baskılı geçici ürünler de düşünülebilir, ancak yapışkanının camda iz bırakıp bırakmayacağı önceden denenmelidir. Her kısa süreli sorun kalıcıya yakın bir film siparişi gerektirmez.
+## Evcil hayvanınız varsa
+Kedi cama tırmanıyorsa alt bölümdeki film tırnakla çizilebilir. Köpek kapıya basıyorsa aynı risk kapı camında vardır. Uygulama sırasında evcil hayvanı başka odada tutun. Sonrasında sık dokunulan bölümü gözleyin, çizilen yere bant yapıştırarak hasarı büyütmeyin.
+# Üç Kocaeli örneği: aynı renk neden yetmez?
+Bu örnekler karar yöntemini açıklamak içindir ve gerçek müşteri bilgisi içermez.
+## Gebze’de üretim şefi
+Şefin odasından montaj hattı görünüyor. Çalışan ise ekrandaki personel listesini görebiliyor. Masa sabitse ekran yüksekliği işaretlenir, tam kaplama yerine bant düşünülür. Şef ayakta hattı izleyebiliyorsa görüş korunmuş olur. Masa yön değiştirebiliyorsa film belki de hiç gerekmez.
+## Derince’de deniz gören oda
+Oda öğleden sonra parlıyor ama akşam güneşten önce gölgeye giriyor. Salonun bütününe koyu film istemek yerine yarım saatlik süre perdeyle denenir. Aile o saatte odayı kullanmıyorsa beklemek en mantıklı seçenek olabilir.
+## Kartepe’de tatil evi
+Ev kalabalıkken bahçeden içerisi görünüyor, boşken hiçbir sorun yok. Hareketli perde yeterli olabilir. Yalnız banyo camı sürekli yola açılıyorsa orada buzlu film düşünülür. Bütün camları aynı siparişe toplamak ev sahibinin ihtiyacını büyütmüş olur.
+# Kocaeli’de filmli camın bakım takvimi
+İlk hafta ıslak uygulamanın kurumasını bekleyin. Sonraki ilk temizlikte yüzeyi temiz suyla deneyin, leke çıkmıyorsa ürün bilgisini kontrol edin. Sanayi bölgesinde dışarıyı daha sık yıkamak gerekebilir, bu iç filmin de aynı sıklıkta ovulması anlamına gelmez.
+Üç ayda bir köşelere bakmak yeterli bir alışkanlık olabilir. Açılan kapıda menteşe yanı, ofiste elle itilen bölüm ve evde buğulanan alt kenar öncelikli yerlerdir. Değişimi görmek için ilk gün çekilmiş bir fotoğrafı saklayın.
+## Kimyasal leke
+Fabrikada hangi maddenin cama sıçradığını bilmeden rastgele çözücü kullanmayın. Lekeyi genişletebilir, filmi yumuşatabilir ya da kişiye zarar verebilir. Alan sorumlusuna haber verip maddenin güvenlik bilgisine bakın. Evdeki temizlik önerisi tesis için uygun olmayabilir.
+## Çatlayan cam
+Camda çatlak görünce filme basarak düzeltmeye çalışmayın. Alanı uzaklaştırın, camcıya haber verin. Çatlağın film altında kalması camın sağlamlaştığını göstermez. Yeni cam için önceki ürün adı ve ölçü kaydı bulunuyorsa aynı görünüm daha kolay sorulur.
+## Yazılı ve logolu camlar
+[Kumlama cam filmi](kumlama-cam-filmi) ile kesilmiş ince harflerin kenarı, düz filme göre daha çabuk kalkabilir. Bezi harfin ucuna doğru değil, gövdesinden dışa doğru yürütün. Tek harf bozulduğunda bütün yazıyı yenilemek gerekmeyebilir. Bunun için çizim dosyasını ve yazının gerçek ölçüsünü saklayın.
+# Kocaeli’de tek cam mı, bütün cephe mi?
+Tek cam kaplandığında dışarıdan ton farkı görülebilir. İç bölmede bu fark önemsizdir, yola bakan cephede göze çarpar. Cephenin tamamını düşünüyorsanız önce yönetimden onay alın, sonra en çok güneş alan camda örnek deneyin. Örnek beğenilmeden bütün alan için ölçü kesinleştirilmez.
+Bütçeyi bölmek istiyorsanız aynı cephede yarım iş bırakmak yerine katı ya da odayı bütün olarak bitirin. Sonraki sipariş için ürün adını, rulo bilgisini ve tarihi aynı dosyada tutun. Böylece ikinci bölümde farklı bir ürün gelmesinin önüne geçersiniz.
+## Ofis değişirse kayıt işe yarar
+Aynı firma iki yıl sonra yeni kata geçtiğinde eski sipariş bilgisini arar. Cam krokisini, ürün etiketinin fotoğrafını ve bant yüksekliğini satın alma dosyasına ekleyin. Yeni sorumlu baştan başlamak zorunda kalmaz.
+Kroki güncel değilse üzerine tarihi yazın, yeni ölçüyü ayrıca alın.
+# Kocaeli siparişinizi planlayalım
+İlçenizi, yapının türünü ve camın önündeki çalışma alanını gösteren fotoğrafı gönderin. Evse güneş ve komşu yönü, tesisse görüş ve güvenlik ihtiyacı başa yazılsın. Ürün ve ölçü netleşince film kargoya hazırlanır. Diğer illeri [kargo ile gönderim](kargo-ile-gonderim) sayfasında görebilirsiniz.
