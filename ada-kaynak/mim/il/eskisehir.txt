@@ -1,6 +1,6 @@
 @Eskişehir|eskisehir|İç Anadolu|cam-bolmeli-toplanti-odasi
 T Eskişehir Cam Filmi | Buzlu, Ofis, Ev ve Güneş Kontrol Cam Filmi
-D Eskişehir cam filmi: buzlu, ofis, ev ve güneş kontrol filmi. Odunpazarı, Tepebaşı, Sivrihisar için öneriler, uygulama ve kargo ile gönderim.
+D Eskişehir cam filmi: buzlu, ofis, ev ve güneş kontrol filmi. Odunpazarı, Tepebaşı, Sivrihisar için öneriler, montaj ve kargo ile gönderim.
 H buzlu, ofis, ev ve güneş kontrol filmi uygulaması
 L Porsuk’a bakan alt kat, öğrenci evi, kafe vitrini ya da raylı sistem atölyesinin bürosu. Camınızı anlatın, uygun filmi kargolayalım.
 N Yola yakın alt katlar ve kafeler|Buzlu, ofis
@@ -14,7 +14,7 @@ C Organize sanayide büro|Toplantı odası ışık alır, sunum koridordan okunm
 ? Yerden ısıtmalı evde film buğuyu önler mi?|Film buğu önleyici değildir. Camda su birikmesi odanın nemi ve camın soğukluğuyla ilgilidir. Önce havalandırma alışkanlığını ve doğramanın durumunu kontrol edin.
 ? Kafede cam yazısı ile film birlikte yapılabilir mi?|Evet, sırası önemlidir. Önce hangi bölümün açık kalacağı belirlenir, sonra yazı çizime yerleştirilir. Yazıyı değişebilecek parçalar halinde planlamak ileride kolaylık sağlar.
 ? Tramvay hattındaki evde film sesi azaltır mı?|Hayır, filmin amacı ses yalıtımı değildir. Gürültü için cam kalınlığı, çift cam boşluğu ve conta incelenir. Yoldan görünmek ayrı bir konudur, orada film yardımcı olabilir.
-? Eskişehir’de uygulama hizmeti veriyor musunuz?|Uygulama ekibimiz İstanbul’da çalışıyor. Eskişehir’e film gönderiyoruz. Küçük ve düz camları kendiniz yapabilir, büyük vitrin için şehrinizdeki bir uygulayıcıya danışabilirsiniz.
+? Eskişehir’de montaj hizmetiniz var mı?|Var. Büyük vitrin, ofis bölmesi ve ev camları için montaj isteyebilirsiniz. Tek bir küçük camda filmi kargoyla alıp kendiniz uygulamak daha hesaplı olabilir.
 # Eskişehir’de cam filmi sorusu çoğu zaman sokaktan başlar
 Eskişehir yürünen bir şehirdir. Porsuk boyunda, tramvay duraklarında ve kafelerin önünde günün her saati insan vardır. Bu canlılık güzeldir, alt katta oturan için ise pencerenin önünden sürekli birinin geçmesi demektir. Birçok evde film fikri sıcaktan önce bu duygudan doğar.
 Güneş ise daha kısa ama keskin bir konudur. Yaz öğlesi açık ve parlak, akşamı serindir. Pencereyi gece açabilen bir ev, sabaha rahat başlar. Bu nedenle salon için çok koyu bir ürün aramak yerine gündüz yalnız birkaç saat süren parlamayı hedeflemek çoğu zaman yeterlidir.
@@ -108,7 +108,7 @@ Eski binada pencere tam dikdörtgen olmayabilir. Eni üstte, ortada ve altta; bo
 ## Doğru film miktarı
 Bu sayfadaki [metraj hesaplama](#metraj) bölümüne her camı ayrı satır olarak girin. Küçük parçaları da ekleyin, çünkü çoğu zaman büyük camın yanında kalan şeride yerleşirler. Sonucu gönderdiğinizde film türü de mesajda yer alır. Uygun olmayan bir seçim varsa size yazarız.
 ## Fiyat tablosunu okurken
-Tabloda film bedeli yazar, kargo ve yerel işçilik ayrıdır. Tek bir banyo camı için rulo almak gereksizdir. Buna karşılık birkaç dairelik bir iş yapıyorsanız rulo ile metrekare fiyatını karşılaştırın. Hangisinin mantıklı olduğunu camların enine bakarak birlikte hesaplayabiliriz.
+Tabloda film bedeli yazar, kargo ve montaj ayrıdır. Tek bir banyo camı için rulo almak gereksizdir. Buna karşılık birkaç dairelik bir iş yapıyorsanız rulo ile metrekare fiyatını karşılaştırın. Hangisinin mantıklı olduğunu camların enine bakarak birlikte hesaplayabiliriz.
 # Eskişehir’de site, okul ve sağlık yapılarında cam filmi
 ## Site yönetimi ve ortak alan
 Girişteki cam kapıda çarpma tehlikesi varsa önce camın görünür hale getirilmesi gerekir. Göz hizasına konan bant hem süs hem uyarı olabilir, yine de yönetimin uyduğu kural bulunup bulunmadığı sorulmalıdır. Spor salonu ve çocuk oyun odasında ise içerisini gözeten velinin görüşünü kapatmayın.

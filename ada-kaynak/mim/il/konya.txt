@@ -1,6 +1,6 @@
 @Konya|konya|İç Anadolu|gunesli-oturma-odasi
 T Konya Cam Filmi | Ev, Aynalı, Buzlu ve Güneş Kontrol Cam Filmi
-D Konya cam filmi: ev, aynalı, buzlu ve güneş kontrol filmi. Selçuklu, Meram, Karatay ve Ereğli için öneriler, uygulama ve kargo ile gönderim.
+D Konya cam filmi: ev, aynalı, buzlu ve güneş kontrol filmi. Selçuklu, Meram, Karatay ve Ereğli için öneriler, montaj ve kargo ile gönderim.
 H ev, aynalı, buzlu ve güneş kontrol filmi uygulaması
 L Ovanın açık ufku, geniş salonlar ve yola yakın giriş katlar. Camınızı ve ölçünüzü gönderin, uygun filmi seçip Konya’ya kargolayalım.
 N Gölgesiz ova güneşi ve toz|Güneş kontrol, buzlu
@@ -14,7 +14,7 @@ C Zafer’de mağaza|Öne dizilen ürün güneşten daha az etkilenir.|isyeri
 ? Yüksek katta gizlilik için film gerekir mi?|Karşınızda yakın bina yoksa çoğu zaman gerekmez. Yüksek katta önce güneş ve parlama sorununu değerlendirin. Yalnız güneş için ayna görünümü zorunlu değildir.
 ? Kışın güneşi kaybetmeden film seçilebilir mi?|Daha açık ve dengeli bir ürün düşünülebilir. Yine de her güneş filmi kış kazancını bir miktar azaltır. Gündüz evde oturduğunuz odaları bize yazın.
 ? Atölye camına film önerir misiniz?|Çalışma güvenliğini etkilemeyecekse evet. Makine başındaki ışığı azaltan koyu filmden kaçınırız. Kaynak ışığı için cam filmi koruma yerine geçmez.
-? Konya’da montaj yapıyor musunuz?|Montaj ekibimiz İstanbul’da. Konya siparişlerinde filmi kargoluyoruz. Kolay camları kendiniz uygulayabilir, zor camlarda yerel ustadan destek alabilirsiniz.
+? Konya’da montaj yapıyor musunuz?|Evet. Konya ve ilçelerinde montaj için ölçünüzü, adresinizi ve istediğiniz tarihi yazın. Montaj istemiyorsanız aynı filmi kargoyla gönderiyoruz.
 # Konya’da cam filmi seçerken önce gölgeyi arayın
 Konya düz bir ovaya yayılır. Denizden yansıyan ışık, güneşi erken saklayan dağ ya da dar boğaz rüzgârı burada karar sebebi değildir. Asıl soru pencerenin önünde gölge yapan bir şey olup olmadığıdır. Karşıda bina, ağaç ya da saçak yoksa güneş gün boyunca cama ulaşmanın bir yolunu bulur.
 Aynı mahallede iki daire bu yüzden farklı yaşar. Biri karşı bloğun gölgesine sığınır, diğeri boş arsaya bakar. Arsaya yeni bina yapılacaksa bugünkü sorun iki yıl sonra değişebilir. Film almadan önce pencerenizin önündeki planı da düşünün.
@@ -90,7 +90,7 @@ Tozlu ve rüzgârlı günü erteleyin. Pencere kapalıyken bile süpürülen hal
 #### Kireçli suyla çalışmayın
 Sert su kururken iz bırakabilir. Püskürtme şişesine temiz ve kireci düşük su koyun. Cam kenarında oluşan beyaz lekeyi sonradan sert süngerle çıkarmaya kalkmayın. Film yüzeyi, çıplak cam kadar dayanıklı değildir.
 ## Kendiniz mi yapmalısınız?
-Merdivensiz ulaşılan, kenarı temiz ve küçük bir cam iyi bir deneme parçasıdır. Çatı ışıklığı, dört metre yükseklik ya da tek parça salon camı deneme yeri değildir. Yerel ustayla anlaşırken daha önce bina camına film uygulayıp uygulamadığını sorun. Araç camı deneyimi faydalıdır ama büyük düz camın zorluğu başkadır.
+Merdivensiz ulaşılan, kenarı temiz ve küçük bir cam iyi bir deneme parçasıdır. Çatı ışıklığı, dört metre yükseklik ya da tek parça salon camı deneme yeri değildir. Böyle camlar için montajı ekibimizden isteyebilirsiniz. Araç camı deneyimi faydalıdır ama büyük düz camın zorluğu başkadır, kendi ustanızla çalışacaksanız bunu önceden mutlaka sorun.
 # Konya’dan üç örnek karar
 Örnekler gerçek müşteri kaydı değildir, seçim sırasını göstermek için yazıldı.
 ## Boş arsaya bakan salon

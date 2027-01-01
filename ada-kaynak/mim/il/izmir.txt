@@ -1,6 +1,6 @@
 @İzmir|izmir|Ege|temsili-4
 T İzmir Cam Filmi | Aynalı, Buzlu, Güneş Kontrol ve Ofis Cam Filmi
-D İzmir cam filmi: aynalı, buzlu, güneş kontrol ve ofis filmi. Uygulama bilgisi, ilçelere göre öneriler ve İzmir’e kargo ile gönderim.
+D İzmir cam filmi: aynalı, buzlu, güneş kontrol ve ofis filmi. Uygulama bilgisi, ilçelere göre öneriler ve İzmir’e montaj ve kargo ile gönderim.
 H aynalı, buzlu ve güneş kontrol filmi uygulaması
 L Batı güneşi alan salon, caddeye bakan vitrin ya da karşı apartmana yakın pencere. Camın ölçüsünü gönderin, uygun filmi birlikte seçip İzmir’e kargolayalım.
 N Batı güneşi ve akşam parlaması|Güneş kontrol, buzlu
@@ -10,7 +10,7 @@ C Alsancak’ta büro|Cam bölme göz hizasında kapanır, koridorun ışığı 
 C Bornova’da giriş kat|Gece lamba yanarken de ayrıntı seçilmez.|buzlu
 C Çeşme’de yazlık|Kapalı kaldığı aylarda eşyanın aldığı güneş azalır.|ev
 ? İzmir’e cam filmi kargolanıyor mu?|Evet. Camın ölçüsünü, adedini ve fotoğrafını WhatsApp’tan gönderin. Film türü netleşince siparişiniz İzmir’deki adresinize kargolanır.
-? Film geldikten sonra kendim uygulayabilir miyim?|Küçük ve düz camlarda dikkatli bir kişi uygulayabilir. Tabandan tavana inen camda iki kişi çalışmak gerekir. Çok büyük vitrinde bulunduğunuz yerdeki bir uygulayıcıdan destek almak daha güvenlidir.
+? Film geldikten sonra kendim uygulayabilir miyim?|Küçük ve düz camlarda dikkatli bir kişi uygulayabilir. Tabandan tavana inen camda iki kişi çalışmak gerekir. Çok büyük vitrin için İzmir’de verdiğimiz montaj hizmetinden yararlanabilirsiniz.
 ? Ölçüyü nasıl göndermeliyim?|Her camın enini ve boyunu santimetre olarak yazın. Çerçeveyi değil, fitilden fitile görünen camı ölçün. Aynı ölçüdeki camların adedini ayrıca belirtin.
 ? Körfez manzarasını kapatmayan film hangisi?|Orta tonlu güneş kontrol filmi dışarıyı görmenizi engellemez. Buzlu film manzarayı kapatır, bu yüzden denize bakan camda önerilmez.
 ? Aynalı film akşam Karşıyaka’daki dairemi gizler mi?|Gündüz gizler. Akşam içeride lamba yanınca etki tersine döner ve dışarıdan görünürsünüz. Gece de gizlilik istiyorsanız perde ya da buzlu film gerekir.
@@ -132,7 +132,7 @@ Görünen kir kadar köşede kalan kir de önemlidir. Fitilin dibini pamuklu bez
 ## Kuruma süresini sabırla bekleyin
 İlk günlerde filmin altında hafif bulanıklık ya da küçük su kabarcığı görülmesi olağandır. Bunlar kurudukça kaybolur. Toz tanesi ise kaybolmaz. Bu süre içinde camı silmeyin ve kenarları tırnakla yoklamayın. Kışın kuruma yaza göre daha uzun sürer.
 ## Ne zaman uygulayıcı çağırmalı?
-Cam iki metreden uzunsa, dışarıdan çalışmak gerekiyorsa ya da cam çatlaksa kendiniz denemeyin. Yüksekte dış cephe çalışması ayrıca iş güvenliği ister. Bizim uygulama ekibimiz İstanbul’dadır, İzmir’e film gönderiyoruz. Yerinde uygulama için bulunduğunuz ilçede bir ustayla anlaşmanız gerekir.
+Cam iki metreden uzunsa, dışarıdan çalışmak gerekiyorsa ya da cam çatlaksa kendiniz denemeyin. Yüksekte dış cephe çalışması ayrıca iş güvenliği ister. İzmir’de montaj hizmetimiz de bulunuyor. Böyle camlar için ölçüyü, katı ve ilçenizi yazın, montajı ekibimiz yapsın.
 # Sipariş vermeden önce kendinize soracağınız beş soru
 - Beni rahatsız eden sıcak mı, parlama mı, yoksa dışarıdan görünmek mi?
 - Bu sorun günün hangi saatinde başlıyor?

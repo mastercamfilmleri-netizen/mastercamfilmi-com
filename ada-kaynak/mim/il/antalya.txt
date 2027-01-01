@@ -1,6 +1,6 @@
 @Antalya|antalya|Akdeniz|cam-korkuluklu-teras
 T Antalya Cam Filmi | Güneş Kontrol, Aynalı, Balkon ve Otel Cam Filmi
-D Antalya cam filmi: güneş kontrol, aynalı, buzlu ve balkon filmi. Konyaaltı, Lara, Alanya, Kemer için öneriler, uygulama ve kargo ile gönderim.
+D Antalya cam filmi: güneş kontrol, aynalı, buzlu ve balkon filmi. Konyaaltı, Lara, Alanya, Kemer için öneriler, montaj ve kargo ile gönderim.
 H güneş kontrol, aynalı ve balkon cam filmi uygulaması
 L Güneye açılan deniz manzaralı salon, kapatılmış balkon ya da otel odası. Camın ölçüsünü gönderin, uygun filmi seçip Antalya’ya kargolayalım.
 N Uzun ve nemli yaz güneşi|Güneş kontrol, aynalı
@@ -14,7 +14,7 @@ C Otel banyosu|Cam ışık verir, oda içinden ayrıntı görünmez.|buzlu
 ? Denize bakan cama film dışarıdan uygulanabilir mi?|Ürün dış kullanıma uygunsa mümkündür. Tuz, kum ve güçlü güneş dış yüzeydeki filmi daha çabuk yıpratır. İç yüzeye uygun bir seçenek varsa önce o değerlendirilir.
 ? Otel için çok sayıda oda camını nasıl yazmalıyım?|Oda tiplerini gruplayın. Her tipin cam ölçüsünü ve o tipten kaç oda olduğunu yazın. Farklı cephedeki odaları ayrı satırda gösterin.
 ? Yazlık kapalıyken kargo teslim alınabilir mi?|Bunu önceden planlayın. Komşu, yönetici ya da bulunduğunuz şehirdeki adres kullanılabilir. Paketi sıcak depoda uzun süre bekletmeyin.
-? Filmi Antalya’da kim uygular?|Biz Antalya’ya film gönderiyoruz, uygulama ekibimiz İstanbul’dadır. Küçük camlarda kendiniz deneyebilir, büyük sürgülü kapılarda yerel bir uygulayıcıya başvurabilirsiniz.
+? Antalya’da filmi kim uygular?|Montaj ekibimiz Antalya’ya da hizmet veriyor. Otel, yazlık ve villa camları için ölçü ve tarih yazmanız yeterli. Küçük camlarda yalnız film alıp kendiniz de deneyebilirsiniz.
 # Antalya’da cam filmi neden güneşin süresine göre seçilir?
 Antalya’da güneşli mevsim uzundur. Nisan sonunda başlayan ışık, ekim ortasında hâlâ balkonu ısıtır. Başka şehirde üç ay çekilen sıkıntı burada yılın yarısına yayılabilir. Film seçerken en sıcak günü değil, güneşten kaçtığınız ayların toplamını düşünün.
 Nem de hesabın içindedir. Gölgede bile ağır hissedilen bir günde camdan giren güneşi azaltmak odayı rahatlatır, fakat nemi almaz. Klimanın görevi sürer. Filmin katkısı, klimanın karşısındaki yükü hafifletmektir.
@@ -92,7 +92,7 @@ Yazın park halindeki araç çok ısınır. Kargoyu alıp yazlığa götüreceks
 ! yansitan-camli-ev|Camları yansıtan müstakil ev
 # Antalya cam filmi fiyatını etkileyen ayrıntılar
 Güneş filmi serileri arasında fark vardır ve fiyat yalnız metrekareyle belirlenmez. Büyük cam, ek yeri, desen ve çok farklı ölçüler fireyi değiştirir. Otellerde aynı ölçünün tekrarlanması hesabı kolaylaştırır. Yazlık evlerde ise yuvarlak ya da üçgen camlar ayrıca konuşulur.
-Uygulayıcıdan işçilik isterken merdiven, iskele ve eski film sökümünü tek tek sorun. Malzeme ile işçiliği ayrı görmek, iki teklifi doğru karşılaştırmanızı sağlar. Sayfanın başındaki tablodan film türünü seçerek bize doğrudan yazabilirsiniz.
+Montaj isterken merdiven, iskele ve eski film sökümü gerekip gerekmediğini yazın. Malzeme ile işçiliği ayrı görmek, iki teklifi doğru karşılaştırmanızı sağlar. Sayfanın başındaki tablodan film türünü seçerek bize doğrudan yazabilirsiniz.
 # Hangi durumda film yerine gölgelik önerilir?
 Güneş camın dışında durdurulduğunda içeri hiç girmez. Panjur, tente ya da hareketli gölgelik bu yüzden çok etkilidir. Yönetim izin veriyor ve rüzgâr koşulu uygunsa önce bunu düşünün. Film, dış gölgeliğin takılamadığı ya da manzaranın sürekli açık kalmasının istendiği camlarda öne çıkar.
 İkisi birlikte de kullanılabilir. Panjuru yalnız en sıcak saatlerde indirir, günün geri kalanında filmin yumuşattığı ışıkla oturursunuz. Böylece daha açık bir ton seçmek mümkün olur ve kış günlerinde oda karanlık kalmaz.

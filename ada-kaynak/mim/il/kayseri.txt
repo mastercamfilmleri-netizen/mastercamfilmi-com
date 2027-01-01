@@ -1,6 +1,6 @@
 @Kayseri|kayseri|İç Anadolu|aynali-cam-filmi-is-merkezi
 T Kayseri Cam Filmi | Mobilya Mağazası, Ofis, Aynalı ve Buzlu Filmi
-D Kayseri cam filmi: aynalı, buzlu, ofis ve güneş kontrol filmi. Melikgazi, Kocasinan, Talas için öneriler, uygulama ve kargo ile gönderim.
+D Kayseri cam filmi: aynalı, buzlu, ofis ve güneş kontrol filmi. Melikgazi, Kocasinan, Talas için öneriler, montaj ve kargo ile gönderim.
 H aynalı, buzlu, ofis ve güneş kontrol filmi uygulaması
 L Mobilya sergisinde solan kumaş, Talas’ta ovaya bakan salon, sanayide camlı büro. Ölçünüzü yazın, uygun filmi Kayseri’ye kargolayalım.
 N Kar yansıması ve mobilya vitrini|Güneş kontrol, ofis
@@ -14,7 +14,7 @@ C Organize sanayide görüşme odası|Pazarlık masası atölyeden görünmez.|o
 ? Erciyes tarafındaki otelde hangi film seçilir?|Manzara camı ile banyo camı ayrı değerlendirilir. Karın parlaklığı için açık ton, banyo için mat film konuşulabilir. Çok soğukta uygulama yapılmaz, oda ısıtılmış olmalıdır.
 ? Showroom camında ek yeri görünür mü?|Camın iki kenarı da 152 santimetreden büyükse film eklenir. Ek çizgisi yakından fark edilebilir. Çizginin kayıt hizasına ya da mobilyanın arkasına getirilmesi planlanabilir.
 ? Fabrikaya rulo göndermek mümkün mü?|Evet. Rulo fiyatları sayfanın üstündeki tabloda yer alıyor. Kendi uygulama ekibiniz varsa rulo uygundur. Yoksa ölçüye göre hazırlanmış film daha az uğraştırır.
-? Kayseri’de montaj hizmetiniz var mı?|Montaj ekibimiz İstanbul’dadır. Kayseri’ye filmi kargoluyoruz. Büyük vitrin camı için daha önce bina camı yapmış yerel bir uygulayıcıyla çalışmanızı öneririz.
+? Kayseri’de montaj hizmetiniz var mı?|Evet, Kayseri’de montaj da yapıyoruz. Mağaza vitrini gibi büyük camlarda fotoğraf ve kat bilgisi göndermeniz tarihi planlamamızı kolaylaştırır. Yalnız film almak isterseniz kargoluyoruz.
 # Kayseri’de cam filmi neden önce mağazalarda konuşulur?
 Kayseri mobilyayla anılan bir şehirdir. Geniş camların arkasında koltuklar, yemek takımları ve halılar sergilenir. Aynı kumaş haftalarca aynı yerde durur, güneş de her gün aynı koltuğun aynı koluna vurur. Ürün satıldığında ön yüzü ile arkası arasında renk farkı görülebilir.
 Evlerde tablo başkadır. Yaz öğlesi sıcak ama gecesi serindir, kış uzun ve karlıdır. Güneş temmuzda fazla gelir, şubatta aranır. Bu yüzden mağaza için doğru olan koyuluk, aynı sokaktaki bir ev için gereğinden fazla olabilir. Siparişinizde yapının ne olduğunu ilk satıra yazın.
@@ -115,7 +115,7 @@ Salon güneşle doluyor, kışın bu onların en sevdiği şey. Yaz öğleden so
 Küçük atölyesinin camlı ofisinde oturuyor ve her geçen ona el sallıyor. Dikkati dağılıyor ama atölyeyi de görmek istiyor. Masayı duvara çevirip omuz hizasına bant koymak konuşulur. Bandı önce paket kâğıdıyla dener, üç gün böyle çalışır. Kâğıt işe yararsa film siparişi verilir.
 # Kayseri siparişinde fiyat, metraj ve teslimat
 ## Toplu alımda nasıl düşünmeli?
-Mağaza camları geniştir, ev camları küçük. Yüz metrekarelik bir cephede rulo ile metrekare fiyatını yan yana yazın. Rulodan kalan parçanın bir işe yarayıp yaramayacağını da hesaba katın. Tabloyu okurken kargo bedelinin alıcıya ait olduğunu, yerel işçiliğin ise ayrıca sorulacağını unutmayın.
+Mağaza camları geniştir, ev camları küçük. Yüz metrekarelik bir cephede rulo ile metrekare fiyatını yan yana yazın. Rulodan kalan parçanın bir işe yarayıp yaramayacağını da hesaba katın. Tabloyu okurken kargo bedelinin alıcıya ait olduğunu, montajın ise ayrıca fiyatlandırıldığını unutmayın.
 ## Ölçü listesi
 Her cam için ayrı satır açın ve [metraj hesaplama](#metraj) bölümüne sırayla girin. 152 santimetreyi geçen camda hangi kenarın daha dar olduğunu işaretleyin. Mobilyanın arkasında kalacak bölümü de atlamayın. Sergi değiştiğinde o boşluk görünür hale gelir.
 ## Depoya gelen rulo

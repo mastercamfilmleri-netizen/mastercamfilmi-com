@@ -1,6 +1,6 @@
 @Bursa|bursa|Marmara|cam-balkon-manzarali
 T Bursa Cam Filmi | Aynalı, Buzlu, Güneş Kontrol ve Ofis Cam Filmi
-D Bursa cam filmi: aynalı, buzlu, güneş kontrol ve ofis filmi. Nilüfer, Osmangazi, İnegöl için öneriler, uygulama ve kargo ile gönderim.
+D Bursa cam filmi: aynalı, buzlu, güneş kontrol ve ofis filmi. Nilüfer, Osmangazi, İnegöl için öneriler, montaj ve kargo ile gönderim.
 H buzlu, aynalı ve güneş kontrol filmi uygulaması
 L Uludağ’a bakan salon, Nilüfer’de cam bölmeli ofis ya da İnegöl’de mobilya vitrini. Ölçünüzü gönderin, camınıza uyan filmi seçip Bursa’ya kargolayalım.
 N Yakın bloklar ve vitrin güneşi|Aynalı, buzlu
@@ -14,7 +14,7 @@ C Mudanya’da kapalı balkon|Öğle güneşi yumuşar, deniz görünmeye devam 
 ? Mobilya vitrini için hangi film uygundur?|Ürünün rengini değiştirmeyen açık tonlu bir film önerilir. Koyu film güneşi azaltır ama kumaşın rengini vitrinde farklı gösterebilir.
 ? Ölçü gönderirken nelere dikkat etmeliyim?|Görünen camı fitilden fitile ölçün, eni ve boyu santimetre olarak yazın. Kapı kolu, menfez ya da delik varsa yerini fotoğrafta işaretleyin.
 ? Tarihi evin küçük bölmeli camlarına film uygulanır mı?|Cam sağlam ve düzse uygulanabilir. El yapımı dalgalı camlarda film iyi tutunmayabilir. Koruma altındaki yapılarda dış görünüşü değiştirmeden önce ilgili kurumdan izin sorulmalıdır.
-? Filmi siz mi uygulayacaksınız?|Uygulama ekibimiz İstanbul’da çalışır, Bursa’ya film gönderiyoruz. Küçük camları kendiniz yapabilir, büyük camlar için yerel bir uygulayıcıyla anlaşabilirsiniz.
+? Bursa’da montajı siz mi yapıyorsunuz?|İsterseniz evet. Bursa’da montaj hizmetimiz var. Cam ölçülerini, katı ve adresi yazın, fiyatı ve uygun günü iletelim. Küçük camları kendiniz yapacaksanız yalnız filmi kargolarız.
 # Bursa’da cam filmi neden ovada ve yamaçta farklı seçilir?
 Bursa, Uludağ’ın kuzey eteğinden ovaya doğru yayılır. Yamaçtaki evin arkası dağa, önü şehre bakar. Ovadaki sitelerde ise dört yan açıktır, güneşi kesen şey çoğu zaman karşıdaki bloktur. Bu yüzden Çekirge’de oturan birinin sorusu ile Görükle’de oturanın sorusu aynı değildir.
 Yamaçta manzara kuzeye, ovaya açılır. Kuzey camı az güneş alır, koyu film orada odayı boşuna karartır. Ovada güneye dönük salonlar ise kışın güneşi sever, temmuzda ondan kaçar. Filmi seçmeden önce pencerenin hangi tarafa baktığını telefonun pusulasından kontrol edin.

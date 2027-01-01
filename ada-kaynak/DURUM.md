@@ -57,3 +57,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Yazılanlara eklendi: Gaziantep, Eskişehir, Samsun (12 il). Kalan 68.
 - 1 Ocak 2027: Kullanıcı gruplar halinde yayına onay verdi ("Tabii yayınlayabilirsin, sorun değil."). İlk grup 12 il yayınlandı. Sonraki gruplar (10-15 il) testler geçince aynı şekilde yayınlanır, her gruptan sonra haber verilir.
 - 2. grup yazılıyor: Kayseri, Trabzon (henüz yayında değil).
+- Montaj: İstanbul dışındaki illerde de montaj var (kullanıcı söyledi). İl sayfası üstünde 'Montaj hizmetimiz de mevcuttur' butonu, fiyat bölümünde #montaj kutusu. Yeni il metinlerinde bunu böyle yaz. Kayseri, Trabzon, Sakarya da bu yayına girdi (15 il yayında).

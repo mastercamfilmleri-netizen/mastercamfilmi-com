@@ -1,6 +1,6 @@
 @Denizli|denizli|Ege|gunes-alan-salon
 T Denizli Cam Filmi | Güneş Kontrol, Aynalı, Buzlu ve Ev Cam Filmi
-D Denizli cam filmi: güneş kontrol, aynalı ve buzlu film. Ev, otel ve mağaza için öneriler, uygulama bilgisi ve Denizli’ye kargo ile gönderim.
+D Denizli cam filmi: güneş kontrol, aynalı ve buzlu film. Ev, otel ve mağaza için öneriler, uygulama bilgisi ve Denizli’ye montaj ve kargo ile gönderim.
 H güneş kontrol, aynalı ve buzlu film uygulaması
 L Yazın geç saate kadar ısınan salon, tekstil mağazasının vitrini ya da otelin termal banyosu. Camı anlatın, uygun filmi seçip Denizli’ye kargolayalım.
 N Uzun yaz güneşi|Güneş kontrol, buzlu
@@ -13,7 +13,7 @@ C Kınıklı’da giriş kat|Sokaktan bakan kişi ayrıntı göremez.|iceriyi-go
 ? Cam filmi Denizli sıcağında odayı ne kadar serinletir?|Kesin bir derece söylemek doğru olmaz. Sonuç camın büyüklüğüne, yönüne, gölgeye ve havalandırmaya bağlıdır. Film camdan giren güneş ısısını azaltır, klimanın yerini tutmaz.
 ? Termal banyoda buzlu film kullanılır mı?|Buharın sürekli değdiği yerde önce yüzeyin kuruyup kurumadığına bakılır. Devamlı ıslak kalan camda kenar kalkabilir. Camın banyo içindeki yerini fotoğrafla gösterin.
 ? Vitrindeki havluların solmasını film durdurur mu?|Yavaşlatır, durdurmaz. Ürünleri belirli aralıkla değiştirmek ve doğrudan güneşten geri çekmek de gerekir.
-? Filmi uygulayacak ekip gönderiyor musunuz?|Uygulama ekibimiz İstanbul’dadır. Denizli’ye film kargolanır. Küçük düz camları kendiniz yapabilir, büyükleri için yerel bir uygulayıcıdan destek alabilirsiniz.
+? Denizli’ye montaj için ekip gönderiyor musunuz?|Evet. Montaj istiyorsanız cam ölçülerini, kat bilgisini ve uygun olduğunuz günleri yazın. Yalnız film isteyenlere kargo ile gönderim yapıyoruz.
 ? Hangi bilgileri yazarsam daha hızlı cevap alırım?|Camın eni, boyu, adedi, yönü ve sizi rahatsız eden saat. Yanına içeriden ve dışarıdan çekilmiş birer fotoğraf ekleyin.
 # Denizli’de cam filmi denince ilk konu yaz güneşidir
 Denizli denizden uzakta, çevresi dağlarla sarılı bir ovadadır. Yazın öğleden sonra kıyıdaki gibi düzenli bir deniz esintisi beklenmez. Beton ve cam gün boyu ısınır, akşam geç soğur. Evde klimayı kapattıktan yarım saat sonra pencere kenarının yine sıcak olması bu yüzdendir.
@@ -135,7 +135,7 @@ Denizli’de site ve apartmanlarda izin konusu sık sık son güne kalır. Yöne
 - Camların eni, boyu ve adedi
 - Desen ya da logo bulunması
 - Teslimat adresi
-Uygulamayı yerel bir ustaya yaptıracaksanız onun ücretini ayrıca sorun. Film bedeli ile işçilik ayrı kalemlerdir. Karşılaştırma yaparken iki teklifin de aynı şeyi içerip içermediğine bakın. Yalnız metrekare rakamına bakmak, eski film sökümü ya da iskele gibi işleri gözden kaçırmanıza neden olabilir.
+Montaj isteyecekseniz fiyatını filmle birlikte aynı mesajda bize sorun. Film bedeli ile işçilik ayrı kalemlerdir. Karşılaştırma yaparken iki teklifin de aynı şeyi içerip içermediğine bakın. Yalnız metrekare rakamına bakmak, eski film sökümü ya da iskele gibi işleri gözden kaçırmanıza neden olabilir.
 ## Otel ve mağaza siparişinde örnek isteyin
 Çok sayıda camı olan işletmelerde küçük bir örnek, bütün siparişin kaderini değiştirebilir. Örneği gerçek camın üzerinde, müşterinin durduğu yerden inceleyin. Gündüz ve gece ayrı ayrı bakın. Beğendiğiniz ürünün tam adını yazılı olarak saklayın, sonraki şubede ya da yeni odada aynı filmi istemeniz kolaylaşır.
 # Denizli’de cam filminin bakımı

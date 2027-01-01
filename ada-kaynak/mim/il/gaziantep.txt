@@ -1,6 +1,6 @@
 @Gaziantep|gaziantep|Güneydoğu Anadolu|gun-batimi-cam-kule
 T Gaziantep Cam Filmi | Güneş Kontrol, Aynalı, Buzlu ve İş Yeri Filmi
-D Gaziantep cam filmi: güneş kontrol, aynalı, buzlu ve iş yeri filmi. Şehitkamil, Şahinbey, Nizip için öneriler, uygulama ve kargo ile gönderim.
+D Gaziantep cam filmi: güneş kontrol, aynalı, buzlu ve iş yeri filmi. Şehitkamil, Şahinbey, Nizip için öneriler, montaj ve kargo ile gönderim.
 H güneş kontrol, aynalı, buzlu ve iş yeri filmi uygulaması
 L İbrahimli’de güneşe açık salon, çarşıda sıcak vitrin, Başpınar’da üretim bürosu. Ölçünüzü gönderin, uygun filmi Gaziantep’e kargolayalım.
 N Uzun kuru sıcak ve vitrin güneşi|Güneş kontrol, aynalı
@@ -14,7 +14,7 @@ C Karataş’ta alt kat|Site yolundan geçen kişi odayı görmez.|buzlu
 ? Tatlı ve baklava vitrinine film yapılır mı?|Yapılabilir, fakat ürünün saklama koşulunu film sağlamaz. Önce güneş alan rafın yerini değiştirin. Kalan parlama için rengi bozmayan açık bir örnek deneyin.
 ? Taş binanın penceresinde nelere bakılır?|Derin taş pervaz doğal gölge verir. Çerçevenin durumu ve yapının koruma altında olup olmadığı öğrenilir. Dış görünüşü değiştiren film için izin gerekebilir.
 ? Fabrika için rulo mu, kesilmiş film mi istemeliyim?|Kendi uygulayıcınız varsa rulo pratik olur. Az sayıda ve farklı ölçüde cam için ölçüye göre sipariş daha az fire bırakır. İki seçeneğin fiyatı da sayfanın üstündeki tabloda yazıyor.
-? Gaziantep’e uygulama ekibi geliyor mu?|Ekibimiz İstanbul’da uygulama yapar. Gaziantep’e film satışı ve kargo hizmeti veriyoruz. Yerel ustayla çalışırken işçilik bedelini ondan ayrıca isteyin.
+? Gaziantep’e montaj ekibi geliyor mu?|Evet, Gaziantep’te montaj hizmeti veriyoruz. Ölçüleri ve camların bulunduğu katı gönderin, montaj bedelini filmden ayrı yazalım. Kendi ustanız varsa filmi kargolarız.
 # Gaziantep’te cam filmi neden sıcakla birlikte konuşulur?
 Gaziantep yazı uzun, güneşli ve kurudur. Gölgeye geçtiğinizde fark hemen hissedilir. Bu, camdan giren güneşin odadaki rahatsızlıkta büyük pay alabileceğini gösterir. Nemli sahil şehrinde gölge bile boğucu olabilirken burada güneşi kesmek daha belirgin bir adımdır.
 Yine de her sıcak odanın suçlusu pencere değildir. Son katta çatı, mutfakta ocak, batı duvarında taş ya da beton gün boyu ısı toplar. Perdeyi kapattığınız gün oda belirgin biçimde rahatlıyorsa cama bakın. Hiçbir şey değişmiyorsa film almadan önce çatıyı ve havalandırmayı düşünün.
@@ -115,7 +115,7 @@ Bekleme salonu batıya ve caddeye açık. Öğleden sonra hem ışık hem bakı�
 ## Yeni evli çiftin dairesi
 Bütçe sınırlı, dairede altı pencere var. İlk yaz yalnız salonun batı camı yapılır. Yatak odası için karartma perdesi alınır. Mutfak bir yıl izlenir. Böylece ilk siparişte bütün eve aynı filmi alıp pişman olma ihtimali azalır.
 # Gaziantep cam filmi fiyatı ve kargo hazırlığı
-Sayfanın başındaki tabloda metrekare ve rulo fiyatları ayrı gösteriliyor. Bu fiyatlar filmin satış bedelidir. Yerel uygulayıcının ücreti ve kargo bedeli ayrıca hesaba katılır. İki teklifi karşılaştırırken bu üç kalemi alt alta yazın.
+Sayfanın başındaki tabloda metrekare ve rulo fiyatları ayrı gösteriliyor. Bu fiyatlar filmin satış bedelidir. Montaj ve kargo bedeli ayrıca hesaba katılır. İki teklifi karşılaştırırken bu üç kalemi alt alta yazın.
 ## Metrajı küçültmenin yolu
 152 cm enindeki film üzerinde küçük camlar yan yana yerleşebilir. 74 santimlik iki parça kesim payıyla sığabilirken 78 santimlik iki parça sığmaz. Bu yüzden “yaklaşık 75” yazmak yerine gerçek ölçüyü verin. Aynı sayfadaki [metraj hesaplama](#metraj) bölümünde farkı görebilirsiniz.
 ## Teslimat

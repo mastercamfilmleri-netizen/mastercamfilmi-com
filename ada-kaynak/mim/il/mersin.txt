@@ -1,6 +1,6 @@
 @Mersin|mersin|Akdeniz|balkon-aynali-surme-cam
 T Mersin Cam Filmi | Güneş Kontrol, Aynalı, Buzlu ve Balkon Cam Filmi
-D Mersin cam filmi: güneş kontrol, aynalı, buzlu ve balkon filmi. Yenişehir, Mezitli, Tarsus, Erdemli için öneriler, uygulama ve kargo ile gönderim.
+D Mersin cam filmi: güneş kontrol, aynalı, buzlu ve balkon filmi. Yenişehir, Mezitli, Tarsus, Erdemli için öneriler, montaj ve kargo ile gönderim.
 H güneş kontrol, aynalı, buzlu ve balkon filmi uygulaması
 L Sahil boyunca dizilen yüksek bloklar, geniş balkonlar ve sıcak öğleler. Camınızı ölçün, uygun filmi birlikte seçip Mersin’e kargolayalım.
 N Deniz parıltısı ve geniş balkon|Güneş kontrol, balkon
@@ -14,7 +14,7 @@ C Tarsus’ta muayenehane|Bekleyen kişinin yüzü caddeden görünmez.|buzlu
 ? On beşinci katta dış yüze film yapılabilir mi?|Kendiniz denemeyin. Dış erişim uzman ekip ve güvenli ekipman ister. Önce iç yüze uygun bir ürün bulunup bulunmadığına bakılmalıdır.
 ? Balkon camının tamamı kaplanmalı mı?|Şart değildir. Güneş ve bakış hangi panellerden geliyorsa oradan başlanır. Yan yana panellerde renk farkı oluşacağını da hesaba katın.
 ? Film denizin rengini değiştirir mi?|Her ton görüntüyü bir ölçüde etkiler. Açık bir örneği öğlen ve gün batımında deneyin. Kararı ürün fotoğrafına değil, kendi pencerenizden gördüğünüz renge göre verin.
-? Mersin’de uygulayıcıyı siz mi yönlendiriyorsunuz?|Uygulama ekibimiz İstanbul’da çalışıyor. Mersin’e filmi kargoluyoruz. Yerel uygulayıcı seçerken bina camındaki önceki işlerini sormanızı öneririz.
+? Mersin’de montaj ekibiniz var mı?|Montaj hizmetimiz Mersin için de geçerli. Yüksek katlı binalarda katı, balkon düzenini ve cam ölçüsünü yazın. Fiyat ve tarihi buna göre iletelim.
 # Mersin cam filmi seçiminde sahil ile iç mahalle neden ayrılır?
 Mersin sahili uzun bir çizgidir ve binalar bu çizgiye paralel yükselir. Ön sıradaki daire denizi görür, ikinci sıradaki çoğu zaman öndeki bloğun arka balkonuna bakar. İki dairenin camı aynı olabilir, ihtiyacı aynı değildir. Birinde parıltı, diğerinde bakış konuşulur.
 Dağa doğru çıktıkça üçüncü bir tablo belirir. Toroslar tarafında deniz uzaklaşır, sokak daralır, evler yamaca yerleşir. Burada üst komşunun balkonundan aşağı inen bakış ve akşam sokak ışığı öne çıkar. Film sormaya önce hangi sırada oturduğunuzu yazarak başlayabilirsiniz.
@@ -97,7 +97,7 @@ Uzun bir balkonda camları yalnız ölçü listesiyle anlatmak karışıklık ya
 ## Ek yerini konuşun
 152 cm rulo eni geniş camı her zaman tek parça kapatamaz. [Metraj hesabını](#metraj) yaptıktan sonra ek çizgisinin nereye gelebileceğini sorun. Göz hizasındaki ek, yan çerçeveye yakın ekten daha çok fark edilir. Desen varsa iki parçanın uyumu ayrıca planlanır.
 ## Fiyat sorarken
-Film çeşidini bilmiyorsanız yalnız sorunu ve ölçüyü yazmanız yeterli. Ürün, metraj ve kesim netleştikçe rakam da netleşir. Sayfanın başındaki fiyat tablosu doğrudan WhatsApp’a yönlendirir. Yerel uygulama ücretini ise uygulayıcıdan ayrı isteyin.
+Film çeşidini bilmiyorsanız yalnız sorunu ve ölçüyü yazmanız yeterli. Ürün, metraj ve kesim netleştikçe rakam da netleşir. Sayfanın başındaki fiyat tablosu doğrudan WhatsApp’a yönlendirir. Montaj isterseniz bunu aynı mesajda belirtin, fiyatını ayrıca yazalım.
 ! aynali-camli-apartman|Aynalı camlı apartman
 # Mersin’de film yerine başka çözüm ne zaman doğru olur?
 ## Gölge zaten yeterliyse

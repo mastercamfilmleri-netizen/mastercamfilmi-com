@@ -1,6 +1,6 @@
 @Samsun|samsun|Karadeniz|bulut-yansitan-cephe
 T Samsun Cam Filmi | Aynalı, Buzlu, Ofis ve Güneş Kontrol Cam Filmi
-D Samsun cam filmi: aynalı, buzlu, ofis ve güneş kontrol filmi. Atakum, İlkadım, Canik, Bafra için öneriler, uygulama ve kargo ile gönderim.
+D Samsun cam filmi: aynalı, buzlu, ofis ve güneş kontrol filmi. Atakum, İlkadım, Canik, Bafra için öneriler, montaj ve kargo ile gönderim.
 H aynalı, buzlu, ofis ve güneş kontrol filmi uygulaması
 L Atakum sahilinde deniz gören salon, Çiftlik Caddesi’nde mağaza, Tekkeköy’de ofis. Ölçünüzü gönderin, uygun filmi Samsun’a kargolayalım.
 N Bulutlu gökyüzü ve sahil kalabalığı|Buzlu, aynalı
@@ -14,7 +14,7 @@ C Kurupelit’te yamaç daire|Açık günlerde denizden gelen parlaklık azalır
 ? Nemli havada film kalkar mı?|Doğru temizlenmiş, kuru kenarlı camda nem tek başına filmi kaldırmaz. Kenarda sürekli su bekliyorsa sorun başlar. Önce sızıntı, buğu ya da conta sorununu giderin.
 ? Deniz manzarasını koruyan film var mı?|Açık tonlu güneş filmleri dışarıyı görmeye izin verir. Renk az da olsa değişir. Karadeniz’in gri günlerinde de örneğe bakıp odanın karanlık hissedilmediğinden emin olun.
 ? Fındık deposu ya da serada kullanılır mı?|Bu sayfadaki filmler bina camı içindir. Sera naylonuna ya da plastik levhaya uygulanmaz. Depo penceresinde de ürünün saklama koşulu film ile sağlanmaz.
-? Samsun’da uygulamayı kim yapacak?|Filmi biz gönderiyoruz. Uygulama ekibimiz İstanbul’dadır. Samsun’daki bir uygulayıcıyla anlaşabilir, küçük camları adımları izleyerek kendiniz yapabilirsiniz.
+? Samsun’da uygulamayı kim yapacak?|İsterseniz montajı ekibimiz yapar, isterseniz filmi kargoyla alıp kendiniz uygularsınız. Montaj için ilçe, kat ve cam ölçülerini yazın, uygun günü birlikte belirleyelim.
 # Samsun’da cam filmi seçerken güneşten önce gökyüzüne bakın
 Samsun’da yıl boyunca bulutlu gün çoktur. Denizin üstünden gelen ışık yumuşaktır, sonra bir anda bulut açılır ve salon parlar. Bu değişkenlik, Akdeniz’de doğru olan koyu tonu burada gereksiz kılabilir. Filmin en güneşli günde değil, sıradan bir salı günü de odaya yakışması gerekir.
 Bu yüzden ilk soru “ne kadar karartsın?” değildir. Önce “yılda kaç gün perdeyi güneş yüzünden kapatıyorum?” diye sorun. Cevap bir iki haftaysa hareketli perde yeterlidir. Cevap bütün yazsa ya da oda batıya bakıyorsa [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneklerine geçebilirsiniz.

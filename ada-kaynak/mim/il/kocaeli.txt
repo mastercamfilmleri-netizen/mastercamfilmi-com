@@ -1,6 +1,6 @@
 @Kocaeli|kocaeli|Marmara|canli-cam-cepheli-plaza
 T Kocaeli Cam Filmi | Fabrika, Ofis, Aynalı ve Buzlu Cam Filmi | İzmit
-D Kocaeli cam filmi: fabrika, ofis, aynalı, buzlu ve güneş kontrol filmi. İzmit, Gebze, Gölcük, Darıca için öneriler, uygulama ve kargo ile gönderim.
+D Kocaeli cam filmi: fabrika, ofis, aynalı, buzlu ve güneş kontrol filmi. İzmit, Gebze, Gölcük, Darıca için öneriler, montaj ve kargo ile gönderim.
 H ofis, aynalı, buzlu ve güneş kontrol filmi uygulaması
 L Gebze’de üretim alanına bakan büro, İzmit’te körfez gören salon, Darıca’da giriş kat. Camınızı anlatın, uygun filmi Kocaeli’ye kargolayalım.
 N Üretim ofisleri ve körfez ışığı|Ofis, buzlu
@@ -10,7 +10,7 @@ C İzmit’te yamaç daire|Körfezden gelen parlaklık televizyonu daha az etkil
 C Darıca’da giriş kat|Kaldırımdaki kişi akşam da odanın içini görmez.|buzlu
 C Gölcük’te sahil mağazası|Ürünlere gelen güneş azalır, vitrin açık kalır.|isyeri
 ? Kocaeli’nin bütün ilçelerine film gidiyor mu?|Evet. İzmit, Gebze, Darıca, Çayırova, Dilovası, Körfez, Derince, Gölcük, Karamürsel, Kartepe, Başiskele ve Kandıra’ya kargo yapılır.
-? Gebze İstanbul’a yakın, yerinde uygulama yapılır mı?|Bu sayfada anlattığımız hizmet Kocaeli’ye kargo ile film gönderimidir. Yerinde uygulama ekibimiz İstanbul ilçelerinde çalışır. Projeniz büyükse yine de ayrıntısını yazıp sorabilirsiniz.
+? Kocaeli’de montaj yapıyor musunuz?|Evet, İzmit, Gebze ve diğer ilçelerde montaj hizmeti veriyoruz. Fabrika ve ofislerde cam sayısını, yüksekliği ve giriş kurallarını yazın. Kendi ekibiniz varsa filmi kargoyla gönderiyoruz.
 ? Fabrikada vardiya durmadan uygulama yapılabilir mi?|Bölüme ve iş güvenliği kuralına bağlıdır. İdari ofiste alanı sırayla boşaltmak mümkün olabilir. Üretim hattındaki camlar için planlı duruş ve tesis izni gerekir.
 ? Film kimyasal buhara dayanır mı?|Her film için geçerli tek cevap yoktur. Ortamda kullanılan maddeyi, sıcaklığı ve filmin duracağı yüzü bildirin. Uygunluğu bilinmeyen ürünü kimyasal alana önermeyiz.
 ? Toplu ofis siparişinde numune istenebilir mi?|İsteğinizi baştan yazın. Ürün ve uygunluk netleşince örnek olanağını konuşuruz. Küçük parçayı gerçek camda, gündüz ve lambalar yanarken deneyin.
@@ -98,7 +98,7 @@ Kargo güvenliğe ulaştığında rulonun hangi bölüme ait olduğunu bilmek ge
 ## Yaklaşık metraj
 [Metraj aracını](#metraj) açıp camların ölçülerini tek tek girebilirsiniz. Sonuç ilk fikir verir, ek yerleri ve kesim yönü son kontrolde netleşir. Büyük alanda küçük bir yuvarlama bile önemli miktarda fark yaratabilir. Hiçbir camı ortalama ölçüyle geçmeyin.
 ## Fiyatı doğru karşılaştırın
-Yalnız ürün fiyatı, ürünle logo kesimi ve ürünle işçilik farklı tekliflerdir. Aynı metrekare yazıyor diye aynı hizmeti aldığınızı düşünmeyin. Bu sayfanın üstündeki tablo film siparişi içindir. Yerel uygulamayı sizin anlaşacağınız kişi ayrıca fiyatlandırır.
+Yalnız ürün fiyatı, ürünle logo kesimi ve ürünle işçilik farklı tekliflerdir. Aynı metrekare yazıyor diye aynı hizmeti aldığınızı düşünmeyin. Bu sayfanın üstündeki tablo film siparişi içindir. Montaj isterseniz onun fiyatını ayrıca bildiririz.
 # Kocaeli’de sipariş vermeden önce kısa karar yolu
 - Camın amacı ısıysa yönü ve güneşli saati yazın
 - Amacı gizlilikse bakan kişinin yerini gösterin

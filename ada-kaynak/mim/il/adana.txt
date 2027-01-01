@@ -1,6 +1,6 @@
 @Adana|adana|Akdeniz|genis-camli-yatak-odasi
 T Adana Cam Filmi | Güneş Kontrol, Aynalı, Buzlu ve Ofis Cam Filmi
-D Adana cam filmi: güneş kontrol, aynalı, buzlu ve ofis filmi. Seyhan, Çukurova, Yüreğir, Ceyhan için öneriler, uygulama ve kargo ile gönderim.
+D Adana cam filmi: güneş kontrol, aynalı, buzlu ve ofis filmi. Seyhan, Çukurova, Yüreğir, Ceyhan için öneriler, montaj ve kargo ile gönderim.
 H güneş kontrol, aynalı ve buzlu cam filmi uygulaması
 L Gece de serinlemeyen Çukurova yazında klimanın işini kolaylaştırın. Camınızın ölçüsünü gönderin, uygun filmi seçip Adana’ya kargolayalım.
 N Sıcak gece ve uzun klima saati|Güneş kontrol, aynalı
@@ -14,7 +14,7 @@ C Turgut Özal’da kafe|Cam kenarı masada ışık gözü daha az yorar.|isyeri
 ? Cam çok ısınıyorsa koyu film güvenli midir?|Koyuluğa bakarak cevap verilmez. Camın kalınlığı, tek ya da çift oluşu, kaplaması ve gölge alan bölümü incelenir. Cam bilgisini görmeden kesin öneri yapmayız.
 ? Adana’da yaz ortasında uygulama yapılır mı?|Sabah erken ve gölgede kalan camda yapılabilir. Güneş cama vurmaya başladıysa beklemek gerekir. İlkbahar ve sonbahar genellikle daha rahattır.
 ? Gece dışarıdan görünmemek için ne alınmalı?|Gece de gizlilik isteniyorsa buzlu ya da mat bir film düşünün. Aynalı film, içeride lamba yandığında aynı gizliliği sağlamaz.
-? Adana’ya ekip gönderiyor musunuz?|Hayır, uygulama ekibimiz İstanbul’da. Adana’ya ürünü kargoluyoruz. Büyük camlar için yerel uygulayıcıyla çalışmanız daha güvenlidir.
+? Adana’ya montaj ekibiniz geliyor mu?|Evet, Adana’da da montaj hizmetimiz var. Camın ölçüsünü, katını ve ilçenizi yazın. Uygun günü ve montaj fiyatını size bildirelim. Dilerseniz yalnız filmi de kargolarız.
 # Adana cam filmi seçiminde geceyi de hesaba katın
 Adana’da yaz günü güneş batınca bitmez. Duvar, balkon betonu ve cadde gündüz aldığı ısıyı akşam geri verir. Kapalı oda bu yüzden saat dokuzda bile ağır kalabilir. Film gündüz camdan giren bölümü azaltır. Duvarda birikmiş ısıyı ya da havadaki nemi yok etmez.
 Doğru beklenti şudur: Klimayı çalıştırdığınız süre boyunca cam karşınızda daha küçük bir ısı kaynağı olsun. Farkı en iyi, aynı klima ayarıyla geçen benzer iki günde anlarsınız. Bir gün sıcak, ertesi gün yağmurluysa karşılaştırma bir şey söylemez.

@@ -1,6 +1,6 @@
 @Trabzon|trabzon|Karadeniz|cam-korkuluklu-balkonlar
 T Trabzon Cam Filmi | Buzlu, Aynalı, Balkon ve Ofis Cam Filmi
-D Trabzon cam filmi: buzlu, aynalı, balkon ve ofis filmi. Ortahisar, Akçaabat, Yomra, Of için öneriler, uygulama ve kargo ile gönderim.
+D Trabzon cam filmi: buzlu, aynalı, balkon ve ofis filmi. Ortahisar, Akçaabat, Yomra, Of için öneriler, montaj ve kargo ile gönderim.
 H buzlu, aynalı, balkon ve ofis filmi uygulaması
 L Yokuşta üst üste dizilen apartmanlar, denize bakan balkon, yaylada küçük pansiyon. Camınızı gösterin, uygun filmi Trabzon’a kargolayalım.
 N Yamaçtan gelen bakış ve nem|Buzlu, aynalı
@@ -14,7 +14,7 @@ C Uzungöl’de pansiyon banyosu|Işık girer, komşu bungalov içeriyi görmez.
 ? Trabzon’da güneş filmi gerekli mi?|Her evde değil. Yılın büyük bölümü bulutlu geçtiği için güneşi azaltmak istemeyebilirsiniz. Batıya açık ve uzun süre parlayan bir cam varsa o cam ayrıca değerlendirilir.
 ? Yayla evinde film kışın dayanır mı?|Ev ısıtılmıyorsa cam donup çözülür ve doğramadan su sızabilir. Filmden önce doğrama ve çatı suyu kontrol edilmelidir. Yalnız birkaç hafta kullanılan evde perde çoğu zaman yeterlidir.
 ? Kargo köy adresine gelir mi?|Bu, kargo firmasının dağıtım alanına bağlıdır. Köy ya da yayla adresiniz varsa ilçe merkezindeki bir adresi veya şubeden teslimi baştan belirtin.
-? Uygulamayı siz mi yapıyorsunuz?|Trabzon’da biz uygulama yapmıyoruz; uygulama ekibimiz İstanbul’da. Filmi adresinize gönderiyoruz. Küçük camları kendiniz yapabilir, yüksek cephe için yerel uzman çağırabilirsiniz.
+? Trabzon’da montajı siz mi yapıyorsunuz?|Evet, Trabzon için montaj hizmetimiz bulunuyor. Yokuşlu sokaklarda araç yanaşma yerini ve katı da yazın. Yalnız film isteyenlere kargo ile gönderiyoruz.
 # Trabzon’da cam filmi kararını yokuş belirler
 Trabzon düz bir şehir değildir. Deniz kıyısından birkaç dakika yukarı yürüdüğünüzde apartmanlar basamak basamak yükselir. Bir binanın beşinci katı, arkadaki sokağın kaldırımıyla aynı hizada olabilir. Yani “beşinci kattayım, beni kimse görmez” cümlesi burada her zaman doğru değildir.
 Bu yüzden film sormadan önce evinize dışarıdan bakın. Üst sokağa çıkın, kendi pencerenizi bulun ve salonda bir lamba yakılmasını isteyin. Koltuğu, televizyonu ve kapıyı seçebiliyor musunuz? Gördüğünüz kare, katalogdaki bütün renklerden daha çok bilgi verir.
@@ -133,5 +133,18 @@ Yurt dışına ya da yaylaya gidecekseniz peteği tamamen kapatmak yerine düş�
 # Trabzon’da film almamanız gereken durumlar
 Cam çatlaksa, doğrama su alıyorsa ya da bina yakında dış cephe yalıtımı görecekse beklemek en doğrusudur. Cephe işinde iskele, harç ve matkap tozu bütün pencereleri etkiler. Yalıtım sonrası denizlikler değişir, cam ölçüsü bile birkaç santimetre oynayabilir.
 Komşu arsada inşaat başlamışsa bakış ve ışık tamamen değişebilir. Bugün açık olan cephe bir yıl sonra duvara bakabilir. Acil bir gizlilik sorunu yoksa binanın yükselmesini bekleyin. Geçici olarak perde kullanmak, bir yıl içinde gereksizleşecek bir filmden daha mantıklıdır.
+# Trabzon’da kiracı, ev sahibi ve yönetici için kısa notlar
+## Kiracı
+Nemli evde cam çevresindeki küf ve boya kabarması film sökülünce daha çok göze çarpar. Eve girdiğiniz gün pencereleri fotoğraflayın. Ev sahibine gönderdiğiniz mesajda bu kareler de bulunsun. Çıkarken neyin sizden önce olduğunu göstermek kolaylaşır.
+## Ev sahibi
+Yazlık kiraya verilen dairede her hafta başka aile kalır. Banyo ve giriş camındaki mat film, her gelen misafirin sorduğu mahremiyet sorusunu bir kez çözer. Salona koyu film yaptırmak ise kış kiracısını düşündürebilir. Yılın iki ayrı kiracısını da hesaba katın.
+## Yönetici
+Dik yamaçtaki sitede dış cam temizliği halatlı ekiple yapılır. Ekibe hangi dairelerde film bulunduğunu liste olarak verin. Dış yüzde film varsa kazıyıcı kullanmamaları gerekir. Liste güncel tutulmazsa bir temizlik günü birçok dairenin camı çizilebilir.
+#### Ortak merdiven camı
+Merdiven boşluğundaki büyük cam geceleri bütün katları sokağa gösterir. Apartman kararıyla mat film uygulanabilir. [Bina cam filmi](bina-cam-filmi) sayfasında ortak alan ve cephe için sorulması gereken konuları topladık. Karar defterine ürün adını ve rengini yazmak, kırılan camın aynı görünümle yenilenmesini kolaylaştırır.
+## Montajı bizden isteyecekseniz
+Arabanın kapıya kadar çıkıp çıkamadığını, kaç basamak olduğunu ve evde merdiven bulunup bulunmadığını yazın. Yağmur ihtimaline karşı ikinci bir gün de belirleyin. Yayla evlerinde yolun açık olduğu dönemi sormamız gerekebilir. Camların fotoğrafını önceden gönderirseniz hangi aletin getirileceği baştan bellidir. Ekip geldiğinde cam önü boş olursa uygulama daha düzenli ilerler. Son olarak evde karar verecek kişinin o saatte bulunmasını sağlayın; bant yüksekliği ancak yerinde, sokağa bakarak kesinleşir. Kapı numarasını da unutmayın.
+#### Montaj günü hava bozarsa
+Pencere içeriden kaplanacaksa hafif yağmur tek başına engel değildir. Rüzgâr suyu içeri itiyorsa iş ertelenir. Karar için sabah camın kenarına kâğıt havlu tutup bize sonucu yazmanız yeterlidir.
 # Trabzon’daki camınızı anlatın
 Kaçıncı katta olduğunuzdan çok, hangi sokaktan göründüğünüzü yazın. Mümkünse üst yoldan pencerenize bakan bir fotoğraf ekleyin. Gereken yüksekliği ve filmi birlikte bulup paketinizi hazırlayalım. Karadeniz’in diğer illeri [kargo ile gönderim](kargo-ile-gonderim) sayfasında yer alıyor.

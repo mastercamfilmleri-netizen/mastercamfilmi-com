@@ -1,6 +1,6 @@
 @Ankara|ankara|İç Anadolu|cam-cepheli-bina
 T Ankara Cam Filmi | Ofis, Aynalı, Buzlu ve Güneş Kontrol Cam Filmi
-D Ankara cam filmi: ofis, aynalı, buzlu ve güneş kontrol filmi. Çankaya, Yenimahalle, Keçiören için öneriler, uygulama bilgisi ve kargo ile gönderim.
+D Ankara cam filmi: ofis, aynalı, buzlu ve güneş kontrol filmi. Çankaya, Yenimahalle, Keçiören için öneriler, uygulama bilgisi ve montaj ve kargo ile gönderim.
 H ofis, aynalı, buzlu ve güneş kontrol filmi uygulaması
 L Söğütözü’nde plaza katı, Kızılay’da büro ya da Çayyolu’nda güneye bakan salon. Camınızı anlatın, uygun filmi seçip Ankara’ya kargolayalım.
 N Cam bölmeler ve kuru yaz güneşi|Buzlu, güneş kontrol
@@ -13,7 +13,7 @@ C Keçiören’de giriş kat|Kaldırımdan bakan kişi akşam da içeriyi seçem
 ? Kamu binası ya da okul için nasıl teklif alabilirim?|Cam listesini en, boy ve adet olarak gönderin. Kurumunuz teknik şartname istiyorsa metnini de ekleyin. Hangi ürün değerlerinin arandığını görmeden film önermeyiz.
 ? Ankara’nın kışında uygulama yapılabilir mi?|Yapılabilir, ancak oda ısıtılmış ve cam buzsuz olmalıdır. Soğuk camda kuruma uzar. Mümkünse günün en ılık saatini seçin.
 ? Plaza camı zaten renkliyse ikinci film gerekir mi?|Çoğu zaman gerekmez. Önce bina yönetiminden cam bilgisini isteyin. Sorun yalnız parlama ise stor ya da masa düzeni daha doğru çözüm olabilir.
-? Uygulama ekibiniz Ankara’ya geliyor mu?|Ekibimiz İstanbul’da çalışır. Ankara’ya film kargolanır. Ofis bölmesi gibi kolay ulaşılan camları kendiniz yapabilir ya da yerel bir uygulayıcıyla anlaşabilirsiniz.
+? Ankara’da montaj yapıyor musunuz?|Yapıyoruz. Ankara için iki yol var: Filmi kargoyla alıp kendiniz uygulatabilir ya da montajı ekibimizden isteyebilirsiniz. Cam listesi ve adresle birlikte yazmanız fiyat için yeterlidir.
 ? Ofis taşınırsa film sökülebilir mi?|Sökülebilir. Yapışkan kalıntısının temizlenmesi gerekir. Kira sözleşmenizde camın nasıl teslim edileceğine bakın.
 # Ankara’da cam filmi ihtiyacını iş günü belirler
 Ankara’da camla en çok çalışma saatlerinde baş başa kalınır. Bakanlık koridoru, hukuk bürosu, üniversite odası ve plaza katı sabah dokuzdan akşama kadar doludur. Bu yüzden başkentte film sorusu çoğu zaman manzaradan değil, ekrandan ve görüşme odasından başlar.
@@ -100,7 +100,7 @@ Masa yönünü değiştirmekle biten bir parlama için film almayın. Karşı bi
 Doğraması yıl içinde değişecek evde beklemek en doğrusudur. Sökülen camla birlikte film de gider. Tadilat yapan ofislerde ise alçı ve boya bitmeden filmi açmayın. İnce alçı tozu, temizlenmiş cama bile dakikalar içinde yeniden konar.
 # Ankara cam filmi fiyatı neye göre değişir?
 Ofiste toplam alan büyük, parçalar birbirine benzerdir. Evde alan küçük, ölçüler dağınıktır. Bu iki işin fiyatı aynı metrekarede bile farklı çıkabilir. Logo kesimi, desen ve ürün serisi de hesaba girer. Sayfanın üst bölümündeki listeden film türünü seçip fiyat sorabilirsiniz.
-Yerel uygulayıcıdan işçilik fiyatı alırken eski film sökümünü ve merdiven ya da iskele ihtiyacını ayrıca sorun. Teklifin yalnız malzemeyi mi, yoksa işçiliği de mi kapsadığını yazılı isteyin.
+Montaj isteyecekseniz eski film olup olmadığını ve merdiven ya da iskele ihtiyacını baştan yazın. Böylece film ve montaj bedelini ayrı ayrı görür, hangisini isteyeceğinize rahatça karar verirsiniz.
 # Ankara’da evden çalışanlar için çalışma odası camı
 Başkentte pek çok kişi haftanın bir bölümünü evden çalışarak geçiriyor. Eskiden yatak odası olan küçük oda ofise dönünce cam yeni bir görev üstlenir. Sabah görüşmesinde yüzünüz karanlık çıkıyorsa sorun arkanızdaki penceredir. Masayı çevirmek, film almaktan önce denenecek ilk iştir.
 ## Masa pencereye dik durursa
