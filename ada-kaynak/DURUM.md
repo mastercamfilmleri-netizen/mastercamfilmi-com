@@ -39,3 +39,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Kullanıcı isteğiyle ana sayfanın ilk görseli, balkon, iş yeri ve kumlama görselleri yenilendi. Kullanıcı görselleri onaylayınca haber verecek; sonra Google/paylaşım görselleri (LocalBusiness image dahil) aynı görsellere çevrilecek. Hedef: bütün sayfalar hız 100.
 - Kullanıcı diğer görselleri onayladı. İlk görsel güneşli binaya, aynalı görseli ayna gibi yansıtan binaya çevrildi; Google/paylaşım görselleri eşitlendi. hiz.py yeni boylar: 200/360/480/660/860/1100. gz.py: gzip veren yerel ölçüm sunucusu.
 - Aynalı görseli kullanıcı isteğiyle bulutları yansıtan modern plazaya çevrildi (aynali-cam-filmi-plaza).
+- Aynalı görseli 'yapay durdu' denince doğal renkli gerçek plaza fotoğrafına çevrildi (aynali-cam-filmi-is-merkezi).
