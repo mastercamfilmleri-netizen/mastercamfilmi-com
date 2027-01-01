@@ -152,7 +152,7 @@ ANA=[
  ('ofis-cam-filmi','Ofis cam filmi','cam-filmi-nedir','Buzlu bant uygulanmış ofis bölmeleri','cam-filmi-4','Ofis bölmelerinde şeritli film','Dış cam için ayrı, bölme camı için ayrı film',
   ['Ofiste dış cephe camı ısı ve ekran parlaması yaratır, bölme camı ise mahremiyet sorunu. Dış camda güneş kontrol ya da aynalı film, toplantı odalarında buzlu bant kullanmak iki sorunu ayrı ayrı çözer.',
    'Aynı katta farklı tonlar cepheyi yamalı gösterir, bu yüzden dış cam kararını kat bazında verin. Uygulama oda oda planlanabilir. Kiralık ofiste filmin sökülebilmesi avantajdır, yine de dış cephe için bina yönetimine danışın.']),
- ('kumlama-cam-filmi','Kumlama cam filmi','mat-camli-cift-kapi','Mat camlı çift kanatlı kapı','cam-filmi-12','İş yeri kapısında kumlama desen','Logonuz, oda adınız ve çalışma saatleriniz camda',
+ ('kumlama-cam-filmi','Kumlama cam filmi','desenli-kumlama-toplanti-odasi','Toplantı odasında desenli kumlama cam','cam-filmi-12','İş yeri kapısında kumlama desen','Logonuz, oda adınız ve çalışma saatleriniz camda',
   ['Kumlama cam filmi, kumlanmış cam görünümünü camı aşındırmadan verir. Bilgisayarla kesildiği için logo, yazı, şerit ve sembol olarak hazırlanabilir. Firma adı ya da adres değiştiğinde cam değil, yalnızca film yenilenir.',
    'Temiz bir kesim için logonun vektörel dosyası gerekir. Boydan boya cam kapılarda göz hizasına konan bir şerit, camın fark edilmesini sağlayarak çarpma riskini de azaltır.']),
 ]

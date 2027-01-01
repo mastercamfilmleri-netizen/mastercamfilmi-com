@@ -36,3 +36,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Yalnızca zayıf/düşük çözünürlüklü görseller Pexels fotoğraflarıyla değişti (ücretsiz ticari kullanım). Kaynak adresleri: `g/kaynak.json`.
 - İyi olan görsellere ve Uygulamalar sayfasındaki gerçek iş fotoğraflarına dokunulmadı; üç bulanık iş fotoğrafı ile bir düşük çözünürlüklü kapı fotoğrafı galeriden çıkarıldı.
 - Kullanıcı isteğiyle dükkan cam kaplama ve mahremiyet yazılarının görselleri ayrıca yenilendi (cam-cepheli-dukkan, genis-camli-yatak-odasi).
+- Kullanıcı isteğiyle ana sayfanın ilk görseli, balkon, iş yeri ve kumlama görselleri yenilendi. Kullanıcı görselleri onaylayınca haber verecek; sonra Google/paylaşım görselleri (LocalBusiness image dahil) aynı görsellere çevrilecek. Hedef: bütün sayfalar hız 100.
