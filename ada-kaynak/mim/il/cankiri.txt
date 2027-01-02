@@ -1,0 +1,135 @@
+@Çankırı|cankiri|İç Anadolu|desenli-toplanti-odasi-cami
+T Çankırı Cam Filmi | Ev, Fabrika Ofisi, Aynalı, Buzlu ve İş Yeri Filmi
+D Çankırı cam filmi: ev, fabrika ofisi, aynalı, buzlu ve iş yeri film. Merkez, Çerkeş, Ilgaz, Şabanözü için montaj ve kargo.
+H ev, fabrika ofisi, aynalı, buzlu ve iş yeri filmi uygulaması
+L Yakınkent’te lastik fabrikası yolu üzerinde büro, merkezde eski ev, Ilgaz’da hafta sonu evi. Camınızı yazın; filmi Çankırı’ya gönderelim ya da montajını yapalım.
+N Tuz mağarası, yaran kültürü ve sanayi|Ev, ofis
+K Kastamonu,Çorum,Kırıkkale,Ankara,Bolu,Karabük
+C Merkezde yamaç evi|Üst sokaktan geçen gündüz odayı zor seçer.|aynali
+C Korgun yolunda üretim ofisi|Vardiya listesi koridordan okunmaz.|ofis
+C Çerkeş’te et lokantası|Hazırlık tezgâhı gizlenir, salon açık kalır.|isyeri
+C Ilgaz’da hafta sonu evi|Banyo kapanır, çam manzarası kalır.|buzlu
+? Çankırı’da hangi ilçelere gönderim var?|Merkez, Çerkeş, Ilgaz, Şabanözü, Orta, Kurşunlu, Yapraklı, Eldivan, Kızılırmak, Korgun, Atkaracalar ve Bayramören için adresinizi yazabilirsiniz.
+? Çankırı’da montaj yaptırabilir miyim?|Evet, Çankırı’da da montaj hizmetimiz var. Hafta sonu kullanılan evlerde geleceğiniz günü, fabrikada ise giriş saatini belirtin.
+? Ankara’da oturuyorum, Çankırı’daki evim için sipariş verebilir miyim?|Verebilirsiniz. Ölçünün hangi eve ait olduğunu ve paketin Ankara’da mı Çankırı’da mı teslim edileceğini açıkça yazın.
+? Tuz lambası satan dükkânın camına film olur mu?|Olabilir, ama ürünün ışığını gösteren bölümü koyulaştırmamak gerekir. Tuz nem çekebileceği için camın ve rafın kuruluğunu da kontrol edin.
+? Jipsli topraktan gelen beyaz toz cama zarar verir mi?|Kuru ovulursa iz bırakabilir. Önce suyla indirin, sonra yumuşak bezle silin. Uygulamadan önce çerçeve de temizlenmelidir.
+? Boş duran evde film yaptırmak mantıklı mı?|Yılda birkaç gün kullanılıyorsa çoğu pencere için gerekmez. Banyo ya da yola bakan oda gibi her gelişte rahatsız eden camı düşünebilirsiniz.
+# Çankırı’da camdan önce evin ne zaman dolu olduğuna bakın
+Çankırı’nın kalabalığı haftaya göre değişir. Cuma akşamı Ankara’dan dönenlerle ışıklar çoğalır, pazar akşamı yeniden azalır. Yalnız iki gün yaşanan bir ev ile her gün açılan bir evin camı aynı kararı hak etmez. Bu sayfada ilk sorumuz bu yüzden yön ya da renk değil: perdeyi en son ne zaman siz açtınız?
+Merkezde oturanlar için cevap “bu sabah”tır. Yamaca yaslanan eski mahallelerde bir sokağın penceresi, alttaki sokağın çatısıyla aynı hizadadır. Geçen kişi başını çevirmeden içeriyi görür. Sanayide çalışanlar içinse cam, üretimle masa arasındaki ince duvardır. Üç durumu sırayla ele alalım ve her birinde en küçük çözümden başlayalım.
+Yaran meclisinde söz sırayla alınırdı; camda da sırayı bozmamak iyi olur. Önce evi kullanan konuşsun, sonra güneş, en son ürün. Bu sırayı tersinden kuran çok kişi, beğendiği bir renge uygun dert aramaya başlar. Derdi olmayan pencereye takılan en güzel film bile bir süre sonra yalnızca silinecek bir yüzeydir.
+## Haftanın ışık haritası
+Yedi günü yan yana yazıp evde bulunduğunuz saatleri boyayın. Boyasız kalan saatlerde camın ne yaptığı sizi ilgilendirmez. Boyalı yerde güneş, bakış ya da yansıma varsa işaretleyin. Çoğu hafta sonu evinde yalnız cumartesi öğleni işaret alır. Bu kadar küçük bir alan için önce kolay açılan bir perde denenir.
+! desenli-toplanti-odasi-cami|Desenli toplantı odası camı
+## Beyaz tepelerin parıltısı
+Şehrin çevresindeki jipsli yamaçlar güneşte kar gibi görünür. Bazı evlerde öğlen odaya giren parlaklık gökyüzünden değil bu tepelerden gelir. Şapkanızın siperi gözünüzü koruyamıyorsa ışık karşıdandır. Camı boydan boya koyulaştırmak yerine tepeyi gören bölüme küçük bir örnek tutun ve aynı saatte üç gün bakın.
+## Sert kışın pencereye söylediği
+Gece soğuğunda cam çerçevesi küçülür, ince bir hava yolu açılır. Perde kendiliğinden kıpırdıyorsa orada bir aralık vardır. Film bu aralığı kapatmaz. Fitil değiştiğinde odanın nasıl ısındığını görünce bütçenin geri kalanını başka bir yere ayırabilirsiniz. İlk kış akşamı, mum alevi yerine ince bir kâğıt şeritle de bakılabilir.
+# Merkezde yamaç evleri, çarşı ve bürolar
+## Üst sokağın bakışı
+Evinizin arka penceresinden ayakkabı görüyorsanız yoldan geçen de sizin masanızı görüyordur. [Aynalı cam filmi](aynali-cam-filmi) gündüz denenebilir; etkisini aşağıdan değil o yoldan kontrol edin. Akşam durum değişir. Aynı pencerenin önündeki çay masasını bir metre içeri çekmek, iki saatte de çalışan tek ürünsüz çözümdür.
+## Taş Mescit ve eski doku
+Tarihî yapıların yakınında parlak cephe yakışıksız durabilir, izin de gerekebilir. Eski evin küçük camında ışık zaten sınırlıdır. Dantel bir perde ya da yarım kepenk, bu pencereye yeni bir üründen daha iyi uyar. İçeride sonradan yapılmış bir duş kabini varsa asıl ihtiyaç büyük olasılıkla orada, göz önünde olmayan camdadır.
+## Çarşıdaki bürolar
+Dava dosyası, tapu evrakı ya da tahlil sonucu masada açık durur, müşteri kapının camından yaklaşır. [Ofis cam filmi](ofis-cam-filmi) yazı okunacak mesafeyi kesmek için düşünülebilir. Önce dosyayı kapalı kutuya koyma alışkanlığı edinin. Kapı açıldığında hiçbir film kutunun yaptığını yapamaz. İkisi birlikte kullanıldığında ise büro gerçekten rahat eder.
+#### Tuz lambası dükkânı
+Kaya tuzu arkasındaki ampulle güzeldir. Vitrini kapatınca o sıcak renk sokağa ulaşmaz. Nemli günlerde tuz terler, su rafa iner. Camdan önce rafın altına küçük bir tepsi koyun.
+# Yakınkent, Korgun ve sanayi bölgelerinde
+## Üretim sahasını gören ofis
+Lastik, metal ya da mobilya üretiminde ofis camı hem gürültünün hem hareketin sınırıdır. Vardiya amiri bu camdan işin aktığını anlar. Liste ve ekran görünmesin isteniyorsa onları yan duvara taşıyın. Duvar yoksa masa hizasında kısa bir mat bant deneyin. Forklift yolunu gören kısım ise hiçbir koşulda kapatılmamalıdır.
+Kauçuk ve metal tozu parmakla silinince yayılır. Camı temizlemek için uygun yöntemi bakım ekibine sorun, sonra küçük bir köşede görün. Uygulama günü vardiya arası yetmeyebilir; duruş haftasını bekleyin. Aynı hafta başka ustalar da gelir, kaynak ve boya yapılır. Cam işini onların bittiği güne yazdırın, başladığı güne değil.
+## Şabanözü ve Orta
+Ankara’ya yakın sanayi alanlarında yöneticiler hafta içi gelir, hafta sonu kimse kalmaz. Pazartesi sabahı ilk güneş ekranlara vurur. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) gündemdeyse denemeyi pazartesi sabahına koyun. Cuma öğleden sonra yapılan bir deneme size yalnız o odanın boş halini gösterir.
+## Ziyaretçi bekleme alanı
+Yeni gelen biri hangi kapıya gideceğini camdan anlamaya çalışır. Kapıların hepsi aynı biçimde matlaşırsa yanlış odaya girer. Danışma yazısı, ok ve gülümseyen bir yüz görünür kalsın. İş görüşmesi yapılan odada ise adayın oturduğu sandalyeyi kapıdan uzak köşeye almak, camdaki çizginin boyunu da kısaltır.
+! mat-vitrin-dukkan|Mat vitrinli dükkân
+# Çerkeş, Atkaracalar ve Kurşunlu
+## Et lokantaları ve yol tesisleri
+Çerkeş’te mola veren yolcu dumanı, ateşi ve dolu masaları görmek ister. Cephe koyu olursa bir sonraki tesise kadar sürer. Et hazırlanan bölümün görünmesini istemiyorsanız [iş yeri cam filmi](isyeri-cam-filmi) iç bölmede kullanılabilir. Yağın ulaştığı camda ise önce davlumbazı temizleyin; yapışkan bir yüzeye hiçbir ürün düzgün oturmaz.
+## Kurşunlu ve kaplıca yolu
+Çavundur’a gelen misafir bir iki gün kalır, banyoyu evdekinden çok kullanır. Otel odasında kenarı kurumayan cam için film ikinci konudur. Odayı bir gece boş bırakıp camın ne zaman kuruduğunu izleyin. Sabaha kuru ise dış yüzde mat bir bölüm denenebilir, öğlene kadar ıslaksa önce hava çıkışı onarılır.
+## Atkaracalar ve Bayramören
+Küçük yerde herkes birbirini tanır, pencereden bakmak bazen hal hatır sormaktır. Yaşlı bir komşunun ışığı yanmadığında kapısını çalan kişi bunu camdan anlar. Bütün evi kapatmadan önce bu sessiz bağı da düşünün. Yalnız banyo ya da yatak odası için küçük bir mahremiyet, diğer pencerelerin selamını engellemez.
+# Ilgaz, Yapraklı, Eldivan ve köy evleri
+## Ilgaz’da hafta sonu
+Karın üzerinde güneş parladığında pencere önünde kahve içmek gözü yorar. Yine de o kahve için gelinmiştir. Camı karartmak yerine sandalyeyi dağa yan çevirin. Banyo çam ormanına bakıyorsa dışarıda gerçekten bir patika var mı, kontrol edin. [Buzlu cam filmi](buzlu-cam-filmi) patikadan geçen için düşünülür, çam ağacı için değil.
+## Yapraklı ve yayla panayırı
+Panayır günlerinde çadırlar evlerin dibine kurulur. Dört gün boyunca kalabalık pencereye dayanır, sonra dağ yine sessizleşir. Dört günlük dert için dört yıllık çözüm gerekmez. Pencereye içeriden tutturulan kalın bir örtü yeterlidir. Örtüyü dolapta saklayın ve gelecek yıl aynı haftada yine çıkarın.
+## Eldivan ve kiraz bahçeleri
+Kiraz çiçeğini görmek için yapılan verandada koyu cam düşünülmez. Arılar ve polen camın dışını sarartabilir, yağmuru beklemeden yıkayın. Bahçe işleri sırasında ev ahalisi dışarıdadır, içeride gizlenecek kimse yoktur. Bahçe kapısına bakan küçük tuvalet camı ise her yıl aynı şakaya konu oluyorsa çözümü de küçük ve kalıcı olabilir.
+## Kızılırmak ilçesi
+Çeltik tarlaları su tutunca ikindi güneşi evlere yansır, kavun mevsiminde ise yollar traktörle dolar. İki ayrı ışık, iki ayrı kalabalık demektir. Haziranı ve eylülü ayrı satırlara yazın. Aynı pencere iki satırda da geçiyorsa kalıcı ürün konuşmaya değer. Yalnız birinde geçiyorsa perdeyi biraz daha kullanın.
+#### Kapalı kalan köy evi
+Çatıdaki kırık bir kiremit, kışın sonunda pencere pervazında su olarak görünür. Bahar geldiğinde camı silmeden önce tavana bakın.
+# Çankırı’da film türü nasıl belirlenir?
+## Çankırı aynalı cam filmi uygulaması
+Yamaç evi, cadde bürosu ve karşılıklı blok için gündüz seçeneğidir. Hafta sonu evinde çoğunlukla akşam bulunuyorsanız beklediğiniz rahatlığı vermez. Jipsli tepeler karşıdaysa yansımanın kuvveti değişebilir. Denemeyi üst sokaktan, karşı evden ve kendi koltuğunuzdan yapın. Üç yerden de memnunsanız ölçüye geçmek için acele etmeyin, bir de akşamı bekleyin.
+## Çankırı buzlu cam filmi uygulaması
+Banyo, görüşme odası, otel bölmesi ve kapı camı için kullanılabilir. Uzun süre kapalı kalan evde cam temiz görünse de kenarı tozludur. Parmağınızı çerçevenin içine sürün. Beyaz toz geliyorsa yeniden yıkayın. Uygulamadan sonra evi hemen kapatıp Ankara’ya dönmeyin; en azından ertesi sabahı görün.
+## Çankırı güneş kontrol cam filmi uygulaması
+Fabrika ofisi, yol lokantasının güneşli masaları ve her gün yaşanan batı odası için düşünülür. İki gün kullanılan evde faydası sınırlı kalabilir. Kışın ayazı kuvvetli olduğundan güneşli pencereyi koyulaştırmak evin sıcak köşesini azaltabilir. Açık tonu hem ocak öğleninde hem temmuz ikindisinde gözünüzün önüne getirmeden seçmeyin.
+## Çankırı kumlama cam filmi uygulaması
+Firma adı, oda numarası, lokanta simgesi ya da sade bir çerçeve [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Tuz kristali çizgisi dükkân kapısında hoş durur. Kristali üç boyutlu göstermek için çizilen çok sayıda ince çizgi ise uzaktan bulanıklaşır. Birkaç düz kenar, aynı fikri daha net anlatır.
+# Evde odaları tek tek dolaşalım
+## Salon
+Cumartesi akşamı kalabalık, salı öğleni bomboş bir salon düşünün. Şikâyetler hep cumartesi yapılır, ürün ise salı da oradadır. [Ev cam filmi](ev-cam-filmi) her gün yaşanan evde daha çok iş görür. Hafta sonu evinde önce lambanın yerini değiştirin; camdan dışarı taşan ışığı koltuğun arkasına almak yeter.
+## Mutfak
+Tutmaç çorbası kaynar, yanında tarhana kurur, camda buhar gezer. Kurutmayı pencere önünden başka bir odaya almak hem tarhanayı hem camı rahatlatır. Arka sokaktan mutfağın içi görünüyorsa alttan bir karış kâğıt yapıştırıp bir hafta yemek yapın. Elinizle kâğıdı aşağı çekmek istediğiniz an, çizginin fazla yüksek olduğunu anlarsınız.
+## Yatak odası
+Pazartesi sabahı beşte yola çıkan kişi pazar gecesi erken yatar. Yazın hava o saatte aydınlıktır. Çözüm karartma perdesidir, koyu film değil. Yatağı camdan uzaklaştırmak hem soğuğu hem ışığı azaltır. Perde bütün gün kapalı kalıyorsa nedeni gündüz görünmek mi, yoksa yalnız onu açmayı unutmak mı, dürüstçe cevaplayın.
+## Banyo
+Hafta içi kullanılmayan banyoda su tesisatta bekler, cuma akşamı ilk açılışta lekeli akabilir. Bu su camda sarı iz bırakır. Önce suyu akıtın, sonra camı silin. Mat ürün uygulanacaksa bu işi ilk değil ikinci ziyarette yapın. Böylece ilk hafta temizlik, ikinci hafta uygulama ve üçüncü hafta kontrol için ayrılmış olur.
+# Çankırı’da montaj ve uygulama günü
+## Hafta sonu evinde
+Cumartesi sabahı evi ısıtın, öğlen uygulamaya başlayın, akşam o odada oturmayın. Pazar sabahı kenarlara birlikte bakın. Cuma gecesi yorgun argın başlamak kaymış bir çizgiye davet çıkarır. Ekip gelecekse yolu, anahtarı ve suyu cuma gününden doğrulayın. Pazar akşamı çıkarken pencereyi açık unutmamak da listede bulunsun.
+- Evde bulunulan saatler boyandı
+- Jipsli toz ıslatılarak temizlendi
+- Üst sokaktan fotoğraf çekildi
+- Fabrika için duruş haftası soruldu
+- Uygulamadan sonra bir gece kalınacak
+## Fabrikada
+Kaynak ve boya ekibiyle aynı odaya girmeyin. Yapılan ofisin kapısına tarih ve sorumlu adı asın. Merdiven kullanılacaksa zemini, acil çıkışı ve elektrik panosunu kontrol edin. İş tamamlanınca vardiya amirinden kendi koltuğuna oturmasını isteyin. Sahadaki işareti oradan okuyabiliyorsa uygulama yalnız güzel değil, doğru da olmuştur.
+# Çankırı’dan üç temsilî sahne
+Kimse gerçek bir müşteri değildir; olaylar düşünmeyi kolaylaştırmak için uyduruldu.
+## Ankara’dan gelen kardeşler
+Üç kardeş babadan kalan evi yenilerken bütün camlara film istiyor. Haritayı boyayınca yılda toplam yirmi iki gün orada oldukları çıkıyor. Yalnız banyo camı işaretli kalıyor. Artan parayla çatı onarılıyor. Ertesi bahar pervazda su olmayınca doğru yere harcadıklarını anlıyorlar.
+## Vardiya amirinin camı
+Amir, listenin okunmasından şikâyetçi. Camı kapatınca hattaki kırmızı lambayı görmüyor. Liste içeriye, dolabın kapağına asılıyor. Cam açık kalıyor. Bir hafta sonra kimse listeye bakmaya gelmediği için amirin daha az bölündüğü de ortaya çıkıyor. Fayda, hiç hesaplanmayan bir yerden geliyor.
+## Lokantanın önündeki otobüs
+Lokantacı et doğranan tezgâhı saklamak için vitrini mat yaptırmak istiyor. Oğlu otobüsten inip içeri bakıyor ve hiçbir şey göremediğini söylüyor. Kâğıt örnek sökülüyor, tezgâh bir bölme arkasına geçiyor. Ateşin olduğu köşe vitrine yaklaştırılıyor. O gün ilk mola veren otobüs, önceden geçip giden firmanın otobüsü oluyor.
+# Kapalı evde ve fabrikada bakım
+Hafta sonu evinin camını her gelişte silmek gerekmez. Mevsimde bir kez, suyla ve acele etmeden yıkayın. Kapalı kaldığı süre uzunsa önce pencereyi açın, sonra kenarı inceleyin. Fabrikada ise bakım çizelgesine “ofis camı” diye ayrı bir satır ekletin. Satırı olmayan iş çoğu zaman kimsenin işi olmaz.
+Kalkan bir köşe gördüğünüzde sebep evde çoğunlukla nem, fabrikada sürtünmedir. Nem için havayı, sürtünme için sandalyeyi düzeltin. Filmi yenilemeden önce bu iki kelimeden hangisinin geçerli olduğunu yazın. Yazamıyorsanız fotoğraf gönderin. Kenarın dalgalı mı, düz mü kalktığı bile nedeni hakkında ipucu verebilir.
+# Çankırı siparişinde metraj, fiyat ve gönderim
+## Ölçü
+Evde değilseniz ezberden ölçü vermeyin. Bir sonraki gelişinizde metreyi çantaya koyun ve listeyi orada yazın. Alanı [metraj hesaplama](#metraj) bölümünde hesaplayın. Ankara’daki evle aynı marka pencere olması ölçünün de aynı olduğunu göstermez. Her satırın başına evin adını koyarsanız iki adres birbirine karışmaz.
+## Fiyat
+Tabloda film bedelini bulursunuz. Kargo ücreti size aittir, montaj ayrı konuşulur. Yılda yirmi gün kullanılan ev için günlük maliyeti hesaplamak ilginç sonuç verir: bazı pencereler hemen listeden düşer. Fabrikada ise aynı hesap tersine döner; her gün bakılan bir masa küçük bir harcamayı kısa sürede anlamlı kılar.
+## Gönderim
+Paket hafta içi gelir, siz hafta sonu. Bu yüzden teslimi Ankara’ya isteyip arabayla götürmek kolay olabilir; kutunun boyunun araca sığdığını önceden sorun. Çankırı’da bırakılacaksa esnafın adını yazın. Kutuyu soğuk ve boş evde bir hafta bekletmek yerine uygulamadan bir gün önce sıcak odaya alın.
+! gece-isikli-ev-penceresi|Gece ışıklı ev penceresi
+# Çankırı’da okul, yurt ve topluluk mekânları
+## Yaran evi ve sohbet odası
+Ocak başında oturulan, sohbetin saatlerce sürdüğü odada pencere genellikle akşam önem kazanır. Dışarıdan bakan kişi içeride bir toplantı olduğunu anlar. Gizlenecek bir evrak yoksa bu sıcak ışığı kapatmak gerekmez. Kıyafet değiştirilen küçük odanın kapısında ise mat bölüm düşünülebilir; gelenek ile rahatlık orada buluşur.
+## Yüksekokul ve yurt
+Hafta sonu Ankara’ya kaçan öğrenci yüzünden yurt cumartesi sessizdir. Uygulama için en iyi gün de odur. Odalara girmeden önce izin alın, yatakların üstünü örtün. Pazartesi dönen öğrenci değişikliği kendi görsün ve fikrini söylesin. Bir odada alınan üç cümlelik yorum, bütün kat için yapılacak siparişi daha doğru hale getirir.
+## Köy konağı
+Cenaze, düğün ve muhtar toplantısı aynı salonda yapılır. Cam her birinde başka bir görev üstlenir. Kalıcı koyuluk yerine rayda yürüyen iki kat perde, salonu her törene uydurur. Abdest alınan yerin penceresi yola bakıyorsa orası ayrı bir iştir. Küçük, kuru ve sürekli kullanılan o camda mat ürün herkes için rahatlık olur.
+# Çankırı’da iki evi olanlar için sade yöntem
+## Hangisi daha çok yaşanıyor?
+Bütçeyi eve olan sevginize göre değil, içinde geçirdiğiniz güne göre bölün. Köy evi kalbinizde büyük yer tutabilir, ama ekranınızın parladığı oda Ankara’dadır. Önce orayı rahatlatın. Köy evine ise en çok ihtiyaç duyduğu şeyi alın: belki bir oluk, belki bir sineklik, belki yalnız yeni bir perde halkası.
+## Eşyayı taşımadan önce
+Ankara’da güneşten solan koltuk köy evine gönderilir, orada bu kez aylarca aynı pencerenin önünde kalır. Kimse çevirmediği için tek yanı açılır. Kapalı evde koltuğu duvara, perdeyi cama çekin. Örtü koyun. Bu üç küçük hareket, boş eve film yaptırmadan eşyayı korumanın en kolay yoludur.
+## Ortak miras
+Birden çok kişinin sahibi olduğu evde camı değiştirmek için hepsinin haberi olmalıdır. Fotoğrafı aile grubuna koyun, üç gün bekleyin. Cevap vermeyene ayrıca sorun. Küçük bir iş bile sorulmadan yapılınca büyüyebilir. Sorulduğunda ise çoğu kardeş “iyi düşünmüşsün” der ve masrafa kendiliğinden ortak olur.
+#### Not defteri kapının arkasında
+Her gelen tarihini ve gördüğü aksaklığı yazsın. Camın kenarı, sigorta, musluk, kilit. Bir yılın sonunda o defter evin sağlık karnesi olur ve ilk neyin onarılacağı tartışılmaz.
+# Çankırı için okunacak iki yazı
+Evde gece oturuyorsanız ve dışarıdan görünmek istemiyorsanız önce [mahremiyet cam filmi](mahremiyet-cam-filmi) yazısındaki gece bölümüne bakın. Cam filminin ne yaptığını, ne yapmadığını en baştan öğrenmek isterseniz [cam filmi nedir](cam-filmi-nedir) yazısı yeterli bir başlangıçtır. Her ikisini de Ankara dönüş yolunda değil, pencerenin karşısında otururken okuyun.
+Son kez haftalık haritanıza dönün. Boyadığınız saatlerin hiçbirinde cam sizi rahatsız etmiyorsa harita size güzel bir haber veriyordur: yapılacak bir iş yok. Tek bir işaret varsa onun camını ölçün. Birden çoksa en koyu boyadığınız günden başlayın. Böylece karar, hayatınızın gerçekten geçtiği saatlere dayanır.
+## Haritayı yenilemek
+Çocuklar büyür, işler değişir, emekli olan kişi artık hafta sonu değil bütün yazı köyde geçirir. Eski harita bir anda geçersiz kalır. Her yıl aynı ay yeni bir kâğıt alın ve saatleri yeniden boyayın. Geçen yıl boş duran salı günü bu yıl doluysa pencerenin işi de değişmiştir. O zaman daha önce elediğiniz seçeneklere bir kez daha bakmak gerekir. Karar değiştirmek hata değildir; evin size ayak uydurması için ona bakmayı sürdürdüğünüzü gösterir. Eski kâğıdı da atmayın, arkasına yılını yazıp yenisinin altına koyun.
+İki kâğıt arasındaki fark, yıl içinde neyin değiştiğini tek bakışta anlatır.
+# Çankırı’daki eviniz ya da işletmeniz için yazın
+Ne zaman orada olduğunuzu, camın neye baktığını ve ölçüsünü gönderin. Film mi, montaj da mı istediğinizi belirtin. İki şehirde eviniz varsa [kargo ile gönderim](kargo-ile-gonderim) sayfasından diğer ili de açıp bilgileri karşılaştırabilirsiniz.

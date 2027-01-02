@@ -8,16 +8,20 @@
 "2027-01-01"
 ],
 "adana-cam-filmi/": [
-"3d56be33ed262e9ce93d887b0d99e245",
+"7ffdb188ed815e3dc342c4cfb371c221",
 "2027-01-02"
 ],
 "afyonkarahisar-cam-filmi/": [
 "80c3276bf351335fa613f4eb168c3f03",
 "2027-01-02"
 ],
+"aksaray-cam-filmi/": [
+"be646d9fbc14ef019007ed8ab328d3b4",
+"2027-01-02"
+],
 "ankara-cam-filmi/": [
-"1e4d93a99d4fb99ddbeccee441b6cced",
-"2027-01-01"
+"162dc93017e6a1ce41d0810091649eae",
+"2027-01-02"
 ],
 "antalya-cam-filmi/": [
 "b2526f9565c4db3464e269f644cf2b9a",
@@ -108,7 +112,7 @@
 "2027-01-01"
 ],
 "bolu-cam-filmi/": [
-"9dd20f8ad1f3154a6d2365081d25fac9",
+"77c4d70994b2543f536c897802ce8361",
 "2027-01-02"
 ],
 "burdur-cam-filmi/": [
@@ -138,6 +142,10 @@
 "canakkale-cam-filmi/": [
 "394c22725a6af6692900a1ecd7f99abf",
 "2027-01-01"
+],
+"cankiri-cam-filmi/": [
+"508a85e7b2834f6bc024178b668f2a6e",
+"2027-01-02"
 ],
 "catalca-cam-filmi/": [
 "b6944bc1768122f1f7f6aa5808e40de1",
@@ -279,28 +287,44 @@
 "3c833b31de17a08afc6c885636e6c73a",
 "2027-01-02"
 ],
+"karaman-cam-filmi/": [
+"fb8ce27cfb715107fa9fc56c3bcb0bd4",
+"2027-01-02"
+],
 "kargo-ile-gonderim/": [
-"5cfc4317d6c6e3bc5bc2efb8628c8e52",
+"2773c1d01db174a219ca09cb790dd2bb",
 "2027-01-02"
 ],
 "kartal-cam-filmi/": [
 "3bbdbc54f854ed49835b72518881a557",
 "2027-01-01"
 ],
+"kastamonu-cam-filmi/": [
+"26b7d87d64b58645b71cda00092a51e5",
+"2027-01-02"
+],
 "kayseri-cam-filmi/": [
-"43cb3dfe22d125f2d492d13db2287b07",
-"2027-01-01"
+"272c560742c52c52819ec323429f57e7",
+"2027-01-02"
+],
+"kirikkale-cam-filmi/": [
+"505f34ad5f5238c25d6966acd09a562b",
+"2027-01-02"
 ],
 "kirklareli-cam-filmi/": [
 "d91f325f28746e5545f1f25acfe737d9",
 "2027-01-01"
+],
+"kirsehir-cam-filmi/": [
+"00267aa4ee9311b71ebf39339b48356f",
+"2027-01-02"
 ],
 "kocaeli-cam-filmi/": [
 "d8a85ddf6560822b2bafd10b0363259b",
 "2027-01-02"
 ],
 "konya-cam-filmi/": [
-"b06c08e834be707143b3c8c27eabe984",
+"1d4e4ad7c4d4d4f88540a174f76ed244",
 "2027-01-02"
 ],
 "kucukcekmece-cam-filmi/": [
@@ -340,11 +364,19 @@
 "2027-01-02"
 ],
 "mersin-cam-filmi/": [
-"e0640920b0e3bf6bff38543c8783fddb",
-"2027-01-01"
+"f3641cd58754a7d5c3f6c2a5488fb47d",
+"2027-01-02"
 ],
 "mugla-cam-filmi/": [
 "1d940a8d5b1f62db752789062fcf207f",
+"2027-01-02"
+],
+"nevsehir-cam-filmi/": [
+"0cf53ec0a02f600266fa8a7cc37fdcd8",
+"2027-01-02"
+],
+"nigde-cam-filmi/": [
+"643453f6a871dbb77c7264d6fb025b39",
 "2027-01-02"
 ],
 "ofis-cam-filmi/": [
@@ -372,8 +404,8 @@
 "2027-01-02"
 ],
 "samsun-cam-filmi/": [
-"5e93043661f612ac4dd629975353d217",
-"2027-01-01"
+"8c8e25787df352703e1544a5c0b49c1c",
+"2027-01-02"
 ],
 "sancaktepe-cam-filmi/": [
 "a73c19315559b140e00b82bef3089af0",
@@ -394,6 +426,10 @@
 "silivri-cam-filmi/": [
 "3b8aa51b7cff49876adb7c9e1bdb0798",
 "2027-01-01"
+],
+"sinop-cam-filmi/": [
+"c0d35fd9ee1d1f2f003a8f89699cb2d1",
+"2027-01-02"
 ],
 "sisli-cam-filmi/": [
 "22965494f69d640d3106e6d2c8f89ac9",
@@ -442,6 +478,10 @@
 "yalova-cam-filmi/": [
 "5c878f039b68c5a13310a9f3d0411d30",
 "2027-01-01"
+],
+"yozgat-cam-filmi/": [
+"fd9b279eb2ab856a9cf7d0b17b38b37c",
+"2027-01-02"
 ],
 "zeytinburnu-cam-filmi/": [
 "22231b084e638341c2b9219ff618a92a",
