@@ -1,0 +1,125 @@
+@Kilis|kilis|Güneydoğu Anadolu|modern-villa-bahce
+T Kilis Cam Filmi | Ev, Güneş Kontrol, Aynalı, Buzlu ve İş Yeri Filmi
+D Kilis cam filmi: ev, güneş kontrol, aynalı, buzlu ve iş yeri filmi. Merkez, Musabeyli, Elbeyli, Polateli için montaj ve kargo.
+H ev, güneş kontrol, aynalı, buzlu ve iş yeri filmi uygulaması
+L Merkezde avlulu ev, yeni mahallede güneşli daire, çarşıda tatlıcı. Camınızı yazın; filmi Kilis’e gönderelim ya da montajını yapalım.
+N Zeytin, üzüm bağı ve taş avlu|Ev, güneş kontrol
+K Gaziantep,Hatay
+C Yeni mahallede öğle güneşi|Sofra pencere önünde kalabilir.|gunes-kontrol
+C Dar sokakta karşılıklı ev|Gündüz geçen kişi odayı zor seçer.|aynali
+C Çarşıda tatlıcının imalatı|Tezgâh görünür, hamur odası görünmez.|isyeri
+C Avluya açılan banyo|Silueti örter, kemerli pencere aydınlık kalır.|buzlu
+? Kilis’te hangi ilçelere cam filmi gönderiyorsunuz?|Merkez, Musabeyli, Elbeyli ve Polateli ile bağlı köyler için gönderim bilgisi yazabilirsiniz.
+? Kilis’te montaj hizmeti var mı?|Evet, Kilis’te montaj hizmetimiz var. Avlulu evde kapı genişliğini, apartmanda katı ve camların güneş saatini paylaşmanız yeterlidir.
+? Kemerli pencereye film kesilebilir mi?|Kesilebilir, fakat dikdörtgen ölçü yetmez. Kemerin kalıbını kâğıda çıkarıp üst ve alt yönünü yazmanız gerekir.
+? Avluya bakan cama film gerekli midir?|Çoğu zaman hayır. Avluyu yalnız aile kullanıyorsa camı açık bırakıp sokağa ya da komşu dama bakan yeri değerlendirin.
+? Zeytinyağı şişesi olan vitrinde ne seçilmeli?|Yağı doğrudan güneşten uzaklaştırmak ilk adımdır. Vitrinde rengi bozmayan açık örnek denenmeli, ürünün görünmesi korunmalıdır.
+? Kilis’e kargo ücreti kime ait?|Gönderi ücretini alıcı öder. Sayfadaki film fiyatlarına kargo ve yerinde uygulama eklenmemiştir; montaj bilgisi ayrıca verilir.
+# Kilis’te ev sokağa sırtını, avluya yüzünü döner
+Eski Kilis evinin sokağa bakan duvarı sessizdir; küçük ve yüksek birkaç pencere, ağır bir kapı. Kapıdan girince taş avlu, kuyu, belki bir nar ağacı ve aydınlık odalar çıkar. Mahremiyet burada yüzyıllar önce planla çözülmüştür. Cam filmi, bu akıllı planın eksik kaldığı yeni yerlerde işe yarar.
+Yeni mahallede avlu yoktur, pencereler doğrudan caddeye ve karşı balkona açılır. Güneş öğlen mutfak masasına kadar yürür. Aynı aile eski evde hiç düşünmediği perdeyi yeni evde sabahtan indirir. Bu sayfada eskinin neyi doğru yaptığını hatırlayıp, yeni daireye ondan ne kadar taşınabileceğini konuşacağız.
+Çevrede zeytin sıraları, üzüm bağları ve kırmızı toprak uzanır. Şehir küçüktür; yürüyerek gidilen çarşıda katmer kokusu, zeytinyağı ve sabun aynı sokaktadır. Küçük yerde herkes birbirinin dükkânını bilir. Camı baştan sona kapatmak “acaba kapandı mı?” sorusunu doğurur. O yüzden burada ölçülü davranmanın ticari bir değeri de vardır.
+## Evinizin avlusu neresi?
+Apartmanda bile ailenin kendini en rahat hissettiği bir yer vardır: arka balkon, mutfak köşesi, koridorun ucu. Orası sizin avlunuzdur ve camı çoğu kez açık kalmalıdır. Sokağa bakan, kimsenin uzun oturmadığı oda ise eski evin dış duvarıdır. Filmi o duvara düşünün, avluya değil.
+! modern-villa-bahce|Bahçeli ev ve geniş camlar
+## Gölgenin saati
+Taş avluda sabah bir duvar, akşam öbür duvar gölge verir; büyükler sandalyeyi gölgeyle birlikte taşır. Yeni evde de bunu deneyin. Masayı sabah bir yere, öğlen başka yere koyun. Dolaşmak yorucu geliyorsa sabit bir çözüme ihtiyacınız vardır. Dolaşmak hoşunuza gidiyorsa film listesini kapatabilirsiniz.
+## Kırmızı toprağın ışığı
+Yaz başında sürülmüş bağ ve zeytinlik, öğle güneşini sıcak bir renkle yansıtır. Beyaz duvarınız hafif pembeye döner. Bunu leke ya da eski boya sanmayın. Renk kaydıran bir ürün bu sıcaklığı yeşile çevirebilir. Örneği beyaz duvara düşen ışıkla inceleyin; duvar hasta görünüyorsa o ton sizin için değildir.
+# Eski sokaklar, avlular ve taş evler
+## Dar sokakta yüksek pencere
+Atlı birinin bile göremeyeceği yüksekliğe konan pencere, bugün kamyonet kasasında duran kişiye açık olabilir. Yine de bunun yılda kaç kez olduğunu sayın. Zemin seviyesine sonradan açılan pencere ise her gün görünür. [Aynalı cam filmi](aynali-cam-filmi) orada gündüz konuşulabilir; tarihî cephede izin ve görünüş önce gelir.
+## Avluya açılan banyo
+Sonradan eklenen banyonun kapısı ve camı avluya bakar. Aile arasında bile biraz örtü istenir. [Buzlu cam filmi](buzlu-cam-filmi) gövde hizasını yumuşatabilir. Kemerli camda üst yayı açık bırakmak hem ışık verir hem taşın çizgisini gösterir. Kışın avludan geçip gelen soğuk için kapı altına ayrıca fitil gerekir.
+## Kabaltının altındaki dükkân
+Üstü örtülü geçitte güneş yoktur, gündüz bile serin bir karanlık durur. Camı koyulaştırmanın hiçbir anlamı olmaz. Vitrinin içine sıcak renkli bir lamba koyun. Dikiş makinesi, bakır ya da baharat o ışıkta seçilsin. Arka köşe dağınıksa bir perde yeter; taş kemerin altında en çok istenen şey görünmektir.
+#### Kemerin kâğıdı
+Ambalaj kâğıdını kemere bastırıp kenarını tırnağınızla işaretleyin, sonra düz yere serip kesin. Cama geri koyduğunuzda boşluk kalıyorsa ikinci bir kâğıt çıkarın; film bu kâğıda bakacaktır.
+## Konuk evi ve butik otel
+Misafir taş odaya girince telefonunu çıkarır, önce tavanı sonra pencereyi çeker. Parlak bir yüzey fotoğrafı bozar. Banyoda küçük bir mat bölüm kimsenin dikkatini çekmeden iş görür. Avluda kahvaltı edenler üst kat odasını görüyorsa tül boyunu uzatın. Eski evin sakin havası, bir odanın bütün modern eşyasından daha değerlidir.
+# Yeni mahalleler ve apartman daireleri
+## Öğle güneşi alan salon
+Yemek saatinde masaya vuran ışık tabakları parlatır, çocuk gözünü kapatıp yer. Perdeyi indirince lamba yakılır. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) bu ikisinin arasını arayanlar içindir. Açık bir örneği sofrada deneyin. Salatanın yeşili ve ayranın beyazı değişmiyorsa, çocuk da gözünü açıyorsa doğru yerdesiniz.
+## Karşı balkonla tanışmak
+Yeni taşınan iki aile birbirini önce camdan tanır. İlk bayram ziyaretinden sonra perdeler gevşer. Bu sosyal değişimi hesaba katıp ilk ay acele etmeyin. Sonra hâlâ rahatsız eden oda varsa yalnız onu yazın. Komşuluk ısındıkça salonun camı açılır, yatak odasının perdesi yerinde kalır; ikisi de doğrudur.
+## Damda uyunan yaz
+Bazı evlerde yazın dama yatak çıkar, oda yalnız eşya deposu olur. Orası için güneş ürünü almak boş odayı serinletmektir. Gündüz kullanılan odayı seçin. Damda komşudan görünmek istemiyorsanız cam değil hasır ya da bez paravan gerekir. Yıldızların altında uyumanın filmi yoktur, iyi ki de yoktur.
+! aynali-camli-apartman|Aynalı camlı apartman
+## Zemin kat ve çocuk sesi
+Sokakta top oynayan çocuklar camın önünde hem seyirci hem oyuncudur. Top cama gelecekse film değil, koruma ve uygun güvenlik camı sorulmalıdır. Gündüz içerinin görünmesi sizi huzursuz ediyorsa alt bölümü değerlendirin. Akşam çocuklar eve girdiğinde lamba yanar; perdeyi o saatin görevlisi olarak bırakın.
+# Çarşı: tatlıcı, zeytinyağı, sabun ve sofra
+## Cennet çamuru ve katmer
+Kadayıfın kavrulup fıstıkla buluştuğunu görmek müşteriyi içeri çeker. Usta ise hamur odasının dağınıklığını göstermek istemez. [İş yeri cam filmi](isyeri-cam-filmi) bu iki oda arasındaki bölmeye ayrılmalıdır. Şerbet buharı gelen camda önce havalandırma. Fıstığın yeşili vitrinde soluyorsa lambayı ve güneşi, sonra camı kontrol edin.
+## Zeytinyağı satan dükkân
+Cam şişede duran yağ ışıkta güzel görünür, fakat uzun süre güneşte kalması istenmez. Vitrine bir tane koyun, gerisini içeride koyu rafta tutun. Koyu filmle bütün cepheyi kapatmak yerine bu düzen yeter. Yeşil ile altın rengi arasındaki farkı gören müşteri erken hasadı size kendisi soracaktır.
+## Kilis tava ve kasap
+Öğle öncesi tepsiler fırına gider, kapı hiç kapanmaz. Kıyma çekilen yer çarşıdan görünüyorsa temizliği göstermek için açık, telaşı gizlemek için kısmen kapalı istenebilir. Alt bölümü örtüp ustanın yüzünü görünür bırakın. Sıcak tepsiyi taşıyan çırak cam kapıyı fark etsin; göz hizasına iki belirgin işaret koyun.
+## Danışmanlık ve çeviri bürosu
+Farklı dillerde evrak, kimlik ve fotoğraf aynı masaya gelir. Sırada bekleyenin gözü masaya ister istemez düşer. [Ofis cam filmi](ofis-cam-filmi) bekleme bölümüyle masa arasında değerlendirilebilir. Kapıya basit şekillerle yön koyun; okuma bilmeyen de nereye oturacağını anlasın. Görevlinin yüzü görünür kalırsa bekleyiş daha sakin geçer.
+# Musabeyli, Elbeyli ve Polateli
+## Musabeyli’de tepeler ve zeytin
+Dağınık köylerde en yakın komşu bir zeytin sırası ötede olabilir. Mahremiyet sorusu kasım ayında, toplama için onlarca kişi geldiğinde ortaya çıkar. O birkaç hafta için perde yeterlidir. Güneye bakan oda yazın gerçekten boşalıyorsa çardağı büyütün, sonra camı ölçün. Ağaçların gümüş yaprağı rüzgârda parlar; bırakın parlasın.
+## Elbeyli düzlüğünde ev
+Açık arazide toz, akşam rüzgârıyla yürür. Her gün silinen cam zamanla çizilir, çizik de güneşte parlar. Gözünüzü alan şey eski çizikler olabilir. Tırnağınızı gezdirin; takılıyorsa film bunu saklamaz, belirginleştirebilir. Yeni bir cam fiyatı ile film fiyatını yan yana sormak dürüst bir başlangıçtır.
+## Polateli ve Ravanda yolu
+Kale ziyaretçisi köyde durup su ister, evlerin önünden yürür. Günde üç kişi için pencere kapatılmaz. Yol üstünde köy ürünü satıyorsanız camınız tam tersine açık ve davetkâr olmalı. Pekmez kavanozunu güneşten içeri alın, boş bir kavanozu çiçekle vitrine koyun. Satılan şeyin korunması, süslenmesinden önce gelir.
+#### Bağ bozumunda yapışkan eller
+Üzüm suyu cama değdiğinde arı çağırır. Hasat süresince kapı camının yanına ıslak bir bez asın ve film işini pekmez kazanı söndükten sonraki haftaya bırakın.
+# Kilis’te film türünü plana göre seçmek
+## Kilis aynalı cam filmi uygulaması
+Sokak cephesi, karşı balkon ve gündüz kullanılan büro için düşünülür; avlu tarafına çoğunlukla gerekmez. Dar sokakta yansıma karşı duvarı aydınlatabilir, komşuya sorun. Taş cephede görünüşü değiştirebileceği için izin gerekebilir. Akşam lamba yandığında eski evin yaptığını yapın: kepengi ya da perdeyi kapatın.
+## Kilis buzlu cam filmi uygulaması
+Avlu banyosu, imalat bölmesi, büro ve otel odası için değerlendirilir. Kemerli camda kâğıt kalıp hazırlayın. Üst yayı boş bırakmak pencerenin güzelliğini korur. Şerbet, yağ ya da duş buharı alan yüzeyde temizliği ve kurumayı ürün kadar ciddiye alın. Arkadaki lamba silueti büyütüyorsa onu yana çekin.
+## Kilis güneş kontrol cam filmi uygulaması
+Öğle sofrası, batı odası ve ekran kullanılan büro için açık ve orta tonlar karşılaştırılır. Kabaltı altındaki ya da avluya bakan gölgeli camda gereksizdir. Dış kepenk çalışıyorsa önce onu kullanın; eskiler bunu boşuna yapmadı. Çift cam bilgisini yazın ve kışın alçak güneşini ne kadar sevdiğinizi de ekleyin.
+## Kilis kumlama cam filmi uygulaması
+Tek zeytin dalı, üzüm salkımı, kemer çizgisi ya da dükkân adı [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Salkımda on iki tane yeter, otuz tanesi bulut gibi görünür. Zeytin dalını yazının üstüne değil yanına alın. Küçük şehirde herkes sizi tanır; yine de açılış saatini okunur yazmak incelik sayılır.
+# Evde avlu ile sokak arasında odalar
+## Salon
+Misafir odası çoğu evde sokağa bakar ve haftada bir açılır. Ailenin oturduğu yer arkadadır. [Ev cam filmi](ev-cam-filmi) için ölçü alırken önce hangisinde yaşadığınızı düşünün. Misafirin iki saati için bütün bütçeyi harcamak, her gün oturulan odanın güneşini unutturur. Gümüş şekerlik parlıyorsa yerini değiştirmek ücretsizdir.
+## Mutfak
+Oruk kızarırken, lebeniye karışırken pencere yağ ve buharla kaplanır. Camın önündeki ispirto kokulu temizlik her gün tekrarlanıyorsa filmli yüzey çabuk yorulur. Aspiratörü yaklaştırın. Karşıdan görünen bölüm yalnız tezgâhsa iki karışlık alt parça deneyin. Maydanozun yeşili örnekle değişmemeli; yemek gözle de yapılır.
+## Yatak odası
+Kalın duvarlı eski odada sabah geç anlaşılır, yeni dairede beşte başlar. Yeni eve eski kepengi takamazsınız ama aynı karanlığı geniş bir perdeyle kurarsınız. Mahremiyet ayrı satırdır. Dama çıkan komşu odanızı yukarıdan görüyorsa bölümü üstten düşünün. Yaz geceleri pencere açık yatılıyorsa sineklik listenin başında olsun.
+## Banyo
+Zeytinyağlı sabunun köpüğü camda mat bir iz bırakır; bazıları bunu doğal buzlu cam sanır. Önce bir kez iyice yıkayın. Altından tertemiz ve şeffaf bir cam çıkarsa mahremiyet kararını o zaman verin. Avluya bakan küçük pencere kışın donmuyorsa ve fan çalışıyorsa ürün için uygun bir yüzeyiniz var demektir.
+# Uygulama ve montaj günü
+## Taş evde
+Duvarın sıvası dökülüyorsa cam silindikten sonra bile toz yağar. Çerçevenin çevresini önceden süpürün, nemli bir bezle yatıştırın. Kemer kalıbını filmle birlikte cama tutup son kez karşılaştırın. Avluda çocuk, kedi ve güvercin varsa kapıyı kapatın. Misafirperverliği çaya ayırın; kesim masasının üstüne tepsi koymayın.
+- Evin avlusu sayılan cam açık bırakıldı
+- Kemerin kâğıt kalıbı denendi
+- Gölgenin gün boyu yeri izlendi
+- Yağ ve şerbet izi temizlendi
+- Tarihî cephe için izin soruldu
+## Apartmanda ve çarşıda
+Öğle güneşi gelmeden bitirmek için sabah başlayın. Tatlıcıda son tepsi satılınca, kasapta temizlik bitince çalışın. Zemin katta çocuklara haber verin, top o gün başka sokakta oynansın. İşten sonra dükkâna karşı kaldırımdan bakın. Tanıdık biri geçerken başıyla selam verdiyse, açık olduğunuz anlaşılıyor demektir.
+# Kilis için üç kurgu sahne
+Yaşanmış olay ya da müşteri yorumu değildir. Evin planını okumayı kolaylaştırmak için yazıldılar.
+## Gümüş şekerlik
+Ev sahibi misafir odasında göz alan ışıktan yakınıp iki büyük cam için ölçü alıyor. Torunu şekerliği kaldırınca tavandaki parlak leke de gidiyor. Ailenin her gün oturduğu arka odada ise kimse şekerliğe benzer bir şey bulamıyor; orada güneş gerçekten masaya vuruyor. Ölçü kâğıdının üstündeki oda adı değişiyor.
+## Kapandı sanılan tatlıcı
+Usta bütün vitrini kaplatınca komşu esnaf geçmiş olsuna geliyor. Dükkânın açık olduğunu anlatmak için kapıya sandalye koyuyor. Sonunda vitrin açılıyor, yalnız hamur odasının camı örtülüyor. Ertesi sabah ilk tepsi çıkarken aynı komşu bu kez elinde tabakla bekliyor ve camda kendini değil katmeri görüyor.
+## Kemerin boşluğu
+Genç çift avludaki banyonun kemerli camını baştan başa mat istiyor. Kâğıt kalıbı çıkaran teyze üst yayı eliyle kapatıp açıyor, içerideki taşın rengi her açılışta geri geliyor. Yay boş bırakılıyor. Gövde hizası örtülü kalıyor. Çift o küçük yarım daireden sabah güneşinin duvara düşmesini beklemeyi alışkanlık ediniyor.
+# Toprak, yağ ve sabun izine bakım
+Kırmızı toprak ıslanınca çamur, kuruyunca zımpara gibidir; önce duru suyla indirin. Zeytinyağı izi için bir damla sabun yeter, ardından iyice durulayın. Şerbet yapıştıysa ılık bezi bekletin, kazımayın. Filmli yüzde sert fırça kullanmayın. Her iz farklıdır ama hepsi aynı gün silindiğinde kolay çıkar.
+Bağ bozumundan sonra evi bir kez gölgenin peşinden dolaşın. Yazın işe yarayan perde hâlâ gerekli mi? Kenarı kalkan, rengi dönen ya da çizilen yer var mı? Avlunuz saydığınız cam hâlâ açık ve seviliyorsa evin merkezi yerindedir. Gerisi küçük ayarlardır ve acele istemez.
+# Kilis siparişi için ölçü, fiyat ve kargo
+## Ölçü
+“Sokak” ya da “avlu” diye başlayın, sonra en, boy ve adet yazın. [Metraj hesaplama](#metraj) kemeri dikdörtgen sayar; kalıbın fotoğrafını ayrıca gönderin. Derin taş pencerede metreyi cama dayayın, duvara değil. Yeni dairede güneşin geldiği kanadı işaretleyin ki diğeri boşuna hesaba girmesin.
+## Fiyat
+Tablo filmi gösterir, kargo alıcıya aittir, montaj işin yerine ve ölçüsüne göre ayrıca söylenir. Misafir odasını listeden çıkarmak çoğu evde bütçeyi yarıya indirir. Kemerli kesimde fire biraz artabilir; bunu baştan bilmek hesap sonunda şaşırtmaz. Tek bir doğru cam, iki süslü camdan daha çok işinize yarar.
+## Gönderim
+Dar sokakta aracın giremediği yeri yazın, çarşıdaki bir dükkânı teslim noktası yapın. Kutuyu sıcak taşın üstünde bekletmeyin; kabaltının serinliği ya da kuru bir oda daha iyidir. Köye gidecekse zeytin kasalarının altına koymayın. Açınca kemer parçasını önce kâğıt kalıpla karşılaştırın, sonra ruloyu yeniden gevşekçe sarın.
+! gunesli-cam-cepheli-bina|Güneşli cam cepheli bina
+# Kilis’te okul, yurt ve ortak alanlar
+## Avlulu okul
+Teneffüste çocuklar gölgenin olduğu duvara dizilir; ders başladığında güneş o duvarın arkasındaki sınıfa geçer. Ağaç dikmek geleceğe, stor bugüne yatırımdır. Sıcak kalan iki sınıf için film konuşulabilir. Öğretmen avluyu görmeye devam etmeli, çocuk da teneffüs zilini beklerken dışarıdaki ağacın büyüdüğünü izleyebilmelidir.
+## Öğrenci evi
+Üniversiteye gelen öğrenci eski bir evin tek odasını tutar; kalın duvar sayesinde yazı rahat geçirir. Kapının yanındaki camdan avluyu paylaşan diğer kiracılar görünür. Ev sahibinden izin alıp kısa bir bölüm düşünmek mümkündür. Kasnağa gerilmiş bir bez de aynı işi görür ve mezuniyette katlanıp çantaya girer.
+# Kilis için iki yazı ve avludaki son soru
+Sokak camınızda akşamı merak ediyorsanız [mahremiyet cam filmi](mahremiyet-cam-filmi) yazısında perde ile filmin iş bölümünü bulursunuz. Çarşıda dükkânınız varsa [dükkân cam kaplama](dukkan-cam-kaplama) yazısını, kapandı sanılmak istemeyen tatlıcıyı düşünerek okuyun.
+## Sandalyeyi nereye koyardınız?
+Hiç film, perde ya da klima olmasa evinizde nerede otururdunuz? Cevap hemen geldiyse orası zaten güzeldir. Oraya ulaşmanızı engelleyen tek bir cam varsa adını yazın. Kilis’in eski ustaları da evi kurarken önce oturulacak gölgeyi, sonra pencereyi düşünmüştü; aynı sırayı izlemek bugün de işe yarar.
+# Kilis’te sokağa bakan hangi cam sizi düşündürüyor?
+Camın yerini, ölçüsünü ve gölge saatini fotoğrafla gönderin. Filmi adresinize yollayabilir ya da yerinde takabiliriz. Gaziantep’te iş yeriniz, başka ilde eviniz varsa [kargo ile gönderim](kargo-ile-gonderim) sayfasından oranın yazısına da bakabilirsiniz.

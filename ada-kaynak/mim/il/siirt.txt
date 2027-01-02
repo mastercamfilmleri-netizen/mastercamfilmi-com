@@ -1,0 +1,139 @@
+@Siirt|siirt|Güneydoğu Anadolu|gokyuzu-yansitan-bina
+T Siirt Cam Filmi | Ev, Güneş Kontrol, Aynalı, Buzlu ve İş Yeri Filmi
+D Siirt cam filmi: ev, güneş kontrol, aynalı, buzlu ve iş yeri filmi. Merkez, Kurtalan, Tillo, Pervari, Baykan için montaj ve kargo.
+H ev, güneş kontrol, aynalı, buzlu ve iş yeri filmi uygulaması
+L Merkezde güneşli daire, Kurtalan’da yol bürosu, Tillo’da konukevi. Camınızı yazın; filmi Siirt’e gönderelim ya da montajını yapalım.
+N Cas evler, fıstık ve ışık|Güneş kontrol, ev
+K Şırnak,Batman,Bitlis,Van
+C Yeni mahallede batı salonu|İkindi güneşi yumuşar, koltuk pencere önünde kalır.|gunes-kontrol
+C Çarşıda battaniye dükkânı|Depo saklanır, doku vitrinde görünür.|isyeri
+C Yakın bloklarda oturma odası|Gündüz karşıdan zor seçilir.|aynali
+C Tillo’da konuk banyosu|Mat bölüm ile ışık birlikte kalır.|buzlu
+? Siirt’te hangi ilçelere gönderim yapıyorsunuz?|Merkez, Kurtalan, Tillo, Baykan, Pervari, Eruh ve Şirvan için ölçü ve teslim bilgisi yazabilirsiniz.
+? Siirt’te montaj hizmeti var mı?|Evet, Siirt’te montaj hizmetimiz var. İlçeyi, kat durumunu ve yazın camın güneş aldığı saati yazarak uygun günü planlayabiliriz.
+? Tiftik battaniyenin solmasını cam filmi durdurur mu?|Tamamen durduracağını söylemek doğru olmaz. Işığı ve UV’yi azaltan uygun ürün yanında battaniyenin yerini de düzenli değiştirmek gerekir.
+? Cas evin küçük penceresine ne yakışır?|Önce yapının korunma durumu ve camın ölçüsü görülmelidir. Çoğu kez perde ya da çok küçük mat bölüm, cepheyi değiştirmeyen sade bir çözümdür.
+? Fıstık kurutulan balkona film yapılabilir mi?|Kurutmada güneş ve hava istiyorsanız filmli panel bunu değiştirebilir. Mevsim bittikten sonra yalnız rahatsız eden paneli değerlendirin.
+? Dükkânın adı ile vitrin filmi aynı anda yapılır mı?|Düzen uygunsa birlikte planlanabilir. Ürünü gösteren açık bölüm, ad, kapı kolu ve depo kısmı önceden kâğıt üzerinde ayrılmalıdır.
+# Siirt’te beyaz duvar camdan önce konuşur
+Siirt’in eski cas evleri kalındır, beyazdır ve yukarı doğru biraz daralır. Küçük pencereler gündüzün sertliğini içeri azar azar alır. Yeni mahallelerde ise cam büyür, duvar incelir; aynı güneş bu kez koltuğun yarısını götürür. Eskinin ne yaptığını anlamadan yeni camın bütün sorununu filmin çözmesini beklemek kolay bir yanılgıdır.
+Fıstık toplandığında balkonlar, çarşıda battaniyeler ve mutfaklarda perde pilavı aynı kentin başka renkleridir. Biri gün ışığı ister, biri fazla güneşten saklanır, biri de buharın çıkacağı pencereyi. Cam filmi bu işlerin hepsine aynı ürünle uymaz. Önce hangi rengin gün ışığında kalması gerektiğini bulmak, doğru sorunun yarısıdır.
+Veysel Karani yolundan gelen konuk, Pervari’deki arıcı, Kurtalan’da treni bekleyen yolcu ve merkezdeki öğrenci farklı camların önünde durur. Bu sayfada onların durduğu yerlere bakıyoruz. Küçük kalın pencereden geniş yeni salona geçerken sorularımız da değişecek. Bazı cevaplarda hiç ürün olmayabilir; beyaz duvar yıllardır bunu bize gösteriyor.
+## Beyaz kâğıtla deneme
+Bir beyaz kâğıdı duvara, diğerini masaya koyun. Öğlen hangisi sarı, hangisi çok parlak? Masadaki fazla parlıyorsa kâğıdı kaldırdığınız anda ne olduğuna bakın. Bazen göz alan şey pencereden değil, parlak yüzeyden döner. Masayı mat örtüyle kaplayıp aynı öğleyi bekleyin; belki filmsiz bir öğleden sonra kazanacaksınız.
+! gokyuzu-yansitan-bina|Gökyüzünü yansıtan cam cephe
+## Kalın ve ince duvar
+Cas evin küçük camında güneş saatini saymak birkaç dakika sürer. Yeni dairede ise güneş salonu sabahla akşam arasında dolaşır. Aynı koyu örneği eskisine götürürseniz içerisi erken akşam olur. Tersini yapıp yeni salonda küçük bir perdeyle bütün sorunu kapatmaya çalışmak da yetersiz kalabilir. Evin yaşını değil, ışığın yolunu ölçün.
+## Öğlen sessizliği
+Yazın sokak boşalır, dükkân kepengi biraz iner, evde herkes gölge arar. Aynı öğlende komşunun camı parlıyorsa sizin salonunuz da onun gözünü alıyor olabilir. Koyu ya da aynalı seçmeden karşıya bakın. Biri rahat ederken diğerinin sandalyesini kapıya çekmesi gerekiyorsa iki evin güneşini birlikte konuşmanın zamanı gelmiştir.
+# Merkezde eski sokak, yeni daire ve çarşı
+## Cas evlere bakan mahalle
+Tarihî duvarın önünde çizilmiş gibi duran gölgeyi bozmamak gerekir. Koruma kararı varsa pencereye ne yapılabileceğini ilgili yere sorun. Kısa perde yakışıyorsa daha ağır bir ürün aramayın. Yeni ekin sokağa bakan camı ise başka ölçü taşıyabilir. Eski sokakta alınan film kararı, yapı kadar yoldan geçenin gözünü de düşünmelidir.
+## Batıdaki oturma odası
+Öğleden sonra halının fıstık yeşili solmaya başladığında perdeler de iner. Yeşili kurtarırken bütün odayı gri yapmayın. Halıyı bir ay başka yere alın, sonra [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneğini onun önünde izleyin. Renkler akşam ışığında hâlâ ayrılıyorsa daha açık bir seçim de işinizi görebilir.
+## Yakın iki apartman
+Karşıdaki evin yazı masasıyla sizin sofranız aynı hizadaysa gündüz iki aile aynı anda perdeyi çeker. [Aynalı cam filmi](aynali-cam-filmi) bir tarafta yardımcı olabilir. Akşam ışığı, açık kanadı ve yansımanın öbür eve vereceği payı konuşun. Komşunuza söylemeden onun duvarını parlatmak, iyi niyetli bir işi gereksiz bir sıkıntıya çevirebilir.
+#### Gün ışığındaki fıstık rengi
+Yeşile yakın bir halının üstüne avuç dolusu fıstık koyun. Camın arkasında yeşil kararıp kahveye dönüyorsa örnek, sofradaki gerçek rengi de değiştiriyordur.
+## Tiftik dokuyan ve satan dükkân
+Parmakla dokununca yumuşak gelen battaniye, camdan da dokusunu göstermek ister. Arka taraftaki boyalı paketler görünüyorsa [iş yeri cam filmi](isyeri-cam-filmi) depo camında olsun. Vitrine koyacağınız numuneyi güneşin düştüğü saatte değiştirin. Müşteri dokumayı görünce kapıyı itmeli, elindeki örneğin hangi renk olduğunu sormak zorunda kalmamalıdır.
+# Büro, sağlık alanı ve eğitim
+## Dört iş yapan küçük ofis
+Bir kişi telefonda fıstık satar, diğeri sigorta yazar, üçüncüsü plan çizer. Aynı masadaki dört kâğıttan hangisinin gizli olduğuna bakın. [Ofis cam filmi](ofis-cam-filmi) bu kâğıdın görüldüğü bölümde düşünülmeli. Küçük mekânda tamamen mat duvar, ortaklaşa çalışan insanları birbirinden koparabilir. Kısa bölüm hem sohbeti hem belgeleri dengeler.
+## Hasta bekleyen koridor
+Uzak ilçeden gelen yaşlı kişi kapı açıldıkça içeri bakmak ister; doktorun meşgul olup olmadığını başka türlü bilemez. Hazırlanma bölümünde [buzlu cam filmi](buzlu-cam-filmi) düşünülürken kapının dışına “doktor içeride” gibi bilgi yazmak da yardımcı olabilir. Mahremiyet, hastayı belirsiz bir bekleyişte yalnız bırakmak anlamına gelmesin.
+## Öğrencinin iki masası
+Yerleşkede birinci masa pencere önünde, ikinci masa yatak ucundadır. Öğrenci güneşte ikinciye kaçar, akşam geri döner. Birinci masayı hiç kullanmıyorsa cam konusunu düşünün. İki masa arasında dolaşıyorsa zamana göre iki sandalye daha kolaydır. Arkadaşına göre değil, kendi defterinin okunabildiği saatlere göre karar vermesi en doğru dersin kendisidir.
+# Kurtalan, tren yolu ve yol üstü işler
+## Son istasyonda bekleyen cam
+Trenin gelişini izleyen çay ocağı ve otel, müşterinin “açık mı?” diye düşündüğü küçük andan yaşar. Ön camda koyuluk bu anı kaçırabilir. İçeriyi görünür tutup arka odanın bavulları için ayrı bölüm düşünün. Yolcu indiğinde nereye yürüyeceğini gösteren ışık, yazıdan ve süslü camdan daha önce gelir.
+## Nakliye ve fıstık bürosu
+Hasatta kamyonlar arka arkaya gelir, teraziye bakan pencerenin önü kalabalıklaşır. Kamyon listesini camdan bir adım uzak tutun. Kantar görevlisi ile muhasebe aynı ekrana bakıyorsa ekranı çevirin. Parlama yalnız hasat öğleninde sürüyorsa geçici stor olabilir. Yıl boyu geliyorsa tek pencere örneğini kış sabahında da yanınıza alın.
+## Yol kıyısındaki ev
+Gece araç farı duvarı gezip gider, gündüz dağ ve toprak parlar. İkisi için tek film seçmeyin. Gece perdeyi kenarlardan büyütün, gündüz ışığın vurduğu saati yazın. Tabanı titreten araç sesi için cam filmi alınmaz. Doğrama ve fitille ilgilenmek, renkten sonra değil renkten önce yapılan işin adıdır.
+! gunesli-bina-pencereleri|Güneşli bina pencereleri
+# Tillo, Aydınlar ve ziyaret konukları
+## Işık hadisesini izlerken
+Ekinoks günlerinde ışığın özel yolunu görmek isteyen konuk pencerenin yerini önemser. O odaya koyu bir bölüm koyup günün amacını bozmayın. Yılda iki gün için değil, diğer geceler için banyo ve giyinme camını değerlendirin. İnsan uzaktan bir ışık görmek için geldiyse sizin camınızın ışığını gereksizce kesmemesi beklenir.
+## Küçük konukevi ve ziyaret otobüsü
+Kısa aralıklarla gelen misafirler girişte bavulu bırakır, pencereye yaklaşıp beklenen otobüsü arar. Girişi açık, banyo bölmesini ayrı planlayın. Çay odasında yansıyan ışık varsa masayı çevirip bir grup konuğa sorun. Aynı evde bir pencere birilerini karşılar, diğeri onların yalnız kalmasını sağlar; ikisini yer değiştirmek gerekmez.
+## Baykan yolunda misafir
+Ziyaretin kalabalık olduğu gün bir odaya çok kişi girer, camda sürekli insan vardır. Bayram geçince aynı pencere gün boyu kimseyi görmez. Yılın hangi gününe göre karar verdiğinizi yazın. Kalıcı bölüm mü, kalın ama kaldırılabilen kumaş mı? Takvimi görünce kararı ustaya bırakmadan kendi evinizde verebilirsiniz.
+# Pervari, Eruh ve Şirvan
+## Pervari’de bal ve kovan
+Arı gece kovana döndüğünde bal evi daha sakin olur. Gündüz kovanın rengini ve arının kalabalığını gördüğünüz pencereyi açık tutun. Kutuların durduğu arka cam yol hizasındaysa ayrı değerlendirin. Uygulama yapılan hafta süzme yapmayın; küçük mum damlası bile filmin başlangıç kenarında saklanıp sonradan bütün işi karıştırabilir.
+## Eruh’ta yamaç ve geniş görüş
+Karşı dağ çok uzaktaysa içerideki kişiyi seçemez. Yola bakan birinci kat ise seçebilir. “Her taraf açık” diyerek bütün eve aynı ürün yapılmamalıdır. Çocuğun kapıda servisi beklediği camı açık bırakın. Güneşli ikindide oda terk ediliyorsa o zaman yalnız o iki kanada açık örnekle bakmak yeterli olabilir.
+## Şirvan’da rüzgârlı gün
+Yüksek köyde pencere gece açık bırakılıyorsa dışarıdaki tarla kokusu kapalı cam filminden daha serin görünebilir. Mahremiyet gerekiyorsa kumaşın altı ağır, üstü hava alan biçimde olsun. Gündüz oturulan yerin karşısı açık tarlaysa boş yere mat bölüm ödemeyin. Önce kaç kişinin geçtiğini öğrenin, sonra pencereye ad koyun.
+#### Gömlek kadar yumuşak bir bez
+Tiftik yününü camın önünde saklamayın. Bakım için ise yumuşak, lif bırakmayan ve yalnız cama ayrılmış başka bir bez kullanın. İkisini yıkama gününde de karıştırmayın.
+# Siirt’te hangi film hangi ihtiyaca yakındır?
+## Siirt aynalı cam filmi uygulaması
+Karşı oturma odası, yola bakan gündüz masası ve açık duran büro için düşünülür. Güneş tam karşı evde parlıyorsa öneri bir kez daha gözden geçirilmelidir. Gece iç lambayla etkisi aynı değildir. Tarihî sokağın yüzüne yansıma vermek istemiyorsanız arka camı seçin ya da başka türlü mahremiyet kurun.
+## Siirt buzlu cam filmi uygulaması
+Tillo konuk banyosu, sağlık odası, öğretmen görüşmesi ve kapı bölmesi için değerlendirilir. Cas evde cepheyi değiştirmeyen iç bölüm daha uygundur. Lambayı arkaya değil, yüzü doğal gösterecek yere koyun. Gövde bölümü kapandığında kapıdaki kişi içeride sizin olduğunuzu hâlâ anlıyorsa denge sağlanabilir.
+## Siirt güneş kontrol cam filmi uygulaması
+Yeni salon, Kurtalan’daki ekran işi ve sıcak ikindi için açık veya orta ton karşılaştırılabilir. Fıstık yeşili, battaniyenin gerçek dokusu ve akşamki halinizle aynı örneği deneyin. Dış gölge, çatı ve çift cam bilgisini baştan söyleyin. Kalın taş duvarın içindeki küçük pencere için çoğu zaman bu üründen başlamayın.
+## Siirt kumlama cam filmi uygulaması
+Büro adı, sade cas kemeri, battaniye ipi ya da fıstık yaprağı [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Küçük camda yaprakların hepsi bir lekeye dönüşebilir; tek yaprak yeter. Yazıyı beyaz zeminin önünde değil, gerçek kapının gölgesinde okuyun. Battaniyenin desenini satarken camın deseni ondan rol çalmamalıdır.
+# Evde kalın ve ince ışığı ayırmak
+## Salon
+Geniş pencere öğlen, küçük pencere ikindi konuşabilir. Koltuk bu iki sesin arasında kalıyorsa onu kaydırın. [Ev cam filmi](ev-cam-filmi) yalnız geniş camda düşünülürse küçük pencerenin huzuru kalır. Evin en yaşlı üyesinden koltuğa oturmasını isteyin; ayağa kalkmadan ışığı nasıl tarif ettiğini dinleyin, sonra renk seçin.
+## Mutfak
+Perde pilavını kapatan hamur, camdan izlenince daha iştah açıcı görünür ama pişirirken buharı siz çekersiniz. Aspiratörün önü kapalıysa önce onu çalıştırın. Karşı mutfak tezgâhı görüyorsa kısa mat bölüm düşünün. Pilavın üstündeki badem görünmeyecek kadar ışık kesen bir ürün, gündelik sofradan bir güzellik eksiltmiş olur.
+## Yatak odası
+Cas evde sabah ince bir çizgi halinde içeri girer, yeni yatakta geniş bir yüzeye düşer. Perdeyi kalınlaştırmak yazın kolay olabilir. Kışın aynı kumaş bütün odayı geç uyandırır. Uyku ve mahremiyeti iki ayrı kutuya yazın. Dışarıdan bakılan yatak yoksa cam filmini ikinci kutudan çıkarmanız içinizi rahatlatabilir.
+## Banyo
+Az pencereli eski evde mat bir yüzey, karanlık banyoyu büsbütün sessizleştirir. Üstten gün ışığı bırakın. Yeni binada aynalı ve parlak fayans silueti büyütebilir; lambayı başka yere alın. Nem çıkmıyorsa önce cihazı onarın. Yatak odasıyla ortak camlı bölmede kullanıcıların boyunu ayrı ayrı bulup çizgiyi küçük kâğıtla deneyin.
+# Montaj için Siirt’e göre hazırlık
+## Güneş ve çarşı saatini ayırın
+Yeni dairede kahvaltıdan önce, çarşıda kepenkler inmeden önce başlayacak iş vardır. Dokumayı kaldırın, tozu alın, ürünü gölgede bekletin. Fıstık balkonundaki kasaları içeri taşıyın. Kurtalan’a giderken tren ve yol saatini değil, camınızın güneşsiz saatini öğrenin. İyi başlangıç, filmin ucunu açmadan önce yapılır.
+- Cas ve yeni evin camı ayrı yazıldı
+- Fıstık ve battaniye güneşli camdan çekildi
+- Karşı komşunun parlaması konuşuldu
+- Ziyaret için açık pencere bırakıldı
+- Öğlen sıcağı uygulama dışı bırakıldı
+## Teslimden sonraki sabah
+Fıstık balkonu geri açılınca kenarda taze toz bırakmayın. Battaniyeyi cama sürterek yerine koymayın. Çarşıda ilk müşteri hangi dokuyu gördü, evde kim ışığa gözünü kırptı? İki gözün verdiği cevap birlikte yazılsın. Bir köşe kalkarsa üstünü bantlamadan uzmana sorun; erken yapılan düzeltme daha küçük kalır.
+# Siirt için üç kurgulanmış pencere
+Burada adı geçen insanlar ve olaylar gerçek değildir. Ürün sonucu diye kullanılamaz.
+## Eski duvarın nasihati
+Torun yeni salona cas evin küçük penceresindeki huzuru getirmek için bütün camı karartmayı düşünüyor. Dedesi eski odayı gösteriyor; kalın duvar, kısa pencere ve akşam lambasını sırayla anlatıyor. Torun büyük camın iki kenarına perde ekliyor, kalan güneş için açık örnek ayırıyor. Aynı huzuru başka yolla kurabileceğini ilk kez görüyor.
+## Camdan kalkan battaniye
+Battaniye satan dükkân vitrine buzlu film istiyor, gelen kişi dokumayı dışarıdan göremediğini söylüyor. Esas karışıklık arka depodaymış. Film oraya alınınca vitrinde tek battaniye kalıyor. Müşteri iki adım geri çekilip ona bakıyor, sonra içeri giriyor. Dükkâncı “bir battaniye” derken elindeki onuncuyu uzatıyor.
+## Tillo’daki çizgi
+Ekinoks sabahını izlemeye gelen çocuk pencerenin yanında duruyor. Evin sahibi o pencereye kalın film düşünüyordu. Çocuk ışığın gittiği yeri gösterince herkes susuyor. Öğleden sonra banyo camı için ölçü alınıyor, o ışığın girdiği yer listeye hiç yazılmıyor. Çocuk ertesi yıl yeniden geldiğinde pencereyi aynı şekilde buluyor.
+# Yaz tozu, fıstık yağı ve yün lifinin bakımı
+Fıstığın yağlı izi silinirken camı lekeye bulamayın; önce kabukları toplayın. Battaniye lifleri aynı bezde kalınca görünür çizik değil, geçmeyen bir bulanıklık sanılabilir. Temiz su ve uygun bezi ayrı tutun. Öğle sıcağında hızlı kuruyan damla için yeniden ovalamak yerine gölgeyi bekleyin. Her malzemeyi kendi günüyle temizleyin.
+Kışın küçük pencere yeniden kıymetlenir, geniş pencerede yazın bıraktığınız perde açılır. Filmli kenarlar sağlam ve görünür mü, bakın. Yerinden kalkan tek bölümün altına yeni ürün koymayın. Eskisinin ne olduğunu öğrenin. Fıstık toplama dönemi başlamadan yapacağınız bu sakin tur, yaz telaşından daha düzgün bilgi verir.
+# Siirt için ölçü, fiyat ve kargo
+## Ölçü
+Cas pencere ile yeni pencereyi aynı satıra toplamadan en, boy ve yönlerini yazın. [Metraj hesaplama](#metraj) iki ayrı liste için iki kez kullanılabilir. Fıstık balkonunda açılan paneli bırakın. Konukevinde ışık çizgisinin girdiği yeri fotoğrafta işaretleyin; aynı açı kesimde yanlışlıkla mat yapılırsa oda başka bir gün yaşar.
+## Fiyat
+Tablodaki film bedeline kargo katılmaz, onu alıcı öder; montaj da ayrı bir görüşmedir. Üç penceredeki ihtiyaç aslında battaniyeyi yer değiştirerek azalıyorsa önce bunu yapın. Kalan küçük metraj, doğru seçilmiş tek bölümü karşılayabilir. Fiyatın sizi, zaten açık kalması gereken pencereye yönlendirmesine izin vermeyin.
+## Gönderim
+Merkezde çarşıda oturuyorsanız paketi battaniye liflerinin arasına koydurmayın. Pervari’ye ulaşmadan önce alacak kişiyi, Kurtalan’da ise tren yoluna yakın adres tarifini belirtin. Film güneşte bekleyen araçta kalmasın. Serin odada kenarı açıldığında fıstık tozuna değmeyeceğiniz temiz bir masa hazır olsun.
+! magaza-vitrini|Mağaza vitrini
+# Siirt için okunacak iki kısa yol
+Battaniyeniz ya da halınız güneşte kalıyorsa [eşyalar neden solar](esyalar-neden-solar) yazısını onların yerini değiştirdikten sonra okuyun. Tarihî sokakta hangi görünüşün kaldığını merak ediyorsanız [cam filmi nedir](cam-filmi-nedir) yazısı, ürünün dış cepheyi nasıl değiştirebileceğini daha sakin düşünmenize yardım eder.
+## Bir halıyı yerinden kaldırın
+Güneşli odadan halıyı kaldırın, üç gün bakmadan başka yere koyun. Dördüncü gün evde onu en çok özleyen kişi sizi hangi köşeye götürüyor? Oraya pencereyle birlikte bakın. Halı duvarda güzel ve camda bulanık görünüyorsa başka ton; duvarda da bulanıksa başka bir temizlik gerekebilir.
+## Çarşıya dönüp cama bakın
+Vitrinin önünden geçerken bir saniyelik hislerinizi yazın: açık mı, sessiz mi, ürün gerçekten seçiliyor mu? Ertesi gün aynı yere giderken kararınızı cebinizde tutun. Cam için değiştirilecek tek yer hâlâ depo kapısıysa bütün vitrine yeni bir hikâye yazmaya gerek kalmadan o küçük kapının ölçüsünü alabilirsiniz.
+# Siirt’te okul, yurt ve ortak alanlar
+## Üniversitede okuma salonu
+Yazın sınav dönemi sıcağa denk gelir, herkes aynı duvarın dibine oturur. Boş kalan masaları sayın; güneşin yolunu size onlar çizer. Yönetim önce dış gölgeye bakabilir, sonra iki kanatta açık örnek deneyebilir. Öğrenciler boş masalara kendiliğinden dönüyorsa ölçüyü büyütmeye gerek yoktur, çünkü salon cevabını sandalyelerle vermiştir.
+## Halk eğitimde dokuma kursu
+Tezgâhın başındaki kadınlar ipin rengini pencereye tutarak seçer. Koyu bir cam kahverengiyle bordoyu kardeş yapar. Işığı yandan alın, tezgâhı güneşten bir adım uzak tutun. Yoldan bakış çalışanları rahatsız ediyorsa alt bölüm örtülsün. Kursun sonunda asılan battaniyeler ise sokaktan rahatça görülmeyi fazlasıyla hak eder.
+## Apartmanda ortak teras
+Damda kurutulan biber, fıstık ve çamaşır aynı ipi paylaşır. Merdiven çıkışındaki camlı kapı gün boyu ısınır, kolu elinizi yakar. Kapının önüne küçük bir saçak, film seçmekten önce gelir. Terasa çıkan çocuk camı fark etsin diye göz hizasına belirgin bir işaret koymak için komşularla birlikte karar verin.
+# Siirt’te bir yılı dört ışıkla okumak
+## Bıttım sabunu kokan ilkbahar
+Camlar yıkanır, kışın kapalı duran kanatlar açılır. Sabunlu suyu filmli yüzeye bol bol dökmeyin; az ve duru olanı yeter. Bu günlerde güneş henüz yumuşaktır, herkes her odada oturabilir. Hangi köşeyi sevdiğinizi şimdi yazın ki temmuzda o köşeyi kaybettiğinizde neyi geri istediğinizi bilesiniz.
+## Hasat öncesi yaz
+Fıstık dalda dolarken evler gölgeye çekilir. Bahar listenizdeki köşeye gidip on dakika oturun. Kalkma isteği sıcaktan mı, parlaklıktan mı geliyor? İkisi farklı ürün ya da farklı gölge ister. Aynı soruyu sabah, öğle ve ikindide sorarsanız bir günde üç cevap toplar, kimsenin tahminine ihtiyaç duymazsınız.
+## Kışın ince çizgisi
+Güneş alçalır, eski odanın küçük penceresinden giren ışık karşı duvara kadar uzanır. Yazın kaçtığınız şey şimdi misafirdir. Filmli camda da bu misafirin kapıda kalmadığını görün. Kalıyorsa gelecek sefer daha açık bir ton isteyeceğinizi not edin; doğru seçim, iki mevsimin ikisine de kapıyı aralık bırakandır.
+# Siirt’te beyaz kâğıdınız hangi pencerede göz aldı?
+Kâğıdın fotoğrafını, ölçüyü, saati ve hangi odanın gündüz boş kaldığını yazın. Film göndermemizi ya da montajın da yapılmasını isteyebilirsiniz. Başka kentteki dükkânınız için [kargo ile gönderim](kargo-ile-gonderim) sayfasında onun ışığına uygun başka bir başlangıç bulursunuz.

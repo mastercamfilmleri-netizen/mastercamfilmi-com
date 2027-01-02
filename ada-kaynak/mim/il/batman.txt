@@ -1,0 +1,130 @@
+@Batman|batman|Güneydoğu Anadolu|aynali-cam-filmi-is-merkezi
+T Batman Cam Filmi | Güneş Kontrol, Ofis, Aynalı, Buzlu ve Ev Filmi
+D Batman cam filmi: güneş kontrol, ofis, aynalı, buzlu ve ev filmi. Merkez, Kozluk, Sason, Hasankeyf için montaj ve kargo.
+H güneş kontrol, ofis, aynalı, buzlu ve ev filmi uygulaması
+L Turgut Özal Bulvarı’nda ofis, yeni sitede batı dairesi, Hasankeyf’te konukevi. Camınızı yazın; filmi Batman’a gönderelim ya da montajını yapalım.
+N Düz ova, geniş bulvar ve sıcak yaz|Ofis, güneş kontrol
+K Diyarbakır,Muş,Bitlis,Siirt,Şırnak,Mardin
+C Bulvarda avukat bürosu|Dosya masası karşı binadan okunmaz.|ofis
+C Sitede batıya bakan daire|Akşam yemeği klimaya sıkışmaz.|gunes-kontrol
+C Yakın iki blokta salon|Gündüz karşı balkondan zor seçilir.|aynali
+C Gelinlik prova odası|Gövde saklanır, kumaş gün ışığında kalır.|buzlu
+? Batman’da hangi ilçelere cam filmi gönderiyorsunuz?|Merkez, Kozluk, Sason, Beşiri, Gercüş ve Hasankeyf için cam filmi gönderimi yapılabilir.
+? Batman’da montaj hizmetiniz var mı?|Evet, Batman’da montaj hizmetimiz bulunmaktadır. Yüksek katlı binada asansör, bina izni ve camın güneş aldığı saat önceden yazılmalıdır.
+? Yüksek katta dıştan uygulama gerekir mi?|Ürüne ve cama göre değişir. Dışarıdan çalışma gerekiyorsa bina izni ve güvenli erişim planı olmadan başlanmamalıdır.
+? Aynalı film bina dış görünüşünü değiştirir mi?|Değiştirebilir. Yönetim planı ve komşu kararları önceden sorulmalı, yansımanın yola ya da başka daireye etkisine bakılmalıdır.
+? Filmden sonra klimayı daha az mı kullanırım?|Güneşin payı azalırsa klimanın yükü hafifleyebilir, ancak kesin oran söylenemez. Çatı, duvar, kişi sayısı ve cihaz da sonucu belirler.
+? Ofisteki toplantı odasına logo eklenir mi?|Kumlama görünümlü logo ya da isim düşünülebilir. Kullanılacak dosyayı, camın ölçüsünü ve yazının okunacağı mesafeyi gönderin.
+# Batman’da cam, geniş bulvarın sıcağıyla tanışır
+Batman kısa sürede büyümüş, düz bir ovaya geniş yollarla yayılmış bir şehirdir. Dağ gölgesi uzaktadır, yeni bloklar güneşi birbirinden alır ve birbirine yollar. Bulvardaki ofiste ekran parlar, sitedeki dairede akşam yemeği klimanın altına taşınır. Aynı güneşin iki ayrı şikâyeti vardır; biri gözle, diğeri tenle anlatılır.
+Petrolün ve tekstilin kurduğu iş düzeninde insanlar günün büyük bölümünü kapalı mekânda geçirir. Atölyede kumaşın rengi, rafineri çevresindeki büroda vardiya listesi, caddede gelinliğin dantel ayrıntısı önem taşır. Camı karartmak bu işlerin bazısını kolaylaştırırken bazısını zorlaştırır. Önce içeride ne yapıldığını öğrenmek, güneşin derecesinden daha değerlidir.
+Şehirden çıkınca Hasankeyf’in suyu, Sason’un çilek bahçeleri, Gercüş’ün taşları başlar. Oradaki pencere bulvardaki gibi davranmaz. Sayfayı bu yüzden cadde, site, atölye, göl ve yamaç diye ayırdık. Kendinize yakın bölümü okuyup diğerlerini yalnız merak ederseniz de olur; herkesin bütün filmleri öğrenmesi gerekmez.
+## Katın güneş çizelgesi
+Aynı binada ikinci katla dokuzuncu kat farklı yaz geçirir. Alttakini karşı blok gölgeler, üsttekini hiçbir şey. Kapıcıyla konuşup iki komşuya birer saat sorun: güneş size kaçta geliyor, kaçta gidiyor? Cevaplar arasındaki fark, komşunun aldığı tonu neden aynen almamanız gerektiğini tek satırda anlatır.
+! aynali-cam-filmi-is-merkezi|Aynalı cam filmli iş merkezi
+## Karşı binadan dönen güneş
+Sabah güneşi görmeyen ofis öğleden sonra da görmüyorsa ekran neden parlıyor? Karşıdaki cam cephe ışığı size gönderiyor olabilir. Elinizle güneşi değil o binayı kapatın. Parlama kesiliyorsa yönünü öğrendiniz. Gölgede kalan bir camın da filme ihtiyaç duyabileceğini, düz ve yüksek binalı bu şehir iyi öğretir.
+## Gece bırakmayan sıcaklık
+Saat on birde duvar hâlâ ılıksa film o sıcağı geri alamaz. Gün içinde camdan gireni azaltır, betonun biriktirdiğini boşaltmaz. Gece karşılıklı iki pencere açıp bir saat sonra ölçün. Oda rahatlıyorsa havalandırma düzeniniz eksikmiş. Rahatlamıyorsa çatı ve duvar için de bir satır açmadan yalnız cama yüklenmeyin.
+# Bulvarda ofis, mağaza ve muayene
+## Turgut Özal Bulvarı’nda büro
+Karşı binanın bekleme salonundan sizin dosya dolabınız görünür. Avukat ya da muhasebeci için bu küçük görüntü önemlidir. [Ofis cam filmi](ofis-cam-filmi) masanın hizasında düşünülsün. Dolabı başka duvara almak bazen yeter. Öğlen ekran da parlıyorsa iki sorunu tek ürünle çözmeden önce hangisinin daha uzun sürdüğünü yazın.
+## Gelinlik ve abiye mağazası
+Beyazın kırık, krem ve buz tonu gün ışığında ayrılır. Ön vitrindeki koyu film üçünü birleştirir. Prova odasının camı ise yola bakmamalıdır. [Buzlu cam filmi](buzlu-cam-filmi) orada gövdeyi örterken üstten ışık bırakabilir. Gelin adayı aynanın karşısında kumaşın gerçek rengini görmeden hiçbir mahremiyet çözümü tamamlanmış sayılmaz.
+## Telefon ve elektronik dükkânı
+Parlak ekran parlak caddeyle yarışır, müşteri elini siper eder. Vitrin lambasını artırmak ikisini de büyütür. Ürünleri bir karış geri alın, arka fonu mat yapın. Tamir masası dışarıdan görünüyorsa [iş yeri cam filmi](isyeri-cam-filmi) o bölümde işe yarar. Müşterinin telefonundaki özel fotoğraflar sokaktan asla seçilmemelidir.
+#### Asansör kapısındaki isim
+Kata çıkan kişi üç saniyede doğru yöne dönmelidir. Firma adını cam kapıda büyük, unvanı küçük tutun. Katta beş büro varsa hepsinin aynı hizada okunması kapı çalma sayısını azaltır.
+## Diş polikliniği
+Koltukta yatan hasta tavana bakar ve ışığı bizden çok farklı görür. Batıdan giren güneş gözüne geliyorsa doktor da gölgede çalışır. Örneği ayakta değil, koltuğa uzanarak deneyin. Karşı bloktan görünen bölümü ayrıca yazın. Çalışılan dişin rengi cam yüzünden değişiyorsa başka bir ton ya da yalnız stor gerekir.
+# Siteler ve yeni mahallelerde ev
+## Batıya bakan daire
+Akşam ezanına kadar sofraya oturulamayan salonlar vardır. Kumaş perde sıcaklığı içeri aldıktan sonra tutar. Balkonun dışına gölge yapmak mümkünse önce o denenmelidir. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) için ölçüyü masanın vurulan tarafından alın. Aile klimadan uzaklaşıp pencere yanına oturuyorsa yemeğin de sohbetin de süresi uzar.
+## Karşılıklı balkonlar
+Site planı düzgün olduğu için karşıdaki balkon tam sizinkinin aynasıdır. Aynı saatte aynı sandalyeye oturursunuz. [Aynalı cam filmi](aynali-cam-filmi) gündüz salonu geri çekebilir, akşam iç ışıkta aynı işi yapmaz. Yönetim kararını baştan sorun. Bir daire başka renge bürününce bütün sitenin toplantı konusu haline gelebilir.
+## Üst kat ve açık teras
+Güneş burada hem camdan hem tavandan girer. Camı düzelttiğinizde oda hâlâ sıcaksa kızmayın; yukarıya bakın. Teras döşemesinin altında yalıtım yoksa her öğlen küçük bir soba yanar. Ustadan iki ayrı görüş alın: biri tavan için, biri pencere için. Birinin yaptığı iş diğerinin sonucunu da değiştirecektir.
+! gun-batimi-cam-kule|Gün batımında yüksek cam bina
+## Çocuk parkına bakan oda
+Anne mutfaktan değil salondan çocuğu izler. Pencereyi koyulaştırmak akşam alacasında kırmızı tişörtü kahverengi gösterebilir. Parkı gören kanadı açık bırakın, yan blok için ayrı bölüm düşünün. Çocuk kaydıraktan el salladığında siz görüyor ve o da sizi seçebiliyorsa cam, evle oyun arasında doğru yerde duruyordur.
+# Atölye, vardiya ve sanayi
+## Tekstil atölyesinde renk
+Kesim masasında lacivertle siyah karışırsa bir top kumaş boşa gider. Renk kontrolü yapılan masaya en doğal ışığı ayırın. Güneşin yaktığı dikiş sırasını ise başka türlü düşünün. Aynı salonda iki ayrı cam kararı verilebilir. Çalışanlar molada nereye gidiyorsa en serin köşe orasıdır; planı biraz da onlara çizdirin.
+## Vardiya ve yatakhane
+Gece çalışan işçi öğlen uyur. Cam filmi karanlık yapmaz; kalın ve kenarı kapalı perde gerekir. Sıcak giren cam için ikinci adımda film konuşulur. Kapıdaki küçük gözetleme camı görevli için açık kalmalı, yatağı göstermemelidir. Uyuyan kişinin dinlenmesi, ertesi vardiyanın güvenliğinin de parçasıdır.
+## Batıraman yolunda saha bürosu
+Konteynerin duvarı incedir, güneş her yerinden girer. Yalnız penceresini kaplamak küçük bir yara bandı gibidir. Üstüne gölgelik, altına hava boşluğu, sonra cam diye sıralayın. Harita ve ölçü kâğıtları ekran kadar parlayabilir; masayı kapıya yandan koyun. Toz yoğunsa uygulama için rüzgârsız bir sabah seçmek şarttır.
+#### Güvenlik kulübesi
+Dört yanı camlı küçük kulübede güneş gün boyu döner. Her cephe için hareketli stor düşünün; görevli yalnız güneşin olduğu tarafı indirir, araç kapısını hep görür.
+# Hasankeyf, Gercüş ve suyun kıyısı
+## Yeni yerleşimde konukevi
+Baraj suyu geniş bir ayna gibi uzanır, öğlen odaların tavanını aydınlatır. Misafir buraya suyu ve kalan geçmişi görmeye gelir. Manzara camını açık, duş bölmesini örtülü düşünün. Salonda parlama varsa saati ölçüp stor deneyin. Kale tarafına bakan pencerede, koyu renk yüzünden taşın sarısı griye dönmemelidir.
+## Taşınmış eserlerin yanında kafe
+Kubbeye bakan masa herkesin istediği yerdir. Camda yansıma varsa fotoğraf çekenler kendi yüzlerini görür. Lambaları arkadan söndürmek çoğu yansımayı siler. Mutfağın bulaşık bölümü görünüyorsa yalnız onu kapatın. Ziyaretçi cama yaklaşıp telefonunu dayıyorsa temizlik bezini yakın tutmak en gerçekçi çözümdür.
+## Gercüş’te bağ ve taş ev
+Üzüm kurutulan damın altındaki oda yazın bile serin kalabilir. Kalın duvar gün boyu güneşi dışarıda bekletir. Bu pencere için film sormadan önce içeride terleyip terlemediğinizi düşünün. Yola bakan yeni ek oda ise başka konudur. Mezopotamya’ya açılan uzun manzara varsa onu evin en değerli duvarı gibi koruyun.
+# Kozluk, Beşiri ve Sason
+## Sason’da çilek zamanı
+Mayısta tarladan eve kırmızı ellerle dönülür, kasalar serin odaya dizilir. O odanın penceresi gölgede kalmalı, hava almalıdır. Dış gölgelik çileği de camı da korur. Yol tarafındaki yatak odası için ayrı düşünün. Kasaların önünde ölçü alırken üstüne basılan bir çilek, filmden daha kalıcı bir leke bırakabilir.
+## Kozluk’ta yamaç mahallesi
+Merdivenin üstünden geçen komşu sizin salonunuza yukarıdan bakar. Alt bölümü örtmek onu durdurmaz. Üstten inen kısa bir bölüm ya da koltuğun yerini değiştirmek gerekir. Hallan Çemi çevresindeki ovaya bakan pencerede ise kimse yoktur. Bir evin iki yüzü varsa iki ayrı cevap vermekten çekinmeyin.
+## Beşiri’de düz tarla
+Anız dumanı, toz ve sert ışık yazın aynı haftaya sığar. Gözünüzün yanmasını camdan bilmeyin. Hava açıldıktan sonra kâğıda saat yazmaya başlayın. Pamuk ya da mercimek tarlasında çalışan kişi öğlen eve geldiğinde tek istediği loş bir odadır; o odada perde, film ve vantilatörü sırayla deneyin.
+# Batman’da hangi film, hangi kat?
+## Batman aynalı cam filmi uygulaması
+Karşılıklı balkonlar, alt katlar ve gündüz bürosu için değerlendirilir. Dokuzuncu katta karşınız boşsa gereksiz olabilir. Site yönetimine örnekle birlikte gidin. Bulvarda yansıyan ışık sürücünün gözüne gidiyorsa o cephe uygun değildir. Akşam lambalar yandığında görünürlük tersine döner; perdeyi dolaba kaldırmak için acele etmeyin.
+## Batman buzlu cam filmi uygulaması
+Prova odası, klinik, toplantı bölmesi, banyo ve vardiya odasının kapısı için düşünülür. Gelinlikte üst ışık, klinikte hareket, toplantıda sunum ekranı korunmak istenir. Her biri camda başka yükseklik ister. Ölçü gönderirken “buzlu olsun” yerine neyi saklayacağınızı yazmak kesimi daha doğru hale getirir.
+## Batman güneş kontrol cam filmi uygulaması
+Batı dairesi, üst kat ve karşı cepheden ışık alan ofis en sık konuşulan yerlerdir. Katınızın güneş çizelgesini ekleyin. Çift camda kaplama bilgisi önemlidir. Orta ton çoğu zaman yazın rahat, kışın yaşanır bir denge kurar. En koyuyu isteyen kişiye örneği aralık ayının bulutlu sabahında da hayal ettirin.
+## Batman kumlama cam filmi uygulaması
+Büro unvanı, toplantı odası adı, klinik logosu ya da tek çizgi köprü [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Malabadi’nin büyük kemeri tek yayla tanınır; taşlarını saymaya kalkmayın. Petrol kulesi küçük kapıda karmaşık bir iskele gibi durur. Şirket dosyanızı çizgisel biçimde göndermek kenarların temiz çıkmasına yardım eder.
+# Evde sıcakla ve bakışla ayrı ayrı uğraşmak
+## Salon
+Klimanın karşısına dizilen yastıklar salonun yazlık haritasıdır. Pencereye en yakın yastığı takip edin; hangi ay geri geliyor? [Ev cam filmi](ev-cam-filmi) bu dönüşü birkaç ay öne çekiyorsa anlamlıdır. Televizyon karardığı için seviniyorsanız ama kitap okuyamıyorsanız denge bozulmuştur. Yazlık haritayı kışın da saklayın.
+## Mutfak
+Şam böreği kızarırken tava, güneş ve fırın aynı küçük odada buluşur. Kızartmayı sabaha almak bile üç dereceyi değiştirir. Pencere batıya bakıyorsa açık örneği ocak kapalıyken deneyin. Karşı balkon tezgâhı görüyorsa kısa bölüm ekleyin. Yağlı buharın vardığı yüzeye ürün koymadan önce davlumbazın sesi değil çekişi sınansın.
+## Yatak odası
+Gece iki kişi aynı yatakta başka iklim ister: biri battaniye, biri vantilatör. Cam bu tartışmayı bitirmez. Gündüz odaya giren güneşi azaltmak ise akşam ikisine de daha serin bir başlangıç verir. Perdeyi sabahtan indirin, üç gün bakın. Değişim yeterliyse film listesinden bir satır silersiniz.
+## Banyo
+Yeni sitede banyo aydınlık boşluğuna açılır, karşısında yine bir banyo vardır. Mahremiyet iki tarafın ortak ihtiyacıdır. Mat cam takılıysa üzerine ayrıca ürün almayın. Şeffafsa gövde hizasını örtün, üstü bırakın. Boşluk bütün katların kokusunu taşıyorsa fanın geri tepmesini önleyen kapağı da sormayı unutmayın.
+# Batman’da montaj ve uygulama günü
+## Yüksek binada
+Asansörün boyu, otopark ve yönetim saati önceden yazılsın. Dışarıya sarkarak ölçü almayın. Güneş cepheye gelmeden iş bitsin. Ofiste bilgisayarların üstünü örtün, evde halıyı çekin. Aynı katta başka bir kiracı varsa su ve merdiven için haber verin. Sessiz geçen bir sabah, öğlene kalan aceleden daha temiz sonuç getirir.
+- Kat ve güneş saati birlikte yazıldı
+- Yönetimin cephe kararı öğrenildi
+- Karşı binadan dönen ışık denendi
+- Kumaş ve renk masası korundu
+- Dış erişim gerekiyorsa güvenlik planlandı
+## Atölyede ve konukevinde
+Makine durmadan cam silinmez, çünkü havadaki lif yeniden iner. Hafta tatilini seçin. Konukevinde misafir çıkışıyla girişi arasındaki kısa süreye üç oda sığdırmaya çalışmayın. Birini bitirip kurumasını bekleyin. İşin ardından atölyede kumaşa, odada taşa, ofiste yüze bakın; üçü de kendi rengindeyse ışık yerindedir.
+# Batman için üç hayalî karar
+Bu örneklerdeki kişi ve yerler uydurulmuştur. Kararın nasıl kurulduğunu göstermek için yazıldı.
+## İki kat, iki cevap
+Dokuzuncu kattaki aile ikinci kattaki komşusunun açık filmini beğenip aynısını istiyor. Güneş çizelgesinde altta iki saat, üstte yedi saat yazıyor. Üst kat önce tavanı soruyor, sonra bir ton farklı örnek deniyor. Asansörde karşılaştıklarında birbirlerine “sizinki hangisi?” değil, “sizin güneş kaçta gidiyor?” diye soruyorlar.
+## Lacivert top kumaş
+Atölyede yanlış kesilen kumaşın suçu ustaya yükleniyor. Usta kumaşı kapının önüne çıkarınca siyah sandıkları rengin lacivert olduğu anlaşılıyor. Masanın üstündeki camda eski ve koyu bir film varmış. O film uygun biçimde çıkarılıyor, güneş alan dikiş sırası için ayrı çözüm aranıyor. Ustadan özür dileniyor.
+## Aynadaki gelin
+Prova odasının camı baştan aşağı kapatılıyor, gelinlik sarı görünüyor. Gelinin teyzesi kapıyı açıp “bu beyaz değil” diyor. Üst bölüm boşaltılıyor, gün ışığı geri geliyor. Gövde yine örtülü kalıyor. Teyze bu kez aynaya değil geline bakıyor ve mendilini arıyor; kumaşın rengini soran olmuyor.
+# Sıcak, lif ve is için bakım
+Öğlen güneşindeki camı silerseniz su iz bırakarak uçar. Sabahı seçin. Atölye lifini kuru bezle gezdirmek yerine önce makineyle çekin. Egzoz ve is yağlı olabilir; hafif temizleyiciyi beze sıkın, cama değil. Filmin kenarı ıslak kalmasın. Katınız yüksekse dış yüz için kendinizi değil, güvenli erişimi olan ekibi kullanın.
+Yaz bittiğinde çizelgeyi tersinden okuyun: güneş artık hangi kata hiç uğramıyor? Kışın karanlık kalan odada tonu, yazın rahatlayan odada kenarı kontrol edin. Karşıya yeni bir bina yapıldıysa bütün hesap değişmiş olabilir. Hızlı büyüyen şehirde camın bakımı, biraz da gökyüzünün ne kadarının kaldığına bakmaktır.
+# Batman siparişi için ölçü, ücret ve kargo
+## Ölçü
+Kat, yön, en, boy ve adedi yazın. [Metraj hesaplama](#metraj) ile aynı boydaki kanatları topluca bulabilirsiniz. Karşı cepheden ışık alan kuzey camını ayrıca belirtin; yoksa “kuzeyse neden film?” diye sorarız. Prova odasında açık bırakılacak üst bölümün yüksekliğini de ekleyin ki gelinlik ışığını kaybetmesin.
+## Fiyat
+Tablodaki bedel filmindir. Kargoyu alıcı karşılar, montaj kat ve çalışma şekline göre ayrıca hesaplanır. Atölyede kırk cam varsa hepsini değil, güneş alan sırayı fiyatlandırın. Dışarıdan çalışma gerekiyorsa bunun ayrı bir iş olduğunu bilin. Üç dairelik ortak siparişte her kapı numarası kendi toplamını taşısın.
+## Gönderim
+Ofise giden pakette kat ve firma adı, siteye giden pakette blok harfi eksik kalmasın. Kutuyu güneş alan güvenlik kulübesinde bekletmeyin. Sason ve Gercüş için merkezde alacak bir yakınınız varsa yazın. Teslimde ezik görürseniz görevlinin yanında fotoğraf çekin; akşam anlatılan hasar her zaman daha zor anlaşılır.
+! cam-bolmeli-toplanti-odasi|Cam bölmeli toplantı odası
+# Batman’da okul, kurs ve ortak alanlar
+## Dershane ve etüt sınıfı
+Bulvardaki etüt merkezinde akşamüstü güneşi tam soru çözülen saate gelir. Arka sıra tahtayı okuyamaz, ön sıra terler. Tahtayı yan duvara taşımak bir öğleden sonra sürer. Yetmezse iki kanatta açık örnek denenir. Öğrencinin yola dalıp gitmemesi isteniyorsa bunu film değil, sıraların yönü ve kısa molalar çözer.
+## Kuaför ve güzellik salonu
+Saç boyasının tonu lambada başka, gün ışığında başka çıkar. Müşteriyi kapıya götürüp göstermek bu yüzdendir. Koltukların önündeki camı renksiz düşünün, bakım odasına ayrı mahremiyet kurun. Dışarıdan yalnız tabela ve çiçek görünmesi isteniyorsa alt bölüm örtülüp üst bölüm bırakılabilir; boya kartelası pencere yanında durmaya devam eder.
+# Batman için iki okuma ve çizelgenin son satırı
+Toplantı odanıza isim düşünüyorsanız [logo dosyası hazırlama](kumlama-logo-icin-dosya-hazirlama) yazısını tasarımcınıza gönderin. Ofiste bant ile tam yüzey arasında kaldıysanız [bant mı tam kaplama mı](buzlu-cam-ofis-bant-mi-tam-kaplama-mi) yazısını toplantı masasında, sandalyede otururken okuyun.
+## Çizelgeye bir isim ekleyin
+Her güneş saatinin yanına o sırada odada olan kişiyi yazın. Saat dörtte kimse yoksa dört için film almazsınız. Saat altıda bütün aile oradaysa karar o satırdan çıkar. Güneşin en güçlü olduğu an ile evin en dolu olduğu an çoğu kez aynı değildir; sizin için ikincisi önemlidir.
+# Batman’da güneş katınıza kaçta uğruyor?
+Saatini, yönünü ve cam ölçüsünü fotoğrafla gönderin. Filmi yollayalım, kendiniz takın ya da montajı bizden isteyin. Diyarbakır’daki şubeniz ya da başka ildeki eviniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasında ayrı yazılar sizi bekliyor.

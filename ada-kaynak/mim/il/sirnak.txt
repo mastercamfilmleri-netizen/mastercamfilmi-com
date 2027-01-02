@@ -1,0 +1,137 @@
+@Şırnak|sirnak|Güneydoğu Anadolu|gunes-alan-cam-cephe
+T Şırnak Cam Filmi | Güneş Kontrol, Aynalı, Buzlu, Ev ve İş Yeri Filmi
+D Şırnak cam filmi: güneş kontrol, aynalı, buzlu, ev ve iş yeri filmi. Merkez, Cizre, Silopi, İdil için montaj ve kargo.
+H güneş kontrol, aynalı, buzlu, ev ve iş yeri filmi uygulaması
+L Merkezde rüzgârlı daire, Cizre’de güneşli salon, Silopi’de lojistik bürosu. Camınızı yazın; filmi Şırnak’a gönderelim ya da montajını yapalım.
+N Cudi, Dicle ve uzun yaz|Güneş kontrol, ev
+K Siirt,Batman,Mardin,Hakkari,Van
+C Cizre’de batı salonu|İkindiden sonra koltuk yeniden kullanılır.|gunes-kontrol
+C Silopi’de lojistik bürosu|Plaka ve yük listesi dışarıdan seçilmez.|ofis
+C Merkezde karşılıklı daire|Gündüz oda yakındaki bloktan zor görülür.|aynali
+C İdil’de konuk banyosu|Işık kalır, siluet yumuşar.|buzlu
+? Şırnak’ta hangi ilçelere cam filmi gönderiyorsunuz?|Merkez, Cizre, Silopi, İdil, Uludere, Beytüşşebap ve Güçlükonak için gönderim bilgisi alabilirsiniz.
+? Şırnak’ta montaj hizmetiniz var mı?|Evet, Şırnak’ta montaj hizmetimiz bulunuyor. Cizre ve Silopi gibi sıcak yerlerde yaz uygulamasını sabah saatlerine planlamak gerekir.
+? Cizre sıcağında film evi serinletir mi?|Uygun film güneşten gelen ısının bir bölümünü azaltabilir. Klimanın, çatı yalıtımının ve dış gölgenin yerini tutacağı söylenemez.
+? Filmi sıcak camın üstüne uygulayabilir miyim?|Aşırı ısınan camda su çok hızlı kurur ve iş zorlaşır. Doğrudan güneş çekildikten sonra, üretici koşullarına uyarak çalışmak gerekir.
+? Silopi’deki ofisin bütün camları koyu mu olmalı?|Hayır. Araç ve giriş görülen cam açık bırakılıp yalnız ekran ya da belge tarafı için örnek denenebilir.
+? Yazın kargo kutusu araçta kalırsa ne olur?|Kapalı araçta çok ısınan ürün zarar görebilir. Teslim alınca gecikmeden serin, kuru ve düz bir yere taşıyın.
+# Şırnak’ta cam yazı başka, yamacı başka karşılar
+Şırnak merkez yüksektedir; rüzgâr akşamüstü perdeyi kaldırır. Cizre ve Silopi’ye indikçe gece bile sıcak kalabilen uzun bir yaz başlar. Aynı aile iki ayrı evde yaşar gibi olur: yukarıda battaniye, aşağıda vantilatör. Cam filmi için il adını söylemek yetmez; yazın yatmadan önce o pencereyi açıp açmadığınızı da anlatmanız gerekir.
+Cudi uzaktan bir çizgi gibi dursa da gölgesi her eve ulaşmaz. Dicle yanında oturan kişi suyu görür ama suyun serinliğini kapalı camın ardında bulamaz. Silopi’de camın önünden tırlar, merkezde komşular, İdil’de taş avlu geçer. Farklı manzaraların ortak yanı, yanlış seçilmiş koyu bir camla hepsinin aynı görünmesidir.
+Sıcak yerde insan aceleyle en koyu örneği ister. O an haklı görünür; akşam karanlık odada kalınca pişman olur. Aşağıdaki yazıda önce güneşi dışarıda durdurmanın yollarına, sonra camda neyin kalacağına bakıyoruz. Yüksek ve serin mahalleleri de unutmuyoruz. Her cam Cizre’nin temmuzunu yaşamak zorunda değildir.
+## Gölge sırası
+Ağaç, tente, dış panjur, perde, film ve klima kelimelerini bir kâğıda yazın. Evde olanları işaretleyin. Gölgeyi dışarıda yapabiliyorsanız ona öncelik verin. Film listede olmayabilir, bunda yanlış yoktur. Her denemeyi bir gün değil, üç sıcak öğleden sonra sürdürün. Sıra değiştikçe aynı odanın nasıl değiştiğini yazıya dökün.
+! gunes-alan-cam-cephe|Güneş alan cam cephe
+## Elektrik kesildiğinde
+Klima susunca odanın gerçek hali ortaya çıkar. Güneş alan duvar, cam ve tavan hangisi önce ısınıyor? Çıplak elle sıcak cama dayanmadan, oda termometresiyle izleyin. Film elektriksiz serinlik makinesi değildir. Yine de güneşi azaltmanın hangi camda anlamlı olduğunu bu sessiz saat, klimanın güçlü rüzgârından daha açık anlatır.
+## Serin yüksek mahalle
+Merkezde yazın gece perdeyi açıp rüzgâr alabiliyorsanız o pencereyi açık yaşamak değerlidir. Gündüz yakın blok tedirgin ediyorsa kısa bir bölüm yeter. Kışın güneşi sevdiğiniz odaya ağır bir ton taşımayın. Cizre’de oturan kardeşiniz kendi evini çok övse bile pencereler akraba değildir; ölçüler ve ihtiyaçlar ayrı çıkar.
+# Cizre’de Dicle boyu ve sıcak salonlar
+## Batıya bakan oda
+İkindi güneşi oturma odasını kalabalıktan boşaltıyorsa perde kalın olsa bile cam arkasında sıcak kalabilir. Dıştan tenteyi deneyin. Sonra [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneğini koltuğun gerçek yerinde tutun. Akşam sekizde oda hâlâ sıcaksa çatı ve duvarı da yoklayın. Camın payını bütün ateşle karıştırmayın.
+## Dicle gören balkon
+Gece sandalye balkona taşınır, gündüz kimse kapıyı açmak istemez. Bu balkonu ofis gibi kaplamaya gerek olmayabilir. Yan komşu ya da batı ışığı tek paneldeyse onu seçin. Suya bakan bölüm açık kalsın. Yazın en güzel saati, kapalı camın arkasında değil dışarıda yaşanıyorsa takvim ürün satmaya değil, sizi dışarı çağırmaya başlar.
+## Ulu Cami çevresinde eski sokak
+Dar yol gündüz gölge verir, evler birbirine yaklaşır. Korunan yapı ve görünür cephe varsa önce izin gerekir. Kafes ya da yerinde duran ahşap parça mahremiyet sağlıyorsa onu onarmak daha güzeldir. Yeni cam yüzeyi, tarihî kapının yanında gereksiz parlamasın. Eski sokakta en iyi yenilik bazen hiç belli olmayan bakım olur.
+#### Ejderli kapı tokmağı
+Kapıya çizilen küçük süs, gerçek kapı tokmağının yerini tutmaz. Tasarlamadan önce onun ayrıntısını yakından inceleyin ve tarihî esere dokunmayın; sade bir kıvrım yeterli hatırlatma olur.
+## Nehir kenarında kuru toz
+Çevrede yol çalışması ve tarla tozu varken camı her gün aynı bezle silmek çizik bırakabilir. Önce tozu suyla aşağı indirin. Temiz olmayan yüzeyde örneğin rengini değerlendiremezsiniz. Su gibi görünen matlık toz olabilir. Cam yeniden açıldığında manzara güzelse ürünü değil, sulama hortumunun ucundaki başlığı değiştirmek daha doğru olabilir.
+# Silopi, Habur ve yola bakan işler
+## Tır ve lojistik bürosu
+Kamyon şoförü içeride biri olup olmadığını camdan görmek ister. Masadaki yük listesi ise dışarıdan okunmamalıdır. [Ofis cam filmi](ofis-cam-filmi) için masanın hizasını ölçün, girişi açık bırakın. Büroda klima ön cama üflüyorsa buğu ya da rahatsız edici sıcaklık farkı oluşabilir. Yönünü değiştirip öyle deneyin.
+## Otopark gören nöbet odası
+Geniş camın her noktasının bir görevi vardır: kapı, plaka, araç, saat. Koyu yüzey gece görüntüyü değiştirebilir. Nöbetçi vardiyasını değiştirirken kendi boyunda baksın. Parlayan ekranı başka yöne çevirin. Cam filmi bir masayı rahatlatırken park yerindeki önemli ayrıntıyı azaltıyorsa iş yerinin gerçek sorunu çözülmüş sayılmaz.
+## Yol üstünde küçük market
+Sınır kuyruğunda bekleyen kişi uzaktan soğuk su dolabını arar. Vitrini karartırsanız dükkânın açık olduğunu anlamayabilir. Dolabın ışığını görünür tutun. Arka kasa ve depo için [iş yeri cam filmi](isyeri-cam-filmi) tek bölmede düşünülebilir. Büyük ve kısa “soğuk su” yazısı, uzun süslü mesajdan daha çok müşteri getirir.
+## Gece dinlenme yeri
+Farlar yatağın duvarında yürürken film almak gündüz işe yarasa bile geceyi bitirmez. Kalın perdeyi üstten ve yandan taşırın. Çift camın ve fitilin durumuna ses için bakın. Banyo camı yola açılıyorsa ayrıca mat bölüm sorun. Misafir kumaşı açmayı bırakmıyor, ışık girince geri kapatıyorsa perde gerçekten görevini yapıyordur.
+# Merkezde yamaç, büro ve ev
+## Rüzgâr alan pencere
+Yüksekte yürüyen rüzgâr perdede bir kabartı, çatıda bir uğultu bırakır. Pencerenin sızdırdığı yerde uygulama yapılması rüzgârı durdurmaz. Fitil sonrası gündüz karşı blok hâlâ yakınsa [aynalı cam filmi](aynali-cam-filmi) denenebilir. Lamba yandığında aynı görünümü beklemeyin. Yukarıda oturmak tek başına mahremiyet ya da serinlik demek değildir.
+## Yeni binada aynı hizadaki oda
+Yeni sokakta perdeler gelmeden önce bütün oturma odaları birbirine açıktır. Mobilya taşındıktan sonra kimin nereyi gördüğünü bulun. Yemek masasına gelen bakış ile boş duvara gelen bakış eşit değildir. Salonu iki cam yerine bir camda rahatlatabilirsiniz. Komşu perde takınca sorunun yarısı kendiliğinden kaybolabilir.
+## Danışma bürosunda masa
+Sıcak yolculuktan inen kişi serin odaya girer, belgeleri güneşten kaçarak masaya serer. Yandan geçenlerin okuyabildiği sayfa kimindir? [Buzlu cam filmi](buzlu-cam-filmi) masaya bakan küçük bölümde değerlendirilebilir. Kapının açıklığında hâlâ görünüyorsa masayı çevirmek gerekir. Kapalı camın işi, açık duran kapıya söz geçiremez.
+! aynali-cam-filmi-cephe|Aynalı cam filmi cephede
+## Dışarıdaki küçük esnaf
+Merkezde bir kilo üzüm, bir çift çorap ve bir telefon aynı dar cephede durabilir. Hepsini görünür kılmak için vitrini boşaltmak, karartmaktan daha iyi olur. Depodaki kutuya perde ya da tek mat bölüm düşünün. Müşteri kapıya eğilmek zorunda kalıyorsa yazının boyunu değil, yazının yerini değiştirmeyi deneyin.
+# İdil, Güçlükonak ve taş evler
+## İdil’de avlu
+Taş avlu gündüz ısınır, akşam geri verir. İçeri bakan pencere bütün gün gölgedeyse filmle ek bir koyuluk istemezsiniz. Yola açılan yan cam gündüz çalışma odasını gösteriyorsa küçük bir bölüm düşünülür. Avlunun suyu ve asması ile film aynı cümlede yarışmasın; biri gerçekten serinlik, diğeri belli bir camda ışık düzeni verir.
+## Telkâri ve ince işçilik
+Gümüş telin üstünde kuvvetli lamba fazla parlar, koyu cam ise kusuru gizler. Ustanın masasına doğal ışık yandan gelsin. Hazır eser vitrinde parlıyorsa lambanın açısını değiştirin. Çalışırken dışarıdaki bakış rahatsız ediyorsa masanın bir yanını örtün. Müşteri de en azından emeğin bir kısmını gördüğünde neden ince olduğunu anlar.
+## Finik kalesi yolundaki ev
+Ziyaretçi bazı gün kalabalık, çoğu gün birkaç kişiden ibarettir. Yaz kalabalığını dört duvar için ölçü saymayın. Banyo ve yatak odasını yoldan inceleyin. Kaya sıcakken gözünüz her cama yorgun bakar; sabah da gidin. Aynı noktada iki saatte gördüğünüz farkı yazmak, tek bir fotoğraftan çok daha fazla şey anlatır.
+# Uludere ve Beytüşşebap’ta dağ evi
+## Serin vadide gündüz
+Dağ eteğinde yaz erken gölgeye dönebilir. Güneş kontrol istemeden önce salonda kaç saat doğrudan ışık olduğunu sayın. Yün, ceviz ve bal hazırlanan odanın camını koyulaştırmak çalışmayı zorlaştırır. Bir pencere dışarıdan görünmüyorsa işi orada bitirmek en iyi karardır. Cam filmi, kullanılmayan soruna süs olmak zorunda değildir.
+## Koç katımı ve kalabalık avlu
+Hayvanların arasından geçen konuklar avluda durur, herkes pencereye değil sürüye bakar. Yılın bu kalabalık gününü mahremiyet ölçüsü saymayın. Ertesi sabah yola bakan gerçek kişi sayısını bulun. Gerekirse bayram perdesini uzatın. Her yaz günü aynı kişi aynı odayı görüyorsa kalıcı bölüm o zaman kendine bir yer bulur.
+## Kışın okul yolu
+Kar yükselince servis bekleyen çocuklar pencerenin önünde toplanır. Onları korkutmamak için parlak yüzey yerine kısa bir perde seçebilirsiniz. Oda bahara kadar görünmüyorsa nisanda yeniden ölçün. Evin sıcak tutulması için fitil önce, estetik sonra gelir. Çocuğun cama çizdiği kalp ise hiçbir ürünün elle tutulur desenine benzemez.
+#### Dicle’den alınan serin su
+Camı nehir suyuyla silmek iyi bir fikir gibi görünür ama içindeki kum çizer. Temiz ve duru su kullanın. Aynı kovayı hem ayakkabı hem cam için dolaştırmayın.
+# Şırnak’ta cam filmi türleri
+## Şırnak aynalı cam filmi uygulaması
+Karşı blok, gündüz kullanılan büro ve yola yakın oda için düşünülebilir. Sınırdaki açık market ya da nöbet penceresi için çoğu kez uygun değildir. Işık akşam içeri geçtiğinde etkisi değişir. Komşu ya da yol kullanıcısının gözüne sert bir parlaklık gidiyorsa başka bir yöne ve daha sakin bir ürüne bakın.
+## Şırnak buzlu cam filmi uygulaması
+İdil’deki konuk banyosu, danışma bölmesi ve iç kapılar için değerlendirilir. Yazın camın çok ısındığı ya da duşun sürekli ıslattığı yer için yüzeyi ayrıca yazın. Gövdeyi saklayıp üstten ışık bırakın. Lambada hâlâ belirgin bir siluet varsa çizgiyi değil önce lambanın yerini değiştirerek tekrar bakın.
+## Şırnak güneş kontrol cam filmi uygulaması
+Cizre ikindi salonu, Silopi bürosu ve uzun yaz odası için açık ve orta tonlar karşılaştırılabilir. Gölge sırası yapılmadan hemen en koyuya gidilmez. Çift camda uygunluk sorulsun. Ürün güneşin bir payını azaltır; oda dereceyle kesin söylenen bir sözle serinlemez. Örneği klima açıkken ve kapalıyken, aynı saatte deneyin.
+## Şırnak kumlama cam filmi uygulaması
+Lojistik bürosu adı, oda numarası, yalın Cudi çizgisi ya da gümüş kıvrımı [kumlama cam filmi](kumlama-cam-filmi) ile konuşulabilir. Yol üstünde büyük harf, atölyede ince çizgi ister. Dağın çevresini küçük küçük anlatmak yerine tek siluet bırakın. Şoför yaklaşırken okuyamıyorsa çizim ne kadar güzel olursa olsun kapıdaki görevini yapamaz.
+# Evde güneşten kaçan eşyaları geri getirmek
+## Salon
+İkindide herkes klimanın altına toplanmışsa pencere önündeki büyük koltuk boş kalır. Koltuğu kaldırıp bir hafta bakın. Oturma alanı hâlâ daralıyorsa [ev cam filmi](ev-cam-filmi) için tek kanat denenir. Evin yarısını serinletmeye çalışırken oradaki gün ışığını bütünüyle yok etmeyin. Akşam yemeği zamanında da mutlaka aynı yere dönün.
+## Mutfak
+Serbidev için tencere sıcak dururken camın önünde doğrudan güneş yemek yapan kişiyi yorar. Ocağı ayırmak mümkün değilse dış gölge ve çekiş önce denensin. Dışarıdan tezgâh görünüyorsa kısa bir bölüm konuşulur. Kap buharını yukarı gönderirken örneğin rengi değişmiş gibi duruyorsa, kararı buhar çekildikten sonra verin.
+## Yatak odası
+Cizre’de gece perdenin açılması, güneşin gündüz bıraktığı ısıyı hemen götürmez. Çatı ve duvar hâlâ çalışmaktadır. Merkezde ise serin hava odanın en değerli misafiri olabilir. Açılan kanadın önüne kısa bir perde, kapalı cam için ayrı örnek bakın. Uyurken hangi yönden serinlik geldiğini bulmadan güzel bir renge kapılmayın.
+## Banyo
+Su az aktığında fayansta kalan iz film gibi görünür. Önce kabı, musluğu ve lekeyi temizleyin. Yola bakan camda kısa bir mat bölüm yeterli olabilir. Yaz sıcağında banyo üç kez kullanılır; yüzey kurumadan yeni uygulama yapılırsa kenar zorlanır. Günün en az kullanılan saatini ve ertesi günün programını baştan yazın.
+# Uygulama için sıcak gün planı
+## Sabah başlayan iş
+Güneş cama gelmeden yüzey hazırlansın, ürün tamamlansın. İşin yarısında sıcaklık artarsa acele etmek yerine gölge kurun. Filmi ve elinizi ateş gibi olan yüzeye dayamayın. Klimayı doğrudan kenara üfletmeyin. Silopi’ye gelen ekibin araç için gölge bulması da önemlidir; sıcak bagajda bekleyen ürün, henüz kullanılmadan zorlanabilir.
+- Gölge sırası üç ikindi denendi
+- Cam hazırlığı güneşten önce bitti
+- Kargo paketi sıcak araçtan indirildi
+- Yol, kapı ve nöbet görüşü korundu
+- Klima üflemesi kenardan ayrıldı
+## Serin yerde bitiş
+Gölgedeki cam, güneşteki cam gibi kurumaz. Merkezde gece rüzgârı başlıyorsa pencereyi erken açmayın. Cizre’de ise nemli bir banyoda bir gün bekletin. İki evin ustaya sorduğu soru farklıdır: “ne zaman açarım?” ve “ne zaman silerim?” Cevabı adresin sıcağıyla birlikte almak, aynı kılavuzu herkese dağıtmamaktır.
+# Şırnak için üç uydurulmuş gün
+Gerçek müşteri anlatımı değildir; olayların bütün kişileri hayal ürünüdür.
+## Temmuzda altı sandalye
+Cizre’de altı sandalyenin dördü klimanın altındadır. Anne önce tente kuruyor, sandalyelerden biri geri dönüyor. Cam örneğiyle iki tanesi daha yaklaşıyor. Son ikisi, klima rüzgârını sevdiği için yerinde kalıyor. Aile bunu başarısızlık saymıyor. Salon artık bir duvarı boş bırakmadan, herkesin kendi yerini seçtiği odaya dönüşüyor.
+## Su arayan şoför
+Silopi’de market camı koyulaştırılıyor, şoför arka arkaya önünden geçip karşı dükkâna giriyor. İçerideki kişi soğuk su dolabının dışarıdan göründüğünü sanıyormuş. Vitrindeki kâğıt iniyor, dolabın ışığı ortaya çıkıyor. Yalnız depo kapısı örtülüyor. İlk şoför geri dönüp üç şişe alıyor; karanlık cam bir daha konuşulmuyor.
+## Cizreli kardeşin tavsiyesi
+Merkezdeki eve Cizre’den gelen kardeş koyu film öneriyor. Gece perde rüzgârla kalkıyor, ertesi gün oda zaten serin kalıyor. İki kardeş birbirini inandırmaya çalışırken anne ikisinin evine ayrı ayrı gidip oturuyor. Birine tente, diğerine kısa bir yan perde seçiliyor. Aynı ailenin iki penceresi birbirinden utanmadan başka kalıyor.
+# Toz, sıcak su lekesi ve yaz bakımı
+Serin sabah duru su ile toz alın, sıcak öğlen camı ovmayın. Kenarda kabarma varsa doğrudan klima ve sıcaklık kaynağını kontrol edin. Filmli yüzeyde beyaz lekeyi kazımayın; gerçek kireç mi, sabun mu olduğuna bakın. Aynı odayı silen herkese iki ayrı, temiz ve yumuşak bez bırakmak iyi bir başlangıçtır.
+Eylül geldiğinde gölge sırası kâğıdını kaldırmadan yeniden okuyun. Tentenin yırtığı, kanadın tozu ya da koltuğun yeni yeri neyi değiştirdi? Cam örneği yazın güzel, kışın karanlıksa aynı kişiye ikisini de gösterin. Uygulanmış film gelecek temmuzda ne yapacaksa, ocakta da o odada yaşamaya devam edecektir.
+# Şırnak siparişi için ölçü, fiyat ve kargo
+## Ölçü
+Yönü, güneş saatini, en, boy ve adedi aynı satıra yazın. [Metraj hesaplama](#metraj) yardımcı olur. Batı duvarındaki iki kanat aynı boyda olsa bile biri tente altında kalıyorsa ayrı not edin. Nöbet odasında açık bırakılacak bölümü işaretleyin. Sıcak cama metreyi dayayıp uzun süre beklemek zorunda değilsiniz; sabah ölçün.
+## Fiyat
+Film fiyatı tabloda, gönderi müşteride, montaj ayrı bilgidedir. Gölge sırasında önce tente seçildiyse metraj küçülebilir ya da sıfıra inebilir. Öyle ya da böyle her ihtiyacı uydurmaya gerek yoktur. Araç bekleyecekse çalışma yerini açık yazın; yol üstündeki ofiste bir iş gününü gereksiz dolaşmak istemezsiniz.
+## Gönderim
+Cizre ya da Silopi’de kutuyu sıcakta araçta bırakmayın. Yolun durumuna göre teslim tarihini değiştirebileceğiniz telefonu verin. Köyde akrabanız alıyorsa nereye koyacağını da söyleyin. Ürünü asfaltın üstünde açıp kontrol etmek yerine serin bir iç yerde açın. Adı, adedi ve kesimi yazın; kalıpta anlaşılmayan parça aynı gün görülsün.
+! gunesli-oturma-odasi|Güneşli oturma odası
+# Şırnak için okunacak iki yazı ve akşam kararı
+Yakıcı güneşten eşyanızı düşünüyorsanız [eşyalar neden solar](esyalar-neden-solar) yazısını gölgeyi ölçtükten sonra açın. Cizre’de koyu ile açık arasında kararsızsanız [ton seçimi](gunes-kontrol-filminde-ton-secimi) yazısı, yaz ikindisiyle akşamı yan yana koymanıza yardımcı olabilir.
+## Yedi buçukta yeniden sorun
+Yemek bitip ev toplandığında güneş nerede, sandalyeler nerede? Aynı pencereyi bu saatte açıyor ve serinliyorsanız, kapalı camı düşünürken rüzgârı da korumalısınız. Hâlâ sıcaksa yönü ve tavanı yazın. Karar ne temmuzun en zor saatinden ne de ocağın gri sabahından çıkmalıdır.
+## Bir kişiyi unutmayın
+Evi kullanan en sessiz kişiye örneği gösterin. “Dışarısı koyu” diyorsa nedenini sorun, “ışık hâlâ geliyor” diyorsa bunun iyi mi kötü mü olduğunu öğrenin. Belki o kişi sabah sardunyaya su veren büyükannedir. Onun gülüşü, kırmızı çiçeklerin ve camın doğru yerde buluştuğunu gösterecek en küçük kanıttır.
+# Şırnak’ta okul, yurt ve ortak alanlar
+## Cizre’de sınıfın arka sırası
+Pencere yanındaki çocuk haziranda defterini başının üstüne tutar. Öğretmen yerleri döndürürse herkes sırayla yanar, sorun yine kalır. Okulun dış gölgesi mümkün mü, önce o sorulsun. Sonra tek sınıfta açık örnek bir hafta kalsın. Tahta, çocuk yüzü ve kapı rahat görünüyorsa idare diğer sınıfları ölçmeye başlayabilir.
+## Yurtta vantilatör köşesi
+Herkes yatağını rüzgâra çekince pencerenin önü boşalır, dolap kapıyı daraltır. Çıkış yolunu kapatan hiçbir serinlik doğru değildir. Yatakları güvenli biçimde yerleştirip kalan sıcak camı bulun. Gece açık duran kanat için film yerine sineklik ve kısa perde konuşmak, o odada yaşayan dört kişinin gerçek uykusuna daha yakındır.
+## Taziye evi
+Günlerce kalabalık kalan salonda kapı durmaz, çay ocağı sönmez. Cam için karar o günlerde verilmez; kimsenin aklı ölçüde değildir. Sonraki sakin bir haftada kadınlar bölümünün yola bakan camı, ocağın bacası ve ayakkabılık birlikte konuşulabilir. Ortak yapıda son sözü mahallenin büyükleri ve orayı temizleyenler birlikte söylemelidir.
+Çayı tazeleyip listeyi bir kez daha okuyun.
+# Şırnak’ta güneş sizi hangi saatte kaldırıyor?
+Cam yönünü, saatini ve ölçüsünü fotoğrafla yazın. Kutuyu size yollayalım ya da uygulamayı yerinde planlayalım; seçim size kalmış. Başka iklimdeki akrabanızın evi için de [kargo ile gönderim](kargo-ile-gonderim) sayfasında ayrı bir il açabilirsiniz.
