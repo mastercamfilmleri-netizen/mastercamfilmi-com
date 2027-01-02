@@ -81,3 +81,7 @@ Yayın: `bash yayinla.sh "mesaj"`.
 
 ## Altıncı il grubu
 - 67 il yayında. Yeni: Sivas, Amasya, Tokat, Çorum, Karabük, Bartın, Gümüşhane, Bayburt, Erzincan, Elazığ, Van, Adıyaman. Kalan 13 il.
+
+## Yedinci (son) il grubu
+- İstanbul hariç 80 ilin tamamı yayında. Yeni: Ağrı, Ardahan, Batman, Bingöl, Bitlis, Hakkari, Iğdır, Kars, Kilis, Muş, Siirt, Şırnak, Tunceli. Kalan il yok.
+- Kullanıcıdan beklenen: 300 TL ve 10.000 TL için KDV, rulo ölçüsüne göre 10.000 TL, 8.000 TL'lik ruloların ölçüsü (kargo.py KTUR/KNOT).
