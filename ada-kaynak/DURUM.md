@@ -97,3 +97,5 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Sabit hat (0212) yalnız iletişim sayfasında görünür. Hemen ara, alt bilgi ve diğer her yer cep (hiz.py sonundaki _cep). WhatsApp aynı.
 - Ana sayfa hızlı teklif alanında "Amerikan cam filmleri, 10 yıl garantili": 3M, LLumar, SunTek, Madico (yazıyla; bayilik belgesi olmadığı için logo yok). Yalnız ana sayfada, kullanıcı böyle istedi.
 - Marka kutuları altın sarısı (kullanıcı dikkat çekici renk istedi). "Numar" = LLumar, kullanıcı doğruladı.
+- Ana sayfa: markalar hızlı tekliften çıktı, hizmet düğmeleri ile hızlı teklif arasında ayrı şerit (.amr). Metraj hesaplama ile "Cam filmi ne işe yarar?" yer değiştirdi.
+- Hız ölçümü testlerden hemen sonra yapılırsa 98-99 çıkabiliyor; 15 sn bekleyip ölç. content-visibility denendi, menü bağlantılarını kaydırdığı için kullanılmadı.
