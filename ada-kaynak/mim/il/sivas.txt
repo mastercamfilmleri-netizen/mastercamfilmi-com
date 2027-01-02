@@ -1,0 +1,138 @@
+@Sivas|sivas|İç Anadolu|cam-cepheli-bina
+T Sivas Cam Filmi | Ev, Ofis, Aynalı, Buzlu ve Güneş Kontrol Cam Filmi
+D Sivas cam filmi: ev, ofis, aynalı, buzlu ve güneş kontrol film. Merkez, Şarkışla, Suşehri, Zara, Divriği için montaj ve kargo.
+H ev, ofis, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Merkezde cadde katı, Kangal’da kaplıca oteli, Suşehri’nde baraj manzaralı ev. Camınızı yazın; filmi Sivas’a gönderelim ya da montajını yapalım.
+N Uzun kış, geniş il ve taş yapılar|Ev, ofis
+K Yozgat,Tokat,Ordu,Giresun,Erzincan,Malatya,Kahramanmaraş,Kayseri
+C İstasyon Caddesi’nde büro|Kaldırımdan geçen masayı okuyamaz.|ofis
+C Merkezde karşılıklı daire|Gündüz karşı pencere salonu zor seçer.|aynali
+C Kangal’da kaplıca oteli|Banyo bölmesi kapanır, ışık içeride kalır.|buzlu
+C Gemerek’te çiftlik bürosu|Kar ve ova parlaması ekrandan azalır.|gunes-kontrol
+? Sivas’ın hangi ilçelerine cam filmi gönderiyorsunuz?|Merkez, Şarkışla, Yıldızeli, Suşehri, Zara, Gemerek, Kangal, Gürün, Divriği, Koyulhisar, Hafik, Ulaş, Altınyayla, İmranlı, Akıncılar, Gölova ve Doğanşar için yazabilirsiniz.
+? Sivas’ta montaj hizmetiniz var mı?|Evet, Sivas’ta montaj hizmetimiz mevcut. İl çok geniş olduğu için ilçeyi, yol durumunu, cam sayısını ve uygun tarihinizi birlikte yazın.
+? Kışın eksi yirmide cam filmi takılır mı?|İç mekân ısıtılmış ve cam kuruysa takılabilir. Buz tutan camda uygulama yapılmaz. Filmin de oda sıcaklığına gelmesi beklenmelidir.
+? Film evi kışın daha sıcak yapar mı?|Standart güneş filminden ısıtma beklemeyin. Hatta içeri giren güneşi azaltabilir. Soğuk için önce fitil, cam ve doğrama kontrol edilmelidir.
+? Divriği’deki taş evin penceresine film olur mu?|Camın ve çerçevenin durumuna, yapının korunup korunmadığına bağlıdır. Dış görünüşü değiştirecek iş için önce izin sorun.
+? Cam filmi kargoda donar mı?|Çok soğukta malzeme sertleşebilir. Kutuyu hemen açmayın, sıcak odada dinlendirin. Kenarında kırık ya da ezik varsa kullanmadan fotoğrafını gönderin.
+# Sivas’ta pencere, yılın yarısında sobaya çalışır
+Sivas’ta kasımdan nisana kadar camdan giren güneş evin gizli sobasıdır. Öğlen açılan perde, petekten önce odayı ısıtır. Bu yüzden “güneşi keselim” cümlesini kurmadan önce hangi aydan söz ettiğimizi bilmemiz gerekir. Temmuzda kesmek istediğiniz ışığı ocakta kim özleyecek? Cevap evin en yaşlısıysa bir kez daha düşünün.
+Büronuzda ise ısıdan önce bakış konuşulur. Kent meydanı ile İstasyon Caddesi arasında yürüyen kalabalık, birinci kat pencerelerini vitrin gibi izler. Masanızdaki dosya o vitrinin içindeyse perdeye sığınırsınız. Oysa çoğu zaman yalnız masanın boyu kadar bir bölüm yeterlidir. Gerisi gün ışığının ve meydandaki manzaranın hakkıdır.
+İlin büyüklüğü de ayrı bir konudur. Koyulhisar’daki nemli yamaçla Gürün’deki kuru vadi aynı haritadadır. Bu sayfayı baştan sona okumanız gerekmez; merkez, kaplıca, kuzey ilçeleri ve güney ilçeleri için ayrı bölümler hazırladık. Size en yakın olanı bulun, sonra ölçü bölümüne geçin. Arada kalan her başlık başka bir evin hikâyesidir.
+## Ocak ve temmuz karşılaştırması
+Aynı koltuğun iki fotoğrafını düşünün: biri kar varken, biri anız sarıyken. Ocakta kim oturuyordu, temmuzda kim kaçtı? İki karede de aynı kişi rahatsa cam iyidir. Yalnız temmuzda boşalıyorsa dıştaki bir tente ya da perde önce gelir. İki mevsimde de boş kalan koltuk, asıl sorunlu camı gösterir.
+! cam-cepheli-bina|Cam cepheli bina
+## Kar, buz ve alttan gelen ışık
+Pencerenin önü iki ay beyaz kalıyorsa odaya tavana doğru yükselen bir aydınlık girer. Ekran bu yüzden hiç beklemediğiniz yerinden parlar. Camın altına bir battaniye asıp bakın. Düzeliyorsa kar konuşuyordur. Kar eridiğinde bitecek bir derde kalıcı koyuluk almak yerine masayı o aylar için duvara çevirmek yeterli olabilir.
+## Taş duvarın gölgesi
+Kesme taştan yapılmış kalın duvarda pencere derin bir kuyunun dibindedir. Güneş doğrudan ancak kısa bir süre girer. Böyle bir odada koyu film, zaten az olan günü daha da kısaltır. Duvarın kenarını açık renge boyamak bile odayı aydınlatır. Çoğu taş evde sorulması gereken, ışığı nasıl azaltacağınız değil nasıl çoğaltacağınızdır.
+# Sivas merkezde büro, ev ve mağaza
+## İstasyon Caddesi ve kent meydanı
+Medreselerin taş kapılarına bakan bir pencere, şehrin en iyi tablosudur. Onu kapatmak isteyen yoktur, kapatılmak istenen masadır. [Ofis cam filmi](ofis-cam-filmi) masa hizasında dar tutulursa tablo yerinde kalır. Cephede parlak ya da renkli ürün düşünüyorsanız tarihî çevre nedeniyle izin ve yönetim kararını önceden öğrenmeniz gerekir.
+## Karşılıklı apartmanlar
+Kışın herkes evdedir, lambalar dörtte yanar. Gündüz için takılan [aynalı cam filmi](aynali-cam-filmi) bu mevsimde kısa çalışır. Yaz öğleninde ise daha uzun süre işe yarar. Yılın hangi yarısında rahatsız olduğunuzu söylemeden ürün seçmek bu yüzden doğru değildir. Cevap “kış akşamı” ise iyi bir perde, filmden daha çok iş görür.
+## Köfteci ve çarşı esnafı
+Ocağın başındaki usta camdan görünüyorsa kapıda sıra olur. Buğulanan cam ise bu görüntüyü her kış örter. Buğuyu silmek yerine davlumbazı güçlendirin. [İş yeri cam filmi](isyeri-cam-filmi) bulaşık ve hazırlık bölümünün kapısında düşünülebilir. Ön camda yapılacak en iyi yatırım, çoğu dükkânda buharın yolunu değiştirmektir.
+#### Bıçak ve tarak ustaları
+El işi bıçağın çeliği, kemik tarağın dokusu doğal ışıkta satılır. Vitrine ton eklemeden önce aynı bıçağa iki farklı camın arkasından bakın ve hangisini alacağınızı sorun.
+# Üniversite, sağlık ve kamu binaları
+## Yerleşke çevresinde öğrenci evleri
+Kışın pencere aralanmaz, makarna buharı ve çamaşır nemi içeride kalır. Camın altındaki havlu sürekli ıslaksa film sırası gelmemiştir. Kurutmayı ayrı odaya alın, günde iki kez kısa süreli havalandırın. Sonra karşı blok için [mahremiyet cam filmi](mahremiyet-cam-filmi) yazısını okuyup gündüz ve gece ihtiyacını ev arkadaşlarınızla ayrı ayrı konuşun.
+## Hastane yolu ve muayenehaneler
+İlçeden gelen hasta sabah karanlığında yola çıkar, saatlerce bekler. Kapı her açıldığında içeride oturanla göz göze gelmek yorgunluğu artırır. [Buzlu cam filmi](buzlu-cam-filmi) kapının orta bölümünde kullanılabilir. Üstteki açıklık hemşirenin, alttaki açıklık çocuğunu arayan annenin işine yarar. Bekleme koltuklarını kapıdan uzaklaştırmak da aynı gün yapılabilir.
+## Resmî daire koridorları
+Uzun koridorda peş peşe kapılar varken herkes kendi camını kapatınca vatandaş kaybolur. Birim adı, oda numarası ve çalışma saati aynı yerde okunmalıdır. Mat çizgiyi bu bilgilerin altından başlatın. Memurun ekranı hâlâ görünüyorsa masayı biraz çevirin. Koridora yayılan gün ışığı, kışın bütün katın elektriğini azaltabilecek küçük bir hediyedir.
+! cam-bolmeli-ofis-koridoru|Cam bölmeli ofis koridoru
+# Kaplıcalar ve konaklama yerleri
+## Balıklı kaplıca çevresi
+Cilt tedavisi için gelen misafir haftalarca kalır, odası geçici evi olur. Banyoda mahremiyet kadar ışık da ister. Mat bölümü bütün duvara yaymak yerine gövde hizasında tutmak odayı küçültmez. Uzun kalan bir misafirden bir hafta sonra fikir almak, bir gece kalan on kişinin yorumundan daha yararlı olabilir.
+## Sıcak Çermik ve Soğuk Çermik
+Hafta sonu kalabalığında odalar gün içinde iki kez el değiştirir. Temizlik hızlanır, kimyasal artar. Filmli camın sert ürünle silinmesi kaçınılmaz hale gelir. Uygulamadan önce kat görevlisine kullanılacak bezi ve sıvıyı siz verin. Sürekli ıslak kalan havuz camını ise bu listeden tamamen çıkarın; orada başka çözüm gerekir.
+## Yıldız Dağı
+Kayaktan dönen grup soyunma odasını buharla doldurur. Odanın camı beyaza döner ve o an kimse dışarıdan görünmez. Yarım saat sonra cam açılır, sorun geri gelir. Bu yüzden denemeyi buhar varken değil dağıldıktan sonra yapın. Yemek salonunda kar parlaması varsa güneşli bir öğlen, masaların yönüyle birlikte incelenmelidir.
+#### Otelde anahtar teslimi
+Uygulama yapılan odanın kartını o gün resepsiyonda kapatın. Yorgun bir misafirin yeni camın önüne ıslak botlarını dayaması için beş dakika yeter.
+# Kuzey ilçeleri: Suşehri, Koyulhisar, Akıncılar, Gölova
+## Kılıçkaya ve Çamlıgöze baraj manzarası
+Suşehri’nde suya bakan evde parlaklık öğlenden sonra karşıya geçer. Suyun seviyesi düşünce açığa çıkan kıyı da beyazlaşır. Aynı pencereyi iki ay arayla fotoğraflayın. Yalnız birinde rahatsızlık varsa bekleyin. İkisinde de varsa camın alt kısmında [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneği deneyerek gölün rengini koruyup korumadığına bakın.
+## Koyulhisar yamaçları
+Karadeniz’e yaklaşınca sis ve nem artar, zemin yer yer hareketlidir. Duvarda yeni bir çatlak ya da sıkışmaya başlayan bir pencere gördüyseniz önce yapıyı incelettirin. Film bu işareti gizlememelidir. Sağlam ve kuru bir evde yukarıdaki yoldan bakan için banyo penceresinde mat bölüm düşünmek ise sıradan ve kolay bir iştir.
+## Akıncılar ve Gölova
+Küçük ilçede akşam ışığı yanan tek dükkân herkesin buluşma yeridir. Camı karartılırsa o buluşma biter. Evlerde ise göl rüzgârı ince kum taşır. Dış camı yıkamak için ılık ve rüzgârsız bir gün bekleyin. Temiz camda ilk kez ne kadar çok göründüğünüzü fark ederseniz o zaman konuşacak bir şeyimiz olur.
+# Güney ve doğu ilçeleri: Şarkışla, Gemerek, Gürün, Divriği, Zara
+## Şarkışla ve Gemerek
+Tahıl siloları ve açık ova, öğlen güneşini her yöne dağıtır. Şoför kantarda beklerken içerideki listeyi okuyabilir. Listeyi çekmeceye koymak ücretsizdir. Ekrana vuran ışık için masayı kuzeye çevirin. Geriye kalan parlama varsa tek camda açık bir örnek yeterli bir başlangıçtır. Kantarın göstergesi ise her iki taraftan okunur kalmalıdır.
+## Gürün
+Gökpınar’ın mavisini görmek için gelen biri, oda camında mavi bir ton istemez; rengin aslı dışarıdadır. Vadi kenarındaki pansiyonda yürüyüş yolu yatak odasına çok yakınsa alt bölümde mat cam düşünülebilir. Üstten ağaç ve gökyüzü görünmeye devam eder. Yürüyüşçü kalabalığının hangi aylarda geçtiğini yazmak kararı kolaylaştırır.
+## Divriği
+Ulu Cami’nin taş işçiliği, kapısındaki gölgelerle birlikte anılır. Çevresindeki evlerde parlayan bir yüzey bu dile yabancı kalır. İçeride çözülebilecek bir banyo ya da kapı varsa dışarıya hiç yansımaz. Demir cevheri taşınan yolun tozu camda kızıl bir iz bırakır; film düşünmeden önce o izi suyla alın.
+## Zara, Hafik ve İmranlı
+Tuzlu suların, göllerin ve bal üreticilerinin yöresinde kovan başındaki kişi evin penceresinden takip edilir. O pencereye dokunmayın. Kışın uzun süre kapanan köyde teslimat için merkezden bir adres seçin. Hafik Gölü kıyısında hafta sonu evi varsa asıl soruyu sorun: yılda kaç gün orada uyanıyorsunuz ve hangi camdan rahatsızsınız?
+#### Yıldızeli ve Ulaş
+Yola yakın köy evlerinde far ışığı geceleri duvarda gezer. Bunun karşılığı gündüz filmi değil, kenarı açık kalmayan kalın bir perdedir.
+# Sivas’ta film türünü seçmek
+## Sivas aynalı cam filmi uygulaması
+Cadde katı, yerleşke çevresi ve gündüz çalışan ofis için düşünülebilir. Karlı günde dışarısı çok aydınlık olduğundan güçlü görünür, akşam ise erken söner. Medrese ve cami çevresinde parlak cephe yerine iç çözümlere bakın. Örneği karşı kaldırımdan değil, her gün oradan geçen birinin yürüdüğü yoldan değerlendirin.
+## Sivas buzlu cam filmi uygulaması
+Kaplıca odası, klinik, resmî görüşme bölmesi ve ev banyosu uygundur. Isıtılmayan banyoda kuruma uzun sürer. Uygulamadan bir gece önce odayı ısıtın, sonra iki gece nemi düşük tutun. Mat bölümün arkasındaki lambayı yakıp gölgeye bakın. Gölge fazla belirginse çizgi yükselmeden önce ampulün yerini değiştirmeyi deneyebilirsiniz.
+## Sivas güneş kontrol cam filmi uygulaması
+Yaz ikindisi alan oda, göl manzaralı salon ve ekran kullanılan büro için açık ürünle başlayın. Kış güneşinden vazgeçtiğinizi bilerek seçim yapın. Bu cümle size ağır geliyorsa dıştan gölgeleme daha doğru olabilir. Çift camda kaplama bulunup bulunmadığını öğrenmeden sipariş vermeyin; yanlış ürün camda ısı gerilimine yol açabilir.
+## Sivas kumlama cam filmi uygulaması
+Büro adı, otel odası ya da taş süslemeden alınmış tek bir yıldız [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Selçuklu geometrisi göz alıcıdır, fakat küçük kapıya bütün deseni sığdırmak karmaşa yaratır. Tek yıldızı büyük kullanın. Uzaktan sayılabilen köşeler, yakından bile seçilemeyen yüzlerce çizgiden daha güçlü durur.
+# Evde oda oda düşünelim
+## Salon
+Kangal köpeğini bahçede izlediğiniz pencere, torunun kar topunu gördüğünüz pencere aynıysa onu açık bırakın. Yan camdan gelen ikindi güneşi ekranı bozuyorsa [ev cam filmi](ev-cam-filmi) için o camı yazın. Kışın halının üzerine düşen güneşte kedi uyuyorsa bilin ki odanın en iyi yeri orasıdır ve dokunulmaz.
+## Mutfak
+Hingel, peskütan çorbası ve katmer derken buhar eksik olmaz. Kışın pencereyi açmak zor geldiği için nem birikir. Davlumbazı yemekten sonra on beş dakika daha çalıştırın. Kuruyan camda komşu hâlâ tezgâhı görüyorsa alt bölüm düşünülür. Görmüyorsa sizi rahatsız eden belki de yalnız dağınık tezgâhtır.
+## Yatak odası
+Yorganın kalın, odanın serin olduğu evde perde arkasında buz bile oluşabilir. Her sabah perdeyi açmak bu yüzden sağlık meselesidir. Gündüz görünmekten çekinip açamıyorsanız alt camda mat bir bölüm size ışığı geri verir. Gece için perdeyi yine kullanacaksınız. İkisi birbirinin yerini almaz, birbirinin işini kolaylaştırır.
+## Banyo
+Ilık banyodan buz gibi koridora çıkan buhar en soğuk camı bulur. Islanan, çoğu zaman banyonun değil sahanlığın penceresidir. Kapı altını kapatıp fanı uzun çalıştırın. Banyo camı kuru kalıyorsa mat ürün güvenle denenebilir. Küçük camda açılan kanadın kilidini kapatmayacak biçimde, kenardan içeride çalışmak gerekir.
+# Montaj ve uygulama gününü kışa göre kurmak
+## Ürün ve oda sıcaklığı
+Arabada bir gece kalan rulo taş gibi sertleşir. Açmaya zorlamayın, sabaha kadar evde dursun. Camı da ani sıcak suyla karşılaştırmayın. Oda ağır ağır ısınsın. Uygulamadan sonra elektrikli ısıtıcıyı cama çevirmek işi hızlandırmaz, kenarı kaldırabilir. Sabır burada süsleme değil, işçiliğin kendisidir.
+- Koltuğun ocak ve temmuz hali yazıldı
+- Battaniye denemesiyle kar ışığı anlaşıldı
+- Rulo bir gece odada bekledi
+- Davlumbaz ve fan çalışıyor
+- İlçe yolu ve hava durumu soruldu
+## Uzak ilçede
+Merkezden bazı ilçelere gitmek iki saati geçebilir. Ölçüdeki küçük bir hata aynı gün düzeltilemez. Camı iki kişi ölçsün, fotoğrafta metre görünsün. Evde su, elektrik ve merdiven bulunduğunu bildirin. Yedek bir parça istenip istenmeyeceğini de baştan konuşun; uzak adreste küçük bir yedek bazen ikinci yolculuğu önler.
+# Sivas’tan üç hayalî sahne
+Kişiler uydurmadır. Amaç, karar verirken sorulan soruları göstermektir.
+## Büyükannenin perdesi
+Torun yazın ziyarete gelip salonu çok sıcak buluyor ve koyu film almak istiyor. Büyükanne ocakta o pencerenin önünde yün eğirdiğini anlatıyor. Temmuz için dışarıya açılıp kapanan bir tente takılıyor. Ocakta tente toplanıyor. Torun kışın geldiğinde büyükannesini tam da o güneşin içinde oturur buluyor.
+## Masası görünen avukat
+Avukat bütün cephesini kapatmak üzere. Stajyeri karşı kaldırımdan bakıp yalnız masanın ön yüzünün açık olduğunu söylüyor. Masaya ahşap bir ön panel ekleniyor. Dosyalar gizleniyor, avukat meydanı izlemeyi sürdürüyor. Film fikri, müvekkilin oturduğu koltuğa bakan küçük iç kapıda yeniden gündeme geliyor.
+## Köfteci dükkânı
+Usta, camı buğulandığı için içerisi görünmüyor diye seviniyor. Kasiyer o günlerde müşterinin azaldığını gösteren defteri getiriyor. Bacaya yeni fan takılıyor, ocak yeniden görünüyor. Bulaşık kapısı matlaştırılıyor. Usta bir süre kalabalığa alışamıyor ama deftere bir daha itiraz etmiyor.
+# Kışın ve tozda film bakımı
+Yol tuzu ayakkabıyla içeri girer, kurur ve havaya karışır. Alt camlarda beyaz nokta görürseniz nemli bezle hemen alın. Filmli yüzde sıcak su, buharlı temizleyici ve sert sünger kullanmayın. Dışarıdaki buzu kürekle değil, güneşin yardımıyla bekleyerek kaldırın. Her çizik acele edilen bir sabahın hatırasıdır.
+Nisanda kar kalkınca bütün camları bir kez dolaşın. Kışın ıslanan pervaz, açılan köşe ve gevşeyen fitil o gün yan yana görünür. Üçünü ayrı ayrı yazın. Film kenarının kalkması çoğu zaman diğer ikisinin sonucudur. Nedeni düzeltip sonra parçayı değerlendirmek gelecek kışa da hazırlık olur.
+# Sivas siparişinde metraj, fiyat ve kargo
+## Ölçü
+İlçe adı, oda, en, boy ve yön; her satırda bu beş bilgi bulunsun. Toplamı [metraj hesaplama](#metraj) bölümünden alın. Derin pencerede çerçeveyi değil camın kendisini ölçün. Kalın duvarda metrenin ucu kolayca kayar. Sayıyı okuduktan sonra metreyi kaldırıp aynı yeri bir kez daha ölçmek iki dakikanızı almaz.
+## Fiyat
+Film bedeli tabloda, kargo müşteriye ait, montaj ise yol ve işe göre ayrı konuşulur. Uzak ilçede birkaç komşu aynı gün için anlaşırsa planlama kolaylaşabilir. Herkes yine kendi camını ve ürününü seçsin. Bir pencere için beş komşunun beş ayrı nedeni varsa beş ayrı örnek görmek en doğrusudur.
+## Gönderim
+Kar ve tipi teslimi geciktirebilir. Bir düğün, açılış ya da sezon öncesi için istiyorsanız siparişi son haftaya bırakmayın. Kutuyu teslim alınca soğuk balkonda değil koridorda tutun. Ertesi gün açın, uçlarını ve etiketini kontrol edin. Çatlama ya da kırışma görürseniz uygulamadan önce haber verin.
+! desenli-kumlama-toplanti-odasi|Desenli kumlama toplantı odası
+# Sivas’ta sanayi, atölye ve tren çevresi
+## Demiryolu ve metal atölyeleri
+Kaynak ışığı ofis camına vurduğunda göz rahatsız olur. Bunun cevabı güneş filmi değil, uygun kaynak perdesi ve iş güvenliğidir. Sorun yalnız güneşten geliyorsa kaynak durduğunda da sürer. İki durumu ayırın. Ofisten vinç ve insan hareketi izleniyorsa görüşü azaltacak koyulukta bir ürün hiç düşünülmemelidir.
+## Mobilya ve halı atölyesi
+Talaş ve yün lifi havada uzun süre asılı kalır. Uygulama için hafta sonunu değil, temizlik yapıldıktan sonraki ikinci sabahı seçin. Halı renkleri günışığında kontrol edilirken camın doğal kalması gerekir. Depo bölümünde ise görüntüyü örten sade bir yüzey, müşterinin dikkatini dağınık toplardan uzaklaştırıp dokunan halıya çevirebilir.
+## Organize sanayide yönetim katı
+Kar yüklü çatılar ofisin altında kaldığında ışık yukarıya döner. Masaların altına kadar aydınlanan bir oda güzel ama yorucu olabilir. Sıralamayı unutmayın: önce masa, sonra stor, ardından örnek. Toplantıya gelen misafir dışarıdaki tesisi de görmek isteyecektir. Cam, şirketin kendisini anlatan en sessiz sunum olabilir.
+# Sivas’ta bir kışlık karar planı
+Kasımda fitili, aralıkta nemi, ocakta güneşin yerini yazın. Şubatta hâlâ perde açamadığınız tek pencere varsa onu işaretleyin. Mart bitmeden ölçü alın. Nisanda yol açılınca ürün ve montaj gününü konuşun. Böyle ilerleyen kişi, yazın kalabalığı başlamadan işini bitirmiş ve kışın öğrendiklerini boşa harcamamış olur.
+Gece görünürlüğü hakkında kafanız karışıksa [aynalı film gece gösterir mi](aynali-cam-filmi-gece-gosterir-mi) yazısı uzun Sivas akşamları için özellikle önemlidir. Soğuk cam, buğu ve film ilişkisini düşünüyorsanız [ısı yalıtımlı cam filmi](isi-yalitimli-cam-filmi) yazısında nelerin beklenip nelerin beklenemeyeceğini görebilirsiniz.
+## Aileye sorulacak son soru
+“Bu pencerenin en çok neyini seviyorsun?” Herkes sırayla cevap versin. Kimi karı, kimi güneşi, kimi sokaktan gelen sesi söyleyecektir. Cevaplardan birini yok edecek bir ürün seçtiyseniz durun ve daha küçük bir alan deneyin. Yalnız şikâyetleri dinleyen ev, güzel yanlarını fark etmeden kaybedebilir.
+## Ustaya anlatılacak tek cümle
+“Kışın güneşi kaybetmek istemiyorum ama masam görünmesin.” Bu cümle, sayfalarca teknik terimden daha yararlıdır. İçinde hem korunacak hem azaltılacak şey vardır. Siz de kendi cümlenizi kurun. İçinde yalnız renk adı geçiyorsa biraz daha düşünün; renk bir istek olabilir, fakat ihtiyacın kendisi değildir.
+## Karın erimesini beklemek
+Mart ortasında güneş güçlenir, yerde kar hâlâ durur ve odadaki parlaklık yılın en yüksek noktasına çıkar. Bu iki haftaya bakıp karar vermek yanıltır. Takvime “kar kalktı” diye bir gün yazın ve aynı koltuğa yeniden oturun. Rahatsızlık geçmişse hiçbir şey almayın. Sürüyorsa aradığınız cam artık gerçekten bellidir ve ölçüsü gönül rahatlığıyla çıkarılabilir.
+Eski notu da yeni tarihin yanında saklayın.
+# Sivas’taki pencerenizi iki mevsimle anlatın
+Kışın ne hissediyorsunuz, yazın ne hissediyorsunuz? İki cümleyi ölçü ve fotoğrafla birlikte gönderin. Yalnız film mi, montaj da mı istediğinizi yazın. Başka bir şehirde de eviniz varsa [kargo ile gönderim](kargo-ile-gonderim) sayfasından o ile geçebilirsiniz.

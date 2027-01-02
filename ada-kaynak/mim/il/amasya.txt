@@ -1,0 +1,139 @@
+@Amasya|amasya|Karadeniz|cam-balkon-manzarali
+T Amasya Cam Filmi | Konak, Otel, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Amasya cam filmi: konak, otel, aynalı, buzlu ve güneş kontrol film. Merkez, Merzifon, Suluova, Taşova için montaj ve kargo.
+H konak, otel, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Yeşilırmak kıyısında konaklama yeri, Merzifon’da büro, Suluova’da çiftlik evi. Camınızı yazın; filmi Amasya’ya gönderelim ya da montajını yapalım.
+N Irmak, yalıboyu evleri ve elma bahçeleri|Otel, ev
+K Samsun,Tokat,Yozgat,Çorum
+C Irmak kıyısında konuk odası|Karşı yürüyüş yolu banyoyu göremez.|buzlu
+C Merkezde vadi dairesi|Öğlen güneşi tek pencerede yumuşar.|gunes-kontrol
+C Merzifon’da muhasebe bürosu|Evrak masası kaldırımdan okunmaz.|ofis
+C Suluova’da yola yakın ev|Gündüz geçen araçtan salon zor seçilir.|aynali
+? Amasya’nın hangi ilçelerine gönderim var?|Merkez, Merzifon, Suluova, Taşova, Gümüşhacıköy, Göynücek ve Hamamözü için cam filmi gönderebiliriz.
+? Amasya’da montaj hizmeti veriyor musunuz?|Evet, Amasya’da montaj hizmetimiz de mevcut. Konak ve otelde izin durumunu, doluluk takvimini ve cam ölçülerini önceden yazın.
+? Yalıboyu evlerinde cam filmi kullanılabilir mi?|Korunan yapılarda önce ilgili izinlerin sorulması gerekir. Dış görünüşü değiştirmeyen iç çözümler de ayrıca değerlendirilmelidir.
+? Irmağa bakan cam için aynalı film uygun mu?|Gündüz bakışını azaltabilir ama gece içeride ışık varken aynı etki beklenmez. Karşı kıyıdan iki ayrı saatte bakın.
+? Elma bahçesindeki ilaç camdaki filmi etkiler mi?|Cam yüzeyine gelen kimyasalın türü önemlidir. Temiz suyla arındırmadan uygulamayın; kullanılan maddeyi ve filmin uyumunu sorun.
+? Otel odalarını boşaltmadan uygulama yapılır mı?|Çalışılan oda boş olmalıdır. Odaları gruplara ayırmak mümkündür; kenarların beklemesi için her grupta bir gece bırakılması rahat olur.
+# Amasya’da pencere bir kıyıdan ötekine konuşur
+Yeşilırmak’ın bir yanında yürüyenler, öbür yanında uyuyanlar vardır. Aradaki su dar, bakış uzundur. Gündüz karşı kıyının cephelerini fotoğraflayan herkes, açık bir pencerenin içini de kadraja alabilir. Amasya merkezde cam filmi sorusunun en kendine özgü hali budur: manzaranın parçası olan bir evde nasıl rahat yaşanır?
+Cevap evi görünmez yapmak değildir. Bu şehrin güzelliği o pencerelerden gelir. Yatak odasının bir alt camı, banyonun küçük kanadı ya da masanın ışığı ayrı ayrı ele alındığında dışarıdaki görünüş korunur. Turistin gördüğü cephe ile ev sahibinin yaşadığı oda arasında ince, ama herkesi memnun eden bir çözüm bulunabilir.
+Vadiden çıkıp Suluova ve Merzifon’a doğru gidince gökyüzü açılır. Orada kaya gölgesi yerine düz ova, turist yerine öğrenci ve esnaf vardır. Aynı ilin iki yarısında aynı film önerilmez. Aşağıda önce dar vadiyi, sonra ovayı ve küçük ilçeleri anlatıyoruz. Hangisi sizin pencerenize benziyorsa oradan başlayın.
+## Kayaların yaptığı saat
+Dağ yamacı vadide güneşi geç getirir, erken götürür. Evde güneşin ilk ve son dakikasını yazın. Bazı pencerelerde toplam süre iki saati geçmez. İki saat için günün geri kalanını koyulaştırmaya değer mi? Cevap bazen evettir, çünkü o iki saat tam yemek zamanına denk gelir; ama bunu takvim değil siz söyleyebilirsiniz.
+! cam-balkon-manzarali|Manzaralı cam balkon
+## Suyun hareketli ışığı
+Irmağın dalgası tavanda titreyen bir ışık oluşturabilir. Kimi bunu seyrederek uyur, kimi gözünü kapatır. Aynı odada iki kişi varsa ikisine de sorun. Titreşim yalnız ilkbaharda su çoğalınca geliyorsa geçicidir. Tavan rengi parlak boyaysa mat boyaya dönmek bile odada hissedilen oyunu belirgin biçimde azaltabilir.
+## Gece aydınlatılan kayalar
+Kral kaya mezarlarının ışıkları yandığında pencere yeniden değer kazanır. Koyu bir ürün o görüntüyü de kısabilir. Örneği öğlen seçtiyseniz akşam bir kez daha tutun. İçerideki lambayı söndürüp yakın. Lamba yanarken zaten camda kendinizi görüyorsanız gece manzarasını bozan ilk şey cam değil, odanın aydınlatmasıdır.
+# Yalıboyu, Hatuniye ve merkezdeki yapılar
+## Konakta kalan misafir
+Ahşap tavanlı odaya giren misafir önce pencereye gider. İkinci işi perdeyi denemektir. Perde takılıyorsa ya da kısa kalıyorsa gece huzursuz olur. [Buzlu cam filmi](buzlu-cam-filmi) banyo penceresinde düşünülebilir; yatak odasında ise geceye uygun, rahat hareket eden perde daha büyük fark yaratır. Misafirin elini ilk uzattığı şeyi onarın.
+Cepheyi değiştirecek her iş için yapı sahibine ve ilgili kuruma danışmak gerekir. “İçeriden yapıldı, kimse görmez” varsayımı da güvenli değildir; iç yüzdeki parlak film dışarıdan fark edilir. Küçük bir örneğin karşı kıyıdan fotoğrafı, izin görüşmesinde uzun tariften daha açık olur. Cevap gelmeden ürün kestirmeyin.
+## Irmak kıyısındaki kafe
+Köprüye bakan masada güneş vurduğunda müşteri telefonunun ekranını göremez, ama yer değiştirmek de istemez. Masaya hareketli bir gölge sağlayın. Cam sabitse [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) için tek bölüm denenebilir. Irmağın yeşilini griye çeviren örneği eleyin. Burada satılan yalnız çay değil, o yeşile karşı oturma fırsatıdır.
+## Çarşı ve hediyelik dükkânları
+Misket elması resmi, ahşap ev maketi ve yazma yan yana dururken vitrin zaten doludur. Cama yeni desen eklemek hiçbirini öne çıkarmaz. Arkadaki stok görünmesin isteniyorsa kapıya [iş yeri cam filmi](isyeri-cam-filmi) düşünülür. Vitrinde ise ürünlerin yarısını kaldırmak, bedeli olmayan ve aynı gün etkisi görülen bir yenilemedir.
+#### Ferhat ile Şirin yazıları
+İsim ve kalp çizimi küçük cama sığar, uzun dize sığmaz. Yazı istiyorsanız tek kelimeyi büyük kullanın; okuyanın aklında daha kolay kalır.
+# Merkezde vadi evleri ve bürolar
+## Karşılıklı yamaç mahalleleri
+Karşıdaki evle aranızda yol değil boşluk vardır. Dürbün olmadan yüz seçilmez, fakat hareket seçilir. Bu yüzden [aynalı cam filmi](aynali-cam-filmi) almadan önce karşı yamaçtan gerçekten bakın. Çok uzaktaki bir eve karşı duyulan rahatsızlık, yakın bahçedeki komşudan kaynaklanıyor olabilir. Bakışın adresini doğru yazmak harcamanın yarısını önler.
+## Balkonlar
+Irmak serinliği alan akşam balkonunda camlar açılır. Açık panelin filmi katlı durur. [Balkon cam filmi](balkon-cam-filmi) bu yüzden yalnız kışın ya da güneşli öğleden sonra kapalı kalan bölüm için düşünülmelidir. Saksıları korkuluğun iç yanına dizmek, açık balkonda hem serinliği hem de küçük bir mahremiyeti bir araya getirebilir.
+## Kamu ve danışmanlık büroları
+Dar merkezde bürolar kaldırıma çok yakındır. Bekleyen kişi başını eğmeden masadaki formu okuyabilir. Masanın önüne kapalı panel, ekrana açı koruyucu ve cama kısa bir mat bölüm; bu üçlü bütün cephenin örtülmesinden daha ölçülüdür. Hangi parçanın yettiğini anlamak için hepsini aynı gün değil, birer hafta arayla ekleyin.
+! desenli-cam-yuzey|Desenli cam yüzey
+# Merzifon’da günlük hayat ve iş
+## Cadde ve büro
+Ovadan gelen ışık vadidekinden daha uzundur. Sabah evrakla başlayan masa akşama kadar parlayabilir. [Ofis cam filmi](ofis-cam-filmi) bakış için, güneş filmi parlama için konuşulur. İki sorunun aynı camda olması tek ürünün ikisini de eksiksiz çözeceği anlamına gelmez. Hangisi daha çok gün tekrar ediyor, önce onu yazın.
+## Öğrenci ve kiralık evler
+Üniversite ve görev nedeniyle gelenler birkaç yıl sonra taşınır. Camda kalıcı değişiklik için ev sahibine sorun. Karşı pencere yakınsa cama bağlı olmayan alttan yukarı açılan perde işe yarayabilir. Evin dördüncü kiracısıysanız önceki üçünün ne kullandığını da sorun; bir çekmecede tam ölçüsünde perde bekliyor olabilir.
+## Sanayide küçük atölye
+Beyaz eşya parçası ya da metal üreten atölyede ofis camı parmak iziyle dolar. Mat yüzey bunu saklar sanılır, oysa yağlı iz belirginleşebilir. Küçük örneğe iş eldiveniyle dokunun, sonra silin. Çıkmıyorsa dokunulan hizaya değil daha yukarıya geçin. Gerçek kullanım denemesi, temiz bir kartelada görünmeyen şeyi gösterir.
+## Bedesten ve eski çarşı
+Kubbeli yapılarda ışık yukarıdan gelir, pencereler küçüktür. Burada sergilenen ürünün rengi için gün ışığını korumak gerekir. Dükkân arkasındaki depo kapısı göz önündeyse önce bir kumaş perde takın. Yıllarca yerinde duracağını gördüğünüzde kalıcı yüzeyi konuşabilirsiniz. Eski yapıya bir şey eklerken acele etmemek de bir hizmettir.
+# Suluova, Taşova ve Yeşilırmak boyu
+## Suluova besi işletmeleri
+Çiftlik evi ile ahırın birbirine yakın olduğu yerde pencere hayvanları kontrol etmeye yarar. Onu tamamen kapatmak gece turunu artırır. Yoldan görünen oturma odası ayrı bir camsa gündüz gizliliği orada konuşulabilir. Amonyaklı hava ve ince saman tozu varsa uygulama yapılacak camı ön temizlikten sonra birkaç gün izleyin.
+## Taşova ve Boraboy
+Gölün çevresinde hafta sonu evi, orman ve sis bir aradadır. Sabah camdan hiçbir şey görünmediğinde perdeye bile gerek kalmaz. Öğlen sis kalkınca yürüyüş yolu belirir. Banyo ile yol aynı hizadaysa küçük bir mat parça yeterlidir. Gölü izleyen salonun güzelliği ise renginin hiç değişmemesindedir.
+## Gümüşhacıköy
+Saat kulesine bakan pencerede oturan kişi günü oradan okur. Camın üst kısmını kapatmak bu küçük alışkanlığı da alır. Kalabalığın göz hizasını bulup yalnız o bölümü düşünün. Rakımı daha yüksek yerlerde kış uzun sürer; yaz parlaması için seçilen koyuluğun ocakta ne yapacağını mutlaka hesaba katın.
+## Göynücek ve Hamamözü
+Çeltik suyu mayısta parlar, kaplıcanın buharı ise bütün yıl sürer. Birinde geçici yansıma, ötekinde sürekli nem vardır. Mevsimlik olanı hareketli perdeyle, sürekli olanı havalandırmayla yönetin. Kuru bir iç camda hâlâ görünme sorunu kalıyorsa film o aşamada doğru yerini bulur ve daha uzun süre düzgün kalabilir.
+#### Elma bahçesi
+Ekimde bahçeden gelen işçi evin önünde toplanır, kasım gelince kimse kalmaz. On beş günlük bir kalabalık için pencerenin bütün yılını değiştirmeyin.
+# Amasya’da hangi film nereye uygun olabilir?
+## Amasya aynalı cam filmi uygulaması
+Ova yoluna bakan ev ve gündüz büroları değerlendirilebilir. Yalıboyu ve tarihî cephelerde parlak görünüş uygun olmayabilir, önce izin sorulmalıdır. Irmağın karşısındaki kişi sizi öğlen göremeyip akşam görebilir. Denemeyi sokak lambası yandıktan sonra da sürdürün. Yalnız gündüz memnun eden sonuç, bütün gün memnun edeceğini kanıtlamaz.
+## Amasya buzlu cam filmi uygulaması
+Konaklama banyosu, muayenehane, görüşme odası ve alt kat penceresi için uygundur. Ahşap kasa nemliyse önce onarım yapılmalıdır. Mat bölümü gerçek kişi boyunda deneyin. Karşı kıyı yukarıdaysa bakış açısı değişir. Alttan yarım kaplamanın yeterli olduğu Merzifon dairesiyle yamaçtaki Amasya evi aynı ölçüyü kullanmayabilir.
+## Amasya güneş kontrol cam filmi uygulaması
+Ovaya açık salon, kafe camı ve ekran kullanılan oda için düşünülür. Vadide güneş süresi kısaysa fayda küçük kalabilir. Örneği ışık geldiği dakikada değil, gittiği anda da inceleyin. Oda birden fazla kararıyorsa tonu azaltın. Çift camın türü, balkonun güneş yönü ve dış gölge de karara girmelidir.
+## Amasya kumlama cam filmi uygulaması
+Konak adı, oda numarası, saat kulesi ya da elma yaprağı [kumlama cam filmi](kumlama-cam-filmi) ile sade bir çizgiye dönüşebilir. Yalıboyu evlerinin bütün pencerelerini aynı desene koymayın. Bir çatı ve iki pencere çoğu kişiye Amasya’yı hatırlatır. Boşluk bırakmak, küçük kapıda ayrıntıdan daha çok yer kazandırır.
+# Evin içinden dört kısa karar
+## Salon
+Irmak manzarası olan evde televizyonu karşısına koymayın. Ekranda ırmak, pencerede televizyon görünür; ikisi de bozulur. Yan duvara alınan ekran aynı anda iki sorunu azaltır. [Ev cam filmi](ev-cam-filmi) bu değişiklikten sonra hâlâ parlayan camda düşünülmelidir. Eşyanın yerini değiştirmek bazen en iyi ürün örneğidir.
+## Mutfak
+Keşkek kaynarken cam buğulanır, çiçek bamyası ayıklanırken bütün tezgâh kaplanır. Alt camın mat olması rahatlık verebilir, ama doğal ışık gelmeyen bamya ayıklama köşesi kimseyi sevindirmez. Kâğıt şeridi işin yapıldığı gün takın. Boş bir mutfakta iyi görünen yükseklik, oturarak çalışan kişinin gözünü kapatabilir.
+## Yatak odası
+Sabah minareden, akşam ırmaktan ışık gelen oda uyumayı zorlaştırabilir. Perdenin yan boşluklarını kapatın, sonra bir gece bekleyin. Gündüz dinlenirken dışarıdan görünmek ayrı bir sorundur ve alt camda çözülebilir. İkisini tek bir koyu yüzeye yüklemek, çoğu kez ne uykuyu ne de gündüzü iyileştirir.
+## Banyo
+Eski evde küçük pencere yere yakın olabilir. Kapalıyken mahremiyet sağlansa bile açıldığında her şey görünür. Önce kanadın açılma yönünü düzeltin ya da dışarıda uygun bir gölgelik sorun. Yalnız kapalı kullanılan kanat için mat ürün düşünün. Hareketi hesaba katmayan çözüm, ilk havalandırmada etkisiz kalır.
+# Montaj ve uygulama öncesinde hazırlık
+## Konak ve otelde
+Doluluk takviminden iki gece üst üste boş olan odaları seçin. Birinci gün uygulama, ikinci gün kontrol yapılır. Ahşap zemine bant yapıştırmayın; bez ve geniş örtü kullanın. Eski cam ince olabilir, sert bastırmayın. Küçük bir çatlak varsa fotoğraflayıp iş başlamadan önce konuşun.
+- Karşı kıyıdan iki saatte fotoğraf çekildi
+- İzin gerekip gerekmediği soruldu
+- Ahşap kasa kuru bulundu
+- Güneşin ilk ve son dakikası yazıldı
+- Odanın boş kalacağı gece belirlendi
+## Evde ve ovada
+Toz kaldıran traktör günü pencereyi açmayın. Camın altını boşaltın, perdeyi çıkarın. Kısa bir koridor bile merdivenin dönmesini engelleyebilir; camı değil, çalışma alanını da fotoğraflayın. İş bitince karşı yoldan bir kez bakın. İçeriden düzgün görünen çizgi dışarıdan hâlâ istediğiniz yeri açıkta bırakıyor olabilir.
+# Amasya için kurgusal üç hikâye
+Gerçek müşteriler anlatılmıyor. Olaylar yalnız karar sırasını göstermek için yazıldı.
+## Karşı kıyının fotoğrafı
+Konak sahibi bütün odalarını kapatmak istiyor. Bir turistten cephenin fotoğrafını alıyor ve yalnız banyo camında birinin gölgesini seçiyor. Yatak odalarındaki perdeler yeterli. İzin sorulduktan sonra banyo için içten mat deneme hazırlanıyor. Cephenin o çok sevilen ritmi yerinde kalıyor, ev sahibi de fotoğraflardan kaçmıyor.
+## İki saat güneş
+Emekli çift yemek masasına gelen ışıktan şikâyetçi. Dakika tuttuklarında güneşin yüz on dakika kaldığını görüyorlar. Masa bir pencere yana kayıyor. Çift aynı manzarayı farklı bir açıdan izliyor. Film almayı düşündükleri camın önünde artık kitaplık var ve kitapların güneşten solmaması için ona ince bir perde takılıyor.
+## Atölyenin parmak izleri
+Usta mat kapının kirleneceğinden korkuyor. Örneğe bir gün boyunca eldivenle dokunuyorlar. Gerçekten iz kalıyor. Kapıya uzun bir kol takılıp dokunma yeri camdan uzaklaştırılıyor. Mat çizgi yukarıda yapılıyor. Haftalarca süren renk tartışmasını, iki liralık bir eldiven ve yeni kapı kolu bitiriyor.
+# Ahşap pencerede ve ovada bakım
+Ahşap mevsimle hareket eder. Kışın dar görünen boşluk yazın açılabilir ya da tersi olabilir. Filmi kasa üstüne taşırmayın. Su gördüğünüzde kenarı silip kaynağını arayın. Ovanın tozlu camında ise kuru bezle hızlı hareket etmeyin. Önce ıslatın, sonra yumuşak bir bezle bastırmadan alın.
+Otel temizlik dolabına ayrı bir bez koyun ve üzerine “cam filmi” yazın. Bu bez banyo seramiğine gittiği gün değiştirilsin. Bir ay sonra bezin hâlâ temiz kalıp kalmadığına bakın. Ekip açıklamayı unutmuş olabilir; bezin durumu kullanımı size anlatır ve çizikten önce uyarı verir.
+# Amasya siparişi için ölçü, fiyat ve kargo
+## Ölçü
+Her pencereye kıyı, yamaç ya da ova diye bir kelime ekleyin. En, boy ve adetle birlikte [metraj hesaplama](#metraj) bölümüne geçin. Eski kasada karşılıklı iki yükseklik farklı çıkarsa ortalama almayın. Üç noktadan fotoğraflı ölçü gönderin. Küçük eğrilikler hazır kesilmiş parçanın bir ucunda açık kalmasına yol açabilir.
+## Fiyat
+Tablodaki ücret filmin bedelidir. Kargoyu siz ödersiniz, montajı ayrıca konuşuruz. Konakta otuz kanat varsa otuz kanat istemeyin; karşıdan görünen ve gerçekten kullanılanları işaretleyin. Liste yediye düşerse kazandığınız şey yalnız para değildir, yirmi üç pencerenin eski görünüşü de aynen korunmuş olur.
+## Gönderim
+Yalıboyunda araç kapıya yaklaşamayabilir. Buluşma noktasını ve taşıyacak kişiyi yazın. Uzun ruloyu dar merdivende döndürmeden önce sahanlığı ölçün. Ovadaki çiftlikte ise paketi kimyasal deposuna koymayın. Teslim sırasında kutunun iki ucuna bakıp ürün adını fişle karşılaştırmak ilk kontrolünüz olsun.
+! gunesli-oturma-odasi|Güneşli oturma odası
+# Amasya’da okul, müze ve ortak mekânlar
+## Müze ve sergi odası
+Eserin üzerindeki ışık, ziyaretçinin gözündeki parlamadan daha önemli olabilir. Kâğıt ve kumaş için uzman görüşü almadan “film koyduk, korunur” demeyin. Işığın süresi, sergi yeri ve ölçülen değer birlikte ele alınır. Ziyaretçinin ekranı okuyamadığı ayrı bir nokta varsa o alan kendi başına denenebilir.
+## Okul koridoru
+Yağmurlu günde teneffüs içeride yapılır. Çocukların elleri kapı camının alt yarısını birkaç dakikada doldurur. Süs bandını onların ulaşacağı yere koyarsanız her gün tırnaklanır. Öğretmenin göreceği kısmı açık, dokunulan kısmı temizlenebilir tutun. Boyu kısa öğrenciyi de kapı açılırken fark etmek gerekir.
+## Apartman sahanlığı
+Vadi yamacında giriş katı arkadan bodrum, önden ikinci kat olabilir. Komşuya “giriş kapısı” dediğinizde hangi kapıyı anladığını sorun. Mat bölüm, bakışın geldiği gerçek kapıya yapılmalıdır. Aynı binanın iki sokaktan girişi varsa fotoğrafın arkasına sokak adını yazmak en ucuz hata önleme yoludur.
+# Amasya’da iki kıyı denemesi
+## Birinci kişi evde
+Her gün oturduğu yere geçsin, kitabını alsın, perdesini açsın. Poz vermeden on dakika orada kalsın. Lamba gerçekten yanıyorsa yanmaya devam etsin. Bu doğal hal, pencere önünde durup el sallamaktan daha doğru bir görüntü oluşturur. Kişinin gölgesi değil, günlük hayatı görünmelidir.
+## İkinci kişi karşıda
+Köprüden, yürüyüş yolundan ve alt sokaktan birer kare çeksin. Yakınlaştırma yapılmamış fotoğraf ilk sırada dursun. Telefonla on kat yaklaşınca görünen ayrıntıyı herkes çıplak gözle görmez. Gerçek bakış ile kameranın gücünü karıştırmamak, yanlış yere çok koyu bir ürün almayı önler.
+## Sonra yer değiştirin
+Evdeki kişi dışarı çıkıp kendi koltuğuna baksın. Çoğu zaman çekindiği pencerenin karanlık, hiç düşünmediği mutfağın ise aydınlık olduğunu fark eder. İki kişi aynı camı işaretlerse ölçü alın. Farklı camları işaretlerse bir de akşam deneyin. Kararın ikinci tura kalması sizi bir iki gün geciktirir, yanlış ürün ise yıllarca karşınızda durur.
+# Amasya için okuma önerileri
+Karşı kıyıdan gece görünme endişeniz varsa [aynalı cam filmi gece gösterir mi](aynali-cam-filmi-gece-gosterir-mi) yazısındaki ışık açıklamasına bakın. Ova tarafında hangi koyuluğun fazla geleceğini düşünüyorsanız [güneş filminde ton seçimi](gunes-kontrol-filminde-ton-secimi) yazısı size güzel sorular verecektir.
+Son denemeyi sis varken yapmayın; ırmak sabahları her şeyi örtebilir. Açık bir günün öğlenini ve aynı günün gecesini seçin. Pencere bu iki saatte de evin bir parçası olarak görünüyorsa doğru yoldasınız. Dışarıdan yabancı, içeriden karanlık duruyorsa örneği çıkarıp daha sakin bir seçenek isteyin.
+# Amasya’da mevsimlik kalabalıkla yaşamak
+## Festival ve yaz günleri
+Haziranda yürüyüş yolu dolar, tekneler ve fotoğraf makineleri çoğalır. Ocakta aynı yolda ayak sesi duyulur. Kararı yalnız festival akşamı vermek, sakin on ayı unutturur. Haziran için takılıp çıkarılan ikinci bir perde düşünün. Kalabalık dağıldığında pencere yine ırmağın olur ve evde değişen hiçbir şey kalmaz.
+## Elma zamanı
+Ekimde bahçeden gelen kasalar girişe dizilir, kapı gün boyu açık durur. Kapı camındaki gizlilik bu dönemde ölçülmez. Uygulamayı hasat bitince planlayın; yerdeki toprak ve yaprak azalır, evdekilerin de konuşmaya vakti olur. Önce kapının önünü süpürüp bir gün bekleyin, ertesi sabah camda yeniden toz görüp görmediğinize bakın.
+## Uzun kış akşamı
+Irmak kararınca pencere bir aynaya döner ve odada oturan kendini izler. Bu görüntü rahatsız ediyorsa lambayı alçaltın ya da koltuğun arkasına alın. Dışarıdan görünmeyi azaltan ilk adım da çoğu zaman budur. Bir ampulün yerini değiştirmek için ne izin ne sipariş gerekir; sonucunu hemen o akşam karşı kıyıdan kontrol edebilirsiniz.
+# Amasya’daki camınız karşıdan nasıl görünüyor?
+Bir fotoğrafı içeriden, bir fotoğrafı karşıdan çekin. Ölçü ve rahatsız olduğunuz saatle birlikte yollayın. Yalnız film ya da montajlı uygulama isteyebilirsiniz. Amasya dışındaki adresler için [kargo ile gönderim](kargo-ile-gonderim) sayfasından diğer illere geçin.

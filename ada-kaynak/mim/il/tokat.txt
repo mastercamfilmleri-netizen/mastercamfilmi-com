@@ -1,0 +1,131 @@
+@Tokat|tokat|Karadeniz|mat-camli-surme-kapi
+T Tokat Cam Filmi | Ev, Konak, Aynalı, Buzlu ve Güneş Kontrol Cam Filmi
+D Tokat cam filmi: ev, konak, aynalı, buzlu ve güneş kontrol film. Merkez, Erbaa, Niksar, Turhal, Zile için montaj ve kargo.
+H ev, konak, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Merkezde han içi dükkân, Erbaa’da yeni daire, Turhal’da işletme bürosu. Camınızı yazın; filmi Tokat’a gönderelim ya da montajını yapalım.
+N Kelkit ve Yeşilırmak ovaları|Ev, iş yeri
+K Amasya,Sivas,Ordu,Samsun,Yozgat
+C Erbaa’da karşılıklı daireler|Gündüz karşı balkondan salon zor seçilir.|aynali
+C Merkezde eski ev|Banyo penceresi gölgeyi azaltır, ışığı tutar.|buzlu
+C Turhal’da işletme bürosu|Sayılar ikindi güneşinde okunur kalır.|gunes-kontrol
+C Zile’de gıda dükkânı|Paketleme tezgâhı gizlenir, raflar görünür.|isyeri
+? Tokat’ta hangi ilçelere cam filmi gönderiyorsunuz?|Merkez, Erbaa, Turhal, Niksar, Zile, Reşadiye, Almus, Artova, Pazar, Yeşilyurt, Sulusaray ve Başçiftlik için sipariş bilgisi gönderebilirsiniz.
+? Tokat’ta montaj yapıyor musunuz?|Evet, Tokat’ta montaj hizmetimiz bulunuyor. Erbaa ya da merkez gibi ilçe adını, kat bilgisini ve cam ölçülerini eklemeniz yeterlidir.
+? Yeni teslim edilen dairede film hemen yapılır mı?|İnşaat tozu çökmüş ve çerçeve temizlenmiş olmalıdır. Yeni sıva ve boya nemi sürüyorsa biraz beklemek daha doğru olur.
+? Güvenlik filmi ile buzlu film aynı mı?|Hayır. Buzlu film görüntüyü dağıtır. Cam kırılması konusunda beklentiniz varsa ayrı güvenlik ürünü ve uzman değerlendirmesi gerekir.
+? Yaprak işlenen atölyede film kullanılabilir mi?|Tuz, su ve temizlik kuralları önemlidir. Üretim bölümüyle büroyu ayırın ve malzemeyi gıda güvenliği sorumlusuna danışın.
+? Renkli eski camın üstüne film takılır mı?|Camın türü, yüzeyi ve değeri bilinmeden takılmamalıdır. Önce fotoğrafını gönderin, eski parçayı korumayı öncelik sayın.
+# Tokat’ta cam kararını ova mı, han mı verir?
+Tokat merkezde bir hanın kemerinden geçip serin avluya girersiniz; kırk dakika sonra Erbaa’da geniş cadde ve yeni apartmanlar karşılar sizi. Bu iki yerin penceresi aynı dili konuşmaz. Birinde ışığı içeri davet etmek, ötekinde ikindi güneşini biraz uzaklaştırmak istersiniz. Cam filmi de bu farkı tanıdığı kadar işe yarar.
+İlin üç ayrı su havzası üç ayrı ikindi getirir. Kelkit boyunda nem, Kazova’da bağ yaprağı, Artova’da ise daha serin bir yayla havası vardır. “Tokat için en uygun film hangisi?” sorusuna tek isimle cevap veren kişi, sizin nerede oturduğunuzu sormamış demektir. Biz önce yerinizi, sonra saatinizi öğrenmek isteriz.
+Bu sayfayı bir alışveriş listesi gibi değil, evde yapılacak küçük bir gezinti gibi kullanın. Her odada bir soru, her soruda ücretsiz bir deneme var. Gezinti bittiğinde elinizde üç camlık bir liste kalıyorsa ölçü alırsınız. Hiç cam kalmıyorsa bu da iyi bir sonuçtur; pencereleriniz zaten işini yapıyordur.
+## Üç ikindi yöntemi
+Birinci ikindi perde açık, ikincisinde yarım, üçüncüsünde eşya yer değiştirmiş olsun. Her gün aynı sandalyede on dakika oturun ve yalnız bir kelime yazın. Üç kelime de “göz” ise ışığı, “yüz” ise bakışı konuşuruz. Kelimeler değişiyorsa sorun camdan çok o günün eşyası, havası ya da yorgunluğudur.
+! mat-camli-surme-kapi|Mat camlı sürme kapı
+## Vadinin sabah pusu
+Kelkit boyunda sabah beyaz bir örtü vardır, öğlene doğru dağılır. Pus altında seçilen bir renk güneş çıkınca bambaşka görünür. Örneği iki havada da görün. Camın iç yüzü sabah ıslaksa kuruma saatini de yazın. Renk denemesi ile nem denemesi aynı kâğıtta durduğunda uygulama yerini seçmek çok daha kolaylaşır.
+## Yeni yapıların büyük camları
+Deprem kaygısıyla yenilenen binalarda cam alanları genellikle geniştir. Film yapıyı güçlendirmez, bu iki konu birbirine karıştırılmamalıdır. Yeni pencerede üreticinin garanti koşullarını okuyun. Kaplamalı çift camın etiketini atmadan saklayın. Yanlış filmden doğacak bir sorun, güzel başlayan yeni evi ilk yılında onarımla meşgul etmesin.
+# Tokat merkezde hanlar, evler ve dükkânlar
+## Taşhan ve çevresindeki esnaf
+Avluya bakan dükkânda güneş kemerlerin arasından parça parça girer. Yazmanın rengi bu hareketle canlanır. Camı koyulaştırmak yerine kumaşı güneşten yarım metre geri alın. Renk kaygısı sürüyorsa sergideki parçayı haftada bir değiştirin. Aynı yazmayı aylarca vitrinde tutmamak, en iyi filmden bile daha kesin bir önlem olabilir.
+## Sulusokak ve eski evler
+Cumbanın altından geçen dar yolda pencere ile yürüyen arasında birkaç adım vardır. Çiçekli perde, dışarıya yaşayan bir ev olduğunu gösterirken içeriyi de gizler. Banyo ya da sonradan açılmış küçük camda [buzlu cam filmi](buzlu-cam-filmi) düşünülebilir. Yapı korunuyorsa cephedeki her değişiklik için önceden izin sorun.
+## Gaziosmanpaşa Bulvarı
+Geniş bulvarda ikinci kat bürolarına karşıdan bakılır, ama çoğu zaman yüz değil ışıklı ekran seçilir. Ekranı cama paralel koymayın. [Ofis cam filmi](ofis-cam-filmi) evrak ve oturma hizası için denenmeli, bina cephesine uyumu yönetime sorulmalıdır. Aynı katta üç farklı parlaklık oluşursa bulvardan bakan kişi film değil yamalar görür.
+#### Yazma kalıbından desen
+Bir çiçeği büyük kullanmak, bütün kalıbı küçültmekten daha iyi sonuç verebilir. İnce dal kırılacaksa desen ustasından o çizgiyi biraz kalınlaştırmasını isteyin.
+# Erbaa ve Niksar’da ova hayatı
+## Erbaa’nın karşılıklı blokları
+Yeni sitede balkonlar geniş, aralar bazen dardır. Gündüz karşıdan görünmek rahatsız ediyorsa [aynalı cam filmi](aynali-cam-filmi) kapalı camda incelenebilir. Akşam yemek balkonuna geçince aynı karar değişir. Site yönetiminin perde ve cephe rengi kuralı varsa önce okuyun; taşındığınız ilk hafta söküp yeniden yapmak istemezsiniz.
+## Yaprak ve meyve paketleme
+Bağ yaprağının sıralandığı masada ışık yeşili doğru göstermelidir. Renkli cam, yaprağın sararmasını geç fark ettirebilir. Büroda kişi bilgisi varsa onu ayrı bir bölmede koruyun. Tuzlu suyun sıçradığı alan uygulamaya uygun olmayabilir. En güvenlisi, filmi üretim masasında değil ziyaretçinin beklediği kuru koridorda konuşmaktır.
+## Niksar yokuşları
+Kalenin eteğinde evler basamak basamak iner. Bir pencerenin altı komşunun damı, üstü ise sokaktır. Alttan yarım kapatmak yola bakan kişiyi durdurmayabilir. Yokuşu yavaş yavaş yürüyüp içeriyi nerede gördüğünüzü işaretleyin. Uygun bölüm bazen camın ortasında, kimsenin standart çizimde göstermediği dar bir banttır.
+## Kaynak suyu ve konuk evi
+Ormanlık yoldan gelen misafir pencereyi açıp havayı içeri almak ister. Kapalıyken kusursuz olan mahremiyet, kanat açılınca yok olur. Önce sineklik ve açılma yönüne bakın. [Mahremiyet cam filmi](mahremiyet-cam-filmi) için aradığınız yerin gerçekten kapalı durduğundan emin olun. Dağ havası için gelen kimseden pencereyi kapalı tutmasını beklemeyin.
+! gunesli-bina-pencereleri|Güneşli bina pencereleri
+# Turhal, Zile ve iç ilçeler
+## Turhal’da sanayi ve ev
+Fabrikanın buharı bazen ufukta ince bir bulut olur, güneş de onun arasından dağılır. Parlaklık vardır ama doğrudan gölge yoktur. Böyle bir günde [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneği yanıltıcı olabilir. Ekranı ve tavan lambasını kontrol edin. Açık bir ikindi gelmeden doğrudan güneşe karşı ürün seçmeyin.
+## Kazova ve Pazar
+Bağlar arasında yaşayan evde temmuz başka, bağ bozumu başka bir kalabalık getirir. Salonun önünden traktör geçiyorsa saatini yazın. Irmaktan gelen serin hava için camlar açıksa film sessiz kalır. Açılmayan yatak odası camı, aynı evde en çok fayda göreceğiniz yer olabilir; gözden kaçması da kolaydır.
+## Zile pekmezi ve leblebi dükkânı
+Beyaz pekmezin rengi, kavrulan leblebinin dumanı dışarıdan görülmek ister. Paketleme bölümünün dağınıklığı ise görülmek istemez. [İş yeri cam filmi](isyeri-cam-filmi) iki bölüm arasında düşünülebilir. Ürünün üretim tarihi, tartı ve kasadaki kişi açık kalsın. Müşteri güveni, neyin gizlendiğini değil neyin gösterildiğini fark ettiğinde oluşur.
+## Sulusaray, Artova ve Yeşilyurt
+Açık yaylada rüzgâr tozla birlikte tohum da taşır. Eski kazı alanına ya da düz ovaya bakan evde cam yere yakınsa alt kenar çabuk kirlenir. Uygulama için sessiz bir gün bekleyin. Ölçüyü alan kişi, çimentolu lekeyle normal tozu da ayırsın. Kazınacak leke varsa cam ustasına danışmak gerekebilir.
+# Almus, Reşadiye ve Başçiftlik
+## Almus’ta göl evi
+Su seviyesi yazın çekilir, parlak bir kıyı ortaya çıkar. Nisanın mavi gölü eylülde başka bir manzara olur. Pencereden gölü değil bu açık kıyıyı görüyorsanız rahatsızlık dönemliktir. Üstten inen stor suyu da kapatır, alttan kalkan perde kıyıyı azaltır. Takılma yönü bazen malzemenin renginden daha önemli çıkar.
+## Reşadiye kaplıcası
+Sıcak sudan dönen misafir odada terler, sonra pencere açar. Bir anda içeri giren soğuk hava camı ıslatır. Kurutma yolu yoksa filmin altında su kalabilir. Önce sıcak ve soğuk havanın buluştuğu yeri çözün. Kuru olduğu kanıtlanan camda mat bölüm, misafir başka odadayken sakin biçimde uygulanabilir.
+## Başçiftlik
+Yüksek ve serin ilçede pencere sobanın yardımcısıdır. Güneşe karşı kapatmaya çalıştığınız kısmın ocakta ne verdiğini unutmayın. Köy evinde asıl rahatsızlık çarpık kanat ve esen kenar olabilir. Usta gelmişken menteşeyi de gösterin. Menteşe düzeldiğinde perde oynamaz, oda da beklediğinizden sessiz hale gelebilir.
+#### Yayla anahtarı
+Anahtarı bir torba içinde, hangi kapıya ait olduğu yazılı biçimde bırakın. Ekip yanlış kapıda zaman kaybetmez, komşu da yabancı görünce tedirgin olmaz.
+# Tokat’ta film türünü doğru soruyla bulun
+## Tokat aynalı cam filmi uygulaması
+Erbaa’daki karşılıklı blok, yol kenarındaki ev ve gündüz bürosu için düşünülebilir. Sis ve gece koşulunu ayrıca deneyin. Dar han avlusunda parlak bir yüzey, karşı dükkânın ışığını geri gönderebilir. Komşu rahatsız oluyorsa kendi isteğinizi başka yolla karşılayın. Camın iki yüzü gibi kararın da iki tarafı vardır.
+## Tokat buzlu cam filmi uygulaması
+Banyo, görüşme odası, muayenehane, depo kapısı ve alt kat için seçilebilir. Mat yüzeyde renk değil gölge önemlidir; gerçek lambayı yakıp bakın. Eski kasanın pürüzlü kenarına taşırmayın. Yeni inşaatta ise silikon kurumadan acele etmeyin. İki ayrı ev için iki ayrı uygulama tarihi çoğu zaman en doğru plandır.
+## Tokat güneş kontrol cam filmi uygulaması
+Ovaya bakan büro, sürekli oturulan batı salonu ve vitrinin sıcak kalan bölümü için konuşulabilir. Temiz ve puslu iki günü karşılaştırın. Ürünün camla uyumunu sorun, kış ışığını da hesaba katın. Yalnız koltuk soluyorsa koltuğu döndürmek ve örtmek, bütün odayı daha koyu yaşamaya gerek bırakmayabilir.
+## Tokat kumlama cam filmi uygulaması
+Yazma çiçeği, dükkân adı, asma yaprağı ya da yumuşak bir kemer [kumlama cam filmi](kumlama-cam-filmi) ile çizilebilir. Bir çizimde bütün şehri anlatmayın. Müşteri kapıyı iki saniyede geçer. O iki saniyede okunan ad ve seçilen yaprak yeterlidir; diğer ayrıntılar içeride, ürünlerin üstünde yaşamaya devam eder.
+# Ev içinde oda oda gezinti
+## Salon
+Tokat evinde sofra büyüdüğünde sandalyeler cama yaklaşır. İki kişilik deneme, on kişilik bayram yemeğinde geçerli olmayabilir. [Ev cam filmi](ev-cam-filmi) için her gün kullanılan yerleşimi esas alın, misafir gününü ayrıca deneyin. Cama dayanan sandalye varsa filmi değil masanın yönünü değiştirmek gerekir.
+## Mutfak
+Patlıcan, domates ve et dizilirken masa renk ister. Tokat kebabının dumanı ise evde değil, çoğu zaman bahçede kalır. Alt komşu tezgâhı görüyorsa mat parça düşünülebilir, fakat yemeği renginden takip eden kişinin ışığını kesmeyin. Karar günü yemek yapılan en yoğun gün olsun; boş tezgâh kimseyi haklı çıkarmaz.
+## Yatak odası
+Bağda çalışan kişi kısa bir öğle uykusuna döner. Bu uyku için birkaç saatliğine inen perde yeterlidir. Her gün koyu kalan cam gerekmez. Pencere yola çok yakınsa alttan kapanan bölüm düşünülebilir. Gece vardiyası, yaz uykusu ve mahremiyet ayrı başlıklar olarak yazıldığında hangisine ürün gerektiği hemen anlaşılır.
+## Banyo
+Aydınlatma boşluğuna açılan banyoda güneşi değil gri bir ışığı görürsünüz. Camı bütünüyle matlaştırmak karanlık hissi yaratabilir. Üstte boşluk bırakılan kâğıtla deneyin. Alttaki komşu sizi görmüyorsa belki hiç gerek yoktur. Görüyorsa çizgiyi onun penceresinden belirlemek, kendi aynanızdan tahmin etmekten doğrudur.
+# Montaj ve uygulama öncesi son hazırlık
+## Yeni evde
+Ölçüyü kaba inşaat projesinden değil, takılmış camdan alın. Koruyucu bandın altında kalan yapışkanı çıkarın. Boya ustasıyla aynı hafta çalışmayın. Süpürge sesi bitmiş olsa bile toz ertesi sabah görünür. Evin anahtarını aldığınız gün değil, ilk kez rahatça çay içtiğiniz gün film konuşmak daha doğru olur.
+- Üç ikindi için üç kelime yazıldı
+- Camın garanti belgesi saklandı
+- Korunan yapı için izin soruldu
+- Sis ve açık hava denemesi yapıldı
+- Tuzlu su ile inşaat tozu uzaklaştırıldı
+## Han ve dükkânda
+Sabah kalabalığı başlamadan avluda nereye merdiven konacağını belirleyin. Kumaşları ve gıdayı kapalı yere alın. Komşunun kapısını malzemeyle kapatmayın. Uygulama bitince ışık yanarken bir de dışarıdan bakın. Ertesi sabah vitrini düzenlerken yeni yüzeye karton yaslamamak, ilk günkü emeği en iyi koruyan davranıştır.
+# Tokat’tan üç tasarlanmış örnek
+Bunlar bir müşteri dosyasından alınmadı. Düşünme biçimini anlatmak için kurulmuş küçük olaylardır.
+## Erbaa’da yeni anahtar
+Genç çift daireyi alır almaz bütün camlar için ürün soruyor. Ustalar hâlâ alçı düzeltiyor. Anneleri, perdeyi takıp bir ay beklemelerini söylüyor. Bir ay sonra yalnız iki cam rahatsız ediyor. Diğer beşi için ayrılan para kitaplığa gidiyor ve evin en çok kullanılan köşesi orası oluyor.
+## Han avlusunda yazma
+Dükkâncı kumaş solmasın diye koyu cam istiyor. Çırak vitrindeki kumaşların altı aydır değişmediğini söylüyor. Her pazartesi yeni bir renk öne çıkıyor. Müşteriler yenilik olduğunu düşünüp daha sık duruyor. Cam aynı, güneş aynı, yalnız sergi artık güneşin takvimini dikkate alıyor.
+## Üç ayrı ikindi
+Turhal’daki muhasebeci birinci gün “göz”, ikinci gün “ses”, üçüncü gün “sıcak” yazıyor. Camdan ses geldiği anlaşılıyor ama kaynağı yıpranmış fitil çıkıyor. Ekran çevrilip fitil yenileniyor. Sıcak devam ettiği için sonunda yalnız üst kanadın güneşi inceleniyor. Üç kelime, üç farklı yanlış harcamayı önlüyor.
+# Bağ tozu, tuz ve günlük bakım
+Yaprak ayıkladığınız elle cama dokunmayın; tuz ve bitki özü iz yapar. Önce ellerinizi, sonra camı suyla temizleyin. Kurulama bezi deterjan kokuyorsa değiştirin. Filmli yüze kireç çözücü sıkmayın. Küçük bir damla hangi sıvıdan geldiyse ona göre, üreticinin önerdiği yumuşak yöntemle ilerlemek gerekir.
+Yazlık perdeyi takarken halkanın cama çarpıp çarpmadığına da bakın. Rüzgârla her çarpış, aynı noktada küçük bir iz oluşturabilir. Halkaya keçe takmak kolaydır. Altı ay sonra iz gördüğünüzde “film bozuldu” demeden perdeyi yavaşça açın ve hareketini izleyin. Suçlu çoğu zaman oradadır.
+# Tokat siparişi için metraj, fiyat ve teslimat
+## Ölçü
+İlçe ve pencere yönüyle başlayın. En, boy ve adet kısmını [metraj hesaplama](#metraj) alanında tamamlayın. Erbaa’daki ikiz balkonların bile camı birkaç milimetre farklı olabilir. Karşı daireden ölçü almayın. Kalın kasalı eski evde üç noktayı ölçüp en küçük sayıyı değil, hepsini yazarak gönderin.
+## Fiyat
+Film bedeli tablodadır, kargo müşteriye aittir, montaj ayrı planlanır. Bir satırda yalnız “ev komple” yazarsa karşılaştırma yapamazsınız. Her camın yanına kelimesini koyun: göz, yüz, uyku ya da gölge. Kelimesi olmayan satırı çıkarın. Listenin kısalması, kaliteden değil gereksizlikten tasarruf etmektir.
+## Gönderim
+Rulonun boyunun asansöre ve han kapısına sığdığını kontrol edin. Dükkâna geliyorsa su, tuz ve sıcak ocak uzakta olsun. Erbaa ve Niksar gibi aynı adla karışabilecek sokaklarda açık tarif verin. Teslim eden gitmeden kutunun köşelerine bakın ve malzemeyi kapalı, düz bir yerde bekletin.
+! desenli-cam-film|Desenli cam film
+# Tokat’ta okul, dernek ve ortak kullanım
+## Üniversite çalışma odası
+Birlikte ders çalışan öğrencilerin masası gün içinde dört kez değişir. Sabahın boş masası akşam dolu, parlayan tahta ise öğlen boştur. Ürünü tek bir ders saatinde seçmeyin. Dört fotoğrafta aynı cam rahatsızlık veriyorsa deneme yapın. Masalar hareketliyse önce tekerlekleri çalıştırmak şaşırtıcı biçimde işe yarayabilir.
+## Mahalle derneği
+Oyun gecesi ışık açık, kapı kalabalıktır; gündüz ise içeride yalnız bir görevli oturur. Herkesi mat camın arkasına gizlemek yeni gelenin cesaretini kırabilir. Kapının adını ve içerideki selamlaşma masasını açık bırakın. Kişisel görüşme gerekiyorsa küçük bir odayı ayırın ve mahremiyeti yalnız o kapıda çözün.
+## Apartman toplantısı
+Yeni binada her komşu farklı renk perde seçmiş olabilir. Camı da farklılaştırmadan önce yönetim planını açın. Ortak giriş için görünür kapı kolu, aydınlık zil ve okunur kapı numarası isteyin. “Buzlu olsun” dedikten sonra zili göremeyen misafir, süslü kapının önünde telefon etmek zorunda kalmasın.
+# Tokat’ta kararınızı bir kez daha yoklayın
+## Kelimeleri değiştirmeyin
+İlk yazdığınız “göz” kelimesini, sonra gördüğünüz güzel katalog nedeniyle “gizlilik” yapmayın. Gerçek rahatsızlık ilk kelimede saklıdır. Yeni bir fikir gelirse yanına ayrı yazın. İki sütun büyüyorsa ürün araştırması sizi ihtiyaçtan uzaklaştırıyor demektir. Bu küçük kural, çok seçenek arasında yolunuzu kaybetmemenizi sağlar.
+## Evdeki en sessiz kişi
+Oturduğu yeri söylemeden değiştiren biri varsa onun nedenini sorun. Belki ışık yüzüne geliyordur ama kimseyi uğraştırmak istemiyordur. Onun yerine siz oturun. Herkesin yüksek sesle yazdığı rahatsızlık ile sessizce taşınan sandalye aynı önemde olabilir. Ev planı bazen sözlerden çok ayak izlerini izlemeyi gerektirir.
+## Bir haftalık geri dönüş
+Yeni yerleşimi hazırladıktan sonra yedi gün hiçbir şeyi düzeltmeyin. Kâğıt örnek, perde ve koltuk aynı kalsın. Yedinci günün sonunda ilk kelimelere geri dönün. Aynı kelime hâlâ yerindeyse çözüm gerçek bir camdadır. Kaybolduysa metreyi kaldırın; gezintinin en güzel sonucu, bazen satın alınacak bir şey olmamasıdır.
+# Tokat için hangi yazıyla devam etmelisiniz?
+Dükkânınızın vitrini için [dükkân cam kaplama](dukkan-cam-kaplama) yazısındaki açık ve kapalı bölüm örneklerine bakabilirsiniz. Yeni evinizde film hakkında ilk kez düşünüyorsanız [cam filmi nedir](cam-filmi-nedir) yazısı, türler arasında gereksiz bir yarış kurmadan temel farkları anlatır.
+Yazıları okuduktan sonra yine pencerenin önüne dönün. Çünkü bilginin yerini bulacağı cam oradadır. Bir ikindi daha oturun, üç kelimeyi yanınıza koyun ve dışarıya değil ellerinize bakın. Gözünüze siper yapmıyorsanız, sandalyenizi çekmiyorsanız ve perdeye uzanmıyorsanız pencereniz belki de size bugün iyi bir haber veriyordur.
+# Tokat’taki üç kelimenizi bize yazın
+Üç ikindide ne yazdınız? Kelimelerle birlikte ölçü, ilçe ve fotoğraf gönderin. Montajlı ya da yalnız film tercihinizi ekleyin. Tokat dışındaki ev ve iş yerleri için [kargo ile gönderim](kargo-ile-gonderim) sayfasındaki diğer illere bakabilirsiniz.
