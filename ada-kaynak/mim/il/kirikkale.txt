@@ -109,5 +109,32 @@ Koridordaki kapıları girişten başlayarak numaralayın ve her birini ayrı ö
 Tablodaki fiyat yalnız filmindir. Kargo alıcıdan tahsil edilir, montaj ayrı olarak konuşulur. Öğrenci evinde tek pencere için büyük rulo almak gereksizdir. Dokuz kapılı koridorda ise toplam metreye göre rulo daha anlamlı olabilir. İki uç arasında nerede olduğunuzu söyleyecek olan şey yine ölçü listesidir.
 ## Gönderim
 Yol kavşağında olmak kargonun hızlı geleceğini garanti etmez; takip numarasına bakın. Sanayide güvenlik kulübesine bırakılan kutunun kime ait olduğu üzerinde yazmalıdır. Öğrenci evinde komşu esnafla anlaşın. Kutuyu dik koymayın, üzerine oturmayın ve açınca etiketle siparişi karşılaştırmadan kesime başlamayın.
+! mat-camli-gorusme-odasi|Mat camlı görüşme odası
+# Kırıkkale’de okul, bekleme salonu ve ortak alanlar
+## Derslik
+Kampüste aynı sınıf sabah hukuk, öğleden sonra mühendislik için kullanılır. Birinin defteri, diğerinin projeksiyonu vardır. Tahta yansıyorsa önce perdenin hangi kanadının bozuk olduğunu bulun. Koca sınıfı koyulaştırmak yerine bozuk bir mekanizmayı onarmak çoğu derslikte yeterli olur. Kalan tek pencere için sonra ürün denenebilir.
+## Terminal ve bekleme salonu
+Yolcu otobüsünün perona girdiğini camdan görmek ister. Güneş vurunca herkes salonun bir köşesine toplanır. Oturma sıralarını döndürmek, hem güneşi arkaya alır hem peronu görünür bırakır. Camda yapılacak bir iş varsa otobüsün üzerindeki şehir adını okumayı zorlaştırmamalıdır; yolcu için en önemli yazı odur.
+## Kütüphane
+Sessiz bir salonda kimin nerede oturduğu değişmez: priz olan masa hep doludur. O masanın önündeki cam parlıyorsa öğrenci yine de kalkmaz, gözünü yorar. Bu nedenle boş masayı değil, dolu olduğu halde perdesi çekilen masayı arayın. İhtiyacı en iyi anlatan, sürekli aynı elle çekilen perdedir.
+# Kırıkkale’de Ankara’ya gidip gelenler için plan
+## Hafta içi boş kalan ev
+Her gün Ankara’ya çalışmaya giden kişi evini sabah karanlıkta bırakır, akşam karanlıkta bulur. Gündüz gizliliği onun için neredeyse hiç çalışmaz. Gece perdesi ve hafta sonu güneşi daha önemlidir. Cumartesi öğlen evde geçirdiğiniz iki saati esas alın; o iki saat rahatsa pencerede bir şey değiştirmeniz gerekmez.
+## İki evli aile
+Aile Keskin’de, öğrenci çocuk Yahşihan’da, baba Ankara’da oturuyor olabilir. Üç adresin camları bir listede karışmasın. Her eve bir harf verin: K, Y, A. Parçaların üstüne bu harfi yazdırın. Üç ayrı kutu mu, tek kutu mu istediğinizi de söyleyin; sonradan şehirler arası rulo taşımak zahmetlidir.
+## Yoldan geçerken teslim
+“Nasıl olsa oradan geçiyorum” diyerek paketi yolun kenarındaki bir işletmeye bırakmak cazip gelir. Kutuyu alacak kişinin bunu bildiğinden emin olun. Arabaya sığmayan uzunluk için ön koltuğu yatırmak filmi bükebilir. Kutunun boyunu önceden öğrenin. Bazen şubede beklemek, arabada ezilmiş bir rulodan daha hızlı bir çözümdür.
+#### Tatil dönüşü
+Bayram trafiğinde kavşak çevresindeki kargolar yoğunlaşır. Bayramdan hemen önce verilen siparişin kurye gününü öğrenin. Sonra yola çıkıp kapıyı boş bırakmayın.
+# Kırıkkale’de üç küçük yanlış
+## Lacivert camı görüp aynısını istemek
+Karşı binadaki koyu cam fabrikadan renkli gelmiş olabilir. Onu film sanıp aynı rengi aramak sizi yorabilir. Yöneticiye sormak bir dakika sürer. Kendi camınız şeffafsa üzerine gelen her ürün farklı görünecektir. Beğendiğiniz görüntüyü değil, kendi pencerenizde denediğiniz örneği esas alın ve fotoğrafını saklayın.
+## Koridoru unutup odayı düşünmek
+Memur odasında otururken camın yalnız kendisini gösterdiğini sanır. Koridorda yürüyen vatandaş ise duvarları, yazıları ve ışığı görür. Odanızın önünden on adım yürüyüp geri dönün. Hangi kapının hangi birime ait olduğu hâlâ anlaşılıyor mu? Anlaşılmıyorsa mat yüzey değil, daha iyi bir yönlendirme gerekir.
+## Her derdi cama yüklemek
+Oda sıcak, gürültülü, tozlu ve karanlık olabilir. Dört derdin dört ayrı nedeni vardır. Film bunların belki birine dokunur. Kalan üçü için hayal kırıklığı yaşamamak adına listeyi baştan bölün. Hangi satırın camla ilgili olduğunu bilmiyorsanız [cam filmi nedir](cam-filmi-nedir) yazısındaki kısa açıklamalarla başlayabilirsiniz.
+# Kırıkkale’de ilk uygulamadan sonra
+Birinci hafta cama dokunmayın, yalnız bakın. İkinci hafta çizelgeyi yeniden doldurun. Rahatsız olduğunuz saatler azaldıysa iş amacına ulaşmıştır. Aynı kaldıysa neden başka yerdedir. Bu ikinci çizelge, sıradaki pencere için yapacağınız tartışmayı bir cümlede bitirir; rakamlar yan yana durunca kimse tahminde bulunmak zorunda kalmaz.
+Ev ya da ofis değiştirirseniz çizelgeyi yanınızda götürün, filmi değil. Yeni pencerenin yönü, sokağı ve saati başkadır. Eski adreste öğrendiğiniz şey bir ürün adı değil, nasıl bakacağınızdır. Karşıdan içerisinin görünmesi yeni evde de sürüyorsa [dışarıdan içeriyi göstermeyen cam filmi](disaridan-iceriyi-gostermeyen-cam-filmi) yazısı iyi bir başlangıç olur.
 # Kırıkkale’deki camınızın saatini bize yazın
 Rahatsız olduğunuz günü, saati ve pencerenin baktığı yönü belirtin. Ölçüyü ve izin verilen yerlerde çektiğiniz fotoğrafı ekleyin. Gönderim mi, montaj mı istediğinizi söyleyin. Başka bir ildeki adresiniz için [kargo ile gönderim](kargo-ile-gonderim) sayfası size ilgili ili gösterir.

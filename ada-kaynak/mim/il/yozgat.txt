@@ -1,0 +1,111 @@
+@Yozgat|yozgat|İç Anadolu|gunesli-cam-cepheli-bina
+T Yozgat Cam Filmi | Ev, Termal Otel, Aynalı, Buzlu ve Güneş Kontrol
+D Yozgat cam filmi: ev, termal otel, aynalı, buzlu ve güneş kontrol film. Merkez, Sorgun, Yerköy, Sarıkaya için montaj ve kargo.
+H ev, termal otel, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Sarıkaya’da kaplıca oteli, Sorgun’da mağaza, merkezde saat kulesine bakan büro. Camınızı yazın; filmi Yozgat’a gönderelim ya da montajını yapalım.
+N Yüksek yayla kışı ve gurbetçi evleri|Ev, buzlu
+K Çorum,Amasya,Tokat,Sivas,Kayseri,Nevşehir,Kırşehir,Kırıkkale
+C Merkezde meydan bürosu|Kapının önünden geçen masayı okuyamaz.|ofis
+C Sarıkaya’da kaplıca odası|Banyo bölmesi kapanır, oda karanlık kalmaz.|buzlu
+C Sorgun’da iki katlı ev|Batı odasında ikindi parlaması azalır.|gunes-kontrol
+C Yerköy’de istasyon yakını|Gündüz bekleyen yolcu salonu zor seçer.|aynali
+? Yozgat’ın hangi ilçelerine gönderim yapılıyor?|Merkez, Sorgun, Yerköy, Boğazlıyan, Sarıkaya, Akdağmadeni, Çayıralan, Şefaatli, Saraykent, Çekerek, Aydıncık, Kadışehri, Yenifakılı ve Çandır için yazabilirsiniz.
+? Yozgat’ta montaj hizmeti veriyor musunuz?|Evet, Yozgat’ta montaj hizmetimiz bulunur. İlçeyi, kat sayısını, cam ölçülerini ve evde olacağınız tarihleri yazın.
+? Kış çok soğukken film takılabilir mi?|Oda ısıtılıyor ve cam kuruysa takılabilir. Buzlu ya da terli camda beklemek gerekir. Kuruma kışın daha uzun sürer.
+? Yurt dışındayım, memleketteki ev için sipariş verebilir miyim?|Verebilirsiniz. Türkiye’de teslim alacak kişinin adını, telefonunu ve adresi ekleyin. Ölçüyü evdeki birinin yeniden kontrol etmesi iyi olur.
+? Çamlık yönündeki evde film gerekli mi?|Ağaçlar gölge yapıyorsa gerekmeyebilir. Önce güneşin ve bakışın gerçekten hangi camdan geldiğini gözleyin.
+? Kaplıca otelinde sülfürlü su filme zarar verir mi?|Suyun içeriğine ve temasına göre değişir. Suya doğrudan değen camda önce teknik bilgi alınmalı, kuru yüz ve örnek oda tercih edilmelidir.
+# Yozgat’ta güneş kışın misafir, yazın ev sahibidir
+Yozgat’ın bin üç yüz metreyi bulan yüksekliğinde kış uzun sürer. Aralıkta camdan giren bir saatlik güneş, evde herkesin aynı odaya toplanmasına yeter. Temmuzda aynı güneş gün boyu kalkmaz. Filmi yalnız yaz konuşmasında seçen kişi, yedi ay sürecek bir mevsimin en güzel ışığını unutabilir.
+Bu şehirde bir de iki evli yaşam vardır. Aile bireylerinin bir kısmı büyük şehirde ya da yurt dışındadır, memleketteki ev yazın dolup kışın boşalır. Boş evde gizliliğe kimsenin ihtiyacı yoktur, dolu evde herkesin. Bu yüzden ilk soru “hangi film” değil, “bu pencerenin önünde yılda kaç gün oturuluyor” olmalıdır.
+Meydandaki dükkân, Sarıkaya’daki kaplıca ve Akdağmadeni’ndeki orman evi aynı ilin üç ayrı dünyasıdır. Aşağıda onları ayrı başlıklarda anlattık. Kendi durumunuza en yakın olanı okuyup sonundaki kontrol listesiyle karşılaştırmanız yeterlidir. Hiçbirine benzemiyorsanız fotoğraf gönderin; en iyi başlık zaten sizin pencerenizdir.
+## Bir yıl, tek sandalye
+Evdeki en sevilen sandalyeyi düşünün. Kışın nerede, yazın nerede duruyor? İki yer aynıysa camda bir sorun yoktur. Sandalye haziranda duvar dibine kaçıyorsa pencere rahatsız ediyordur. Kasımda yeniden cama dönüyorsa güneş seviliyordur. Bu küçük göçün rotası, size bir ölçüm cihazından daha çok şey söyler.
+! gunesli-cam-cepheli-bina|Güneş alan cam cepheli bina
+## Kar üzerinden gelen ışık
+Bahçe günlerce beyaz kaldığında ışık aşağıdan yukarıya da gelir. Perdenin üstünü kapatmak işe yaramaz. Camın alt bölümüne kısa bir kumaş asıp deneyin. Kar eriyince kumaşı kaldırırsınız. Aynı rahatsızlık karsız günde de sürüyorsa bu kez açık renk beton ya da komşunun sac çatısı parlıyor olabilir.
+## Buz gibi merdiven penceresi
+Eski apartmanda en soğuk cam, kimsenin oturmadığı merdivendedir. Oradan giren soğuk bütün daireleri etkiler ama şikâyet edilen hep salon penceresidir. Yönetim önce merdiven camını ve kapıyı onarmalıdır. Salondaki pencereye ürün almak, aşağıda açık kalan bir vasistasın yaptığı işi tersine çeviremez.
+# Merkezde meydan, çarşı ve bürolar
+## Saat kulesi çevresi
+Buluşmak için saat kulesinin dibinde bekleyen kişi, sıkılınca karşı pencereleri izler. Birinci kattaki büronun masası da bu manzaraya girer. [Ofis cam filmi](ofis-cam-filmi) yalnız masanın göründüğü hizada denenebilir. Meydanı görmek işinizin keyfiyse üst bölümü açık bırakın; saat kaç sorusunun cevabı da oradadır.
+## Çarşıdaki mağaza
+Kışın hava erken karardığı için dükkân günün üçte birini lambayla geçirir. Vitrini koyulaştırmak bu süreyi daha da solgun gösterir. Yansıma yüzünden ürün görünmüyorsa içerideki ışığı ürüne yaklaştırın. Arkadaki prova ya da paket köşesini ise [iş yeri cam filmi](isyeri-cam-filmi) ile ayırmak satış alanına dokunmadan düzen sağlar.
+## Hastane ve muayenehane yolu
+Köyden gelen yaşlı hasta çoğu zaman iki yakınıyla birlikte girer. Dar bekleme odasında bir aile içeride, bir aile kapıdadır. [Buzlu cam filmi](buzlu-cam-filmi) koltuğu örterken hekimin kapıyı açmadan bekleyenleri fark etmesi için üstte açıklık kalabilir. Kapı yönünü gösteren işaret, okuma yazması zayıf olana da yetmelidir.
+#### Resmî dairede sıra
+Sıra numarasını göremeyen kişi cama yaklaşır ve masadaki evrakı okur. Ekranı daha görünür bir yere asmak kalabalığı kendiliğinden geri çeker. Bu yapılmadan cama ürün almak erken olur.
+# Sarıkaya, Sorgun ve termal yapılar
+## Kaplıca oteli
+Roma döneminden beri sıcak su kullanılan bir yerde nem yeni bir mesele değildir. Cam banyonun kenarı akşamdan sabaha kurumuyorsa önce fanı yenileyin. Kuru kalan dış yüzde mat bir bölüm denenebilir. İlk odayı hafta sonu misafirine verin ve temizlik görevlisinden pazartesi günü kenarın durumunu yazmasını isteyin.
+## Aile odası
+Üç kuşak aynı odada kaldığında dede ile torunun rahatı farklıdır. Banyoyu tavana kadar kapatmak odanın ışığını da keser. Göğüs hizasında başlayan ve baş üstünde biten bir bölüm çoğu kez yeter. Kapının aralığından görünen bölümü unutmayın; çocuklar kapıyı kapatmayı her zaman hatırlamaz.
+## Sorgun’da yeni konut ve işletmeler
+Seracılıkla anılan bir yerde güneşin kıymetini herkes bilir. Serada plastik örtüyle yönetilen ışık, evde pencereyle yönetilir; ikisi aynı ürün değildir. Batıya bakan salonda [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneğini ikindi vakti görün. Sera camı ya da örtüsü için ise ziraat uzmanının önerisi gerekir.
+! desenli-kumlama-toplanti-odasi|Desenli kumlama toplantı odası
+# Yerköy, Boğazlıyan ve güney ilçeleri
+## Yerköy
+Hızlı tren ve eski hat derken istasyon çevresi hareketlendi. Valizle bekleyen yolcu oturacak yer arar, sizin camınızın önünde durur. [Aynalı cam filmi](aynali-cam-filmi) gündüz salonu daha az seçilir hale getirebilir. Gece treni için bekleyenler ışık açık olduğunda yine görür. O saatlerde perdeyi kapatma alışkanlığınız sürmelidir.
+## Boğazlıyan
+Pancar ve mercimek döneminde çiftçinin telefonu hiç susmaz, hesap masası dolar. Yazıhanede bekleyen kişi başkasının tonajını okumasın. Masayı yan çevirip ekrana ince bir gizlilik paneli takmak camdan önce denenebilir. Ön cepheyi kapatmak ise ofisin boş olduğunu düşündürür; hasatta bu pahalı bir yanlış anlamadır.
+## Şefaatli ve Yenifakılı
+Düz ovada evin dört yönü de açıktır. En yakın pencere bir kilometre ötedeyse gizlilik için değil, güneş için konuşalım. Dört cepheye bir gün boyunca sırayla bakın. Hangi odada hangi saatte perde çekildiğini yazın. Çoğu evde yalnız bir cephe bu listeye girer, diğer üçü gökyüzünü izlemeye devam eder.
+## Çayıralan ve Çandır
+Yaz aylarında gurbetçi araçları sokağı doldurur, bayramda avlu düğün yerine döner. Kalabalık güzeldir ama yatak odasının penceresi avludadır. Birkaç haftalık bu dönem için sökülebilir bir kumaş bulundurun. Banyo penceresi aynı avluya açılıyorsa orada küçük ve kalıcı bir mat ürün bütün misafirlere hizmet eder.
+# Akdağmadeni, Çekerek ve kuzey ilçeleri
+## Akdağmadeni
+Sarıçam ormanının gölgesindeki evde yazın bile serinlik bulunur. Komşunun güneş filmi burada anlamsız kalabilir. Camın önünde reçine ve polen birikirse görüntü sararır, yıkamak gerekir. Kışın ise ahşap ev kar yükü altında hafifçe çalışır. Pencere sıkışıyorsa marangoz, sıkışmıyorsa yalnız temiz bir bez yeterlidir.
+## Çekerek ve Kadışehri
+Irmak boyunda sis sabahları geç kalkar. Zaten az olan ışığı koyu bir ürünle daha da azaltmayın. Islak çayıra bakan pencerede görülen beyazlık sis mi, camdaki buğu mu? Camı parmağınızla silin; iz kalıyorsa buğudur. Buğu içerideyse havalandırma, dışarıdaysa yalnız güneşi beklemek gerekir.
+## Saraykent ve Aydıncık
+Köy odasında akşam oturması uzundur, pencereden ışık dışarı taşar. Yoldan geçen kişi selam vermek için camdan bakar. Bu bakış rahatsız edici değil, gündelik bir bağdır. Odanın camını kapatmadan önce orada oturanlara sorun. İstenmeyen şey yalnız mutfak tezgâhının görünmesiyse çözüm tek bir küçük camda aranmalıdır.
+#### Köy konağında toplantı
+Uzun masada evrak imzalanıyorsa masayı pencereden uzaklaştırın. Konak herkesindir; dışarıdan açık ve dolu görünmesi, içerideki evrakın gizliliği kadar değerlidir.
+# Yozgat’ta film türü seçerken
+## Yozgat aynalı cam filmi uygulaması
+Meydan bürosu, istasyon çevresi ve karşılıklı apartman için gündüz düşünülür. Karlı bahçe dışarıyı aydınlattığında etkisi artar. Kısa kış gününde ise öğleden sonra dörtte lamba yanar ve avantaj kaybolur. Çalışma saatiniz akşama uzanıyorsa ürünün kaç saat gerçekten iş göreceğini hesaplayıp ona göre karar verin.
+## Yozgat buzlu cam filmi uygulaması
+Kaplıca odası, klinik, resmî görüşme bölmesi ve ev banyosunda kullanılabilir. Çok soğuk bir banyoda uygulama günü elektrikli ısıtıcıyı camdan uzak tutarak odayı önceden ısıtın. Mat bölümün ışığı ne kadar yumuşattığını lambayla sınayın. Duş camındaki tortu çıkmadan üzerine ürün yerleştirmeyin; iz altta kalır.
+## Yozgat güneş kontrol cam filmi uygulaması
+Batı odası, ekranlı büro ve otelin güneşli lobisi için açık tondan başlanabilir. Yaz kısa, kış uzundur; ton seçerken bu dengeyi unutmayın. Yalnız ağustosta rahatsız oluyorsanız dıştan takılan tente daha iyi bir ortak olabilir. Camınız kaplamalıysa film üreticisinin uygunluk bilgisi olmadan karar vermeyin.
+## Yozgat kumlama cam filmi uygulaması
+Büro adı, otel logosu ya da çam dalı motifi [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Çam iğnelerini tek tek çizmek küçük kapıda karalama gibi durur. Dalın genel biçimini bırakın. Yazıyı karlı bahçeden gelen ışığın önünde de deneyin; beyaz arka planda mat harfler beklediğinizden soluk kalabilir.
+# Evde odalara göre karar vermek
+## Salon
+Soba ya da petek nerede, güneş nerede, televizyon nerede? Üçünü bir kâğıda çizin. Televizyon güneşin karşısındaysa yerini değiştirmek bir yaz sorununu bitirir. Kışın da yerinde kalacaksa [ev cam filmi](ev-cam-filmi) için tek camdan örnek isteyin. Güneşi en çok seven büyüğünüzün sandalyesini ise kimse yerinden oynatmasın.
+## Mutfak
+Testi kebabı, arabaşı ve parmak çörek derken kış boyu ocak yanar. Arabaşı çorbasının buharı camdan aşağı süzülür. Bu güzel akşamların ertesi günü pencereyi biraz aralık bırakın. Uygulamayı yazın, mutfağın daha çok avluya taşındığı dönemde yapmak hem temizliği hem kurumayı kolaylaştırır.
+## Yatak odası
+Bahar gelene kadar kalın perde açılmaz, arkasında nem ve bazen siyah leke oluşur. Perdeyi yıkayın, duvarı kontrol edin, yatağı beş santim çekin. Filmi lekenin üstüne perde gibi düşünmeyin. Gündüz evde vakit geçirilen bir yatak odasıysa ve sokaktan görünüyorsa alt bölüm için ayrı bir deneme yapılabilir.
+## Banyo
+Kışın banyodan çıkan buhar koridorun soğuk camına kadar gider. Siz banyo penceresini suçlarken ıslanan yer giriş kapısı olabilir. Kapıyı kapatıp fanı on beş dakika daha çalıştırın. Mahremiyet için küçük pencereyi kaplayacaksanız açılan kanadı unutmayın; o kanat kışın bile her gün birkaç dakika açılmalıdır.
+# Yozgat’ta montaj ve uygulama günü
+## Gurbetçi evinde
+Uçak biletiyle uygulama gününü aynı haftaya sıkıştırmayın. İlk günler misafir ağırlamakla geçer. İkinci haftanın sakin bir sabahı daha uygundur. Evde kalacak kişiye camın ilk bakımını gösterin. Dönüş valizini hazırlarken cama dayamamak gibi küçük bir ayrıntı bile yeni yapılan kenarı korur.
+- Sandalyenin yaz ve kış yeri yazıldı
+- Kar mı, beton mu parladığı anlaşıldı
+- Kaplıca odasında fan çalışıyor
+- Türkiye’de teslim alacak kişi belli
+- Mutfakta o gün yemek pişmeyecek
+## Kışın uygulama
+Dışarısı eksi on beşken ruloyu arabadan alıp hemen açmayın. Malzeme sertleşmiştir, kırışabilir. Birkaç saat odada beklesin. Camı ılık değil oda sıcaklığındaki suyla temizleyin. Gün ışığı kısa olduğu için öğlene kadar bitirmek gerekir. Kalan pencere varsa ertesi güne bırakmak, karanlıkta yetiştirmekten iyidir.
+# Yozgat’tan kurgulanmış üç hikâye
+Buradaki kişiler gerçek değildir. Yalnız düşünme sırasını göstermek için yazılmıştır.
+## Babanın sandalyesi
+Almanya’daki oğul, babasına iyilik olsun diye en koyu güneş filmini sipariş etmek istiyor. Telefonda babasının kış boyu cam önünde oturduğunu öğreniyor. Sandalye haziranda gölgeye çekiliyor, hepsi bu. Oğul sipariş yerine pencere fitilini yeniletiyor. Baba aynı yerde, bu kez daha sıcak oturuyor.
+## Meydandaki büro
+Emlakçı masasının saat kulesinin altından göründüğünü bir müşterisinden duyuyor. Bütün camı kapatırsa ilanları kimse okuyamayacak. İlan panosunu masanın önüne kaydırıyor. Pano masayı gizliyor, kaldırımdan da okunuyor. Kalan iki karış boşluk için küçük bir mat şerit düşünüyor, o da ertesi hafta gereksiz bulunuyor.
+## Kaplıcada yedi numara
+Yedi numaralı odada film her kış kalkıyor, diğerlerinde kalkmıyor. Ürün üç kez değiştiriliyor. Dördüncüde biri tavana bakıyor: fanın borusu çatıda kopmuş. Boru takılınca kenar kuru kalıyor. Oteldeki en önemli cam bilgisinin camda değil çatıda olduğu o kış öğreniliyor.
+# Uzun kışta filmli camı korumak
+Kar küreyen kürek, kayak ayakkabısı ve odun sepeti pencere önünde durmasın. Filmi çizen çoğu zaman temizlik değil, yanına bırakılan eşyadır. İç yüzü ayda birkaç kez nemli bezle silmek yeterlidir. Dış cam buz tutmuşsa kazımayın; sertçe itilen kazıyıcı hem camı hem doğramayı yaralar.
+Nisan sonunda, kar kalktıktan sonra bir kontrol günü yapın. Camın alt köşesi, fitil ve pervaz bu mevsimde konuşur. Islaklık izi varsa kışın oluşmuştur. Fotoğrafla birlikte tarihi yazın. Gelecek nisan aynı yerde yeni iz yoksa aldığınız önlem işe yaramıştır ve cama dokunmanız gerekmez.
+# Yozgat siparişinde ölçü, fiyat ve kargo
+## Ölçü
+Evde olmayan kişi için ölçü alıyorsanız görüntülü arayın. O kamerada metreyi görsün, siz sayıyı okuyun. Bütün pencereleri [metraj hesaplama](#metraj) alanında toplayın. Kaydı iki kişi saklasın. Yurt dışından verilen siparişte en pahalı hata, kimsenin yeniden ölçemeyeceği bir pencerenin yanlış yazılmasıdır.
+## Fiyat
+Film tutarları tabloda yer alır. Kargoyu alıcı öder, montaj bedeli işe göre ayrıca söylenir. Yılda üç hafta kullanılan odayla her gün oturulan odaya aynı bütçeyi ayırmayın. Kullanılan gün sayısını fiyatın yanına yazın. Hangi pencerenin yatırımı hak ettiği kendiliğinden ortaya çıkar.
+## Gönderim
+Kar yolu kapatabileceği için ilçelerde teslim günü sarkabilir. Paketi alacak kişiye kutunun uzun olduğunu söyleyin; şubeye küçük arabayla gitmesin. Evde ısıtılmayan odada değil, normal sıcaklıkta bekletin. Açınca ruloyu sert zemine düşürmeyin. Ürün adı, ölçü ve kenar doğruysa uygulama gününü belirleyebilirsiniz.
+# Yozgat’taki evinizin penceresini bize tanıtın
+Kim oturuyor, hangi aylarda oturuyor ve cam neye bakıyor? Bu üç cevabı ölçüyle birlikte gönderin. Yalnız film mi, montajlı hizmet mi istediğinizi ekleyin. Büyük şehirdeki eviniz de varsa [kargo ile gönderim](kargo-ile-gonderim) sayfasından o ilin sayfasına geçebilirsiniz.
