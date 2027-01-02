@@ -1,0 +1,140 @@
+@Adıyaman|adiyaman|Güneydoğu Anadolu|gunes-alan-cam-cephe
+T Adıyaman Cam Filmi | Güneş Kontrol, Aynalı, Buzlu, Ev ve Ofis Filmi
+D Adıyaman cam filmi: güneş kontrol, aynalı, buzlu, ev ve ofis film. Merkez, Kâhta, Besni, Gölbaşı için montaj ve kargo.
+H güneş kontrol, aynalı, buzlu, ev ve ofis filmi uygulaması
+L Yeni konutta güneşli salon, Kâhta’da konaklama yeri, Besni’de dükkân. Camınızı yazın; filmi Adıyaman’a gönderelim ya da montajını yapalım.
+N Sıcak yaz, yeni evler ve Nemrut yolu|Güneş kontrol, ev
+K Malatya,Kahramanmaraş,Gaziantep,Şanlıurfa,Diyarbakır
+C Yeni konutta batı salonu|Öğleden sonraki sert güneş azalır.|gunes-kontrol
+C Kâhta’da konuk odası|Duş bölmesi kapanır, oda ferah kalır.|buzlu
+C Atatürk Bulvarı’nda büro|Dosyalar dışarıdan okunmaz.|ofis
+C Yakın komşulu zemin kat|Gündüz geçen kişi odayı zor seçer.|aynali
+? Adıyaman’da hangi ilçelere gönderim yapıyorsunuz?|Merkez, Kâhta, Besni, Gölbaşı, Gerger, Samsat, Çelikhan, Sincik ve Tut için ölçü ve ürün bilgisi gönderebilirsiniz.
+? Adıyaman’da montaj hizmetiniz var mı?|Evet, Adıyaman’da da montaj hizmetimiz var. Yeni mahalle ve site adreslerinde konum, blok, kat ve ulaşılabilir telefon bilgisini ekleyin.
+? Yazın çok sıcak günde cam filmi takılır mı?|Cam aşırı ısındığında su hızlı kurur ve uygulama zorlaşır. Sabahın serin saati ya da gölgede kalan cephe tercih edilmelidir.
+? Güneş filmi klima yerine geçer mi?|Hayır. Camdan giren güneş etkisini azaltabilir, odayı tek başına soğutmaz. Havalandırma, gölge ve klima ayrıca düşünülmelidir.
+? Geçici konutun camına film uygulanabilir mi?|Camın türü, kalış süresi ve yönetim izni önemlidir. Taşınacaksanız sökülüp götürülebilen perde ya da gölgelik daha uygun olabilir.
+? Film binayı depreme karşı daha güvenli yapar mı?|Hayır. Standart cam filmi yapıyı güçlendirmez. Bina ve cam güvenliği için yetkili uzmanlara başvurulmalıdır.
+# Adıyaman’da gölgenin değeri öğlenden sonra anlaşılır
+Temmuzda Adıyaman’da sokak öğlen boşalır. Perdeler iner, klima çalışır, hayat akşam serinliğine ertelenir. Evin batı odası ise asıl saat ikiden sonra ısınır. Cam filmi bu uzun öğleden sonraya küçük bir yardım edebilir; ama bunu gölge, hava akışı ve doğru perdeyle birlikte yaptığında hissedilir bir rahatlık bırakır.
+Birçok aile yeni bir evde, yeni bir sokakta yaşamaya alışıyor. Eskiden avludaki asmanın verdiği gölge şimdi yok, karşıda yabancı bir balkon var. Böyle bir geçişte aceleyle alınmış her şey fazlalık olabilir. Biz de ilk günden bütün camları kapatmayı değil, yazın en çok zorlandığınız tek saati bulmayı öneriyoruz.
+Nemrut’a çıkan yol, Atatürk Barajı’nın suyu ve tütün kurutulan yamaçlar aynı ilin başka yüzleridir. Kâhta’da misafir, Çelikhan’da serin gece, Samsat’ta geniş su konuşulur. Hangisinin içinde yaşıyorsanız pencerenizin sorusu da ona benzer. Aşağıda önce sıcaktan, sonra evden ve işten, en son ilçelerden söz ediyoruz.
+## Sıcağın geldiği yolu bulun
+Öğleden sonra üçte elinizi cama değil, tavana, batı duvarına ve pencere önündeki havaya yaklaştırın. Tavan daha sıcaksa çatı, duvar sıcaksa yalıtım, hava akıyorsa aralık konuşulur. Yalnız güneşin değdiği yer yanıyorsa cam adaydır. Bu dört noktayı aynı gün yoklamak, yanlış malzemeye para vermenizin önüne geçer.
+! gunes-alan-cam-cephe|Güneş alan cam cephe
+## Dışarıdaki gölge, içerideki film
+Güneşi cama değmeden durduran tente, çoğu zaman içerideki her üründen önce gelir. Kiracıysanız ya da bina izin vermiyorsa seçenek içeriye kayar. O zaman açık tonlu bir örnek denenir. İkisini birlikte kullanabiliyorsanız daha açık film yeterli olabilir ve kışın odanız gereksiz yere kararmaz. Sıralamayı dışarıdan içeriye doğru kurun.
+## Gece serinliğini içeri almak
+Hava karardığında pencere açılır, sıcak duvarlar ağır ağır soğur. Açık camdaki film bu saatte ne yarar ne zarar verir. Sineklik yırtıksa kimse pencereyi açmaz ve ertesi gün daha sıcak başlar. Önce sinekliği onarın. Bazen yazın en iyi cam yatırımı, camın yanında duran ince bir teldir.
+# Yeni evlerde ilk yaz
+## Batıya bakan salon
+Aile akşam yemeğine oturduğunda güneş masanın hizasına iner. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneğini tam bu dakikada tutun. Yüzler hâlâ doğal, ekmek hâlâ sıcak renkte görünüyorsa ton yaşanabilir. Çift cam belgesini de yanınıza alın. Kaplaması bilinmeyen camda yalnız sıcaklığa bakarak koyu ürün seçmek doğru değildir.
+## Henüz ağacı olmayan sokak
+Yeni mahallede fidanlar insan boyundadır, gölge yapmaları yıllar ister. Site yönetimiyle dikim konuşmak, tek tek camları koyulaştırmaktan uzun ömürlü olabilir. Bu yazı rahat geçirmek için hareketli dış perde düşünün. Fidan büyüdükçe perdeyi daha az indirirsiniz. Cama yapışan ton ise ağaç büyüdüğünde de aynı koyulukta kalacaktır.
+## Karşıdaki yeni komşu
+Aynı gün taşınan iki aile henüz birbirini tanımıyorsa pencere biraz çekingen durur. Gündüz için [aynalı cam filmi](aynali-cam-filmi) düşünülebilir, akşam içinse perde gerekir. Birkaç hafta sonra tanışınca aynı bakış rahatsız etmeyebilir. Kalıcı kararı bu ilk yabancılığa göre değil, alıştıktan sonra süren ihtiyaca göre verin.
+#### Camda duran etiket
+Yeni pencerenin köşesindeki küçük yazıyı sökmeden fotoğraflayın. Kaplama ve ölçü bilgisi orada olabilir; çöpe giden bir etiket sonradan haftalarca aranır.
+## Bir süreliğine yaşanan yer
+Kısa süre kalınacak konutta kalıcı ürün yerine dışarıdan gerilen gölgelik, hafif perde ve kapı hizasında hava akışı düşünün. Taşınırken hepsi sizinle gelir. Yönetim bir uygulamaya izin veriyorsa bile pencere malzemesini sorun. Plastik yüzeyle cam aynı ürünü kabul etmeyebilir ve çıkarırken beklemediğiniz bir iz kalabilir.
+# Merkezde bürolar, dükkânlar ve hizmet odaları
+## Yeniden açılan dükkân
+Esnaf için ilk günlerde en önemli şey açık olduğunun bilinmesidir. Camı süslemeden önce ışığı, tabelayı ve giriş yolunu belirgin yapın. [İş yeri cam filmi](isyeri-cam-filmi) depo ya da hazırlık bölümünde kullanılabilir. Eski müşterinin başını uzatıp sizi görmesi, kapıya yapıştırılan her açılış yazısından daha sıcak bir davettir.
+## Çiğ köfte tezgâhı
+Yoğuran eli, bulguru ve yeşilliği görmek isteyen müşteri tezgâhın önünde durur. Güneş doğrudan marula geliyorsa ürün soldukça vitrin de üzgün görünür. Tezgâhı gölgeye alın, üstteki ışığı azaltın. Arkadaki bulaşığı gizleyen küçük bir bölüm yeterlidir. Yiyeceğin rengi, bu dükkânın en doğru tabelasıdır.
+## Büro ve danışma
+Yeni ev, tapu, sigorta ve okul işleri için gelen kişi yanında dolu bir dosya taşır. Masada yan yana duran iki dosya karışmasın, camdan okunmasın. [Ofis cam filmi](ofis-cam-filmi) kaldırıma yakın masada sorulabilir. Bekleyen kişiye bir sehpa verin; evrakını dizinde açan insanın bilgisi, camdan önce bekleme koltuğunda görünür.
+! mat-camli-surme-kapi|Mat camlı sürme kapı
+## Sağlık ve görüşme odaları
+Zor bir şey anlatan kişi kapının önünden geçen gölgeyi fark eder ve susar. [Buzlu cam filmi](buzlu-cam-filmi) görüntüyü hafifletebilir, koridoru biraz uzaklaştırmak ise daha da yardımcı olur. Sandalye kapıya sırtını değil yanını dönsün. Dışarıda kimin beklediğini bilmek bazen rahatlatır; tamamen kör bir kapı herkese iyi gelmeyebilir.
+# Kâhta, Nemrut yolu ve konaklama
+## Gün doğumuna kalkan misafir
+Nemrut’a çıkacak konuk gece ikide odadan ayrılır, öğlen dönüp uyumak ister. Otelin en aydınlık saati onun gecesidir. Kalın perde bu yüzden film kadar sıradan bir ayrıntı değildir. Kapının üstünden sızan koridor ışığını da kesin. Misafir dağdaki soğuğu anlatırken odada kavrulmamalıdır; batı odalarını erken gidenlere vermeyin.
+## Otelin camlı banyosu
+Aynı odayı paylaşan iki arkadaş, duvardan camlı duşu görünce duraklar. Gövde boyunda mat bölüm bu anı çözer. Çok soğuk ve çok sıcak suyun peş peşe kullanıldığı bölmede kenarın kuru kalmasına dikkat edin. İlk odayı temmuzun dolu haftasında değil, mayısta deneyin. Yazın rezervasyonla yarışan bir uygulama iyi sonuç vermez.
+## Cendere yolundaki dinlenme yeri
+Taş köprüden dönen grup gölge, su ve boş masa arar. Parlak cephe uzaktan güzel, yakından sıcak görünür. Terasın üstünü örtüp camı açık tutun. Yine de tek masada göz kısılıyorsa o bölüm için örnek isteyin. Güneş alan masanın müşterisi, hesabı en hızlı isteyen müşteridir; bu size yeri gösterir.
+#### Rehberin bildiği saat
+Otobüsün kaçta geldiğini camcı değil rehber bilir. Uygulamayı iki otobüsün arasına sığdırmayın; sakin bir gün sorun.
+# Atatürk Barajı, Samsat ve Gölbaşı
+## Samsat’ta suyun genişliği
+Kıyıdaki evin önünde deniz gibi açılan su öğleden sonra bembeyaz parlayabilir. Gözünüzün altına tuttuğunuz el rahatlatıyorsa ışık sudan geliyordur. Alt camı ele alın, gökyüzüne bakan kısmı bırakın. Tekne gezintisinden dönenler balkona doğru bakıyorsa [mahremiyet cam filmi](mahremiyet-cam-filmi) yazısındaki gündüz ve akşam ayrımını da okuyun.
+## Gölbaşı göllerinin kıyısı
+Sazlıkta kuş izleyen kişi camın doğal kalmasını ister. Parlak yüzey, kuşun da pencereyi gökyüzü sanmasına yol açabilir. Kuşların camlara yakın uçtuğu yerde görünür işaretler ve uzman önerisi gerekir. Yazlık evde mahremiyet arıyorsanız dışarıda ayna oluşturan seçeneğe geçmeden önce mat ya da perdeli çözümleri düşünün.
+## Su kenarında akşam sofrası
+Güneş çekilince herkes dışarı çıkar, camlar açılır, sofra kurulur. Gündüz beş saat kapalı kalan perde unutulur. Uygulamanın görevi yalnız o beş saatse hareketli çözüm daha anlamlı olabilir. Yazın her günü evde geçiren biri varsa onun gününe göre yeniden hesaplayın. Aynı ev iki kişiye iki ayrı yaz yaşatır.
+# Besni, Çelikhan, Tut, Gerger ve Sincik
+## Besni üzümü kururken
+Bastık ve kuru üzüm için serilen örtüler güneşi yukarıya yansıtır. Eylül boyunca avluya bakan pencere parlayabilir. Bir ay sonra örtüler kalkar. O pencereye kalıcı koyuluk eklemek yerine storu o ay indirin. Dükkânda ise üzümün rengi açıkça görünsün; kararan camın ardında bekleyen ürün, olduğundan eski sanılabilir.
+## Çelikhan’da bal ve tütün
+Yaz gecesi merkeze göre serindir, pencere sabaha kadar açık kalır. Tütün dizilen iplerin arkasından gelen güneş parçalı ve yumuşaktır. Koyu cam bu evde kışın fazla gelebilir. Tütün kokusunun ya da tozunun yoğun olduğu günde uygulama yapmayın. Yayla evinden çok merkezdeki batı odasını önce düşünmek gerekebilir.
+## Gerger ve Sincik yamaçları
+Fırat’a inen dik yamaçta güneş karşı kayadan geri döner. Pencere gölgedeyken bile oda aydınlanır. Bu ışığın ne kadar sürdüğünü sayın. Yol uzun olduğundan eksik ölçü ikinci bir yolculuk ister. Camı gündüz ölçüp akşam aynı kişiyle yeniden kontrol edin. Evin adını değil, köydeki tarifini de yazın.
+## Tut’ta bahçe evi
+Dut ve nar ağacı pencereyi yazın saklar, kışın bırakır. İhtiyacınız yalnız kışınsa aynalı görünüm değil, kış akşamına uygun perde aranır. Yazın ise ağaç zaten en iyi serinleticidir. Budama yaparken pencereyi açan dalı kesmeden önce evin içinden bir kez bakın; bir dal, yıllarca yaptığı işi sessizce bırakabilir.
+#### Damda uyuyan ev
+Yaz gecelerini damda geçiren aile için yatak odasının camı temmuzda boştur. Ölçü listesini odanın gerçekten kullanıldığı aylara göre kurun.
+# Adıyaman’da hangi film nerede düşünülebilir?
+## Adıyaman aynalı cam filmi uygulaması
+Zemin kat, yakın karşı blok ve gündüz bürosu için değerlendirilir. Güneşin uzun kaldığı yaz gününde etkisi güçlü, akşam yemeğinde ise sınırlıdır. Sıcak saatlerde karşı eve ışık göndermediğinden emin olun. Kuşların yoğun olduğu kıyıda bu görünümü ayrıca düşünün. Komşuya sormak, yeni mahallede ilk güzel tanışma olabilir.
+## Adıyaman buzlu cam filmi uygulaması
+Konuk banyosu, sağlık odası, danışma kapısı, sürgülü mutfak camı ve apartman girişi için uygundur. Sıcakta su çabuk kuruduğundan gölgede çalışılmalıdır. Gölgeyi akşam lambasıyla sınayın. Çocuğun ya da tekerlekli sandalye kullanan kişinin kapıdan görülmesi gerekiyorsa açık hizayı onun yüksekliğine göre bırakın.
+## Adıyaman güneş kontrol cam filmi uygulaması
+Batı salonu, uzun süre kapalı duran çalışma odası ve serinletilmesi zor büro için sorulur. Çatıdan ya da duvardan gelen sıcaklığı ayırdıktan sonra karar verin. Cam türü bilinmeden koyu ürün seçmeyin. Klimayı aynı derecede çalıştırıp iki günü karşılaştırın; tek bir serin gün, başarının sizden değil havadan geldiğini gizleyebilir.
+## Adıyaman kumlama cam filmi uygulaması
+Dükkân adı, oda numarası, sade bir sütun ya da nar çizgisi [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Dev heykellerin yüzündeki ayrıntıyı küçük cama taşımaya çalışmayın. Basamak ve güneş, dağı anlatmaya yetebilir. Yeniden açılan iş yerinde ise ilk sıraya resim değil, açıkça okunan isim konmalıdır.
+# Evde oda oda serin düşünmek
+## Salon
+Koltuğun kolu ellenmeyecek kadar sıcaksa onu pencereden ayırın. Yerine ince bir sandalye koyup aynı saatte tekrar dokunun. [Ev cam filmi](ev-cam-filmi) yalnız güneşin değdiği yüzey için bir fikir verir. Hava hâlâ ağırsa karşılıklı pencere açın. Serinlik, tek bir camdan değil iki açıklığın arasından geçen yoldan doğar.
+## Mutfak
+Hıtap kızarırken, meyir kaynarken mutfak evin en sıcak odası olur. Bunun suçlusu güneş değil ocaktır. Yemek saatini sabaha almak, güneş filmi kadar etkili bir fark hissettirebilir. Karşı pencere tezgâhı görüyorsa küçük bir mat bölüm ayrı bir ihtiyaçtır. Ocağın yanındaki sıcak camı ise uygulama listesine kolayca eklemeyin.
+## Yatak odası
+Gün boyu ısınan yatak gece geç soğur. Yatağı batı duvarından uzaklaştırın, perdeyi öğlenden önce kapatın. Film gündüz güneşini azaltabilir ama duvarda biriken sıcağı geri almaz. Pencere akşam açılıyorsa sinekliği ve güvenliği kontrol edin. Çocuk odasında serinlik ararken pencerenin açılma sınırını asla unutmayın.
+## Banyo
+Yazın günde birkaç kez duş alınan evde cam durmadan ıslanır. Kuru hava çabuk toparlar, kışın aynı hız beklenmez. Mat ürün için en uygun gün sıcak bir öğlen değil, gölgede kalan sakin sabahtır. Suyu kireçliyse çekme lastiğini kapının arkasına asın; görünür yerde duran araç daha çok kullanılır.
+# Montaj ve uygulama için sıcakla pazarlık
+## Saat seçimi
+Sabah batı cephesi, öğleden sonra doğu cephesi gölgededir. Uygulama sırasını buna göre yazın. Güneşte kızan cam suyu hemen kurutur ve kenarda çizgi bırakır. Ekip geç kaldıysa aceleyle güneşli odaya girmeyin. Rulo aracın içinde beklemesin; kapalı bagajdaki sıcaklık malzemeyi size görünmeden yorabilir.
+- Tavan, duvar, hava ve cam ayrı ayrı yoklandı
+- Pencere etiketi fotoğraflandı
+- Gölgede kalan uygulama saati bulundu
+- Yönetim izni yazılı alındı
+- Gece serinletme düzeni kuruldu
+## Yeni sitede ekip karşılama
+Haritada görünmeyen sokakta yanlış blok kolaydır. Girişe bir kişi insin. Aynı gün mobilya gelmesin, asansör boş olsun. İnşaat suyu akıyorsa temiz su hazırlayın. İş bitince klimayı doğrudan yeni cama çevirmeyin. Akşamüstü güneş geldiğinde ekip gitmiş olacak; o ilk saatte pencereyi sizin izlemeniz gerekir.
+# Adıyaman için düşünülmüş üç örnek
+Bunlar gerçek aile ve iş yerleri değildir. Kararın nasıl sadeleştiğini göstermek için kurgulandı.
+## Sıcak tavan
+Aile batı salonu yüzünden üç cama ürün istiyor. Elleriyle yokladıklarında tavanın camdan daha sıcak olduğunu anlıyorlar. Çatı katındaki açıklık düzeltiliyor. Geriye yalnız yemek masasına gelen güneş kalıyor. O da tek kanatta açık bir örnekle deneniyor. Oda serinliyor ama değişimin büyük bölümü hiç görünmeyen yerden geliyor.
+## Dağdan dönen konuk
+Otelci öğlen odaların karanlık olmasını isteyen misafirlere şaşırıyor. Resepsiyonist gün doğumu listesini gösteriyor. Dokuz oda her gün öğlen uyuyor. Yalnız bunlara kalın perde takılıyor, batıdakiler akşam gelen konuklara veriliyor. Cam için ayrılan bütçe banyolara kalıyor ve kimse artık yastığı pencereye dayamıyor.
+## İlk açılış günü
+Esnaf yeni dükkânının camına desen, çiçek ve uzun bir teşekkür yazmak istiyor. Eski komşusu “seni görsem yeter” diyor. Camda yalnız isim kalıyor, tezgâh öne çekiliyor. İlk gün gelenlerin çoğu içeri girmeden önce camın ardından el sallıyor. Teşekkür cümlesi kapıda değil, çayın yanında söyleniyor.
+# Sıcakta, tozda ve yeni yapıda bakım
+Öğlen kızgın cama soğuk su dökmeyin. Sabahı bekleyin, tozu bol suyla indirin, yumuşak bezle bitirin. İnşaat harcı sıçradıysa kazımadan önce cam uzmanına sorun. Filmli iç yüzde sert krem kullanmayın. Silme suyuna fazla deterjan katmak parlaklık değil, güneşte ortaya çıkan ince çizgiler bırakır.
+Yaz bittiğinde batı camını bir kez daha yakından görün. En çok çalışan kenar odur. Kalkma ya da kabarcık varsa çevresiyle birlikte fotoğraflayın ve sıcak saatleri yazın. Yeni binada kapı ve kanat ayarı da değişebilir. Sürtünen bir kenarı yenilemeden önce sürtmeyi durdurmak gerekir; yoksa aynı iz gelecek yaz geri döner.
+# Adıyaman siparişi için metraj, ücret ve kargo
+## Ölçü
+En çok zorlandığınız saati ilk sütuna koyun. O saatte güneş almayan camları şimdilik geçin. Kalanların eni ve boyu [metraj hesaplama](#metraj) ile toplanabilir. Yeni evde çerçeve değil, cam ölçülür. İki yetişkin aynı sayıyı okumadıysa üçüncü kez bakın; sıcakta yapılan işlerde dikkat sandığınızdan erken dağılır.
+## Fiyat
+Tabloda film bedeli, gönderi için alıcı ödemesi, montaj için ayrı bilgi vardır. Yeni ev masrafları arasında yalnız bir pencere yaptırmak eksiklik değildir. En çok yaşanan odayı seçin. Bir yaz geçirip karar verin. Sonraki yıl aynı ürünün adını bulabilmek için etiketi evin evraklarıyla birlikte saklayın.
+## Gönderim
+Kurye öğlen gelip kutuyu güneşli eşiğe bırakmasın. Teslim saatini ve gölgede duracak yeri belirtin. Yeni sokakta telefonunuz açık olsun. Köy adresiyse merkezde güvendiğiniz birini yazın. Kutuyu açınca malzemenin sıcaklığını elinizle hissedin; kızgınsa serin ve kuru odada dinlenmesine izin verip sonra kontrol edin.
+! gunesli-oturma-odasi|Güneşli oturma odası
+# Adıyaman’da okul, kütüphane ve ortak alanlar
+## Yeni okulun güney sınıfı
+Öğrenci pencere kenarından içeriye doğru sırasını her gün birkaç santim kaydırıyorsa güneş onu itiyordur. Yerdeki izlere bakın. Önce dış gölge, sonra perde, ardından yalnız o cam denenmelidir. Tahtayı okuyan çocukların yüzü hâlâ aydınlık olsun. Bir sınıfı serinletirken uykuya davet eden bir karanlık yaratmayın.
+## Serin kütüphane
+Evde çalışacak yer bulamayan genç için klimalı kütüphane yazın sığınaktır. Güneşli masalar boş kalınca herkes ortada sıkışır. Boş masaları geri kazanmak, yeni masa almaktan ucuz olabilir. Üç gün boyunca hangi sandalyenin kaçta terk edildiğini işaretleyin. Ürün denenecek cam, o işaretlerin en sık toplandığı yerde çıkar.
+## Mahalle oturma alanı
+Yeni sitelerde kadınlar, çocuklar ve yaşlılar akşam aynı gölgede buluşur. Ortak odanın camını kapatmak, orada birinin olduğunu gizler ve içeri girmeyi zorlaştırır. Yalnız namaz kılınan ya da özel görüşme yapılan bölüm ayrılabilir. Kalan camdan görülen bir bardak çay, yeni gelen komşu için yeterli bir davettir.
+# Adıyaman için iki okuma ve bir yaz günlüğü
+## Okumaya nereden başlanır?
+Koyuluğu neye göre seçeceğinizi bilmiyorsanız [güneş filminde ton seçimi](gunes-kontrol-filminde-ton-secimi) yazısı ilk durağınız olsun. Yeni koltuğunuz batı penceresinin önündeyse [eşyalar neden solar](esyalar-neden-solar) yazısını da okuyun. İkisini okuduktan sonra hâlâ en koyu ürünü istiyorsanız bir kez de kış sabahını gözünüzün önüne getirin.
+## Yedi günlük kayıt
+Bir hafta boyunca saat üçte odanın sıcaklığını, perdenin halini ve klimanın derecesini yazın. Ertesi hafta yalnız bir şeyi değiştirin. Perdeyi erken kapatmak iki derece fark ettiriyorsa bunu zaten kazandınız. Film için gereken beklenti geriye kalan kısımdır. Her şeyi aynı gün değiştirirseniz hangisine teşekkür edeceğinizi bilemezsiniz.
+## Akşamın cevabı
+Güneş batıp pencere açıldığında evdekilere tek bir soru sorun: “Bugün hangi odadan kaçtık?” Yedi akşamın cevabı aynı odaysa ölçüye oradan başlayın. Cevaplar değişiyorsa sorun tek cam değildir. Belki ev bütünüyle yeni gölgeler istiyordur: bir tente, bir ağaç, bir asma ve biraz da sabır.
+Gölge büyüdükçe cam da rahatlar.
+# Adıyaman’da sizi en çok zorlayan saat hangisi?
+O saati, pencerenin yönünü, en ve boyu yazın; fotoğraf ekleyin. Yalnız film gönderelim mi, montajını da yapalım mı? İkisi de mümkündür. Başka bir ilde kalan yakınlarınız için [kargo ile gönderim](kargo-ile-gonderim) sayfasında onların şehrini de bulabilirsiniz.

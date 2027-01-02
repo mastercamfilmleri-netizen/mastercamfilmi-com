@@ -1,0 +1,138 @@
+@Van|van|Doğu Anadolu|gokyuzu-yansitan-bina
+T Van Cam Filmi | Otel, Ev, Aynalı, Buzlu ve Güneş Kontrol Cam Filmi
+D Van cam filmi: otel, ev, aynalı, buzlu ve güneş kontrol film. İpekyolu, Edremit, Tuşba, Erciş için montaj ve kargo.
+H otel, ev, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L İpekyolu’nda otel odası, Edremit’te göl manzaralı daire, Erciş’te mağaza. Camınızı yazın; filmi Van’a gönderelim ya da montajını yapalım.
+N Yüksek göl, güçlü güneş ve kahvaltı salonları|Otel, güneş kontrol
+K Ağrı,Bitlis,Siirt,Şırnak,Hakkari
+C Edremit’te göl dairesi|Mavi kalır, öğlen parıltısı azalır.|gunes-kontrol
+C İpekyolu’nda otel banyosu|Oda ile duş arasında rahat bir sınır olur.|buzlu
+C Maraş Caddesi’nde büro|Kaldırımdan dosya adı okunmaz.|ofis
+C Tuşba’da karşılıklı daire|Gündüz karşı balkondan salon zor seçilir.|aynali
+? Van’da hangi ilçelere cam filmi gönderiyorsunuz?|İpekyolu, Edremit, Tuşba, Erciş, Özalp, Çaldıran, Başkale, Muradiye, Gürpınar, Gevaş, Saray, Çatak ve Bahçesaray için yazabilirsiniz.
+? Van’da montaj hizmetiniz var mı?|Evet, Van’da da montaj hizmetimiz mevcut. Otel için boş oda listesini, ev için ölçüyü, uzak ilçe için yolun durumunu gönderin.
+? Göl manzarasının rengi film yüzünden değişir mi?|Değişebilir. Bu yüzden örneği göl maviyken ve akşam gri dönerken ayrı ayrı görün. Rengi en az değiştiren tonu seçin.
+? Van’da güneş kışın da rahatsız eder mi?|Açık ve karlı günlerde parlama olabilir. Yine de kış güneşi odayı aydınlatıp ısıttığı için gereğinden koyu seçim yapılmamalıdır.
+? Kahvaltı salonunun camı nasıl planlanmalı?|Önce masaların yönünü ve sabah kalabalığını izleyin. Yiyeceklerin rengini bozmayan açık örneği yalnız rahatsız eden bölümde deneyin.
+? Göl kenarındaki camda beyaz iz neden olur?|Kuruyan su mineral bırakabilir. Kazımadan, cam ve film için uygun yumuşak temizlikle ilerleyin; lekenin kaynağını da uzak tutun.
+# Van’da cam, gölün hangi mavisini gösterecek?
+Van Gölü sabah süt mavisi, öğlen koyu, akşam mora yakın durur. Bu kadar renk değiştiren bir manzaranın önüne sabit bir renk koymak cesaret ister. Burada cam filmi konuşurken ilk işimiz güneşi değil, maviyi sormaktır. Evinizden gölü görüyorsanız onu her gün görmenin değeri, birkaç saatlik parıltıdan büyük olabilir.
+Şehrin rakımı yüksektir; yaz güneşi serin havada bile keskindir. Gölgede üşüyen kişi, cam önünde gözünü kısabilir. Bu çelişki birçok aileyi koyu perde ile açık pencere arasında gezdirir. Isı ile ışığı ayırdığınızda iş kolaylaşır. Van’da çoğu zaman sıcaktan değil, parlaklıktan söz ediyoruz; çözüm de ona göre hafif kalabilir.
+Gölü görmeyen yüzlerce sokak da var. Cadde üstü bürolar, otel koridorları, yeni konutlar ve sınır yoluna uzanan dükkânlar ayrı ihtiyaçlar taşır. Bahçesaray’da kış yolu kapanınca pencere dünyaya açılan tek ekran olur. Şimdi göl, şehir ve dağ diye üç bölüme ayrılalım; kendi pencerenizin adını bulup oradan başlayın.
+## Mavi için üç bakış
+Aynı pencereden saat dokuzda, on dörtte ve güneş batarken gölü fotoğraflayın. Telefonun renk düzeltmesini kapatın. Örneği camın yarısına koyun ve üç kareyi tekrar çekin. Hangi karede sınır çizgisi en az seçiliyorsa o ton maviye en çok saygı gösteren tondur. Bu sınav kataloglardaki bütün sözlerden daha açıktır.
+! gokyuzu-yansitan-bina|Gökyüzünü yansıtan bina
+## Yüksek rakımda ışık
+İnce havada gölge ile güneş arasındaki fark büyüktür. Masanın bir yarısı serin ve karanlık, öteki yarısı göz alıcı olabilir. Odayı toptan koyulaştırırsanız gölgede kalan taraf iyice söner. Masayı tümüyle gölgeye ya da tümüyle güneşe alın. İki ayrı ışığın ortasında oturmak, en iyi camın arkasında bile gözü yorar.
+## Gölden gelen rüzgâr
+Öğleden sonra çıkan esinti açık pencereyi çarpar, perdeyi dışarı çeker. Uygulama için sabahı seçmek bu yüzden doğru olur. Kanat durdurucusu çalışmıyorsa önce onu değiştirin. Her gün çarpan bir pencerede kenar yorulur; film birkaç ay sonra bu hareketin tanığı olur ve suç çoğunlukla ona yüklenir.
+# Edremit, İskele ve göl manzaralı evler
+## Yukarıdan göle bakan daire
+Yamaç evinde önünüzde çatı, ardında su vardır. Kimse içeriyi göremiyorsa [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) yalnız parlama için sorulur, mahremiyet için değil. Parıltı çatıdaki yeni sacdan gelebilir. Gölün yönünü elinizle kapatın; ışık sürüyorsa sorun maviden değil, öndeki binadan gelmektedir ve alt bölüm yeterli olabilir.
+## Sahil yürüyüşüne yakın zemin kat
+Akşam serinliğinde iskeleye doğru yürüyen aileler pencere önünde yavaşlar. [Aynalı cam filmi](aynali-cam-filmi) gündüz düşünülür; fakat kalabalığın saati güneş batımıdır. O an dışarısı kararırken içeride ışık yanar. Lambayı geciktirmek, perdeyi alttan kaldırmak ve koltuğu çevirmek, akşam için filmden daha çok şey yapabilir.
+## Kapalı balkonda çay
+Kışın donan rüzgâr balkonu kapattırır, yazın kimse camın arkasında oturmak istemez. Yılda kaç ay kapalı kullanıyorsunuz? Cevap altı ise bir paneli deneyin. Semaverin buharı cama yakınsa onu ortaya alın. Çayın yanında izlenen gölü koyulaştırmadan önce yan komşunun balkonuna bakan dar paneli düşünmek daha doğru olabilir.
+#### Akdamar’ı gören pencere
+Adayı küçücük bir leke gibi gören evde bile o leke değerlidir. Örneği taktığınızda adayı hemen bulamıyorsanız bir ton açığını isteyin.
+# Şehir merkezinde otel, kahvaltı salonu ve cadde
+## Otel odasında duş bölmesi
+Aile odasında camlı duş, çocuklarla kalan misafiri zor durumda bırakır. [Buzlu cam filmi](buzlu-cam-filmi) gövde boyunda bu tedirginliği azaltabilir. Yalnız iç yüzde değil hangi yüzün ıslandığında karar verin. Boş odayı seçin, bir gün çalıştırın, ertesi gün kenara bakın. Yirmi oda için çıkarılan şablon ilk odada doğrulanmalıdır.
+## Kahvaltı masası
+Otlu peynir, murtuğa, kavut ve balın üzerine düşen ışık sofranın yarısıdır. Koyu cam, bu sofrayı akşam yemeğine çevirebilir. [İş yeri cam filmi](isyeri-cam-filmi) bulaşık geçişinde ya da çay ocağının arkasında düşünülsün. Gelenler güneşten kaçıyorsa masaları pencereye dik koyun; tepside gezen garson da bu düzende daha rahat ilerler.
+## Maraş ve Cumhuriyet caddeleri
+Kalabalık caddede ikinci kat büroyu kimse bilerek izlemez, ama bekleyen biri dalgınca bakar. Dalgın göz de isim okuyabilir. Dosyaları sırtı dışarı gelecek şekilde dizin. Sonra [ofis cam filmi](ofis-cam-filmi) için hâlâ okunan hizayı ölçün. Gümüş kemer satan dükkânda ise tam tersine, her ayrıntı ışığın altında kalmalıdır.
+! aynali-cam-filmi-is-merkezi|İş merkezinde aynalı cam filmi
+## Yabancı misafirin okuyacağı kapı
+Oteldeki kapı yazısını başka dil konuşan biri de okuyacak. Uzun cümle yerine oda numarası ve basit işaret kullanın. Mat yüzeyde açık bırakılan harf, koridor karanlıksa kaybolur. İçeriden gelen ışıkla bir kez, sönükken bir kez bakın. Gece iki buçukta odasını arayan yorgun yolcu en iyi denetçinizdir.
+## Kilim ve gümüş dükkânları
+Kilimin kırmızısı, savatın siyahı camın rengine karşı çok hassastır. Solmadan korkuyorsanız güneşte duran parçayı değiştirin ve vitrindeki lambayı da sorgulayın. Kapatılacak yer yalnız paketleme tezgâhıysa oraya bakın. Turist kilimin arkasını çevirip düğümü görmek ister; ona bu ışığı bırakmak satışın en sessiz bölümüdür.
+# Tuşba, yerleşke ve yeni konutlar
+## Üniversite ve göl rüzgârı
+Yerleşkenin açık düzlüğünde kışın rüzgâr pencere aralığını bulur. Öğrenci bunu camın soğukluğu sanır. Aralığa bant ya da yeni fitil gerekebilir. Karşı blok yakınsa gündüz bakışı ayrı konuşulur. Ev sahibine iki ayrı istek yazın: biri hava, diğeri mahremiyet. Aynı cümleye sıkışırsa çoğunlukla ikisi de yarım kalır.
+## Deprem sonrası yapılan siteler
+Aynı plan, aynı pencere, aynı beyaz bina; farkı yalnız yön yaratır. Komşunuzun filmi güzel durduğunda onun hangi cepheye baktığını sorun. Film yapının güvenliğini artıran bir malzeme gibi düşünülmemelidir. Yeni camın belgesi elinizdeyse fotoğrafını gönderin. Kaplamalı yüzeyde uygun olmayan ürün camı gereksiz yere zorlayabilir.
+## Bloklar arası oyun alanı
+Çocuk sesini duyan anne pencereye koşar, o an önünde açık bir cam ister. Alt bölümü kapatmak kısa boylu birinin görmesini engelleyebilir. Annenin gözünden bir fotoğraf çekin. Karşı komşunun balkonundan bakış varsa yan kısım yeterli olabilir. Oyun alanını gösteren pencere, evdeki en önemli güvenlik noktasıdır.
+# Erciş, Muradiye ve Çaldıran
+## Erciş’te çarşı ve balık zamanı
+İnci kefali göç ederken yol hareketlenir, balık satan dükkânın önü ıslanır. Camın altına çoğu kez taşınan buzun suyu damlar. Bu hafta uygulama için uygun değildir. Kalabalık dağılınca vitrin yıkansın. Esnafın yıl boyu rahatsız olduğu yer hangisi, onu sakin bir eylül gününde sorun.
+## Muradiye şelalesi yolunda mola
+Asma köprüden dönen misafir çay ister, pencere kenarını seçer. Şelale kışın donduğunda ışık daha da beyazlaşır. Masada göz kısılan saatte açık bir örnek tutun. Bahar suyu kahverengi aktığında aynı masaya yeniden bakın. Ziyaretçiye en çok gösterdiğiniz pencereyi son sıraya koymak, koridordan başlamak akıllıca bir plandır.
+## Çaldıran’ın soğuğu
+Gece çok düşen sıcaklıkta pencerenin iç kenarı bembeyaz kesilebilir. Burada güneş, hangi mevsim olursa olsun evin dostudur. Yola bakan oda için gizlilik isteniyorsa perdeye öncelik verin. Kalıcı ürün banyoda düşünülürse odanın kaç derece ısındığını yazın. Kışın ortasında takılan değil, mayısta rahatça kuruyan yüzey daha uygun olabilir.
+#### Özalp ve Saray yolu
+Uzun düzlükte gece gelen far çok uzaktan duvara vurur. Kalın perdeyi pencereden on santim geniş almak bu çizgiyi bitirebilir.
+# Gevaş, Gürpınar, Çatak, Başkale ve Bahçesaray
+## Gevaş’ta iskele ve konaklama
+Adaya gidecek kalabalık sabah toplanır, öğlen dağılır. İskeleye bakan odanın perdesi bu iki saatte kapanır. Misafir o sırada zaten adada olabilir. Odayı boşken görünür diye kaplamayın. Kalan kişinin banyosu yola bakıyorsa oradan başlayın. Artos’un karlı yüzünü gösteren üst camı ise olduğu gibi bırakmak isteyeceksiniz.
+## Gürpınar ve Hoşap
+Kalenin gölgesinde, geniş mera içinde evler seyrek durur. Komşu uzaktaysa mahremiyet sorusu hafifler. Koyun sürüsünü gözleyen pencere açık kalsın. Yaz ikindisinde masa parlıyorsa çardağın gölgesini pencereye kadar uzatmak mümkün olabilir. Kalıcı ürünü, çardağı ve perdeyi denedikten sonra kalan tek saat için düşünün.
+## Çatak ve Bahçesaray vadileri
+Dar vadide gün kısa, kışın yol uzundur. Teslim tarihi için hava şartlarına geniş pay bırakın. Ceviz ağacının altındaki evde yaz güneşi pencereye hiç değmeyebilir. Film yerine daha açık renk perde, içeride kazandığınız ışığı büyütür. Yola bakan küçük camda görünme varsa yalnız onu, yol açıkken ölçüp yazın.
+## Başkale’de yüksek yayla
+Travertenlere giden yol yazın tozlu, kışın buzludur. Dükkânın camı bir günde iki kez kirlenebilir. Örtülen vitrin yerine silinen vitrin daha çok müşteri getirir. Ev içinde parlama şubat öğleninde artıyorsa masayı çevirin. Martta hâlâ sürüyorsa örnek isteyin; birkaç karlı gün bütün yaz kalacak bir tonu belirlemesin.
+# Van’da hangi film nerede değerlendirilir?
+## Van aynalı cam filmi uygulaması
+Karşılıklı site, cadde bürosu ve gündüz kullanılan zemin kat için düşünülür. Göl akşamında perde yine gerekir. Parlak gökyüzü etkisini artırabilir, bulut geçince azalır. Yansımanın karşı balkonda oturanı rahatsız edip etmediğini sorun. Otelin bütün cephesi için ise yönetim ve görünüş kararı, tek bir odanın rahatlığından ayrı alınmalıdır.
+## Van buzlu cam filmi uygulaması
+Otel duşu, muayenehane, yurt banyosu ve görüşme kapısı uygundur. Mineralli suyun iz bıraktığı yüzeyde temizlik kolaylığını da düşünün. Mat bölüm gövdeyi kapatırken lambayı bırakmalıdır. Kışın ıslak kalan pencerede fanı önce çalıştırın. Çocuklu aile odasında karar verirken iki farklı boydan bakmak birkaç dakikanızı alır, çok şey kazandırır.
+## Van güneş kontrol cam filmi uygulaması
+Edremit’te salon, otelde batı odası ve ekran masası için rengi en az bozan açık örnek aranmalıdır. Serin havada bile parlama olduğu için “sıcak değil, gerek yok” demeden gözünüzü dinleyin. Çift cam bilgisini ekleyin. Kışın öğlen güneşinde çay içmeyi seviyorsanız tonu bir kademe daha açık düşünün.
+## Van kumlama cam filmi uygulaması
+Otel adı, oda numarası, kilim motifi ya da tek çizgi bir kedi [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Kedinin iki göz rengini tek renkli filmde anlatamazsınız; duruşu yeter. Kilim motifinden bir elibelinde seçin, bordürün tamamını bırakın. Boş alan, motifin daha kıymetli görünmesini sağlar.
+# Evde dört köşe, dört gözlem
+## Salon
+Misafirin ilk sorusu “göl görünüyor mu?” olur. Pencereye yürüdüğünde önünde sehpa varsa sehpayı çekin. Televizyonda göl parlıyorsa ekranı yana alın. [Ev cam filmi](ev-cam-filmi) sonra hangi bölümün hâlâ rahatsız ettiğini yanıtlamalıdır. Göle doğru üç adım yürüyebilmek, bazen koltuk takımının kusursuz düzeninden değerlidir.
+## Mutfak
+Keledoş pişerken uzun bir öğleden sonra geçer, camda yavaş yavaş buhar toplanır. Otlu peynir kavanozlarının güneşe karşı dizilmediğinden emin olun. Komşu tezgâhı görüyorsa alt bir şerit deneyin. Yemek yapanın gölü gördüğü tek yer o pencereyse önce perdeyi yarım indirip bir hafta ona sorun.
+## Yatak odası
+Yazın gün çok erken doğar; doğuda olmak bunu biraz daha hissettirir. Saat beşte aydınlanan odada karartma perdesi uykuyu kurtarır. Camı koyulaştırmak bu erken ışığı yalnız griye çevirir. Gündüz yoldan görünmek varsa alt bölüm ayrıdır. Takvimde “sabah” ve “yol” diye iki sütun açmak karışıklığı önler.
+## Banyo
+Tesisattan gelen su camda beyaz iz bırakıyorsa her duştan sonra çekme lastiği kullanın. Film bu alışkanlığın yerine geçmez. Küçük pencere apartman boşluğuna bakıyorsa karşıda gerçekten pencere var mı, öğrenin. Varsa mat bölüm düşünün; yoksa gelen az ışığı tamamen kendinize saklamak çok daha iyi bir karardır.
+# Montaj ve uygulama için Van planı
+## Otelde
+Her kattan boş ve yan yana iki oda isteyin. Biri uygulanırken diğeri malzeme için kullanılabilir. Şablonu ilk odada kontrol etmeden diğerlerini kesmeyin. Kahvaltı saatinde koridorda çalışmayın. Kat görevlisi yeni camı nasıl sileceğini aynı gün öğrensin. Resepsiyondaki listede o odalar en az bir gece kapalı görünsün.
+- Gölün üç saatteki fotoğrafı çekildi
+- Parıltının kaynağı elle kapatılıp bulundu
+- Rüzgârsız sabah saati seçildi
+- Otel odaları bir gece boş ayrıldı
+- Uzak ilçede yol durumu doğrulandı
+## Evde
+Pencere önünü açın, perdeyi katlayın, kedinizi başka odaya alın. Tüy ıslak filmin altında hemen bulunur. Rüzgâr başladığında pencereyi açmayın. İş bitince gölü bir kez ayakta, bir kez oturarak izleyin. Koltukta otururken mavi değişmişse bunu ekip gitmeden söyleyin; ertesi yıl alışacağınızı ummayın.
+# Van için kurgulanmış üç sahne
+Hiçbiri yaşanmış bir müşteri öyküsü değildir; manzara, otel ve ev için düşünülmüş örneklerdir.
+## Kaybolan ada
+Emekli kaptan güneşten yakınıp en koyu tonu seçiyor. Torunu örneğin arkasından bakıp “ada nerede?” diyor. Kaptan gözlüğünü takıyor, bulamıyor. Bir ton açık örnekte ada yerine dönüyor. Parıltının tamamı gitmiyor ama kaptan bunu artık gölün hakkı sayıyor ve sandalyesini yalnız biraz sağa çeviriyor.
+## Dört kişilik oda
+Otel, aile odalarındaki duş camını şikâyet üzerine değiştirmek istiyor. Kat görevlisi yalnız dört odada çocuk yatağı olduğunu söylüyor. Yirmi sekiz yerine dört oda ele alınıyor. Mat bölüm çocuk boyundan da deneniyor. Kalan bütçeyle koridora kedi biçimli küçük gece lambaları konuyor ve asıl övgüyü onlar alıyor.
+## Rüzgârın imzası
+Ev sahibi filmin kenarını kötü işçilik sanıyor. Usta pencereyi açık bırakıp bekliyor; öğleden sonra kanat üç kez çarpıyor. Durdurucu değişiyor, kenar yenileniyor. Bir ay sonra gelen fotoğrafta kenar düz. Ev sahibi artık her gün saat üçte pencereye değil, o küçük metal parçaya bakıp gülümsüyor.
+# Mineral izi, toz ve kışa karşı bakım
+Göl suyuyla sulama yapılıyorsa damlayı camda kurutmayın. Beyaz halka oluştuktan sonra tuz ruhu, çelik tel ya da bıçak kullanmayın. Yumuşak bezi uygun ürünle ıslatıp bekletin, sonra alın. Filmli yüzde denemediğiniz bir kireç çözücüyü önce görünmeyen köşede bile değil, üreticinin bilgisine bakarak değerlendirin.
+Kar eridiğinde ve göl rüzgârları hafiflediğinde yıllık kontrolü yapın. Kanat, durdurucu, fitil ve film kenarı aynı listede dursun. Dördünden biri çalışmıyorsa diğerleri de er geç etkilenir. Fotoğrafı gölün önünde değil, kenara yaklaşarak çekin; güzel manzara küçük sorunu çok kolay gizler.
+# Van siparişi için ölçü, fiyat ve kargo
+## Ölçü
+Göl, cadde, blok ya da koridor: her camın adı önce nereye baktığını söylesin. En, boy ve adetle [metraj hesaplama](#metraj) bölümüne geçin. Otelde aynı tip odaların ikisini ölçüp karşılaştırın. Fark yoksa şablon hazırlanabilir, varsa her kapıya numara verilir. Tahmini sayı, uzak bir ilde en pahalı sayıdır.
+## Fiyat
+Tablodaki film bedelini görebilirsiniz; kargoyu alıcı öder, montaj ayrıca planlanır. Bütün göl cephesini istemeden önce parıltıyı getiren kısmı ölçün. Çoğu pencerede bu, camın yarısından azdır. Böyle küçülen bir siparişte hem mavi daha çok kalır hem de odada değişen şey yalnız rahatsızlığın kendisi olur.
+## Gönderim
+Uzun yol gelen kutunun köşesi önemlidir; kurye yanınızdayken iki ucu kontrol edin. Kışın bazı ilçelerde bekleme olabilir, merkezde bir teslim adresi verin. Kedinin tırmanacağı yere dik koymayın. Otelde resepsiyon arkasına değil, kilitli ve kuru odaya alın. Üzerine hangi kata ait olduğunu hemen yazın.
+! genis-camli-yatak-odasi|Geniş camlı yatak odası
+# Van’da okul, hastane ve ortak kullanım
+## Köy okulunda tek sınıf
+Birkaç yaş grubunun birlikte okuduğu sınıfta pencere hem saat hem ders kitabıdır. Kar, koyun ve bulut oradan öğrenilir. Parlayan tahta yüzünden camı kapatmak yerine tahtayı öteki duvara alın. Yalnız öğretmen dolabı görünüyorsa dolaba perde yeter. Çocukların en çok baktığı yeri kapatan karar, sınıfı da biraz susturur.
+## Hastane refakat odası
+Uzak ilçeden gelen yakın, geceyi sandalyede geçirir. Koridor ışığı kapı camından yüzüne vurur. Mat bölüm görüntüyü yumuşatır ama ışık yine gelir. Küçük bir iç perde ekleyin, yeter ki görevli ihtiyaç halinde hastayı görebilsin. Burada mahremiyet ile gözetim arasındaki dengeyi sağlık ekibi kurmalı, camcı yalnız uygulamalıdır.
+## Site yönetiminin rüzgâr notu
+Her kışın başında bir ilan asılsın: kanatlar bağlansın, balkon sandalyesi içeri alınsın. Çatlayan camların bir bölümü güneşten değil uçan eşyadan zarar görür. Film bunu engellemek için seçilmez. Kısa bir ilan, yüksek katta oturan herkese yarar ve kimsenin penceresinin rengine karışmadan sorunu azaltır.
+# Van için okumalar ve akşam denemesi
+## Güneş batarken
+Gölün en güzel dakikası aynı zamanda mahremiyetin en zor dakikasıdır. Dışarısı kararır, siz perdeyi kapatmak istemezsiniz. O yarım saatte içeride lamba yakmadan oturmayı deneyin. Dışarıdan bakan kişi odayı seçemez, siz rengi izlersiniz. Lamba gerektiğinde perdeyi çekin. Bu alışkanlık hiçbir ürüne ihtiyaç duymadan işe yarar.
+## Hangi yazı önce?
+Zemin katta yaşıyorsanız [aynalı film gece gösterir mi](aynali-cam-filmi-gece-gosterir-mi) yazısı ilk okumanız olsun. Göl tonunu korumakta kararsızsanız [ton seçimi](gunes-kontrol-filminde-ton-secimi) yazısındaki karşılaştırmayı üç fotoğrafınızla birlikte inceleyin. Otel yöneticileri ise önce oda listesini, sonra yazıyı açmalıdır; çünkü bütün odalar aynı soruyu sormaz.
+## Karar defterinin son sayfası
+Bir cümle yazın: “Bu pencereyi en çok … için seviyorum.” Boşluğa mavi, rüzgâr, ada, sokak ya da sessizlik gelebilir. Yanına ne kaybederseniz üzüleceğinizi ekleyin. Seçtiğiniz ürün o kelimeye dokunuyorsa geri çekilin. Dokunmuyorsa Van’da bir cama yapılabilecek en doğru işi, yani onu kendisi olarak bırakmayı başarmışsınızdır.
+Defteri pencerenin yanında bırakın. Misafirlerinizden de aynı boşluğu doldurmalarını isteyin. Gelen kelimeler arasında hiç geçmeyen bir cam varsa onun için harcama yapmadan önce bir yıl daha bekleyebilirsiniz; belki göl o süre içinde size yeni bir renk, yeni bir saat gösterecektir.
+# Van’daki pencereniz hangi maviyi kaybetmesin?
+Fotoğrafını çekin, ölçüsünü yazın, rahatsız olduğunuz saati ekleyin. Yalnız film ya da montajla birlikte isteyebilirsiniz. Göl görmeyen bir başka eviniz varsa [kargo ile gönderim](kargo-ile-gonderim) sayfasında o ilin kendine ait ışığını anlatan yazıyı bulabilirsiniz.

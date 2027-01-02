@@ -113,7 +113,7 @@ Yeni evde camın üstündeki etiketi jiletle kazımayın. Ilık sabunlu su ve sa
 Taşındığınız yılın sonunda bütün camları bir kez dolaşın. Bina yerine otururken pencere kanadı ayar isteyebilir ve kenara sürtebilir. Kolu çevirirken direnç hissediyorsanız film değil menteşe konuşulmalıdır. Ayar yapılınca sürtünme biter. Kenarda iz kalmışsa fotoğrafını kolun fotoğrafıyla birlikte gönderin.
 # Elazığ siparişi için ölçü, fiyat ve kargo
 ## Ölçü
-Blok, kat, oda ve yön ile başlayın. En ve boyu [metraj hesaplama](#metraj) alanına girin. Projedeki tip daire çizimine güvenmeyin; uygulamada birkaç santim değişmiş olabilir. Aynı sitede akrabanız varsa onun ölçüsünü değil, metreyi ödünç alın. Kendi camınız kendi sayısını hak eder.
+Blok, kat, oda ve yön ile başlayın. Ardından iki sayıyı [metraj hesaplama](#metraj) alanına taşıyıp toplamı görün. Projedeki tip daire çizimine güvenmeyin; uygulamada birkaç santim değişmiş olabilir. Aynı sitede akrabanız varsa onun ölçüsünü değil, metreyi ödünç alın. Kendi camınız kendi sayısını hak eder.
 ## Fiyat
 Film ücretleri tablodadır, gönderi bedelini alıcı karşılar, montaj ayrıca hesaplanır. Yeni evin perdesi, avizesi ve taşınması varken bütçe daralır. Takvimde en çok harf alan camı önce yapın. Diğerleri bir kış bekleyebilir. Evin sizi değil, sizin evi tanımanız için bu bekleme aslında bir kazançtır.
 ## Gönderim
@@ -134,5 +134,6 @@ Yeni evde sesler yabancıdır: asansör, su borusu, karşı inşaat. Camdan geld
 ## Hangi yazıyı okumalı?
 Yeni aldığınız koltuk pencerenin önündeyse [eşyalar neden solar](esyalar-neden-solar) yazısına bugün göz atın; solma başladıktan sonra okumak geç olabilir. Karşı bloktan akşam görünmekten çekiniyorsanız [dışarıdan içeriyi göstermeyen film](disaridan-iceriyi-gostermeyen-cam-filmi) yazısı, beklentiyi doğru yere koymanıza yardımcı olur.
 Bir yıl sonra takvimi yeniden açın. Artık hangi komşunun kaçta çay içtiğini, güneşin hangi halıya düştüğünü biliyorsunuz. Yeni ev eski evinize dönmüştür. O gün hâlâ perdeye uzandığınız tek bir cam varsa onun için yapılacak iş, ilk hafta aklınıza gelen bütün fikirlerden daha doğru olacaktır.
+Takvimi çöpe atmadan önce yeni taşınan bir komşunuza gösterin. Onun evi başka yöne bakıyorsa harfleri de başka çıkacaktır. Aynı binada iki farklı takvim görmek, herkese aynı filmi önermenin neden doğru olmadığını en açık biçimde anlatır ve komşunuzu gereksiz masraftan kurtarabilir.
 # Elazığ’daki yeni pencereniz size ne söylüyor?
 Takviminizde hangi harf çoğaldı? Onu ölçü, kat ve fotoğrafla yazın. Yalnız film ya da montajlı uygulama seçebilirsiniz. Başka bir ilde kalan eski eviniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasından o şehri bulabilirsiniz.

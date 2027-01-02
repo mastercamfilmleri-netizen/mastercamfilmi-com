@@ -78,3 +78,6 @@ Yayın: `bash yayinla.sh "mesaj"`.
 
 ## Beşinci il grubu
 - 55 il yayında. Yeni: Nevşehir, Aksaray, Niğde, Kırşehir, Kırıkkale, Yozgat, Kastamonu, Sinop, Karaman, Çankırı. Kalan 25 il.
+
+## Altıncı il grubu
+- 67 il yayında. Yeni: Sivas, Amasya, Tokat, Çorum, Karabük, Bartın, Gümüşhane, Bayburt, Erzincan, Elazığ, Van, Adıyaman. Kalan 13 il.
