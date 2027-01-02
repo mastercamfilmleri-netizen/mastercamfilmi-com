@@ -1,0 +1,112 @@
+@Kırşehir|kirsehir|İç Anadolu|cam-balkon-manzarali
+T Kırşehir Cam Filmi | Termal Otel, Ev, Aynalı, Buzlu ve Balkon Filmi
+D Kırşehir cam filmi: termal otel, ev, aynalı, buzlu ve balkon film. Merkez, Kaman, Mucur, Çiçekdağı için montaj ve kargo.
+H termal otel, ev, aynalı, buzlu ve balkon filmi uygulaması
+L Terme’de kaplıca odası, Kaman’da ceviz dükkânı, merkezde kapalı balkon. Camınızı yazın; filmi Kırşehir’e gönderelim ya da montajını yapalım.
+N Kaplıca, oniks ve bozkır ışığı|Buzlu, balkon
+K Kırıkkale,Yozgat,Nevşehir,Aksaray,Ankara
+C Kaplıca oteli|Tedavi odası koridordan görünmez.|buzlu
+C Merkezde kapalı balkon|İkindi çayı gölgede içilir.|balkon
+C Oniks atölyesi|Taşın rengi bozulmadan tezgâh ayrılır.|isyeri
+C Kaman’da cadde katı|Pazar günü içerisi daha zor seçilir.|aynali
+? Kırşehir’in hangi ilçelerine cam filmi gönderirsiniz?|Merkez, Kaman, Mucur, Çiçekdağı, Akpınar, Akçakent ve Boztepe adreslerine gönderim yapılabilir.
+? Kırşehir’de montaj hizmeti alabilir miyim?|Evet, Kırşehir’de montaj hizmetimiz var. Ev, otel ya da iş yeri olduğunu, cam ölçülerini ve boş olduğunuz günleri yazın.
+? Kaplıca odasında hangi film kullanılır?|Kuru kapı ve bölmede buzlu film düşünülebilir. Sürekli termal suya değen cam için önce havalandırma ve cam değişimi seçenekleri incelenmelidir.
+? Oniks ürünlerin vitrini karartılabilir mi?|Taşın ışığı geçirmesi görünüşünün parçasıdır. Koyu vitrin bunu saklar. Önce iç ışığı düzenleyin, gerekirse yalnız depo camını kapatın.
+? Kapalı balkonda film kışın sorun çıkarır mı?|Kuru camda sorun beklenmez, ama balkon terliyorsa kenar açılabilir. Önce suyun kaynağını bulun ve havalandırmayı düzeltin.
+? Şubeden teslim alabilir miyim?|Kargo şubesinin adını sipariş sırasında yazabilirsiniz. Paketi alacak kişinin adı ve telefonunun doğru olması yeterlidir.
+# Kırşehir’de camın iki dostu: kuru hava ve sıcak su
+Kırşehir’de bir yanda kışı ayaz geçen bozkır evleri, öbür yanda yerin altından sıcak gelen su vardır. Aynı gün içinde buz tutmuş bir pencereyle buhardan görünmez olmuş bir banyo camını konuşabiliriz. İkisine de film denir, ama hazırlıkları taban tabana zıttır: birini ısıtmak, diğerini kurutmak gerekir.
+Bu sayfada önce bu ayrımı anlatıyoruz, sonra balkon, dükkân, otel ve ilçelere geçiyoruz. Aradığınız başlığı bulunca oradan okuyabilirsiniz. Yine de herkes için ortak bir kural var: camı on dakika izlemeden ürün seçmeyin. Bu on dakika, kataloğun on sayfasından daha çok şey söyler.
+Kırşehir’in eski Ahi çarşısında usta, çırağa önce bakmayı öğretirdi. Camda da aynı sıra işler. Önce bakın, sonra dokunun, en son kesin. Nereye baktığını bilmeyen kişi en pahalı malzemeyle bile yanlış pencereyi kaplar. Bakmayı bilen ise bazen yalnız perdesini değiştirir ve eve parasıyla döner.
+## On dakikalık izleme
+Sabah ilk beş dakika cama içeriden bakın: su, leke, parlama. Akşam beş dakika dışarıdan bakın: eşya, yüz, lamba. İki listede de boş kalan pencereyi unutun. Her iki listede yer alan pencere varsa önce onu konuşalım. Yalnız birinde geçenler için de çoğu zaman daha küçük bir çözüm bulunur.
+! cam-balkon-manzarali|Manzaralı cam balkon
+## Bozkırın sessiz ışığı
+Ağacı az bir yerde güneşin önüne yalnız evin kendi saçağı geçer. Saçağınız kısaysa yaz güneşi camdan içeri erken girer. Tente eklemek mümkünse bunu düşünün; güneşi dışarıda durdurmak, içeri girdikten sonra uğraşmaktan kolaydır. Tente olmuyorsa cam üzerindeki ürünler sıranın ikinci adımıdır.
+## Kışın camdaki buz
+Gece eksi dereceye indiğinde tek camın iç yüzünde ince bir tabaka oluşabilir. Üzerine film yapıştırılmaz, sıcak su dökülmez. Odanın kendiliğinden ısınmasını bekleyin. Her gece tekrar eden buz, camın ya da fitilin yenilenmesi gerektiğini söyler. O işi bitirmeden başka bir ürüne para ayırmak sırayı bozar.
+# Kaplıca oteli ve tedavi merkezinde
+## Tedavi odası
+Fizik tedavi gören kişi yarı giyinik uzanırken kapının önünden başkaları geçer. [Buzlu cam filmi](buzlu-cam-filmi) yatan kişinin hizasını örtebilir. Terapistin odaya girmeden doluluğu görmesi için üstte ince bir açıklık bırakılır. Bunu yazıyla değil, bir kişinin yatağa uzanıp diğerinin koridorda yürümesiyle belirlemek gerekir.
+Sıcak paket, su ve ter aynı odada bulunur. Kapının camı bu nemi her gün alıyorsa kenarlar takip edilmelidir. Temizlik ekibi dezenfektan kullanıyorsa ürünün adını bize yazın. Her kimyasal her filmle anlaşmaz. Küçük bir örnek üzerinde iki hafta denemek, on kapıyı birden yenilemekten çok daha ucuzdur.
+## Otel banyosu
+Termal suyun bıraktığı tortu sıradan kireçten daha inatçı olabilir. Duşun suyu doğrudan vuran cam yüzünü boş bırakmak, dış yüzde çalışmak çoğu zaman daha rahattır. Misafir yere kadar kapalı bir cam isterse zemindeki suyu düşünün. Alt kenar sürekli ıslanacaksa film birkaç santim yukarıda bitirilebilir.
+## Havuz başı
+Açık söyleyelim: kesintisiz buhar altında kalan büyük cam için film önermiyoruz. Orada mat cam, iyi havalandırma ve temizlik planı konuşulur. Havuzdan uzak, kuru dinlenme salonunun yola bakan penceresi ise başka bir iştir. İki camı aynı fiyat satırına yazan bir teklif alırsanız farkı sormadan onaylamayın.
+#### Tekerlekli sandalye hizası
+Otururken geçen misafirin gözü daha aşağıdadır. Çizgiyi bir de sandalyeden görün. Kapının önünde durması gereken uyarı yazısını da bu yüksekliğe göre yerleştirin.
+# Kapalı balkonlarda gölge ve mahremiyet
+## İkindi köşesi
+Kırşehir evlerinde kapalı balkon yazın çay, kışın turşu yeridir. [Balkon cam filmi](balkon-cam-filmi) ikisine birden hizmet etmeye çalışmamalıdır. Çay köşesi güneş alıyorsa yalnız o iki panel için örnek deneyin. Turşu bidonlarını ise karanlık ve serin bir dolaba alın; balkon camını kiler kapısı gibi kullanmayın.
+Panelleri açtığınızda kaplı cam diğerinin arkasına geçer. Arada sürtünen bir fitil varsa yüzey çizilir. Her paneli yavaşça açıp kapatın, ses çıkaranı işaretleyin. Uygulamadan önce bu panelin ayarını yaptırmak gerekir. Kışın donan rayı zorlayarak açmak ise hem filme hem cama zarar verebilir.
+## Karşı blok
+Yeni mahallelerde bloklar birbirine bakar, arada küçük bir park vardır. Çocuğunuz o parkta oynuyorsa camı matlaştırmak onu görmenizi engeller. Aynalı ürün gündüz çocuğu görmenize izin verirken bakışı azaltabilir. Akşam park boşalıp balkonda lamba yanınca durum tersine döner. Perdenin yerini bu yüzden hazır tutun.
+! desenli-cam-yuzey|Desenli cam yüzey
+# Merkezde oniks, çarşı ve bürolar
+## Oniks ve taş işleri
+Bal rengi taş, arkasından ışık aldığında canlanır. Satıcı ampulü taşın arkasına koyar, müşteri damarı o zaman fark eder. Vitrine atılacak gri bir ton bu oyunu söndürür. Kesim tezgâhı ve paketleme ise görünmek zorunda değildir. [İş yeri cam filmi](isyeri-cam-filmi) o arka bölmede dükkânın sahnesini düzenleyebilir.
+Taş tozu sudan sonra çamura, kuruyunca yeniden toza döner. Uygulama günü testere çalışmasın. Bir gün önce yıkanan zeminin de kuruması beklenmelidir. Tezgâha bakan camda sıçrama izi varsa filmi, suyun ulaşamadığı yüze planlayın. Ustanın ışığını kesecek bir çizgi ise hiç çekilmemelidir.
+## Ahi Evran çevresinde işletmeler
+Ziyaretçi otobüsü indiğinde meydan birkaç dakikada dolar. Lokantanın içi dolu görünüyorsa insanlar içeri girer. Camı koyulaştırıp bunu gizlemek istemezsiniz. Yemek yiyenler rahatsız oluyorsa masaları yarım metre içeri alın. Camın alt kısmına kısa bir mat kuşak da tabakları saklarken yüzleri ve hareketi dışarıya gösterebilir.
+## Büro ve danışmanlık
+Kırşehir’de aynı gün iki komşu aynı avukatın kapısında karşılaşabilir. Bekleyenlerin koltukları kapıya dönükse her açılışta içerisi görünür. Koltukları yan duvara alın. Sonra da görünüyorsa [ofis cam filmi](ofis-cam-filmi) için oturan kişinin baş hizasını ölçün. Kapının üstünde “müsait değil” işareti koymak da gereksiz girişleri azaltır.
+# Kaman, Mucur ve diğer ilçelerde
+## Kaman’da ceviz zamanı
+Eylülde kabuk, kasa ve araçla dolan cadde, kışın sakinleşir. Ceviz satan dükkânda ürün doğrudan güneş almamalıdır; bunun yolu serin raftır. Üst kattaki ev ise kalabalıktan rahatsız olabilir. [Aynalı cam filmi](aynali-cam-filmi) pazar günü rahatlık verebilir, ama yalnız o gün için alınacaksa tül daha hesaplıdır.
+## Japon Bahçesi ve Kalehöyük yolu
+Kaman yakınındaki bahçeyi gezmeye gelenler küçük işletmelerde mola verir. Yabancı konuk için camda sade bir fincan simgesi, uzun bir yazıdan daha anlaşılırdır. Cephe açık kalsın, tuvalet ve personel kapısı ayrılsın. Simgeyi kapının açıldığı tarafa koyun ki eliyle iten kişinin arkasında kaybolmasın.
+## Mucur
+Ana yolun kenarındaki tesiste gece gündüz trafik vardır. Farların salona girdiği cam ile sürücünün sizi gördüğü cam aynıysa dengeli bir karar gerekir. Masaları çevirmek farı arkaya alır. Cephenin karanlık kalması ise müşteriyi kaçırır. Bir akşam karşı şeritten geçip kendi tesisinize dışarıdan bakın.
+## Çiçekdağı, Akpınar ve Boztepe
+Köy evinde pencere, hayvanın ve kapının gözüdür. Ahırı gören camı örtmek günlük işi zorlaştırır. Yola bakan oda için gizlilik isteniyorsa yalnız o yön düşünülür. Akşam ezanından sonra lambayı açıp yola çıkın ve neyin göründüğüne bakın. Çoğu köy evinde cevap, bir perde halkasını onarmak kadar basittir.
+#### Hirfanlı kıyısı
+Baraj gölüne bakan yazlıkta parlama sudan gelebilir. Evi yılda kaç hafta kullandığınızı ve yansımanın hangi saatte başladığını yazmadan kalıcı ürün seçmeyin.
+# Kırşehir’de film türlerine göre uygulama
+## Kırşehir aynalı cam filmi uygulaması
+Cadde katı, karşılıklı blok ve gündüz çalışan büro için uygundur. Açık bozkıra bakan pencerede kimse yoksa gerek yoktur. Karlı günlerde yansıma güçlenebilir, kapalı akşamüstü azalır. Ahi çarşısı gibi dokusu olan yerlerde parlak cephenin nasıl durduğunu uzaktan çekilmiş bir fotoğrafla değerlendirin.
+## Kırşehir buzlu cam filmi uygulaması
+Kaplıca tedavi odası, banyo, avukat kapısı ve giriş katı için düşünülür. Terleyen camda önce kurutma planı gerekir. Kapının iki yanında duran kişilerle çizgiyi sınayın. Mat bölüm, oda içindeki lambanın yerine göre gölgeyi büyütebilir; ampulü camın arkasından tavana almak bu etkiyi azaltabilir.
+## Kırşehir güneş kontrol cam filmi uygulaması
+Saçağı kısa salon, batıya bakan balkon ve bilgisayar kullanılan büroda [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) denenebilir. Kışı uzun bir yerde en koyuyu değil, yaz ikindisinde yeterli gelen en açık tonu arayın. Camın etiketini okuyamıyorsanız fotoğrafını çekip gönderin; tahminle ürün seçilmez.
+## Kırşehir kumlama cam filmi uygulaması
+Büro adı, otel oda numarası ya da bağlama çizgisi [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Abdallık geleneğinden gelen bir saz motifi güzeldir, fakat telleri tek tek çizmek küçük camda kaybolur. Gövdeyi ve sapı bırakın. Uzaktan saz olduğu anlaşılıyorsa çizim tamamdır.
+# Evde camı hangi odada konuşalım?
+## Salon
+Kışın soba borusunun geçtiği duvar sıcak, pencere kenarı serindir. Güneş vurduğunda ise o kenar evin en güzel yeri olur. [Ev cam filmi](ev-cam-filmi) alırken bu güzelliği kaybetmeyin. Yazın televizyon parlıyorsa televizyonu çevirin. Ekranın karşısındaki duvar boşsa sorunun cevabı belki de bir uzatma kablosudur.
+## Mutfak
+Çullama ve mantı yapılan mutfakta un havada asılı kalır, buharla birlikte cama yapışır. Bu tabaka kuruyunca sıradan deterjanla çıkmayabilir. Camı temizlemeden film düşünmeyin. Komşunun bahçesine bakan mutfakta alt camın açık kalması, çocuğa ya da kediye göz kulak olmayı kolaylaştırıyorsa onu kapatmayın.
+## Yatak odası
+Bozkırda yaz sabahı erken ve çok parlaktır. Uyanmak istemiyorsanız karartma kumaşı gerekir; film şafağı geciktirmez. Kışın aynı kumaş camı örtünce arkasında su birikebilir. Sabah perdeyi açıp on dakika bekleyin. Gündüz dışarıdan görünme derdi yoksa bu odanın listesini burada kapatabilirsiniz.
+## Banyo
+Kaplıca suyu eve de geliyorsa musluklarda sarımsı bir iz görebilirsiniz. Camda da aynısı olur. Filmi izli camın üstüne koymak onu kalıcı hale getirir. Uygun temizleyiciyi nalburdan değil, camcıdan sorun. Temizlendikten sonra görünen camı beğenip filmden vazgeçenler de olabilir; bu da güzel bir sonuçtur.
+# Kırşehir’de montaj ve uygulama öncesi plan
+## Kaplıca ve otelde
+Kullanılmayan kür saatini, genellikle öğle arasını sorun. Uygulama yapılacak odanın buhar vanası kapatılsın ve bir gece havalandırılsın. Hastanın yürüteci yeni cama dayanmasın diye kapının önüne sandalye koyun. Ertesi gün odayı kullanacak ilk kişi, temizlik değil kontrol için girmelidir.
+- Sabah içeriden, akşam dışarıdan bakıldı
+- Buharın kesileceği saat öğrenildi
+- Dezenfektanın adı yazıldı
+- Balkon panelleri tek tek açılıp kapatıldı
+- Taş ya da un tozu temizlendi
+## Evde
+Halıyı katlayın, çerçevenin altına bez koyun, petek vanasını kısın. Camı iki kez yıkayın: ilkinde kir, ikincisinde kalan deterjan gider. Filmi kesmeden önce ölçüyü bir de siz okuyun. “Seksen sekiz” ile “seksen sekiz buçuk” arasındaki fark, kenarda gözünüze takılan o ince çizgidir.
+# Kırşehir’den üç kurmaca durum
+Aşağıda yazılanlar hayal ürünüdür, hiçbir gerçek kişiyi ya da tesisi anlatmaz.
+## Terapi odasının kapısı
+Yönetim kapıyı tamamen mat yapınca terapistler sürekli yanlış odaya giriyor. Üstte dar bir açıklık bırakılıyor ve kapıya dönen bir levha asılıyor. Hasta yatarken görünmüyor, terapist ise ışığın yandığını fark ediyor. İkinci kattaki odalarda yatak yüksekliği farklı olduğu için çizgi yeniden ölçülüyor.
+## Balkonda turşu kavgası
+Anne bidonlar için karanlık, baba çay için gölge, çocuk parkı görmek istiyor. Tek bir ürün üçünü birden mutlu etmiyor. Bidonlar kilere iniyor. Parka bakan panel açık kalıyor. Babanın sandalyesinin önündeki iki panel deneniyor. Kavganın camla değil, yerleşimle ilgili olduğu böylece anlaşılıyor.
+## Oniks dükkânı
+Satıcı yazın sıcaktan bunalıp vitrini kaplatmayı düşünüyor. Ampullerin çoğunun eski ve çok ısınan türden olduğu fark ediliyor. Ampuller değişince dükkân belirgin biçimde rahatlıyor. Taşlar daha güzel parlıyor. Vitrin camı olduğu gibi kalıyor, yalnız arkadaki kesim bölmesinin kapısı matlaştırılıyor.
+# Kırşehir’de filmli cam nasıl temiz kalır?
+Bozkır tozu hafiftir, su görünce akıp gider. Onu kuru bezle kovalamayın. Kaplıca tortusu ise ağırdır, birikmeden alınmalıdır. Aynı evde iki kir de varsa iki ayrı bez kullanın. Sirke, tuz ruhu ve tel sünger filmli yüze yaklaşmasın; bir kez mat kalan yer yeniden parlamaz.
+Kışa girerken pencerenin alt köşesine, yaza girerken üst köşesine bakın. Su altta, sıcaklık üstte iz bırakır. Açılan yer bir tırnak kadar küçükse bile tarihini yazın. Aynı köşe her kış açılıyorsa orada nem vardır. Yeni filmin ömrünü uzatacak şey yapıştırıcı değil, o nemin yolunu kesmektir.
+# Kırşehir siparişi: metraj, fiyat, kargo
+## Ölçü
+Balkon panellerini soldan sağa, otel kapılarını oda numarasıyla sıralayın. Her birinin en ve boyunu [metraj hesaplama](#metraj) alanına yazıp toplamı görün. Yarım bant isteyecekseniz camın tamamını değil, bandın yüksekliğini girin. Ölçü kâğıdının fotoğrafını çekin; kaybolan kâğıt yüzünden yeniden ölçmek can sıkar.
+## Fiyat
+Tabloda film bedeli yazılıdır. Kargo ücreti size aittir, montaj ayrıca hesaplanır. Otel işletiyorsanız ilk kapının sonucunu görmeden toplam sipariş vermeyin. Kapı başına on santimetre kısalan bir bant, yirmi kapıda iki metreye yaklaşır. Deneme kapısının masrafı böylece fazlasıyla geri dönebilir.
+## Gönderim
+Küçük ilçede kurye haftanın belirli günleri gelebilir; şubeden gününü öğrenin. Ruloyu soba, kazan ve havuz dairesinden uzak tutun. Teslimde uzun kutuyu iki ucundan da kontrol edin. Ürün etiketinin fotoğrafını saklamak, yıllar sonra aynı filmi yeniden istemek gerektiğinde çok işe yarar.
+# Kırşehir’deki camınız için bize iki dakika ayırın
+Sabah ve akşam çektiğiniz iki fotoğrafı, ölçüyü ve camın hangi odada olduğunu gönderin. Yalnız ürün mü, montajla birlikte mi istediğinizi yazın. Başka bir ildeki yakınınızın evi için [kargo ile gönderim](kargo-ile-gonderim) sayfasında şehir listesini bulabilirsiniz.

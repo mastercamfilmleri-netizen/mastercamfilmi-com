@@ -1,0 +1,141 @@
+@Niğde|nigde|İç Anadolu|gunesli-oturma-odasi
+T Niğde Cam Filmi | Ev, Öğrenci Dairesi, Aynalı, Buzlu ve Ofis Filmi
+D Niğde cam filmi: ev, aynalı, buzlu ve ofis film. Merkez, Bor, Ulukışla, Çiftlik, Çamardı için montaj ve kargo ile gönderim.
+H ev, aynalı, buzlu ve ofis filmi uygulaması
+L Merkezde öğrenci dairesi, Bor’da deri atölyesi, Çamardı’da dağ evi. Camınızı yazın; filmi Niğde’ye gönderelim ya da montajını yapalım.
+N Elma bahçeleri ve yüksek dağ ışığı|Aynalı, buzlu
+K Kayseri,Nevşehir,Aksaray,Konya,Mersin,Adana
+C Yerleşke yanında stüdyo daire|Karşı balkon gündüz yatağı seçemez.|aynali
+C Bor’da deri atölyesi|Boyahane gizlenir, satış rafı açık kalır.|isyeri
+C Çamardı’da pansiyon|Banyo kapanır, Aladağlar manzarası kalır.|buzlu
+C Merkezde mali müşavir|Beyanname koridordan okunmaz.|ofis
+? Niğde’de hangi ilçelere gönderiyorsunuz?|Merkez, Bor, Çiftlik, Ulukışla, Çamardı ve Altunhisar adreslerine cam filmi gönderebiliriz.
+? Niğde’ye montaj ekibi geliyor mu?|Evet, montaj hizmetimiz Niğde için de geçerlidir. Ölçü, kat, ilçe ve tarih bilgisini yazın; kış aylarında dağ yolunun durumunu da ekleyin.
+? Elma deposunun camına film uygulanır mı?|Soğuk ve nemli depo camı uygun olmayabilir. Kuru büro bölümü değerlendirilebilir. Ürünün ışık ihtiyacı için depo sorumlusuna danışın.
+? Öğrenci evinde filmi kim öder?|Bunun tek kuralı yoktur. Film evde kalacaksa masrafı ev sahibiyle paylaşmayı önerebilirsiniz. Kararı ve sökülme koşulunu yazıya dökün.
+? Dağ evinde hangi film kışa uygundur?|Kış güneşi seviliyorsa açık ürün ya da yalnız gereken bölüm düşünülür. Yoğuşma varsa film işinden önce o sorun çözülmelidir.
+? Küçük bir pencere için sipariş verilebilir mi?|Verilebilir. En ve boyu santimetre olarak yazın, varsa açılır bölümü belirtin. Fire ve kargoyu da hesaba katarak uygun miktarı söyleriz.
+# Niğde’de camdan dağ da görünür, karşı balkon da
+Niğde’de kimi pencere Aladağlar’a, kimi pencere dört metre ötedeki öğrenci balkonuna bakar. İlkinde en büyük kayıp manzarayı bozmaktır. İkincisinde ise perdeyi hiç açamamaktır. Aynı şehirde iki insan bize aynı cümleyle gelir, ama biri renksiz bir cam, diğeri gündüz gizliliği istiyordur.
+Yüksek yerde güneş serttir. Hava serinken bile camın önünde oturan kişinin yüzü yanar gibi olur. Gölgeye bir adım atınca üşürsünüz. Bu keskin fark yüzünden odanın tamamını değil, güneşin düştüğü küçük alanı düşünmek gerekir. Bir sandalyeyi çekmek bazen koca bir ruloya denk gelir.
+## Işığın altında bir öğlen
+Kışın güneşli bir gününde pencerenin önüne bir saat oturun. Sonunda ceketinizi mi çıkardınız, yoksa gözünüzü mü kıstınız? Ceket çıkardıysanız güneş size hizmet ediyordur. Göz kısıyorsanız ekran ya da masa yer değiştirmelidir. İkisi birden oluyorsa açık tonda bir örnek denemek için iyi bir nedeniniz vardır.
+! gunesli-oturma-odasi|Güneş alan oturma odası
+## Elma çiçeği ve don
+Bahar gecesi don beklenirken üretici sık sık pencereden dışarı bakar. Bahçeyi gören camı matlaştırmak, o gecelerde evin en önemli penceresini kapatmak demektir. Gizlilik isteyen banyo ya da yol tarafı ayrı bir iştir. Hangi camdan neyi gözlediğinizi yazmadan hiçbirini listeye eklemeyin.
+## Kuru hava
+Yazın hava kurudur, film suyu da çabuk uçar. Uygulama sırasında düzeltme süresi kısalır. Camı gölgeye denk gelen saatte ele almak ve küçük parçayla başlamak bu yüzden yararlıdır. Kışın ise tam tersi olur; içerideki buhar soğuk camda birikir ve kuruma beklediğinizden uzun sürer.
+# Yerleşke çevresinde öğrenci evleri
+## Karşılıklı bloklar
+Derbent ve yerleşke yolundaki dairelerde ev arkadaşları sabah ayrı saatlerde kalkar. [Aynalı cam filmi](aynali-cam-filmi) gündüz karşı balkonun bakışını azaltabilir. Gece ders çalışan kişinin lambası ise odayı yine gösterir. Çalışma masası pencereden uzağa alınır, yatağın önüne perde kalırsa iki zamanın ihtiyacı ayrı ayrı karşılanır.
+Haziranda boşalan ev, eylülde bambaşka insanlarla dolar. Ev sahibi için kalıcı ve sade bir çözüm, her yıl yenilenen bantlardan iyidir. Banyo penceresinde mat ürün çoğu kiracıya uyar. Salona koyu film yapmak ise resim bölümünde okuyan ya da çiçek yetiştiren bir kiracıyı pişman edebilir.
+## Tek odalı daire
+Yatak, ocak ve masa aynı pencereden ışık alır. Camın tamamı kapandığında ev bir kutuya dönüşür. Alt üçte birini kâğıtla kapatıp üç gün yaşayın. Yemek yaparken, uyurken ve çalışırken ne değişti? Üç işin birinde bile rahatsız olduysanız kâğıdı kısaltın; en sonunda kalan parça gerçek ölçünüzdür.
+#### Depozito meselesi
+Filmi kendi başınıza takıp çıkarken camda iz bırakırsanız depozitodan kesilebilir. Başlamadan önce camın fotoğrafını ve ev sahibinin onay mesajını aynı klasöre koyun.
+# Bor’da deri, çarşı ve üretim
+## Deri atölyesi
+Boya, tutkal ve kurutma kokusu kapalı odada birikir. Filmden önce kimyasalın adını ve havalandırmayı sormak gerekir. Satış bölümü ayrıysa deri rengini gün ışığında göstermek önemlidir. [İş yeri cam filmi](isyeri-cam-filmi) boyahaneyi ayıran iç camda düşünülebilir; ön raftaki kahverenginin tonuna ise kimse dokunmamalıdır.
+## Cuma kalabalığı ve çarşı
+Haftanın bir günü kaldırım dolup taşar. Berber koltuğunda oturan kişi o gün vitrindeymiş gibi hisseder. Koltuğu çevirmek, aynayı kaydırmak ya da alt camı matlaştırmak üç ayrı yoldur. Önce bedava olanı deneyin. Berberin dışarıyı görmesi gerekiyorsa mat bölümün üst sınırı, ayakta çalışan kişinin omzunu geçmemelidir.
+## Organize sanayide büro
+Gıda, cam elyafı ya da makine üreten tesislerde büro çoğu zaman üretimin üst katındadır. Aşağıyı görmek işin parçasıdır. [Ofis cam filmi](ofis-cam-filmi) yalnız ziyaretçi koridoruna bakan tarafta kullanılırsa üretim görüntüsü açık kalır. İki bölmeyi aynı gün ölçüp aynı satıra yazmayın; görevleri farklıdır.
+! cam-bolmeli-ofis-koridoru|Cam bölmeli ofis koridoru
+# Çamardı ve Aladağlar’da konaklama
+## Dağcı pansiyonu
+Misafir sabah dörtte kalkar, botlarını koridorda giyer. Banyo camından gelen ışık diğer odaları uyandırabilir. Mat yüzey görüntüyü gizler, ışığı ise yayar. Koridor lambasını sensörlü ve kısık yapmak bu sorunu çözer. [Buzlu cam filmi](buzlu-cam-filmi) ise yalnız mahremiyet istenen bölmede, ayrı bir iş olarak planlanmalıdır.
+## Dağ manzarası
+Demirkazık’ı gösteren pencere odanın fiyatını belirler. Ona gri bir ton eklemek, misafirin yol boyunca hayal ettiği görüntüyü değiştirir. Camı açık bırakın ve dışını temiz tutun. Öğlen güneşi rahatsız ediyorsa yatak başına değil, pencerenin dışına küçük bir saçak düşünün; dağ yine yerinde kalır.
+## Kışın kapanan yol
+Kar yağışıyla birlikte hem kargo hem montaj gecikebilir. Ruloyu kasımda alıp uygulamayı nisana bırakmayın; aylarca bekleyen kutu unutulur, ezilir. Yol açıkken hem teslimi hem günü planlayın. Uygulama yapılacak odayı bir gece önceden ısıtmak, sabah camın buzunu beklemekten daha az zaman alır.
+# Ulukışla, Çiftlik ve Altunhisar
+## Ulukışla
+Toroslar’a çıkan yolun üstündeki tesislerde sürücü uzaktan ışık arar. Cephe koyulaşırsa içeride insan olduğu anlaşılmaz. Tren yoluna yakın evlerde ise ses ön plandadır. Cam filmi sesi kesmek için alınmaz. Pencere fitili ve çift cam konusunu ayırın, yalnız gündüz bakışından rahatsızsanız film satırını ekleyin.
+## Çiftlik
+Patates hasadında traktör avluya kadar girer, kışın ise günlerce kimse geçmez. Volkanik tepelere bakan salonda perde açık durabilir. Yol tarafındaki küçük pencere için hasat haftası kalıcı bir gerekçe değildir. Ocak ayında da sizi rahatsız eden biri varsa o zaman ölçü almayı düşünün.
+## Altunhisar ve bağ evleri
+Üzüm asması temmuzda pencerenin önünü kapatır, kasımda yaprağını döker. Doğanın bu perdesi yaz güneşini keserken kış güneşini içeri alır. Hiçbir film bunu aynı biçimde yapamaz. Asmanın uzanmadığı tek pencereyi işaretleyin. Sorun orada sürüyorsa bütün eve değil, yalnız ona çözüm arayın.
+#### Gümüşler ve tarihî yapılar
+Manastır ve eski konak çevresindeki işletmede cepheye dokunmadan önce izin sorun. İç kapıdaki mat bölüm, dışarıdan bakan kimsenin fark etmeyeceği bir çözüm olabilir.
+# Niğde’de film türleri nasıl seçilir?
+## Niğde aynalı cam filmi uygulaması
+Yerleşke yolundaki karşılıklı daireler ve cadde bürosu için gündüz düşünülür. Kar yağdığında dışarısı çok aydınlandığı için etki güçlenebilir, akşam ise azalır. Örneği gündüz karşı apartmandan çekilmiş bir fotoğrafla sınayın. Telefon kamerası yakınlaştırınca ne görüyorsa meraklı bir göz de onu görebilir.
+## Niğde buzlu cam filmi uygulaması
+Pansiyon banyosu, öğrenci evi, klinik ve büro kapısı için uygundur. Soğuk banyoda camın kuruması uzun sürer, uygulamadan önce bir gece kullanılmaması iyi olur. Çizgi belirlerken banyodaki kişinin boyunu değil, kapının dışında duran kişinin göz hizasını esas alın. İkisi birbirinden farklı sonuç verir.
+## Niğde güneş kontrol cam filmi uygulaması
+Güney cepheli salon ve büroda [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) denenebilir. Yüksek yerde hava serin olduğu için asıl istek çoğunlukla parlamayı azaltmaktır, ısıyı değil. Bunu söylerseniz daha açık bir seçenekten başlanır. Kışın oturduğunuz köşeyi gölgede bırakacak bir ürünü yalnız yaz için almayın.
+## Niğde kumlama cam filmi uygulaması
+Büro adı, pansiyon oda ismi ya da elma dalı çizgisi [kumlama cam filmi](kumlama-cam-filmi) ile yapılabilir. Oda adlarını dağ zirvelerinden seçmek hoş olur, ama yazı okunaklı kalmalıdır. Kâğıt çıktıyı kapıya asıp yorgun dönen bir misafirin kendi odasını bulup bulamadığına bakın; gerçek sınav budur.
+# Evde oda oda düşünmek
+## Salon
+Aile kışın güneşin peşinden koltuk değiştirir. Bu güzel alışkanlığı koyu bir camla bitirmeyin. Yazın boş kalan tek köşe için [ev cam filmi](ev-cam-filmi) örneği isteyin. İki mevsimde de aynı yerde oturmak istiyorsanız perde, film ve koltuğun yönünü birlikte denemek en uzun süre memnun eden sonucu verir.
+## Mutfak
+Elma kurusu, pekmez ve turşu yapılan sonbaharda cam sürekli buğuludur. Uygulamayı bu aya koymayın. Mutfak balkonundan karşı daireyle selamlaşıyorsanız camı kapatmak komşuluğu da kapatır. Yalnız çöp kovasının ve bulaşığın göründüğü alt bölüm rahatsız ediyorsa oraya kısa bir mat parça düşünmek yeterli olabilir.
+## Yatak odası
+Yaz gecesi serindir, pencere aralık uyunur. Aralık pencereden gelen sokak lambasını film kesmez. Sineklikle birlikte çalışan bir stor daha iyi iş görür. Gündüz uyuyan nöbetçi varsa karartma gerekir. Mat yüzeyi, yalnız gündüz kapalı tuttuğunuz pencerede dışarıdan görünmek rahatsız ediyorsa düşünün.
+## Banyo
+Kireçli suyla yıkanan camda halkalar hızla birikir. Filmden önce camı parlayana kadar temizleyin; altta kalan her halka sonradan görünür. Duşakabin ile dış pencere aynı gün uygulanacaksa önce kuru olandan başlayın. Duşakabinin suya değmeyen dış yüzü çoğu evde daha kolay korunur ve temizlenir.
+# Niğde’de montaj ve uygulama için hazırlık
+## Öğrenci evinde
+Uygulama günü arkadaş grubunu değil, bir kişiyi yardımcı seçin. Yatak örtüsünü kaldırın, kalorifer peteğini kısın. Kahve ve cips masada durmasın; kırıntı elektrikle filme yapışır. Koruyucu tabakayı yere atmayın, kaydırır. Bitince camın altına bir havlu bırakın ve ertesi güne kadar perdeyi değdirmeyin.
+- Karşı balkondan fotoğraf çekildi
+- Alt üçte bir kâğıtla üç gün denendi
+- Ev sahibinin onayı yazılı alındı
+- Camdaki kireç halkaları temizlendi
+- Oda uygulamadan önce ısıtıldı
+## Dağ ve köy evinde
+Ulaşım için son asfalt noktayı yazın. Soba yakılacaksa uygulamadan birkaç saat önce yakın ve külü o sırada boşaltmayın. Ahşap doğramanın boyası kabarıyorsa kazıyıp beklemek gerekir. Kısa kış gününde işi üçte bitirecek gibi planlayın; lamba ışığında küçük toz taneleri gözden kaçabilir.
+# Niğde’den kurgu üç durum
+Aşağıdaki insanlar gerçek değildir. Hikâyeler yalnız karar sırasını göstermek için yazılmıştır.
+## İki ev arkadaşı
+Biri karanlık, diğeri güneş istiyor ve aynalı ürün üzerinde anlaşıyorlar. Deneme ikisini de memnun etmiyor: oda ne karanlık ne parlak. Yatak kapı tarafına, masa cama geçiyor. Uyuyan göz bandı, çalışan perde kullanıyor. Karşı balkon için kalan rahatsızlık, yalnız alt bölümde küçük bir parçayla bitiyor.
+## Pansiyonda Demirkazık odası
+Sahibi bütün pencerelere aynı filmi almak üzere. Eşi, yorumlarda en çok bu odanın manzarasının övüldüğünü hatırlatıyor. Manzara penceresi listeden siliniyor. Koridora bakan banyo camı ölçülüyor. Sipariş dörtte bire iniyor ve artan parayla sabah erken kalkanlar için sessiz bir kapı stoperi alınıyor.
+## Mali müşavirin kapısı
+Müşteriler beklerken birbirinin dosyasını okuyabiliyor. Bütün cam kapatılırsa kapıda kuyruk olduğunu fark etmeyecek. Dosyalar çekmeceye giriyor, masa yarım metre geri çekiliyor. Yetmeyince kapının orta bölümüne dar bir mat bant düşünülüyor. Üstten kimin geldiği, alttan çocukların ayakları hâlâ seçiliyor.
+# Yüksek yerde film bakımı
+Güneşi sert, havası kuru bir yerde camın dışı tozlanır, içi ise yağlanır. İkisini aynı bezle silmeyin. Filmli yüze sert kâğıt havlu sürmek küçük izler bırakabilir. Yumuşak bir bez ve az su çoğu zaman yeter. Kışın camdaki buğuya parmakla yazı yazan çocuklara başka bir eğlence bulun.
+Yılda iki kez, elma çiçeğinde ve ilk karda köşelere bakın. Bu iki tarih kolay hatırlanır. Kalkan, sararan ya da su alan yer görürseniz fotoğraflayın. Öğrenci evinde bu kontrolü kiracı değişirken yapmak en kolayıdır; oda boştur, perde inmiştir ve cam bütünüyle görünür.
+# Niğde siparişinde metraj, fiyat ve gönderim
+## Ölçü
+Kâğıtla denediğiniz bölümün yüksekliğini sökmeden ölçün; sonra hatırlamak zordur. En ve boyu [metraj hesaplama](#metraj) alanına girin. Aynı binada birden fazla daire sipariş verecekse her dairenin listesini ayrı tutun. Tek kargo gelebilir, ama parçaların kime ait olduğu üzerinde yazmalıdır.
+## Fiyat
+Film bedeli tabloda görünür, kargoyu alıcı karşılar, montaj için ayrıca konuşulur. Üç komşu birlikte sipariş verirse kargoyu bölüşebilir. Yine de herkes aynı ürünü seçmek zorunda değildir. Banyosu için mat isteyenle salonu için açık güneş filmi isteyenin parçaları, aynı kutuda ayrı paketlenebilir.
+## Gönderim
+Öğrenciler ders saatinde evde olmaz; teslim için bir esnaf ya da şube seçin. Dağ ilçesinde telefon çekmeyebilir, ikinci bir numara yazın. Kutuyu elma deposunun nemli köşesine koymayın. Açtığınızda uçlarına bakın, ürünü adıyla karşılaştırın ve uygulama gününe kadar yatay biçimde bekletin.
+! gunes-alan-salon|Güneş alan salon
+# Niğde’de okul, klinik ve ortak alanlar
+## Derslik
+Yüksek yerde öğle güneşi tahtayı ayna gibi parlatır. Öğretmen perdeyi kapatınca sınıf uykuya dalar. Tahtanın açısını birkaç santim değiştirmek, yansımayı tavana göndermeye yetebilir. Yetmiyorsa o açıyı oluşturan tek pencerede açık bir ürün deneyin. Diğer camlar güneşi içeri almayı sürdürsün; çocuklar karanlıkta daha zor öğrenir.
+## Diş ve göz kliniği
+Diş hekimi renk seçerken doğru ışığa ihtiyaç duyar. Göz hekiminin odası ise kimi zaman karanlık olmalıdır. İki klinik aynı katta olsa bile aynı camı kullanamaz. Hekime “hangi saatte neyi görmek istiyorsunuz” diye sormadan ürün önermeyin. Bekleme alanının mahremiyeti ise her ikisinde de ortak bir başlıktır.
+## Apartman sahanlığı
+Kışın merdiven penceresinden giren güneş, buz gibi sahanlığı biraz ısıtır. Dışarıdan görünse bile orada kimse oturmaz. Yönetim bütün camları aynı yapalım dediğinde bu pencereyi listeden çıkarın. Giriş kapısında ise çarpmayı önleyen bir bant ve büyük yazılmış bina numarası herkesin işine yarar.
+# Niğde’de ev sahibi ve kiracı için adil bir yol
+## İlk konuşma
+Ev sahibine şikâyetle değil fotoğrafla gidin. Karşı balkondan çekilmiş bir görüntü, uzun bir mesajdan daha ikna edicidir. Kaç liralık malzeme gerektiğini, filmin evde kalacağını ve camı değiştirmediğini açıkça söyleyin. Düşünmek için birkaç gün isterse bu süreyi kâğıtla deneme yaparak geçirebilirsiniz.
+## Sonraki kiracı
+Siz gittikten sonra gelecek kişi belki çiçek sever, belki gece çalışır. Sade ve küçük bir çözüm herkesle daha kolay anlaşır. Büyük desenli, koyu ya da üzerinde yazı olan bir yüzey ise çabuk sökülmek istenir. Evde kalacak işi, kendi zevkinizin biraz gerisinde tutmak burada bir erdemdir.
+## Komşunun balkonu
+Karşıdaki öğrenci de sizden rahatsız olabilir. Bir kat kahvesi eşliğinde iki balkonun saatlerini konuşmak mümkündür. O sabah, siz akşam oturuyorsanız aslında hiç karşılaşmıyorsunuzdur. Karşılaşılan saat için saksı dizmek bile yeterli olabilir. Camdan önce insanla konuşmak, bazen en kalıcı çözümü getirir.
+#### Ortak sipariş
+Aynı katta iki daire film istiyorsa ölçüleri tek kişi almasın. Her daire kendi camını ölçsün, sonra listeler karşılaştırılsın. Farklı çıkan sayı, hatayı kesimden önce yakalar.
+# Niğde için okunacak iki yazı
+Kışın camı terleyen bir evde ürün seçmeden önce [ısı yalıtımlı cam filmi](isi-yalitimli-cam-filmi) yazısındaki beklentileri okuyun; hangi sorunun camdan, hangisinin doğramadan geldiğini ayırmanıza yardım eder. Karşı balkon için ise [mahremiyet cam filmi](mahremiyet-cam-filmi) yazısında gündüz ve gece farkı sade bir dille anlatılır.
+Okuduktan sonra bir kez daha karşı kaldırıma geçin. Artık camınıza satın almak isteyen biri gibi değil, yoldan geçen biri gibi bakıyorsunuz. Hiçbir şey görmüyorsanız içiniz rahat olsun ve perdeyi açın. Görüyorsanız gördüğünüz şeyin yüksekliğini parmağınızla gösterin; ölçü alınacak yer tam orasıdır.
+# Niğde’de yaylaya ve bahçeye bakan ikinci evler
+## Hafta sonu gelinen ev
+Cuma akşamı soğuk eve girdiğinizde ilk iş sobayı yakmaktır. Cam birkaç dakika içinde buğulanır ve manzara kaybolur. Bu buğu, kapalı kalan evin normal tepkisidir. Yarım saat sonra pencereyi kısa süre açın. Cumartesi sabahı cam hâlâ ıslaksa fitile bakın. Filmi düşünmek için pazar sabahını, yani evin oturduğu zamanı bekleyin.
+## Bahçe işi yapılan günler
+İlaçlama ya da budama sırasında pencere kapalı tutulur, içeriden bahçedeki kişi izlenir. Bu görüş hattını mat bir bölümle kesmeyin. Yola bakan yan pencere için ise durum farklıdır. Bahçe aletlerini dışarıdan gösteren depo camını kapatmak isteyebilirsiniz; küçük ve kuru bir camsa burası iyi bir ilk deneme yeridir.
+## Evi kapatırken
+Son gün perdeleri tamamen cama yaslamayın, arada hava kalsın. Filmli camın önüne yorgan yığmayın. Fareye karşı bırakılan küçük delik de, nemi dışarı atan delik de aynı yerde olabilir; hangisini kapattığınıza dikkat edin. Bahar geldiğinde ilk fotoğrafı camdan çekin ve sonbaharda çektiğinizle karşılaştırın.
+# Niğde’de küçük esnaf için üç soru
+## Müşteri beni nereden görüyor?
+Yürüyen kişi yandan, arabadaki kişi hızla ve karşıdan bakar. Dükkânın önünde iki yönde de yürüyün. Tabelayı, kapıyı ve ışığı hangisinde daha geç fark ettiğinizi not edin. Camın bir köşesini kapatmanız gerekiyorsa en az fark edilen taraftan başlayın. Böylece gizlilik kazanırken müşteriyi kaybetmezsiniz.
+## Arkada ne var?
+Çay ocağı, koliler, mont askısı ve bilgisayar çoğu dükkânda arkada birikir. Bunları toplamak bir öğleden sonra sürer. Toplandıktan sonra da rahatsız ediyorsa görüntüyü ayıran küçük bir bölme düşünülebilir. Önce dağınıklığı kaldırın; film, düzensizliği saklamak için alınan en pahalı örtü olmasın.
+## Akşam kapatınca ne görünüyor?
+Işığı söndürüp kapıyı kilitlediğinizde kasa çekmecesi, tablet ya da değerli mal camdan seçilmemelidir. Bunları kaldırmak ilk güvenlik adımıdır. Film hırsızlığa karşı bir söz vermez. Küçük bir gece lambası ise içeride hareket olup olmadığını dışarıdan göstermesi bakımından kapalı camdan daha yararlı olabilir.
+# Niğde’deki camınızın karşısını gösterin
+Dağ mı, balkon mu, yol mu? Camdan çektiğiniz tek bir fotoğraf ihtiyacın yarısını anlatır. En, boy ve saat bilgisini ekleyin. Film ya da montaj isteğinizi belirtin. Ailenizin başka bir ildeki evi için [kargo ile gönderim](kargo-ile-gonderim) sayfasından ilgili ili seçebilirsiniz.
