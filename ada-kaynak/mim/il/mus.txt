@@ -1,0 +1,127 @@
+@Muş|mus|Doğu Anadolu|cam-balkon-manzarali
+T Muş Cam Filmi | Ev, Balkon, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Muş cam filmi: ev, balkon, aynalı, buzlu ve güneş kontrol film. Merkez, Bulanık, Malazgirt, Varto için montaj ve kargo.
+H ev, balkon, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Merkezde yamaç dairesi, Bulanık’ta tarım bürosu, Malazgirt’te dükkân. Camınızı yazın; filmi Muş’a gönderelim ya da montajını yapalım.
+N Geniş ova, lale ve karlı kış|Ev, balkon
+K Ağrı,Bitlis,Batman,Diyarbakır,Bingöl,Erzurum
+C Yamaçta ova gören daire|Alttaki parlama azalır, ufuk açık kalır.|gunes-kontrol
+C Merkezde yakın sokak|Gündüz yürüyen kişi odayı zor seçer.|aynali
+C Bulanık’ta tarım bürosu|Destek evrakı kapıdan okunmaz.|ofis
+C Karlı merdivene bakan banyo|Silueti yumuşatır, lamba ışığını tutmaz.|buzlu
+? Muş’ta hangi ilçelere cam filmi gönderiyorsunuz?|Merkez, Bulanık, Malazgirt, Varto, Hasköy ve Korkut için cam filmi gönderimi planlayabiliriz.
+? Muş’ta montaj hizmetiniz var mı?|Evet, Muş’ta montaj hizmetimiz bulunuyor. Karlı dönemde yol bilgisini, diğer aylarda kat, cam sayısı ve uygun saatinizi yazın.
+? Ova sisi film seçimini etkiler mi?|Etkiler. Sisli gün örneği olduğundan açık ya da koyu gösterebilir. Aynı örneği açık bir günde yeniden değerlendirmek gerekir.
+? Balkonun tamamı yerine tek panel yapılır mı?|Evet. Yalnız komşuya ya da alçak güneşe bakan panelin ölçüsünü gönderebilirsiniz. Diğer paneller açık bırakılabilir.
+? Kar yükü camdaki filme zarar verir mi?|Film kar yükünü taşımak için değildir. Camın önünde kar birikiyorsa cam, doğrama ve çatı güvenliği ayrıca kontrol edilmelidir.
+? Ahşap ve karton kapatılmış cama film olur mu?|Örtüler çıkarılmalı, cam sağlam ve temiz olmalıdır. Kırık ya da eksik camın üstüne film uygulamak onarım yerine geçmez.
+# Muş’ta pencere ovayı bir kitap gibi açar
+Muş merkez yamaca yaslanır, önünde düz ve uzun bir ova uzanır. Üst mahallelerde pencereyi açınca karşınıza başka bina değil, mevsim çıkar: nisanda lale, temmuzda buğday, ocakta kar, kasımda sis. Aynı cam yıl boyunca dört ayrı sayfa çevirir. Bu kitabın önüne koyu bir kapak koymadan önce hangi sayfanın sizi yorduğunu bulmak gerekir.
+Aşağı mahallelerde görüntü kısalır, yol ve komşu yaklaşır. Orada ova yerine ayak sesi duyulur. Bir evin sorunu ışık, diğerinin sorunu bakıştır. Yamaçta oturan kişi komşusuna “bence hiç gerek yok” derken doğru söyler, zemin katta oturan ise “bana lazım” derken. İkisi de kendi penceresini anlatmaktadır.
+Uzun kışta ise herkes aynı kitabı okur. Kar duvar boyuna çıkar, kapılar içeri açılır, pencere gündüzü uzatan tek yer olur. O zaman cam filminin en önemli özelliği ne kadar engellediği değil, ne kadarını bıraktığıdır. Burada seçeneklere bu gözle bakıyoruz: eksilen değil, geride kalan ışığın peşinden gidiyoruz.
+## Dört sayfalık albüm
+Her mevsimden bir fotoğraf koyun: lale, hasat, sis, kar. Altına o gün pencere önünde ne yaptığınızı yazın. Çay içtiyseniz güzel, perde çektiyseniz nedenini ekleyin. Dört sayfadan yalnız birinde perde varsa o mevsimlik bir iştir. Üçünde varsa kalıcı ürün için camın adını yazma zamanı gelmiştir.
+! cam-balkon-manzarali|Manzaralı cam balkon
+## Sis kalktığında ne oluyor?
+Ova sisle dolduğunda üst mahalle bir denizin kıyısı gibi olur. Işık her yerden gelir, gölge kaybolur. Öğlene doğru sis açılınca güneş bir anda masaya düşer. Gözün rahatsız olduğu an bu geçiştir. Yarım saat bekleyin; alıştıktan sonra hâlâ elinizi siper ediyorsanız pencereyi, etmiyorsanız yalnız geçişi konuşuyoruz.
+## Karın pencere dibine gelmesi
+Alt camın yarısı karla kapandığında içeriye mavi, soluk bir aydınlık süzülür. Dışarıdan kimse göremez, içeride yine lamba yanar. Bu günlerde mahremiyet değil hava önemlidir. Karı cama zarar vermeden uzaklaştırın, sobalı odada hava girişini asla kapatmayın. Kar çekilince aynı cam başka bir pencereye dönüşmüş gibi görünecektir.
+# Yamaç evleri ve geniş balkonlar
+## Ovaya bakan salon
+Ufuk çizgisi gözünüzün hizasında, parlak tarla onun altındadır. Gözü yoran bölüm çoğunlukla camın alt üçte biridir. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) bütün yüzey yerine orada denenebilir. Ayakta duran ufku, oturan gölgeyi bulur. Kısa boylu biri de denemeye katılsın; onun ufku sizin gördüğünüzden birkaç santim aşağıda olabilir.
+## Kapalı balkonda bahar
+Lale zamanı paneller açılır, balkon yemek odasına döner. Kışın ise depo olur. [Balkon cam filmi](balkon-cam-filmi) iki kullanımın arasında kalan aylarda görev yapar. Hangi paneli altı ay boyunca kapalı gördüğünüzü yazın. Yalnız onu yapmak ova manzarasını bırakır. Açılan paneli kaplatmak, kitabın kapağını her sayfada yeniden çevirmek gibidir.
+## Yokuşun üstündeki komşu
+Muş’ta üst komşunun avlusu sizin çatı hizanızda olabilir. Alt camı örtmek onun bakışını kesmez, yalnız ovayı eksiltir. Üst avluya çıkıp bakın. Görünen yer sadece sandalye başıysa onu çekin. Yatak görünüyorsa üstten başlayan kısa bir bölüm düşünün. Bakışın geldiği yön değiştiğinde doğru çizgi de ters döner.
+#### Çatıdan düşen kar
+Kalın kar kütlesi saçaktan inerken cama çarpabilir. Filmi tedbir saymayın. Saçak, kar tutucu ve geçiş yolu için uzmanından görüş alın; renk kararı bu işin çok gerisinde kalsın.
+# Merkezde sokak, çarşı ve kurumlar
+## Yakın sokakta zemin kat
+Gündüz okul çıkışında birkaç çocuk pencereye yaslanır, akşam işten dönenler geçer. [Aynalı cam filmi](aynali-cam-filmi) çocukların saatinde işe yarayabilir. Akşam için lamba ile perde düzeni kurun. Kar yığını kaldırımı yükselttiyse aynı çocuk artık daha yukarıdan bakar. Ölçüyü yaz boyuyla değil, kış yığınıyla da kontrol etmeniz gerekir.
+## Büro ve kurum odaları
+Pancar, arpa ve hayvan desteği için gelen kişi evrakını sırada açar. Masadaki görevli kadar sıradaki de okur. [Ofis cam filmi](ofis-cam-filmi) yalnız kapı tarafında işe yarar. Sıra ile masa arasına bir adım boşluk bırakın. Yerdeki küçük çizgi, cam kadar sessiz biçimde insanların bilgiyi görmesini azaltabilir.
+## Çarşıda küçük dükkân
+Muş köftesi için ince bulgur, renkli yazma ve kalın çorap aynı rafta durabilir. Müşteri hangisine bakacağını bilemez. Cama ürün eklemeden önce rafı ayırın. Arkadaki kömürlük görünüyorsa [iş yeri cam filmi](isyeri-cam-filmi) o kapı için sorulabilir. Karlı günde içerideki ışığı gösteren vitrin, en iyi satış elemanınızdır.
+## Sağlık ocağında bekleme
+Köyden gelen aile birlikte gelir, hepsi kapının önünde bekler. Kapı açılınca altı kişi aynı anda içeri bakar. [Buzlu cam filmi](buzlu-cam-filmi) bakışı yumuşatır, sandalyelerin yönü ise alışkanlığı değiştirir. Çocuklara duvarda bakacak bir resim asın. Bekleyen göz kendine bir yer bulunca kapıdaki cama daha az ihtiyaç duyar.
+! mat-camli-cift-kapi|Mat camlı çift kapı
+# Malazgirt, Bulanık ve Varto
+## Malazgirt’te kale ve meydan
+Ağustos kutlamasında binlerce kişi toplanır, caddede çadırlar kurulur. Evinizin önünde o hafta durmadan biri geçer. Sonra meydan rüzgâra kalır. Camı o haftaya göre karartmayın; misafir perdesi gibi asılıp kaldırılan bir kumaş yeter. Dükkânsanız tam tersine, yılın o günlerinde camınızın en açık ve en temiz halini gösterin.
+## Bulanık ovasında tarım bürosu
+Gübre torbası kapıda, mazot fişi masada durur. Öğlen güneş ekrandaki rakamı siler. Masayı çevirmek için dolabı da çevirmek gerekebilir, üşenmeyin. Görevli traktörü görmeye devam etmelidir. Yine de ekran parlıyorsa tek cam için örnek istenir. Toz kalkan harman gününde değil, yağmurdan sonraki sakin sabahta bakın.
+## Hamurpet ve göl evi
+Yüksek gölün kıyısında yazın çadır, kışın sessizlik vardır. Yolun uzağında kalan evde mahremiyet sorusu çoğu gün boşa düşer. Göl öğlen parlıyorsa sandalyeyi yana çevirip bir bardak çay bitene kadar oturun. Rahatsızlık çayla birlikte geçiyorsa ürün istemeyin. Geçmiyorsa camın alt bölümünü ve mevsimi yazın.
+## Varto’da yamaç ve çatlak
+Depremi hatırlayan ilçede camdaki küçük çatlak büyük soru olur. Çatlağı filmle örtmeyin; nedenini öğrenin ve camı değiştirin. Sağlam evde, sağlam camda ise ışık ve bakış konuşulur. Çam ve meşe arasından gelen gölge zaten yumuşaksa renk eklemek gerekmeyebilir. Burada güven ile süs hiçbir zaman aynı satıra yazılmamalıdır.
+#### Otlu peynir kurulan gün
+Bidonlar pencere önüne dizilir, tuzlu su yere damlar. O hafta ölçü alabilirsiniz, uygulama yapmayın. Alt kenarın kurumasını beklemek bir bidonun dolmasından daha uzun sürebilir.
+# Hasköy, Korkut ve ova köyleri
+## Hasköy’de büyük aile
+Üç kuşağın yaşadığı evde her pencerenin sahibi başkadır. Dede yolu, anne avluyu, genç ise ekranı düşünür. Hepsine aynı filmi almak adil görünür ama kimseyi tam memnun etmez. Herkes yalnız kendi camı için konuşsun. Dede “dokunmayın” diyorsa bu da bir karardır ve ölçüsü sıfır santimdir.
+## Korkut’ta açık tarla
+Önünüzde kimse yoksa pencere sizi değil siz tarlayı izlersiniz. Yaz ikindisinde oda ısınıyorsa önce çatının altını yoklayın. Duvar ve tavan serin, yalnız cam önü sıcaksa dış gölge düşünün. Kavak dikmek uzun sürer ama ovada bir kez büyüdüğünde bütün evin yaz işini üstlenir, kışın da yaprağını döker.
+## Ahırı gören pencere
+Gece buzağı bekleyen kişi perdeyi aralayıp lambaya bakar. Bu camı örtmek onu her saat dışarı çıkarır. Işık rahatsız ediyorsa ahır lambasını aşağı çevirin. Oturma odasının yola bakan camı ayrı sorudur. Hayvanla yaşayan evde bir pencerenin görevini, geceleri kim uyanıyorsa o kişi anlatmalıdır.
+# Muş’ta hangi film, hangi sayfada?
+## Muş aynalı cam filmi uygulaması
+Albümün sokak sayfası için düşünülür: zemin kat, yakın blok ve gündüz bürosu. Ova sayfasında çoğunlukla gereksizdir. Kar dışarıyı parlattığında öğlen güçlü, akşam lambada zayıftır. Üst avludaki komşu aynadan gelen güneşi görüyorsa yerini değiştirin. Kararı bir kişinin değil, iki farklı yükseklikten bakan iki kişinin onayına bırakın.
+## Muş buzlu cam filmi uygulaması
+Banyo, sağlık odası, iç kapı ve balkonun yan bölmesi uygundur. Merdivenden bakılan camda çizgiyi merdivenin en üst basamağına göre kurun. Islak bidon, çamaşır ve buhar varsa beklemek gerekir. Lambayı arkaya aldığınızda gölge küçülüyor mu, görün. Bazen doğru ampul, mat bölümün boyunu on santim kısaltır.
+## Muş güneş kontrol cam filmi uygulaması
+Yamaç salonu, ovadaki büro ve ışığı uzun alan çalışma masası için açık örnek istenebilir. Laleyi, başağı ve karı aynı örneğin arkasından göremezsiniz; en azından ikisini bekleyin. Kışın masanız kararırsa tonu azaltın. Çift camın kaplamasını sorun ve ürünün buna uygunluğunu öğrenmeden ölçüyü kesime göndermeyin.
+## Muş kumlama cam filmi uygulaması
+Büro adı, sade bir lale, oda numarası ya da dükkân saati [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Muş lalesinin yere yakın, geniş yaprağı uzun sap çizimine benzemez; gerçek bir fotoğrafa bakın. Tek çiçek yeter. Bir buket küçüldüğünde kırmızısını da kaybettiği için yalnız karışık bir leke bırakır.
+# Evin içinde küçük albüm sayfaları
+## Salon
+Pencerenin önündeki sedirde oturan herkes önce ovaya bakar, sonra konuşmaya başlar. Televizyonu oraya koymak ikisini yarıştırır. Ekranı yan duvara alın. [Ev cam filmi](ev-cam-filmi) bundan sonra kalan parlama için sorulsun. Misafirin susup baktığı o ilk dakika, evinizin sunduğu en güzel ikramdan önce gelir.
+## Mutfak
+Muş köftesi yoğrulurken bulgur sıçrar, çorti kaynarken buhar yükselir. Camı önce hamurdan koruyun. Karşıdan tezgâh görünüyorsa kâğıt örneği yemek yapılırken asın. Yoğuran kişi başını kaldırdığında ovayı görüyorsa yükseklik uygundur. Yalnız mat yüzeyi görüyorsa bir karış indirin; aynı hamur, güzel bir manzarayla daha kolay yoğrulur.
+## Yatak odası
+Ova sabahı erken ve düz gelir, önünde dağ gecikmesi olmayabilir. Yazın uyku kaçıyorsa karartma perdesi takın. Kışın aynı perdeyi açık bırakın, çünkü gün zaten kısadır. Mahremiyet üst avludan geliyorsa üstten bölüm düşünülür. Perdeyi kimin kapattığı, kimin açmak istediği farklıysa iki kişi ayrı cevap versin.
+## Banyo
+Merdiven altındaki küçük banyoya ışık yalnız bir karış camdan girer. Orayı tümüyle matlaştırmadan dışarıda gerçekten durulan bir basamak var mı, bakın. Varsa yalnız o basamağın gördüğü kısmı örtün. Hava akışı yoksa küçük fanı önce takın. Az ışıklı bir yerde kalan her santim açık cam günlük hayatı kolaylaştırır.
+# Montaj günü için Muş takvimi
+## Mevsimi seçin
+Laleler döküldükten sonra, hasat tozu başlamadan önce geçen haftalar rahattır. Pencere kurumuş, yollar açılmış olur. Sis varsa dışarıdaki nem içeriyi de etkiliyor mu, kontrol edin. Kışın zorunlu işte oda ısısını sabit tutun. Takvimi ustanın değil evin temposuna göre kurarsanız ertesi gün bakacak biri de mutlaka bulunur.
+- Dört mevsimlik albüm tamamlandı
+- Üst avludan ve merdivenden bakıldı
+- Çatlak cam onarıldı
+- Kar ve saçak tehlikesi giderildi
+- Gündüz ile gece kararı ayrıldı
+## Ekip geldiğinde
+Büyük evde herkes yardım etmek ister; malzemeye iki kişi dokunsun, diğerleri çay demlesin. Halıyı katlayın, sediri çekin. Pencere açılınca sineklerin girmemesi için lambayı söndürün. İş bitince dede de gelip otursun. O ufku görüyorsa ve genç ekranını okuyabiliyorsa uygulama evin iki ucuna birden hizmet etmiş demektir.
+# Muş için yazılmış üç hayalî sayfa
+Gerçek kişiler yoktur. Kararların mevsimle ve aile düzeniyle nasıl değiştiğini görün diye yazıldılar.
+## Alt üçte bir
+Öğretmen bütün salon camının yorduğunu düşünüyor. Kızı oturarak, babası ayakta bakıyor. Babası rahat, kız gözünü kısıyor. Parlama yalnız alttan geliyor. Kâğıt örnek alt üçte bire asılıyor. Öğretmen ayakta tahtaya alıştığı için bunu hiç fark etmemiş; şimdi defter okurken oturduğu yeri ilk kez düşünüyor.
+## Kutlama haftası
+Malazgirt’te ev sahibi kalabalıktan bunalıp film sipariş etmek istiyor. Annesi sandıktan iki eski kilim çıkarıyor, pencereye asıyor. Yoldan geçenler kilimlerin fotoğrafını çekiyor. Hafta bitince kilimler yine sandığa giriyor. Ertesi yıl aynı kilimler bu kez saklanmak için değil, biraz da gururla asılıyor.
+## Dedenin sıfır santimi
+Aile beş cam için ölçü alırken dede kendi penceresine “sıfır” yazdırıyor. Gülüyorlar. Kış geldiğinde o pencerenin önünde bütün ev toplanıyor; yolun açılıp açılmadığını oradan görüyorlar. Öbür dört camdan ikisi de sonradan listeden çıkıyor. Sıfırın da bir ölçü olduğu, sobanın başında kabul ediliyor.
+# Ova tozu, sis ve kar suyu bakımı
+Sis geçtikten sonra camda gri bir tül kalır; kuru silerseniz çizgi olur. Nemli bez, sonra kuru bez yeter. Hasat tozunu önce aşağı düşürün. Kar suyu alt kenarda kaldıysa aynı gün alın. Filmli camda ıslak kâğıdı yapıştırıp bekletmek kireci çözmez, kenarı gereksiz yere suda bırakır.
+Her lale mevsiminde camı da albümü de bir kez açın. Fotoğrafları aynı yerden çekerseniz filmin rengi değişmiş mi, kenar kalkmış mı daha kolay anlarsınız. Çiçek her yıl aynı kırmızıyı verir. Fotoğrafta soluk görünüyorsa önce telefonun camını, sonra pencerenin camını temizleyin.
+# Muş siparişi için ölçü, ücret ve kargo
+## Ölçü
+Sayfanın adını yazın: ova, sokak, balkon, merdiven. Yalnız alt üçte bir istiyorsanız bütün camın değil, o bölümün en ve boyunu ekleyin. [Metraj hesaplama](#metraj) alanı toplamı verir. Kar varken dışarıdan ölçü almak zorunda değilsiniz. İçeriden fotoğrafta metreyi düz tutmak ve ucunu göstermek yeterlidir.
+## Fiyat
+Tabloda film ücretleri vardır. Kargoyu alıcı öder, montaj yapılacak işe göre ayrıca konuşulur. Alt bölümü kaplamak, bütün camı kaplamaktan az malzeme ister; buna karşılık düzgün bir üst çizgi için dikkat gerekir. Ölçü küçüldüğünde işin özeni küçülmez. Her iki bilgiyi de baştan yazmak doğru fiyatı getirir.
+## Gönderim
+Tren, kara yolu ya da hava durumu teslimi etkileyebilir; birkaç gün açık bırakın. Köyde oturuyorsanız ilçe merkezinden alacak kişiyi yazın. Kutuyu tandır evinde ya da peynir bidonunun yanında tutmayın. Kuru odada yatay beklesin. Açıldığında uçları, rengi ve adedi evde iki kişi birlikte kontrol etsin.
+! gun-batimi-cam-kule|Gün batımında cam bina
+# Muş’ta okul, yurt ve ortak salonlar
+## Yerleşkede açık düzlük
+Ovaya kurulan okulda güneşin önünü kesen çok az şey vardır. Çalışma salonu öğleden sonra uzun bir parlaklık alır. Öğrenciler masaları kendileri döndürür, görevli her akşam yeniden düzeltir. Düzeltmeyi bir hafta bırakın. Masalar kendiliğinden hangi düzeni buluyorsa onu kalıcı yapmak, cam için istenecek ürün sayısını azaltabilir.
+## Kız yurdunun girişinde
+Girişte bekleyen aile içeriyi, içeriden çıkan öğrenci dışarıda kimin beklediğini görmek ister. Tam mat kapı iki tarafı da yalnız bırakır. Oturma bölümünü paravanla ayırıp kapıda yüz hizasını açık düşünün. Kar yağarken aynı kapının içi buğulanır; küçük bir hava perdesi, renk seçiminden daha çok işe yarayabilir.
+## Köy düğün salonu
+Yazın her hafta sonu dolar, hafta içi kilitli kalır. Camlara kalıcı kaplama yerine düğünde çekilen uzun kumaş uygundur. Gelin odası ise bütün yaz kullanılan, yola bakan ayrı bir odadır. Oradaki tek cam mat düşünülebilir. Salonun yirmi penceresiyle o bir pencereyi aynı teklifte karıştırmamak herkese kolaylık sağlar.
+# Muş için okunacak iki yazı ve son sayfa
+Yamaçta oturuyorsanız ne kadar açık bir ton isteyeceğinizi [ton seçimi](gunes-kontrol-filminde-ton-secimi) yazısında bulabilirsiniz. Sokak katındaysanız [mahremiyet cam filmi](mahremiyet-cam-filmi) yazısındaki gece notlarını kış akşamına göre okuyun. İki yazıyı da okuyup hangisinin sizi anlattığına şaşırmadan karar vermeyin.
+## Albümün son sayfası
+En sona boş bir sayfa bırakın ve “gelecek yıl” yazın. Uygulamadan sonra çekeceğiniz ilk fotoğraf oraya gelecek. Bu boş sayfa, bugün vereceğiniz kararın bir yıl sonra nasıl görüneceğini düşündürür. Ufuk hâlâ oradaysa, perde açık duruyorsa ve sedirde biri oturuyorsa kitap kaldığı yerden devam ediyor demektir.
+## Kitabı kim okuyor?
+Evde pencereye en çok bakan kişiyi bulup son sözü ona verin. Bazen bu, hiç konuşmayan bir çocuk ya da uykusuz bir büyükannedir. Ona örneği gösterin, iki gün bekleyin. “Bir şey değişmiş” demiyorsa doğru tona yakınsınız. “Ova nereye gitti?” diyorsa cevabı beklemeden örneği indirin.
+# Muş’ta pencereniz hangi sayfada perdeyi çektiriyor?
+Mevsimi, saati ve ölçüyü fotoğrafla yazın. Filmi kendiniz uygulayacaksanız gönderelim, istemezseniz montajını biz planlayalım. Başka ildeki kardeşinizin penceresi için [kargo ile gönderim](kargo-ile-gonderim) sayfasından onun şehrinin yazısını da açabilirsiniz.

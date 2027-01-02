@@ -1,0 +1,136 @@
+@Iğdır|igdir|Doğu Anadolu|gunes-alan-salon
+T Iğdır Cam Filmi | Güneş Kontrol, Aynalı, Buzlu, Ev ve Balkon Filmi
+D Iğdır cam filmi: güneş kontrol, aynalı, buzlu, ev ve balkon film. Merkez, Tuzluca, Aralık, Karakoyunlu için montaj ve kargo.
+H güneş kontrol, aynalı, buzlu, ev ve balkon filmi uygulaması
+L Merkezde sıcak batı dairesi, Tuzluca’da konaklama yeri, Aralık yolunda satış ofisi. Camınızı yazın; filmi Iğdır’a gönderelim ya da montajını yapalım.
+N Ağrı Dağı manzarası, ılık ova ve kayısı|Güneş kontrol, ev
+K Kars,Ağrı
+C Merkezde batı dairesi|Yaz ikindisi koltuğun üstünden çekilir.|gunes-kontrol
+C Geniş balkonda akşam çayı|Yan balkonla arada sade bir sınır olur.|balkon
+C Zübeyde Hanım Caddesi’nde büro|Evrak bekleyenlerin önünde açık kalmaz.|ofis
+C Tuzluca’da konuk odası|Duş görünmez, ışık koridora geçer.|buzlu
+? Iğdır’da hangi ilçelere gönderiyorsunuz?|Merkez, Tuzluca, Aralık ve Karakoyunlu için cam filmi gönderimi yapabiliriz. Adrese yakın bir yer adı eklemek teslimi kolaylaştırır.
+? Iğdır’da montaj hizmetiniz var mı?|Evet, Iğdır’da montaj hizmetimiz var. Yaz aylarında serin saat, konutlarda kat ve asansör bilgisi yazmanız planlamaya yardım eder.
+? Ağrı Dağı manzarasını kapatmayan film var mı?|Çok açık tonlar daha az değişiklik yapabilir. Örneği dağın açık göründüğü sabah ve ikindi saatlerinde deneyip rengi karşılaştırın.
+? Iğdır’da güneş filmi odayı serinletir mi?|Camdan gelen güneş etkisini azaltabilir ama tek başına soğutmaz. Gölge, hava akışı ve klimayla birlikte değerlendirilmelidir.
+? Tozlu havada cam filmi takılır mı?|İçeriye toz giriyorsa beklemek iyi olur. Rüzgârsız bir gün, temiz bir oda ve kapalı pencere daha temiz sonuç sağlar.
+? Balkonda yalnız yan tarafı kaplatabilir miyim?|Evet, yalnız komşuya bakan bölme için ölçü gönderebilirsiniz. Ön tarafı açık bırakmak manzarayı ve ışığı korur.
+# Iğdır’da güneş kayısıyı da koltuğu da olgunlaştırır
+Çevresindeki iller kar altındayken Iğdır’da ağaç çiçek açar. Bu ılık ova, yazın bol güneşiyle pamuk, kavun ve kayısı yetiştirir. Aynı güneş salondaki koltuğa, çocuğun masasına ve balkondaki çay tepsisine de vurur. Doğuda olduğunuzu düşünüp “bize güneş filmi gerekmez” derseniz Iğdır sizi temmuzda bir kez daha düşündürür.
+Pencerenin karşısında ise Ağrı Dağı durur. Sabah açık, öğlen puslu, bazı günler hiç yokmuş gibidir. Dağı gören birinin istediği şey gölgedir, karanlık değil. Aradaki çizgi incedir. Çok koyu bir ürün güneşi azaltırken dağın karını da griye boyayabilir. Bu sayfa boyunca aradığımız şey, dağı silmeden ikindiyi yumuşatan camdır.
+Sınır yolları, pazar, tır park alanları ve yeni apartmanlar şehrin ikinci yüzüdür. Burada güneşten önce kalabalık ve evrak konuşulur. Tuzluca’da kaya tuzu, Aralık’ta kumlu düzlük, Karakoyunlu’da bahçe vardır. Her birinin camda bıraktığı iz ayrıdır. Kendi izinizi tanıdığınızda hangi bölümden okumaya başlayacağınızı da bulmuş olursunuz.
+## İki kayısı denemesi
+Aynı olgunlukta iki kayısıdan birini pencerenin önüne, diğerini odanın içine koyun. Ertesi akşam hangisi daha yumuşak? Fark belirginse güneşin eşyanıza ne yaptığını da görmüş olursunuz. Koltuğu, kitabı ve ilacı o noktadan uzaklaştırın. Kayısının anlattığı, kartelanın anlattığından çok daha kolay akılda kalır.
+! gunes-alan-salon|Güneş alan salon
+## Dağın göründüğü saat
+Bir hafta boyunca dağın tamamen açık olduğu saatleri yazın. Çoğu zaman güneşin en çok rahatsız ettiği saat ile dağın en güzel göründüğü saat aynı değildir. Sabah perdeyi açıp ikindi indirmek bu yüzden çok iyi işleyebilir. İki saat üst üste biniyorsa perde yetmez; o zaman çok açık bir örnek konuşulur.
+## Ovanın tozu
+Aralık yönünden esen kuru rüzgâr ince kum getirir, sulanmamış tarla da katkı verir. Cam bir günde matlaşabilir. Kirli camdan geçen ışık yumuşak geldiği için rahat ettiğinizi sanabilirsiniz. Camı yıkayın, sonra karar verin. Temizlikten sonra rahatsızlık artıyorsa aslında kirin size ücretsiz bir perde yaptığını öğrenmiş olursunuz.
+# Merkezde konut, balkon ve günlük hayat
+## Batı cephesindeki salon
+Akşam yemeğine doğru alçalan güneş karşı duvarda büyük bir kare çizer. Koltuk karenin içindeyse kimse oraya oturmaz. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) bu kare için sorulabilir. Önce dıştan bir tente mümkün mü, öğrenin. Yönetim izin vermiyorsa iç yüzde açık örneği deneyip karenin yalnız rengine değil, sıcaklığına da bakın.
+## Komşu balkonla karşılıklı çay
+Yaz akşamı herkes balkondadır ve semaver iki ailenin arasında durur. Kimi bu yakınlığı sever, kimi yalnız kalmak ister. [Balkon cam filmi](balkon-cam-filmi) ön cepheye değil yan bölmeye yapıldığında sohbet tercihe bağlı hale gelir. Ön cam açılır, rüzgâr girer. Dağ hâlâ karşınızdadır, komşunuz ise seslenirseniz oradadır.
+## Birinci kat ve yürüyüş yolu
+Sıcak azaldığında aileler yürüyüşe çıkar, çocuklar pencerenin önünde durur. [Aynalı cam filmi](aynali-cam-filmi) gündüz kullanışlı olabilir, ama bu kalabalık genellikle hava kararırken başlar. Lambayı açmadan önce perdeyi indirmek gerekir. Gündüz kimsenin geçmediği sokakta aynalı görünüm aramak, yanlış saate çözüm almak demek olabilir.
+#### Klima suyunun yeri
+Üst dairenin klima borusu camınıza damlıyorsa beyaz iz yapar. Filmden önce boruyu toplatın; yoksa yeni yüzeyin dışındaki çizgi her sabah yeniden belirir.
+# Cadde, büro ve sınır ticareti
+## Evrak takip ofisleri
+Araç belgesi, pasaport kopyası ve fatura aynı masada açık durduğunda camdan önce masa düzeni konuşulur. [Ofis cam filmi](ofis-cam-filmi) bekleyenlerin gözünden kaçan hizada yardımcı olur. Belgeyi alan kişi adını yüksek sesle okumuyorsa bilgi daha iyi korunur. Cam, yalnız gözü durdurur; ağızdan çıkan isme hiçbir etkisi yoktur.
+## Tır parkına bakan büro
+Şoför içeri girmeden elini cama dayayıp bakar, çünkü doğru yere gelip gelmediğini anlamak ister. Cephe tamamen matlaşırsa yan kapıyı çalar. Firma adını büyük yazın, bankoyu açık bırakın. Arka masadaki ekranı çevirin. Gece gelen araç için içerideki küçük lamba, pahalı bir ışıklı tabeladan daha güven verici olabilir.
+## Kavun, kayısı ve kuru meyve dükkânı
+Kasadaki turuncu ile yeşil, ovanın en iyi reklamıdır. Cama ton gelirse meyve ham ya da bayat görünür. Kasaları güneşin altından çekip camı açık tutun. Arkadaki boş kasa yığını için [iş yeri cam filmi](isyeri-cam-filmi) geçiş kapısında düşünülür. Karpuzu kesip göstermek istiyorsanız o tezgâhı da gölgeye alın.
+! aynali-cam-filmi-cephe|Cephede aynalı cam filmi
+## Sağlık ve danışma odası
+Farklı diller konuşulan bekleme odasında hasta sırasını yüzlerden takip eder. Kapı camı tamamen kapanırsa herkes aynı anda içeri girmeye çalışır. [Buzlu cam filmi](buzlu-cam-filmi) orta hizada kalsın, üstteki sıra numarası görünsün. Rakamı her dil bilir. Sandalyelerin yönü kapıya değil ekrana döndüğünde odanın gerilimi de azalır.
+# Tuzluca, tuz mağarası ve ılıman vadiler
+## Tuz terapisinden dönen konuk
+Serin ve loş mağaradan çıkan kişi için öğlen güneşi çok serttir. Konukevinin girişi bir gölgelikle başlamalıdır. Odada hemen koyu cam aramayın; perdeyi yarım indirip on dakika bekleyin. Göz alışınca dağ ve kızıl toprak yeniden güzelleşir. Banyo ile yatak arasındaki cam bölme ise ayrı, kalıcı bir karar isteyebilir.
+## Tuz ve nem
+Çantada taşınan kaya tuzu rafa konunca havadaki suyu çeker. Cam rafın altında küçük bir halka belirir. Bu halkayı filmle kapatmak camın altındaki sorunu çözmez. Tuzu kapalı kavanoza alın. Hediyelik dükkânında lamba tuzun içindeyse vitrini koyulaştırmak, turuncu ışığı sokaktan saklamak demektir ve kimseye yaramaz.
+## Aras kıyısında oda
+Suyun geçtiği vadide sabah serin, öğleden sonra ağır bir hava olur. Irmağa bakan camda parlama titrek ve kısa olabilir. Koltuğu iki kez taşıyın. Yola bakan camda bakış varsa onu ayrı yazın. İki camı aynı odada diye aynı rulodan kesmek, biri gereksiz karanlık, diğeri yetersiz kalan bir sonuç doğurabilir.
+# Aralık, Karakoyunlu ve kır evleri
+## Aralık’ın kumlu rüzgârı
+Yurdumuzun en doğudaki ovasında kum taneleri kapı altında birikir, çıplak ayakla hissedilir. Aynı kum sürgülü camın rayına da gider. Uygulama öncesinde rayı elektrikli süpürgeyle çekin. Filmli camı kuru bezle ovmayın. Rüzgârın dindiği sabahı seçip pencereyi kapalı tutmak, burada en pahalı malzemeden daha önemli olabilir.
+## Karakoyunlu bahçeleri
+Mart sonunda açan çiçek pencereye pembe beyaz bir ışık gönderir. Bu iki hafta kimse cam değiştirmeyi düşünmesin. Temmuzda aynı ağaç gölge verir, aralıkta çıplaktır. Batı odasını ağacın önünden değil, ağacın bittiği köşeden inceleyin. Budama yapılacaksa önce içerideki halının üstünde gölgenin nereye düştüğüne bakın.
+## Sulak alan ve kuşlar
+Aras boyundaki kuş cennetine yakın evde parlak cam, kuşların yanılmasına neden olabilir. Dışa ayna etkisi veren bir ürün düşünüyorsanız uzmanlardan kuş çarpmasını azaltan işaretler hakkında bilgi alın. Mahremiyet gerekiyorsa keten perde ya da mat bölüm daha uygun olabilir. Pencereden kuş izlemek, başlı başına bir nedendir.
+#### Pamuk eskiden, yonca bugün
+Tarladaki ürün değiştikçe yansıma ve toz da değişir. Komşunun geçen yılki tavsiyesi bu yılın tarlasını anlatmayabilir; siz yine kendi mevsiminize bakın.
+# Iğdır’da film türleri ve doğru yerleri
+## Iğdır aynalı cam filmi uygulaması
+Karşılıklı daireler ve gündüz çalışan büro için değerlendirilir. Dağa bakan yüksek katta mahremiyet gerekmiyorsa yalnız görünüş için seçmeyin. Kuş yolu üzerinde parlak yüzeye dikkat edin. Akşam yürüyüşü sırasında perde yine gerekli olur. Yan balkondaki kişinin gözüne ışık gidiyorsa aynı pencerenin başka bir bölümünü düşünün.
+## Iğdır buzlu cam filmi uygulaması
+Balkon yan bölmesi, banyo, danışma odası ve konukevi duşu için uygundur. Yaz sıcağında suyun hızlı kuruması uygulamayı zorlaştırabilir; serin saat seçin. Mat bölümün arkasında çay bardağını tuttuğunuzda yalnız rengi görünüyorsa çoğu ev için yeterlidir. Daha fazla kapatma isteğini gece lambasıyla yeniden sınayın.
+## Iğdır güneş kontrol cam filmi uygulaması
+Batı salonu, güneye bakan çalışma odası ve satış ofisi için açık tondan başlayın. Dağın karını gri gösteren örneği geri verin. Çift camın bilgisini ekleyin. Iğdır kışı yumuşak olsa da gün kısa kalır; aralık öğleninde kitabınızı rahat okuyabiliyorsanız seçim dengelidir. Perdenin bütün gün açık kalması en iyi sonuçtur.
+## Iğdır kumlama cam filmi uygulaması
+Büro adı, kayısı dalı, iki doruklu dağ çizgisi ya da oda numarası [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Büyük ve küçük doruk arasındaki boşluğu abartmadan bırakın; dağ o boşluktan tanınır. Farklı dil konuşan müşteriler için simge ve rakamı yazının üstüne alın, çizimi ise daha küçük tutun.
+# Evin odalarında ılık ova düzeni
+## Salon
+Yazlık halı açıldığında kışın saklanan renk farkı ortaya çıkar: pencerenin önü solmuş, koltuğun altı canlı kalmıştır. Halıyı her mevsim çevirin. [Ev cam filmi](ev-cam-filmi) solmayı bütünüyle durduran bir söz değildir; ışığı ve ısıyı azaltan önlemlerden biridir. Halıyı çevirmek ise hemen bugün yapabileceğiniz en sade adımdır.
+## Mutfak
+Bozbaş tencerede ağır ağır pişerken mutfak sabahtan ısınır. Öğlen gelen güneş bu ısıya eklenir ve kimse içeride kalmak istemez. Tencereyi akşamdan pişirmek mümkünse önce onu deneyin. Yan balkondan tezgâh görünüyorsa mat şerit başka bir sorundur. Patlıcan reçeli kaynarken pencereyi açık tutacağınızı da unutmadan yerini seçin.
+## Yatak odası
+Yaz gecesi klima çalışır, pencere kapalı kalır. Sabah beşte ışık, perdenin iki yanından girer. Yan boşlukları kapatan bir ray bu saatin sorusunu cevaplar. Cam filmi uykuyu tek başına uzatmaz. Gündüz dinlenirken görünmek istemiyorsanız alt yarı düşünülür; klima dış ünitesine çıkan kişinin sizi görüp görmediğini de hesaba katın.
+## Banyo
+Sıcak ovada soğuk duş camı az buğulandırır, kışın sıcak duş çok. Mevsimden mevsime değişen bu nem yüzünden kararı kış banyosuna göre verin. Aydınlık boşluğundaki küçük camın karşısında komşu mutfağı varsa mat bölüm rahatlatır. Karşıda yalnız duvar duruyorsa gelen o ince ışığı boş yere azaltmayın.
+# Iğdır’da montaj günü için plan
+## Serin saat ve hava
+Temmuz ve ağustosta sabah erken başlayın, batı odasını öğlenden önce bitirin. Ruloyu araçta bırakmayın. Klima çalışabilir, ama üflemesi yeni cama dönük olmasın. Rüzgâr kum kaldırıyorsa günü değiştirin. Ekip gelmeden camı kaba kirinden arındırırsanız çalışma suyu temiz kalır ve kenarda daha az iz oluşur.
+- Kayısı denemesi sonuçlandı
+- Dağın açık olduğu saat yazıldı
+- Balkonun yan ve ön bölümü ayrıldı
+- Kumlu rüzgâr için yedek gün belirlendi
+- Klima üflemesi camdan uzaklaştırıldı
+## Büroda
+Evrak dolaplarını kilitleyin, masada yalnız boş yüzey bırakın. Yoğun gümrük ya da yük günlerinde çalışmayı başlatmayın. Ekip geldiğinde müşteriyi bekletmek yerine yan odayı kullanın. Uygulama bitince dışarı çıkıp şoför gibi elinizi cama dayayın. Aradığınızı kolay buluyorsanız firma adı ve açık bölüm doğru yerdedir.
+# Iğdır için üç kurgu hikâye
+Olaylar gerçek değildir; güneş, manzara ve bakışın nasıl ayrıldığını göstermek için düşünülmüştür.
+## Dağı geri isteyen dede
+Torunlar klima az çalışsın diye salona koyu bir örnek tutuyor. Dede pencereye bakıp “kar yağmamış bu yıl” diyor. Oysa dağın tepesi bembeyaz. Bir ton açığı getiriliyor, kar yerine dönüyor. Klima biraz daha çalışıyor ama dede her sabah aynı sandalyede, aynı dağla çayını içmeye devam ediyor.
+## Turuncu kasalar
+Meyveci güneşten ezilen kayısılar için camı kaplatmak istiyor. Çırak kasaları iki metre içeri çekip önüne boş bir tane koyuyor. Yoldan geçen hâlâ turuncuyu görüyor, asıl meyve gölgede duruyor. Akşam sayıldığında atılan kayısı azalmış. Camın parası bu kez daha iyi bir vantilatöre gidiyor.
+## Yan bölme
+İki komşu kadın yıllardır aynı balkonda ayrı ayrı oturuyor, göz göze gelmemeye çalışıyor. Birinin aklına yan camı mat yapmak geliyor. Öteki “ben de istiyordum” diye gülüyor. Bölme yapılıyor, fakat o günden sonra çayı birlikte içiyorlar; çünkü artık yan yana oturmak bir zorunluluk değil, davetle kurulan bir sofra oluyor.
+# Kum, güneş ve sulama suyuna karşı bakım
+Kumlu camı hortumla hafifçe ıslatın, akmasını bekleyin, sonra silin. Sulama fıskiyesinden gelen su kuruyunca halka bırakabilir; yönünü değiştirin. Güneş tepedeyken temizlik yapmak suyu siz silmeden kurutur. Filmli iç yüzde cam için satılan her sıvıyı güvenli saymayın. Etiketinde izin verilen malzemeyi okuyun.
+Yazın sonunda balkon bölmesinin köşelerini kontrol edin. En çok el değen ve en çok kızan yer orasıdır. Kabarcık varsa iğneyle delmeyin. Gölgedeyken fotoğraflayıp gönderin. Kabarcığın yeri, camın ne kadar ısındığını ya da sandalyenin nereye dayandığını anlatabilir; önce onu okumak gerekir.
+# Iğdır siparişi için metraj, ücret ve kargo
+## Ölçü
+Dağ, batı, yan balkon ya da büro diye her cama isim verin. Sayıları [metraj hesaplama](#metraj) bölümünde toplayın. Balkonun yalnız yan bölmesi istendiğinde ön panelleri toplam alana katmayın. İki panel üst üste geliyorsa açık haliyle ölçün. Eksik yazılan iki santim, sıcak bir günde yapılan işi yarıda bırakabilir.
+## Fiyat
+Film bedelini tabloda görürsünüz, kargoyu alıcı öder, montaj ayrıca konuşulur. Dağı gören camı listeden çıkarınca metraj ne kadar küçülüyor, bir bakın. Belki rahatsızlık yalnız batıdaki ikinci pencerededir. Manzaraya dokunmadan kalan ölçü hem daha ucuz hem daha mutlu bir seçim olabilir; önce onu hesaplayın.
+## Gönderim
+Kutunun kapalı araçta uzun süre güneşte kalmamasını isteyin. Öğlen evde değilseniz sabah teslimi ya da şubeyi seçin. Sınır ticareti yapan depoda başka kolilerle karışmaması için üstüne adınızı büyük yazdırın. Teslimde iki ucu görün, sonra serin odaya alın. Açmadan önce malzemenin oda ısısına gelmesini bekleyin.
+! cam-korkuluklu-balkonlar|Cam korkuluklu balkonlar
+# Iğdır’da okul, yurt ve ortak alanlar
+## Güneye bakan sınıf
+Nisandan itibaren pencere tarafındaki öğrenci terler, duvar tarafındaki üşüdüğünü söyler. Sırayı her ay değiştirmek bu farkı paylaştırır. Dıştan gölge yapılabiliyorsa önce o denenmelidir. Haziranda okul kapanınca en sıcak dönem zaten boş geçer. Yıllık ihtiyacı ağustos sıcağıyla ölçmek, okul binası için pek doğru değildir.
+## Üniversiteli kiracı
+Ovaya ilk kez gelen öğrenci yanında kalın yorgan getirir, mayısta ince perde arar. Ev sahibine camdan önce ray ve sineklik sorun. Film yapılacaksa izin yazılı olsun. Bir eğitim yılı için en kullanışlı ürün, taşınırken yerinden çıkarılıp valize sığan üründür. Kalıcı olan ise evin sahibine hizmet etmelidir.
+## Apartman girişi
+Yazın herkes kapıyı açık tutar, kum merdivene dolar. Kapının kapalı kalması için ayarlı bir kol gerekir. Camdaki ince işaret, içeriden güneş vururken bile görünmelidir. Parlak öğlende beyaz çizgi kaybolabilir; mat ve geniş olanı deneyin. Çocukların bisikletle girdiği kapıda açık alanı da unutmayın.
+# Iğdır için okuma ve ikindi kararı
+Koltuğunuz ya da halınız soluyorsa [eşyalar neden solar](esyalar-neden-solar) yazısı ilk okumanız olabilir. Dağın rengini bozmadan ne kadar ton eklenebileceğini düşünüyorsanız [ton seçimi](gunes-kontrol-filminde-ton-secimi) yazısındaki karşılaştırmayı pencerenin önünde okuyun. Kararınızı akşam değil, güneşin en çok zorladığı dakikada verin.
+## Dört sandalye
+İkindi vakti odanın dört köşesine birer sandalye koyun ve aileden herkesi birine oturtun. On dakika sonra kim kalkmak istiyor? Yalnız bir kişi kalkıyorsa sandalyeyi kaldırın. İkisi kalkıyorsa perdeyi, üçü kalkıyorsa camı konuşun. Kimse kalkmıyorsa kayısıları getirin; belki o gün odada yapılacak en iyi iş sadece budur.
+## Kararın ertesi günü
+Örneği takılı bırakıp bir gece uyuyun. Sabah ilk baktığınız şey cam mı, dağ mı? Cam gözünüze çarpıyorsa fazla koyudur. Dağa bakıp örneği unuttuysanız doğru yerdesiniz. İyi seçilmiş bir ürün kendini anlatmaz; yalnız ikindi olduğunda koltuğun boş kalmadığını bir süre sonra siz fark edersiniz.
+# Iğdır’da yıl boyunca camı nasıl kullanmalı?
+## Mart: çiçek ve açık pencere
+Bahçeler açtığında pencereler de açılır. Bu ayda kalıcı hiçbir şey denemeyin, çünkü güneş henüz nazik, hava serindir. Yalnız kanatların rahat çalışıp çalışmadığını kontrol edin. Kışın sıkışan kolu yağlatmak, mayısta klima almadan önce yapacağınız en ucuz serinletme işidir; açılmayan pencere ovada yazı uzatır.
+## Haziran: ilk sert ikindi
+Kayısı kasaları yola çıkarken batı odasının sıcağı da kendini gösterir. Dört sandalye denemesini bu ay yapın. Sonucu yazın ve tente, perde, örnek sırasıyla ilerleyin. Her birine üç gün verin. Haziran bitmeden karar çıkarsa uygulama için temmuzun serin bir sabahı bulunabilir; ağustosu beklemek kimseye kolaylık getirmez.
+## Eylül: geriye bakmak
+Yazın hangi perdenin hiç açılmadığını en iyi bu ay söyler. Toz tutmuş bir kıvrım, üç aydır aynı yerde duran kumaşı ele verir. Arkasındaki camı ölçün. Öteki perdeler tertemiz ve hareketliyse onlara dokunmayın. Böylece gelecek yıl için hazırlanan liste, tahminle değil bütün bir yazın bıraktığı izle yazılmış olur.
+## Aralık: kısa günün ışığı
+Güneş alçalıp odanın dibine kadar uzandığında herkes onu sever. Yazın takılan tenteyi toplayın, perdeyi sonuna kadar açın. Film uygulanan odada gündüz lamba yanıyorsa bunu not edin. Gelecek sipariş için daha açık bir ton istemeniz gerektiğini bu küçük not söyleyecektir ve kimse yazın bunu hatırlamayacaktır.
+## Şubat: dağ en net olduğunda
+Soğuk ve kuru günlerde zirve avucunuza sığacak kadar yakın durur. Bu ayda pencereden bir fotoğraf çekip çerçeveletin. Yazın bir örneği değerlendirirken o çerçeveyi camın yanına tutun. Pustan dolayı dağ zaten solgunsa suçu örneğe yüklemezsiniz; örnek fazla koyuysa da fotoğraf bunu size açıkça gösterir. Yıl içinde hangi rengi kaybetmek istemediğinizi hatırlatan en sadık tanık, duvarda sessizce bekleyen bu resim olacaktır.
+# Iğdır’da pencerenizden dağ görünüyor mu?
+Cevabı ölçü ve fotoğrafla birlikte gönderin. Güneş hangi saatte zorluyor, kim nereden bakıyor, onu ekleyin. Yalnız malzeme ya da montajla birlikte istediğinizi yazın. Başka bir ilde eviniz varsa [kargo ile gönderim](kargo-ile-gonderim) sayfasında onun ovasını, denizini ya da dağını bulabilirsiniz.
