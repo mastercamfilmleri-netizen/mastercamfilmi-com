@@ -90,3 +90,5 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - m²: aynalı, güneş kontrol, kumlama, içeriyi göstermeyen, balkon 350 TL; buzlu 300 TL. Rulo: aynalı, güneş kontrol, içeriyi göstermeyen 10.000 TL; buzlu, kumlama 9.000 TL; balkon 8.000 TL (değişmedi). Önceki açık fiyat sorularının yerine geçer. KDV yazıları eskisi gibi bırakıldı, kullanıcıdan teyit bekleniyor.
 - Kullanıcı bütün fiyatlara + KDV yazılmasını istedi, yapıldı (m² ve rulo, 6 film).
 - Kargo bölümünün adı "Montaj ve Kargo ile Gönderim", adresi /montaj-ve-kargo-ile-gonderim/ oldu. Eski /kargo-ile-gonderim/ yönlendiriyor (hiz.py sonu).
+- Mobil menüde "Montaj ve Kargo ile Gönderim" artık + ile açılır, 80 il bölge bölge listelenir (kullanıcı istedi). Masaüstünde düz link.
+- İl sayfalarının altına aynı bölgedeki iller (#bolge) eklendi; iç link güçlendirme.

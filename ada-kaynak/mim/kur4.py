@@ -48,11 +48,13 @@ H=re.sub(r'<h3>Hizmetler</h3><ul>.*?</ul>',lambda m:fl,H,flags=re.S)
 nav=H[H.index('<nav aria-label="Ana menü">')+27:H.index('</nav>')]
 lk=''.join(f'<li><a href="@{h["s"]}/">{h["a"]} cam filmi</a></li>' for h in HZ)+'<li class="tm"><a href="@hizmetler/">Tüm hizmetler</a></li>'
 exec(open(S+'mim/ilce_kur.py').read());IM=ilce_menu()+'<li class="tm"><a href="@#ilceler">Tüm ilçeler</a></li>'
+_kb=re.search(r"^BOLGE=(.*)$",open(S+'mim/kargo.py').read(),re.M)[1];_tr=str.maketrans('çğıöşüÇĞİÖŞÜ','cgiosucgiosu')
+ILM='<li class="tm"><a href="@montaj-ve-kargo-ile-gonderim/">Tüm iller ve fiyatlar</a></li>'+''.join(f'<li class="gb2">{b}</li>'+''.join(f'<li><a href="@{a.translate(_tr).lower()}-cam-filmi/">{a}</a></li>' for a in l.split()) for b,l in eval(_kb))
 bas='<a href="@">Ana Sayfa</a><a href="@hakkimizda/">Hakkımızda</a>'
 ot='<a class="kg" href="@montaj-ve-kargo-ile-gonderim/">Montaj ve Kargo ile Gönderim</a><a href="@blog/">Blog</a><a href="@iletisim/">İletişim</a>'
 ok_='<svg class="ok" viewBox="0 0 12 8" aria-hidden="true"><path d="M1.5 1.5 6 6l4.500-4.500"/></svg>'.replace('4.500-4.500','4.5-4.5')
 H=H.replace(nav,bas+f'<details class="sm"><summary>Hizmetlerimiz{ok_}</summary><ul>{lk}</ul></details><details class="sm ib"><summary>Hizmet Bölgeleri{ok_}</summary><ul>{IM}</ul></details>'+ot,1)
-i=H.index('<details class="mm">');H=H[:i]+H[i:].replace(nav,bas+f'<details class="am"><summary>Hizmetlerimiz</summary><ul>{lk}</ul></details><details class="am ib"><summary>Hizmet Bölgeleri</summary><ul>{IM}</ul></details><a class="kg" href="@montaj-ve-kargo-ile-gonderim/">Montaj ve Kargo ile Gönderim</a><a href="@blog/">Blog</a><a href="@iletisim/">İletişim</a>',1).replace('<a href="#teklif">Teklif alın</a></div></details>','</div></details>',1)
+i=H.index('<details class="mm">');H=H[:i]+H[i:].replace(nav,bas+f'<details class="am"><summary>Hizmetlerimiz</summary><ul>{lk}</ul></details><details class="am ib"><summary>Hizmet Bölgeleri</summary><ul>{IM}</ul></details><details class="am ib kgm"><summary>Montaj ve Kargo ile Gönderim</summary><ul>{ILM}</ul></details><a href="@blog/">Blog</a><a href="@iletisim/">İletişim</a>',1).replace('<a href="#teklif">Teklif alın</a></div></details>','</div></details>',1)
 assert '</nav><a class="b" href="#teklif">Teklif alın</a>' in H and 'Bazı görseller temsilidir.</p>' in H
 H=H.replace('</nav><a class="b" href="#teklif">Teklif alın</a>','</nav>',1).replace('Bazı görseller temsilidir.</p>','Bazı görseller temsilidir.</p><p><a href="@uygulamalar/">Uygulamalar</a> &nbsp; <a href="@sorular/">Sorular</a> &nbsp; <a href="@hakkimizda/">Hakkımızda</a></p>',1)
 def yaz(p,t,d):

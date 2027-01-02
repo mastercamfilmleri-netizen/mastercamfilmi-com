@@ -97,7 +97,8 @@ for x in IL_:
 <section class="s"><div class="w mt"><article>{govde(x)}</article><aside><div><h3>{a} için uygun filmler</h3>{li_([(s+"-cam-filmi/",HS[s]["a"]+" cam filmi") for s in hz])}</div><div><h3>Diğer cam filmi hizmetleri</h3>{li_([(h["s"]+"/",h["a"]+" cam filmi") for h in HZ if h["s"][:-10] not in hz])}</div><div><h3>Fiyat ve metraj</h3>{li_([("montaj-ve-kargo-ile-gonderim/#kargo-fiyat","Kargo fiyatları"),("sorular/","Sık sorulan sorular")])}</div><div><h3>{"Yakın iller" if km else "Diğer iller"}</h3>{li_(km+[("montaj-ve-kargo-ile-gonderim/","80 ilin tamamı")])}</div></aside></div></section>
 <section class="s z"><div class="w"><div class="hd"><h2>{a}: hangi cama hangi film?</h2></div><ul class="cs n4">{cs}</ul></div></section>
 <section class="s"><div class="w"><div class="hd"><h2>Cam filmi örnekleri</h2><p>Fotoğraflar film türlerini gösterir, ile özel çekim değildir.</p></div><div class="gx">{"".join(f"<figure>{im(g,c)}<figcaption>{c}</figcaption></figure>" for g,c in ft)}</div></div></section>
-<section class="s" id="sorular"><div class="w"><div class="hd"><h2>{ad} hakkında sorular</h2></div>{fqs2(x["q"])}</div></section>''')
+<section class="s" id="sorular"><div class="w"><div class="hd"><h2>{ad} hakkında sorular</h2></div>{fqs2(x["q"])}</div></section>
+<section class="s z" id="bolge"><div class="w"><div class="kb"><div class="bg"><h2 style="font-size:clamp(24px,3vw,30px);line-height:1.2">{x["b"]} Bölgesi’nde cam filmi</h2><ul>{"".join(f'<li><a href="@{y["s"]}/">{y["a"]} cam filmi</a></li>' for y in IL_ if y["b"]==x["b"] and y["s"]!=x["s"])}</ul></div></div></div></section>''')
   gv=govde(x);gv=gv[gv.index('</details>'):];w=len(re.sub('<[^>]+>',' ',gv).split());print('il',a,w,'kelime','link',gv.count('class="il"'),'h2-h4',[gv.count(f'<h{q}') for q in(2,3,4)],'gorsel',gv.count('<img'),'' if w>=2500 else 'KISA')
 
 for n in used:
