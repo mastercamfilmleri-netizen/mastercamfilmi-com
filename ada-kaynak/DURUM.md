@@ -92,4 +92,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Kargo bölümünün adı "Montaj ve Kargo ile Gönderim", adresi /montaj-ve-kargo-ile-gonderim/ oldu. Eski /kargo-ile-gonderim/ yönlendiriyor (hiz.py sonu).
 - Mobil menüde "Montaj ve Kargo ile Gönderim" artık + ile açılır, 80 il bölge bölge listelenir (kullanıcı istedi). Masaüstünde düz link.
 - İl sayfalarının altına aynı bölgedeki iller (#bolge) eklendi; iç link güçlendirme.
-- Ana sayfa üst butonları "Ücretsiz keşif talebi" ve "10 yıl garanti" (yanıp söner) hazır, kullanıcının yayın onayı bekleniyor.
+- Ana sayfa üst butonları "Ücretsiz keşif talebi" ve "10 yıl garanti" (yanıp söner) yayında. Kullanıcı 10 yıl garantinin bütün filmlerde geçerli olduğunu söyledi.
