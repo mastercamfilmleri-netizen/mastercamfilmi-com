@@ -95,6 +95,13 @@ kb_='<section class="s" id="kargo"><div class="w"><a class="kc" href="@montaj-ve
 i=A.index('</section>',A.index('id="ilceler"'))+10;A=A[:i]+kb_+hk_.replace('class="s"','class="s" style="padding-top:0"',1)+A[i:]
 for a_,b_ in (('<h2>Aynı cam, dört yeni özellik</h2>','<h2>Cam filmi ne işe yarar?</h2>'),('<h2>Hizmetlerimiz</h2>','<h2>Cam filmi hizmetlerimiz</h2>'),('<h2>Filmden önce cama bakıyoruz</h2>','<h2>Cam filmi uygulaması nasıl yapılır?</h2>'),('<h2>Camda nasıl duruyor?</h2>','<h2>Cam filmi uygulama örnekleri</h2>'),('<h2>Karar vermeden önce okuyun</h2>','<h2>Cam filmi hakkında yazılar</h2>'),('<h1>Ev, ofis ve bina için <em>cam filmi</em></h1>','<h1>İstanbul’da ev, ofis ve bina için <em>cam filmi</em></h1>')):
   assert A.count(a_)==1,a_;A=A.replace(a_,b_)
+# ana sayfa ustu: ucretsiz kesif + 10 yil garanti, yanip soner (kullanici istedi)
+_i=A.index('<div class="cta">');_j=A.index('</div>',_i)
+from urllib.parse import quote as _q
+_gr='<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.500 2.700v5.600c0 4.600-3.100 8-7.500 9.700-4.400-1.700-7.500-5.100-7.500-9.700V5.700L12 3z"/><path d="M8.700 12l2.400 2.400 4.300-4.600"/></svg>'.replace('00 ',' ')
+_wa=re.search(r'<svg.*?</svg>',A[_i:_j],re.S)[0]
+A=A[:_i]+f'<div class="cta"><a class="b yn" href="https://wa.me/905398303887?text={_q("Merhaba, ücretsiz keşif talep ediyorum.")}">{_wa}Ücretsiz keşif talebi</a><a class="b w2 yn y2" href="tel:+902122940918" aria-label="10 yıl garanti, telefonla bilgi alın">{_gr}10 yıl garanti</a>'+A[_j:]
+A=A.replace('</head>','<style>.yn{position:relative;isolation:isolate}.yn:after{content:"";position:absolute;inset:-5px;border-radius:99px;border:3px solid #7fdcec;opacity:0;animation:yn 1.5s ease-in-out infinite;pointer-events:none}.yn:before{content:"";position:absolute;z-index:-1;inset:0;border-radius:99px;background:#7fdcec;opacity:0;animation:yo 1.5s ease-in-out infinite;pointer-events:none}.y2:after,.y2:before{animation-delay:.75s}@keyframes yn{50%{opacity:1}}@keyframes yo{50%{opacity:.38}}@media(prefers-reduced-motion:reduce){.yn:after{animation:none;opacity:1}.yn:before{animation:none}}@media(max-width:520px){.he .cta{flex-wrap:nowrap;gap:12px}.he .yn{flex:1 1 auto;padding:0 9px;gap:7px;font-size:15.5px}}@media(max-width:375px){.he .yn{font-size:14.5px;padding:0 7px}}@media(max-width:345px){.he .cta{flex-wrap:wrap}}</style></head>',1)
 yaz('',A,'')
 up=lambda t:re.sub(r'href="#(hizmetler|uygulamalar|yazilar)"',r'href="@#\1"',t).replace('href="#" aria-label="Ada','href="@" aria-label="Ada')
 hd2,ft2=up(hd_),up(ft_)
