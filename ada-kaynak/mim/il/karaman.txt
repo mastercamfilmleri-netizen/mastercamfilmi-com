@@ -1,0 +1,134 @@
+@Karaman|karaman|İç Anadolu|cam-bolmeli-toplanti-odasi
+T Karaman Cam Filmi | Gıda Fabrikası, Ofis, Aynalı, Buzlu ve Ev Cam Filmi
+D Karaman cam filmi: ofis, fabrika, aynalı, buzlu ve ev cam filmi. Merkez, Ermenek, Ayrancı, Kazımkarabekir için montaj ve kargo.
+H ofis, fabrika, aynalı, buzlu ve ev cam filmi uygulaması
+L Bisküvi fabrikasında toplantı odası, Ermenek’te yamaç evi, merkezde cadde bürosu. Camınızı yazın; filmi Karaman’a gönderelim ya da montajını yapalım.
+N Gıda sanayisi, elma ve açık ova|Ofis, güneş kontrol
+K Konya,Mersin,Antalya
+C Fabrikada toplantı odası|Yeni ürün çizimi koridordan okunmaz.|ofis
+C Merkezde cadde üstü ev|Gündüz karşı dükkân salonu zor seçer.|aynali
+C Ermenek’te yamaç evi|Üst patikadan banyo içi görünmez.|buzlu
+C Ayrancı’da çiftlik bürosu|Ova parlaması ekrandan uzaklaşır.|gunes-kontrol
+? Karaman’ın hangi ilçelerine cam filmi gönderirsiniz?|Merkez, Ermenek, Ayrancı, Kazımkarabekir, Başyayla ve Sarıveliler adreslerine cam filmi gönderebiliriz.
+? Karaman’da montaj hizmeti var mı?|Evet, montaj hizmetimiz Karaman’da da var. Fabrika için giriş ve hijyen kurallarını, ev için ölçü ve uygun günü belirtmeniz yeterlidir.
+? Gıda üretim alanında cam filmi kullanılabilir mi?|Üretim alanında malzeme seçimi işletmenin gıda güvenliği kurallarına bağlıdır. Ofis ve ziyaretçi koridoru gibi alanlar ayrı değerlendirilmelidir.
+? Filmli cam kırılırsa parçaları tutar mı?|Dekoratif ya da güneş filmi bu amaçla satılmaz. Güvenlik beklentiniz varsa ayrı ürün ve cam uzmanı gerekir.
+? Ermenek’e teslimat nasıl planlanır?|Dağ yolu ve hava durumu etkileyebilir. İlçe merkezinde paketi alacak bir kişi ve ikinci telefon yazmanız iyi olur.
+? Toplantı odasında tek sıra bant yeterli mi?|Masadaki belge ve oturanların yüksekliğine göre değişir. Önce kâğıt şeritle deneyin, koridordan ayakta bakıp kontrol edin.
+# Karaman’da cam, bir üretim sırrının kapısı olabilir
+Karaman’da raflarda gördüğünüz birçok bisküvi ve çikolatanın ilk çizimi bir toplantı odasında masaya konur. O odanın duvarı camsa koridordan geçen ziyaretçi, henüz çıkmamış ürünün paketini görebilir. Bu sayfadaki gizlilik başlığı bu yüzden evden önce fabrikadan başlıyor. Burada cam yalnız ışık geçirmez, bilgi de geçirir.
+Şehrin evlerinde ise iş daha yalındır. Ova açıktır, güneş boldur, kışın rüzgâr keskindir. Pencerenin önünde oturmak şubatta ödül, temmuzda cezadır. Aynı pencereyi yılda iki kez farklı gözle değerlendirmeden verilen karar, iki mevsimden birini kaybettirir. Fabrikanın ve evin ortak dersi şudur: önce neyi koruduğunuzu yazın.
+Ermenek ve Sarıveliler tarafında ise ova biter, uçurumlar başlar. Evler kayaya yaslanır, patikalar damların üstünden geçer. Orada bakış yukarıdan gelir, ışık ise vadiden yükselir. Merkezde işe yarayan çizgi bu köylerde yarım metre yanlış kalabilir. Bu nedenle il adını değil, pencerenin durduğu yeri esas almanızı istiyoruz.
+## Neyi koruyorsunuz?
+Bir kâğıdın ortasına tek kelime yazın: uyku, renk, ekran, yüz, çizim. İki kelime yazmak istiyorsanız iki kâğıt alın. Her kâğıdı ait olduğu camın önüne bırakın. Yanına kâğıt koyamadığınız pencere bir şey korumuyordur ve listeden çıkar. Bütün bina bu yöntemle yarım saatte gezilebilir.
+! cam-bolmeli-toplanti-odasi|Cam bölmeli toplantı odası
+## Bozkır ışığının sertliği
+Nem az olduğunda uzaktaki dağ bile keskin görünür. Aynı keskinlik güneşin masadaki çizgisinde de vardır: bir yanda göz kamaştıran beyaz, hemen yanında gölge. Çalışma masasını o çizginin gölge tarafına almak çoğu zaman yeter. Masa sabitse camın yalnız çizgiyi oluşturan bölümüne bir örnek tutup bekleyin.
+## Karadağ’dan esen rüzgâr
+Kuru toprak rüzgârla kalkıp pencereye yaslanır. Sabah temizlenen cam akşam pudra sürülmüş gibidir. Böyle günlerde uygulama yapılmaz. Hava raporunda yalnız yağmura değil rüzgâra da bakın. Filmi takmak için en iyi gün, bir önceki gece hafif yağmur yağmış ve sabahı durgun geçen gündür.
+# Gıda fabrikalarında ofis ve ziyaretçi koridoru
+## Ürün geliştirme odası
+Ambalaj örnekleri duvarda, tarifler ekranda, tadım masası ortadadır. [Ofis cam filmi](ofis-cam-filmi) ile koridordan okunabilen bölüm örtülebilir. Duvardaki panoyu cama bakmayan tarafa almak ise daha kesin bir önlemdir. Çünkü kapı her açıldığında film yana kayar, pano ise olduğu yerde kalır. İkisini birlikte planlayın.
+Gizlilik yalnız görüntü değildir. Camın önünde yapılan telefon konuşması da koridora taşar. Ses konusu için kapı, fitil ve tavan boşluğu incelenir. Bunu cam filminden beklemek yanlış olur. Görüntüyü kapatıp rahatlayan ekip daha yüksek sesle konuşmaya başlarsa bilgi bu kez başka yoldan dışarı çıkar.
+## Üretimi izleyen cam
+Gezen misafir, bantta akan ürünleri hayranlıkla izler. Bu cam fabrikanın vitrinidir ve açık kalmalıdır. Üzerine süs konacaksa bile hijyen sorumlusu onay vermelidir. Kopabilecek küçük parça, gıda alanında basit bir kusur değil risktir. İçerideki yüz yerine ziyaretçi tarafındaki kuru yüzü konuşmak ilk güvenli adımdır.
+## Muhasebe ve insan kaynakları
+İş görüşmesine gelen aday, camlı odada bütün katın gözü önünde oturmak istemez. Masayı pencereye çevirmek adayın yüzünü gizler. Yetmezse oturma hizasında mat bir kuşak düşünülür. Maaş bilgisi görünen ekrana ise panel takın. Kişisel verinin korunmasını yalnız bölme camının rengine bırakmak hiçbir zaman yeterli değildir.
+#### Un ve şeker tozu
+Havada görünmeyen tanecik, ıslak yüzeyde küçük bir kabarcığa dönüşür. Uygulama yapılacak odanın havalandırmasını o gün üretim hattından ayırmak gerekip gerekmediğini teknik birime sorun.
+# Karaman merkezde konut ve esnaf
+## İsmetpaşa Caddesi ve çarşı
+Alt kat dükkân, üst kat evdir; ikisi birbirinin ışığından etkilenir. Dükkânın parlak tabelası gece yatak odasına vurur. Gündüz ise cadde kalabalığı salona bakar. [Aynalı cam filmi](aynali-cam-filmi) gündüz bölümünü hafifletebilir. Tabela için ışığın kapanma saatini komşunuzla konuşmak, en koyu perdeden önce denenecek yoldur.
+## Türkçe Meydanı çevresi
+Törenlerin yapıldığı günlerde meydan dolup taşar, ertesi gün serçelere kalır. Meydana bakan büronun camını bu birkaç gün için kapatmaya değmez. Her gün bekleyen müşterilerin masayı okuduğu bir koltuk varsa onu ele alın. Yazıyı da unutmayın: dil başkenti olmakla övünen bir şehirde kapıdaki adın doğru yazılması ayrı bir özen ister.
+## Eski evler ve konaklar
+Kerpiç duvarlı evde oda serindir, pencere küçüktür. Koyu ürün odayı akşama çevirir. Hatuniye ve eski mahalleler çevresinde cepheye dokunmak için izin gerekebilir. Bu evlerde çoğunlukla sorun cam değil, üstündeki saçaktan damlayan sudur. Saçağı onarın, pervazı kurutun, sonra gerçekten görünen bir yer kalıp kalmadığına bakın.
+! mat-camli-cift-kapi|Mat camlı çift kapı
+## Kuru yemiş, bisküvi ve gıda satışı
+Paketlerin parlak yüzü güneşte birbirine yansır, fiyat okunmaz. Rafı on derece çevirmek bu oyunu bozar. Çikolata güneşten kaçırılmalıdır; film onun için soğuk bir dolap yerine geçmez. [İş yeri cam filmi](isyeri-cam-filmi) yalnız arkadaki depo kapısında kullanılırsa ön vitrin renkli ve davetkâr kalmayı sürdürür.
+# Ayrancı, Kazımkarabekir ve ova bahçeleri
+## Elma bahçesi ve paketleme evi
+Ova boyunca dizilen bodur elma ağaçlarının üstüne gerilen ağlar, uzaktan beyaz bir göl gibi parlar. Bahçe bürosunun penceresine gelen ışık bundan olabilir. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneğini ağlar açıkken deneyin. Kışın ağ toplanınca parlama bitiyorsa masayı mevsimlik olarak çevirmek daha basit bir düzen kurar.
+## Ayrancı
+Baraj, koyun sürüsü ve güneş panelleri aynı ufukta görünür. Panellerin yansıması günün belirli dakikalarında eve ulaşabilir. Saatini ve ayını yazın, çünkü güneşin yolu değiştikçe yansıma da kayar. Birkaç hafta sonra kendiliğinden biten bir parıltı için kalıcı film almak yerine o dakikalarda bir stor indirmek yeterli olabilir.
+## Kazımkarabekir
+Merkeze gidip gelenlerin çok olduğu ilçede ev gündüz boş kalır. Gündüz gizliliği, evde kimse yokken bir anlam taşımaz. Akşam yemeğinin yendiği odaya, hava karardıktan sonra dışarıdan bakın. Gördüğünüz şey masa ise perdenin boyunu uzatmak yeter. Cam için ayıracağınız parayı, akşam ışığını yumuşatan bir avizeye verebilirsiniz.
+#### Koyun ve çoban evi
+Pencere, sürünün ve köpeğin takip edildiği yerdir. Ona mat bir yüzey yapmak güvenliği azaltır. Yalnız yola açılan küçük camı düşünün.
+# Ermenek, Başyayla ve Sarıveliler
+## Kayaya yaslanan evler
+Ermenek’te bir evin damı, üst komşunun yoludur. Banyo penceresine aşağıdan bakan göremez, yukarıdan geçen görür. [Buzlu cam filmi](buzlu-cam-filmi) için çizgiyi alttan değil üstten düşünün. Camın üst yarısı mat, alt yarısı açık bir düzen kulağa tuhaf gelir ama burada tam da doğru olan o olabilir.
+## Baraj gölü manzarası
+Vadinin dibindeki göl öğlen zümrüt gibi parlar. Evin en büyük penceresi ona bakıyorsa yeşilin tonunu koruyacak kadar açık bir örnek isteyin. Gölü görmek için yapılmış bir balkonda koyu cam hediyenin paketini açmamak gibidir. Sabah sisliyken, öğlen parlakken ve akşam gölge inince üç kez bakmak gerekir.
+## Yol ve taşıma
+Virajlı yolda uzun kutu kayar, ucu ezilir. Aracın içinde iki yerinden sabitleyin. Kışın Sertavul’da ya da dağ yollarında gecikme olursa kimseyi acele ettirmeyin. Montaj için gelen ekiple teslimat aynı güne denk gelmesin. Filmin bir gün önceden evde ve oda sıcaklığında olması herkesi rahatlatır.
+## Başyayla ve Sarıveliler
+Kiraz ve ceviz bahçelerinin arasında kalan evde yazın yaprak, kışın boş dal vardır. Komşunun penceresi yalnız kışın görünür. Ölçüyü kışın almak, ihtiyacın tamamını gösterir. Yazın ise aynı pencere için belki hiçbir şey gerekmez. Bu farkı bilerek alınan küçük bir mat parça, dört mevsim sessizce işini yapar.
+# Karaman’da film türü ve kullanım yeri
+## Karaman aynalı cam filmi uygulaması
+Cadde katı, karşılıklı apartman ve gündüz mesaisi olan büro için düşünülür. Ermenek’te üstten bakan patika için etkisi açıya göre değişebilir. Fabrikanın ziyaretçi yolunda ise aynalı yüzey, koridorda kendi görüntüsünü izleyen insanları durdurur ve akışı bozar. Böyle bir iç mekânda mat bölüm daha sakin bir seçenektir.
+## Karaman buzlu cam filmi uygulaması
+Toplantı odası, iş görüşmesi bölmesi, klinik ve yamaç evi banyosunda kullanılabilir. Mat çizgi üretim ya da acil çıkış işaretini kapatmamalıdır. Gıda alanına yakın yerlerde temizlik kimyasalının adını sorun. Küçük parçayı bir ay boyunca aynı ürünle silmek, yirmi kapıdan önce yapılacak en faydalı sınavdır.
+## Karaman güneş kontrol cam filmi uygulaması
+Bahçe bürosu, batı salonu ve gün boyu bilgisayar kullanılan oda için açık örnekle başlayın. Işık ağdan, panelden ya da beyaz fabrika duvarından geliyorsa önce o kaynağı belirleyin. Kaplamalı çift camda ürün uyumu ayrıca kontrol edilmelidir. Şubat güneşini sevdiğiniz bir köşede koyuluğu artırmadan önce iki kez düşünün.
+## Karaman kumlama cam filmi uygulaması
+Departman adı, fabrika logosu, oda numarası ya da küçük bir elma çizgisi [kumlama cam filmi](kumlama-cam-filmi) ile yapılabilir. Logo birkaç renkten oluşuyorsa tek renkte nasıl göründüğünü ambalaj tasarımcınıza sorun. Çoğu markanın zaten tek renk kullanımı vardır. O dosyayı istemek, renkli logoyu elde çevirmekten daha doğru olur.
+# Evde küçük kararlar, uzun rahatlık
+## Salon
+Öğleden sonra misafir geldiğinde güneşli koltuğa kimse oturmuyorsa o koltuğu kaldırıp bir gün bekleyin. Yerine çiçek koyduğunuzda herkes rahat ediyorsa iş bitmiştir. [Ev cam filmi](ev-cam-filmi) çiçeğin bile yandığı köşeye ayrılmalıdır. Bitkinin yaprağı, odanızdaki en dürüst ışık ölçerlerden biridir.
+## Mutfak
+Batırık hazırlanırken bulgur, domates ve fındık masaya yayılır, pencere açılır. Kapalı cama yapılan gizlilik o sırada devre dışıdır. Komşu mutfakla göz göze gelmek hoşunuza gidiyorsa hiçbir şey yapmayın. Rahatsız ediyorsa açılmayan kanadın altını kaplamayı düşünün ve açılan kanada hafif bir perde takın.
+## Yatak odası
+Sanayide gece vardiyasından dönen kişi sabah sekizde uyur. Bu saatte ova güneşi artık yükselmiştir. Tavan rayına takılan kalın perde şarttır. Cam filmi uyku vaadiyle alınmamalıdır. Aynı odanın camı yoldan görünüyorsa ve perde açılınca huzur kaçıyorsa bunu ikinci bir başlık altında ayrıca çözün.
+## Banyo
+Suyu kireçli evlerde cam haftada bir değil, her gün çekilmelidir. Film bu alışkanlığı gereksiz kılmaz. Uygulama yapılacak camdaki kireci önce tamamen çıkarın. Küçük bir banyoda tam kaplama içeriyi daraltabilir. Üstten bir karış açık bırakmak, lambayı gündüz yakmadan saç taramaya yetecek ışığı koruyabilir.
+# Karaman’da montaj ve uygulama öncesi
+## Fabrikada
+Bone, galoş ve ziyaretçi kaydı gerekiyorsa bunu önceden bildirin. Maket bıçağı, kopan parça ve su püskürtücü listelenmeli, iş bitince hepsi sayılmalıdır. Gıda tesisinde unutulan küçük bir bıçak ucu, yarım kalan camdan çok daha önemlidir. Kalite sorumlusu uygulamanın başında ve sonunda imza atsın.
+- Korunan şey tek kelimeyle yazıldı
+- Kapı açıkken panonun görünüp görünmediğine bakıldı
+- Hijyen sorumlusundan onay alındı
+- Rüzgârsız gün seçildi
+- Alet ve parça sayımı için liste hazırlandı
+## Evde
+Camın önündeki çiçekleri gölgeye alın, perdeyi çıkarıp yıkayın. Yıkanan perde kuruyana kadar cam da işini bitirir. Toprak saksıdan dökülen küçük bir tane, ıslak filmin altında koca bir nokta gibi durur. Pencere açıkken başlamayın. Bittiğinde çiçekleri aynı gün değil, ertesi gün yerlerine koyun.
+# Karaman’dan üç kurgu örnek
+Bunlar gerçek firmaların ya da ailelerin hikâyesi değildir; yalnız yöntemi açıklamak için yazıldı.
+## Henüz çıkmamış paket
+Tasarım ekibi yeni kutuyu saklamak için bütün camı mat istiyor. Kalite sorumlusu, kapının günde yüz kez açıldığını söylüyor. Kutu panodan indirilip kapaklı bir dolaba giriyor. Camda yalnız masa hizası örtülüyor. Ziyaretçi, ekibin çalıştığını görüyor ama neyin üzerinde çalıştığını göremiyor.
+## Üst yarısı mat pencere
+Ermenek’te aile banyo camının altını kaplatmış, rahatsızlık sürüyor. Oğul damın üstündeki patikaya çıkıp bakınca üst yarıdan her şeyin göründüğünü anlıyor. Yeni parça üste geliyor, alttaki sökülüyor. Aşağıda yalnız uçurum var. Komşu bu ters düzeni ilk gördüğünde gülüyor, sonra kendi evine de aynısını istiyor.
+## Bahçe bürosundaki beyaz ışık
+Ziraat mühendisi mayısta başlayan parlamadan yakınıyor. Kışın çekilen fotoğrafta ise hiçbir şey yok. Dışarıda açılan beyaz dolu ağı fark ediliyor. Masa ağlar açık kaldığı sürece karşı duvara geçiyor. Ekimde yeniden eski yerine dönüyor. Büronun duvarında artık iki masa krokisi asılı duruyor.
+# Ova tozunda ve fabrikada film bakımı
+Fabrikada temizlik ekibine “bu camda film var” demek için küçük bir etiket yeterlidir. Etiketi filmin üstüne değil, kapı kasasına yapıştırın. Evde ise çiçek sularken cama sıçrayan damlayı hemen silin. Toprakta gübre varsa kuruyan damla leke bırakabilir. Yumuşak bez, az su ve acele etmeyen bir el çoğu işi görür.
+Mat yüzeyde parlak bir nokta oluştuysa bir şey sürekli oraya sürtüyordur. Sandalye sırtı, çanta askısı ya da kapı kolu olabilir. Noktanın karşısında durup neyin değdiğini arayın. Eşyayı çekmeden yapılan yenileme birkaç ay sonra aynı izi verir. Cam, çoğu zaman odadaki yanlış yerleşimi gösteren bir ayna gibidir.
+# Karaman siparişi için metraj, fiyat ve gönderim
+## Ölçü
+Üst yarı mı, alt yarı mı, orta bant mı? Bunu çizimle gösterin. Fabrikada kapıları kat ve bölüm adıyla, evde oda adıyla yazın. [Metraj hesaplama](#metraj) alanı yaklaşık miktarı fire ile birlikte verir. Kesim için gönderilen son ölçüyü iki kişi kontrol etsin ve kâğıdın üstüne “son” yazsın.
+## Fiyat
+Film fiyatları tablodadır, kargo alıcıya aittir, montaj işin yerine göre ayrıca bildirilir. Fabrikada bütün bölmeler için fiyat istemeden önce tek kelimelik kâğıtları dağıtın. Kâğıt konmayan camlar listeden düşer. Böylece satın alma birimine gönderdiğiniz talep hem kısalır hem nedeni sorulduğunda cevabı hazır olur.
+## Gönderim
+Tesise günde onlarca koli girdiği için rulonun hammadde deposuna gitmemesi gerekir. Kutunun üstüne “ofis camı” ve sorumlu adını yazdırın. Ermenek gibi yerlerde şube adını belirtin. Teslimde uç ve kenara bakın. Evde bekletecekseniz soba ve çiçek suyundan uzak, yatay bir köşe seçin.
+! gunesli-cam-cepheli-bina|Güneş alan cam cepheli bina
+# Karaman’da okul, kurum ve ortak alanlar
+## Üniversite laboratuvarı
+Gıda laboratuvarında renk okuyan öğrenci için pencere ışığı bir ölçüm aracıdır. Ona ton eklemek deneyin sonucunu etkileyebilir. Hocaya sormadan cama dokunmayın. Aynı binadaki seminer odasında ise perde günlerdir kapalı olabilir. İki oda arasındaki farkı görmek için binayı ders saatinde dolaşmak ve kapalı perdeleri saymak yeterlidir.
+## Kütüphane ve etüt merkezi
+Sınava hazırlanan genç, en sessiz köşeyi ararken çoğu zaman en karanlık köşeye sığınır. Pencere önü boş, duvar dibi doludur. Masaları cama dik çevirmek boş sıraları geri kazandırır. Hâlâ boş kalan tek masa varsa orada gerçek bir parlama vardır. Ürün denemesi için en doğru yer de orasıdır.
+## Apartman yönetimi
+Ova rüzgârı giriş kapısını sertçe çarpar. Camın çatlamasını kapıdaki film değil, çalışan bir hidrolik kol önler. Kolu ayarlatın, sonra camın fark edilmesi için ince bir bant düşünün. Bina adını bantın içine sıkıştırmayın. Gece gelen ambulansın okuyabileceği büyüklük, güzel görünmesinden daha önemlidir.
+# Karaman’da üç kişilik karar masası
+## Satın almacı
+Onun sorusu “kaç metre ve kaç lira” olacaktır. Cevabı hazır götürün: cam sayısı, toplam alan, neyin korunduğu. Rakamın yanında bir fotoğraf varsa onay daha kolay çıkar. En ucuz teklif ile en uygun teklif arasındaki farkı ancak korunacak şeyi bilen biri açıklayabilir; bunu ona siz anlatmalısınız.
+## Temizlik sorumlusu
+Yeni bir yüzey onun gününe beş dakika ekleyecek mi, ekleyecekse hangi bezle? Bu soruyu en başta sormak, üç ay sonra çizilmiş bir camla karşılaşmamayı sağlar. Kullandığı şişeleri görün. Üzerinde ne yazdığını okuyun. Sahada en çok bilgiye sahip kişi, toplantıya çoğu zaman en son çağrılan kişidir.
+## Odayı kullanan
+Masada oturan kişi ışığı, sesi ve bakışı her gün yaşar. Onun yerine bir saat oturmadan karar vermeyin. “Kapatın gitsin” diyorsa bir kâğıtla kapatıp üç gün bekleyin. Dördüncü gün kâğıdı kendisi yırtıyorsa dışarıyı görmeye ihtiyacı varmış demektir. Bırakıyorsa ölçü için gönül rahatlığıyla metreyi çıkarabilirsiniz.
+#### Toplantı tutanağı
+Üç kişinin adını, kararını ve tarihini aynı kâğıda yazın. Bir yıl sonra “bunu kim istemişti” sorusunun cevabı hazır olur ve yeni gelen yönetici nedenini anlar.
+# Karaman için okunacak iki rehber
+Toplantı odasında hangi yüksekliğin yeterli olduğunu düşünüyorsanız [bant mı tam kaplama mı](buzlu-cam-ofis-bant-mi-tam-kaplama-mi) yazısındaki karşılaştırmayı ekibinizle birlikte okuyun. Fabrika logosunu kapıya işletecekseniz [logo dosyası hazırlama](kumlama-logo-icin-dosya-hazirlama) yazısını tasarım birimine iletin; doğru dosya geldiğinde iş günlerce kısalabilir.
+Ev için okuyorsanız bir adım daha atın: kâğıtlara yazdığınız kelimeleri bir ay sonra yeniden okuyun. “Uyku” yazan kâğıt hâlâ yerindeyse perdeyi, “ekran” yazan duruyorsa masayı, “yüz” yazan duruyorsa camı konuşma zamanı gelmiştir. Kaybolan kâğıtların derdi zaten geçmiştir; onların peşinden koşmaya hiç gerek yoktur.
+# Karaman’daki camınız neyi koruyacak?
+Tek kelimeyle yazın, sonra ölçü ve fotoğraf ekleyin. Fabrikada çekim yasaksa yalnız ölçü gönderin. Montajlı mı yoksa yalnız film mi istediğinizi belirtin. Başka bir şehirdeki şubeniz ya da eviniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasında o ilin adını arayabilirsiniz.

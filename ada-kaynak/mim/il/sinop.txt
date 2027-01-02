@@ -1,0 +1,140 @@
+@Sinop|sinop|Karadeniz|cam-korkuluklu-balkonlar
+T Sinop Cam Filmi | Yazlık, Balkon, Aynalı, Buzlu ve Güneş Kontrol
+D Sinop cam filmi: yazlık, balkon, aynalı, buzlu ve güneş kontrol film. Merkez, Boyabat, Gerze, Ayancık için montaj ve kargo.
+H yazlık, balkon, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Gerze’de deniz dairesi, Boyabat’ta tuğla fabrikası ofisi, merkezde liman lokantası. Camınızı yazın; filmi Sinop’a gönderelim ya da montajını yapalım.
+N İki yanı deniz olan şehir|Balkon, güneş kontrol
+K Samsun,Çorum,Kastamonu
+C Merkezde yarımada dairesi|Sabah ve akşam güneşi ayrı camda azalır.|gunes-kontrol
+C Gerze’de yazlık balkon|Sahilden yürüyen masayı zor seçer.|aynali
+C Ayancık’ta ahşap ev|Banyo kapanır, orman penceresi açık kalır.|buzlu
+C Boyabat’ta fabrika bürosu|Fırın sahası görünür, ekran rahat okunur.|ofis
+? Sinop’ta hangi ilçelere gönderim yapıyorsunuz?|Merkez, Boyabat, Gerze, Ayancık, Durağan, Türkeli, Erfelek, Dikmen ve Saraydüzü için cam filmi gönderebiliriz.
+? Sinop’ta montaj hizmetiniz var mı?|Evet, Sinop’ta montaj hizmetimiz var. Yazlıksa evde olacağınız tarihleri, iş yeriyse sakin gününüzü ve camların ölçüsünü yazın.
+? Yarımadada iki cephe için aynı film mi kullanılmalı?|Şart değil. Bir cephe sabah, diğeri akşam güneşi alabilir. Her cephe kendi saatinde ayrı denenmelidir.
+? Yazlık evde film kışın zarar görür mü?|Kapalı evde nem birikirse kenar açılabilir. Evi kapatırken havalandırmayı, pervazı ve perdenin cama değmemesini kontrol edin.
+? Tuzlu cam nasıl temizlenir?|Önce tatlı suyla durulayın, sonra yumuşak bezle silin. Kurumuş tuzu kuru bezle sürtmek çizik bırakabilir.
+? Boyabat’taki fabrikaya da gelir misiniz?|Boyabat için montaj talebi gönderebilirsiniz. Fırın sıcaklığına uzaklığı, tozu ve giriş kurallarını eklemeniz planlamayı kolaylaştırır.
+# Sinop’ta cam iki denize birden bakabilir
+Sinop merkezde bazı evlerin bir penceresi iç limana, öbürü açık denize bakar. Aradaki mesafe birkaç sokaktır. Sabah bir taraf parlarken akşam diğer taraf parlar. “Evim deniz manzaralı” demek bu yüzden yetmez. Hangi deniz, hangi saat, hangi koltuk? Üç soruya ayrı cevap verdiğinizde doğru camı bulmuş olursunuz.
+Şehir sakinliğiyle sevilir. Burada insanlar perdeyi kapatmaktan çok açmak ister. Bu yüzden film önerirken de ilk hedefimiz görüntüyü kapatmak değil, pencereyi yeniden kullanılır hale getirmektir. Perdeniz gün boyu çekili duruyorsa nedeni bulup yalnız onu azaltmak, bütün evi koyulaştırmaktan daha Sinop’a yakışan bir iştir.
+Boyabat tarafına geçince manzara değişir. Deniz nemi yerini daha kuru bir iç havaya, yazlık yerini tuğla ocaklarına ve çeltiğe bırakır. Aynı ilde iki farklı sayfa yazmak gerekir aslında. Biz ikisini burada topladık; kıyıda oturuyorsanız ilk bölümler, içeride çalışıyorsanız ortadaki bölümler size daha çok yardımcı olacaktır.
+## Koltuğu iki kez taşıyın
+Sabah kahvesini içtiğiniz yere bir kâğıt, akşam çayını içtiğiniz yere başka bir kâğıt bırakın. Güneş hangisinin üstüne önce geliyor? Koltuğu sabah batıya, akşam doğuya çekmek mümkünse hiç film almadan iki gün yaşayın. Evde buna yer yoksa sorun gerçektir ve en çok rahatsız eden pencere bellidir.
+! cam-korkuluklu-balkonlar|Cam korkuluklu balkonlar
+## Rüzgârlı günlerin tuzu
+İnceburun tarafından esen sert rüzgâr, denizden yüzlerce metre içerideki cama bile tuz taşıyabilir. Tuzlu cam güneşte sütlü görünür. Bunu parlama sananlar çoktur. Hortumla durulayıp kurulayın ve ertesi gün aynı saatte bakın. Manzara netleşmişse aradığınız malzeme sudur; netleşmemişse temiz camda örnek denemeye geçebilirsiniz.
+## Kapalı kış günleri
+Kasımdan marta kadar gökyüzü çoğu gün gridir. O aylarda evde yaşayan biri için her lüks ışık değerlidir. Temmuzdaki misafir gözüyle seçilen koyu ton, kışın gerçek ev sahibini lambaya mahkûm edebilir. Evin kışın da kullanılıp kullanılmadığını mesajınızın ilk satırına yazmanız bu yüzden önemlidir.
+# Yazlıklar, balkonlar ve sahil daireleri
+## Gerze ve sahil yolu
+Akşam yürüyüşü yapanlar balkonunuzun iki metre önünden geçer. Gündüz için [aynalı cam filmi](aynali-cam-filmi) kapalı panelde işe yarayabilir. Oysa yürüyüş zamanı hava kararır, siz lambayı yakarsınız ve ayna size döner. Yazlıkta asıl ihtiyaç akşamsa saksı dizmek, lambayı arkaya almak ve keten perde daha uygun bir takımdır.
+## Açılır paneller
+Yaz boyu paneller katlı, kış boyu kapalıdır. [Balkon cam filmi](balkon-cam-filmi) yalnız kapalıyken görev yaptığı için takviminizi yazın. Ağustosta hep açık duran panele gizlilik için para ayırmak anlamsızdır. Eylülde kapatıp kitap okuduğunuz köşede parlama varsa o iki panel için küçük bir deneme çok daha değerlidir.
+Panellerin altında kum birikir. Kum rayda, sonra fitilde, sonunda filmin kenarında gezer. Uygulamadan önce elektrikli süpürgeyle rayı çekin, sonra nemli bezle alın. Plaj havlusunu camın üstünden silkelemek alışkanlığınızsa onu da değiştirin. Bir tatil boyunca kapıda silkelenen havlu, camı ve rayı aylarca temiz tutar.
+## Evi kapatırken
+Eylül sonunda buzdolabının fişini çekerken camları da düşünün. Perdeyi yarım bırakın, pervazı kurulayın, güneş alan köşedeki minderi dolaba koyun. Film yeni yapılmışsa evi aynı gün kapatmayın. Bir hafta sonra hâlâ oradaysanız kenarları gözden geçirir, içiniz rahat biçimde yola çıkarsınız. Aceleyle kapanan evde küçük su büyür.
+#### Komşunun anahtarı
+Anahtarı bıraktığınız kişi ayda bir kez pencereyi on dakika açsın. Bu iyilik, yazın karşılaşacağınız küf kokusunu ve kalkan kenarları önemli ölçüde azaltabilir.
+# Sinop merkezde liman, çarşı ve konaklama
+## İç limandaki lokanta
+Teknelere bakan masa herkesin ilk istediği masadır. Güneş suya vurduğunda o masada oturan kişi elini gözüne siper eder. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) burada çok açık tonda denenmeli, teknelerin rengi değişmemelidir. Mümkünse önce dışarıdaki şemsiyeyi denizden gelen ışığa göre alçaltın; basit ama etkili bir adımdır.
+## Mantı ve nokul dükkânları
+Hamur açan eli görmek isteyen müşteri camın önünde durur. O görüntü dükkânın reklamıdır. Arkadaki bulaşık ve koli ise saklanabilir. [İş yeri cam filmi](isyeri-cam-filmi) iki bölümün arasındaki kapıda kullanılırsa sahne açık, kulis kapalı kalır. Un havada uçuşurken uygulama yapılmaz; dükkânın tatil sabahını beklemek gerekir.
+## Tarihî cezaevi ve kale çevresi
+Ziyaretçi grupları surların dibinden yürürken konukevlerinin alt kat pencerelerine bakar. Burada dış cepheyi parlatmak dokuya yakışmaz, izin de gerektirebilir. İçeriden takılan yarım kepenk ya da mat alt bölüm daha sakin durur. Rehberlerin hangi saatte oradan geçtiğini öğrenin; belki rahatsızlık günde yalnız yirmi dakikadır.
+! gunes-alan-salon|Güneş alan salon
+## Pansiyonda oda düzeni
+Ortak banyolu eski pansiyonda koridor ışığı gece boyunca yanar. Kapı camından giren bu ışık uyutmaz. [Buzlu cam filmi](buzlu-cam-filmi) görüntüyü dağıtır, ışığı kesmez. Koridora hareketle yanan kısık bir lamba koymak daha iyi uyku verir. Mahremiyet için kapı camı yine rahatsız ediyorsa o zaman mat bölüm ayrıca planlanır.
+# Boyabat, Durağan ve iç kesimler
+## Tuğla ve kiremit fabrikaları
+Kırmızı toz bir hafta boyunca silinse bile pencerenin köşesinden çıkar. Uygulama için fırının değil, kırma bölümünün durması önemlidir. [Ofis cam filmi](ofis-cam-filmi) sahayı izleyen camda yalnız evrak hizasında düşünülsün. Kamyonun yanaştığını göremeyen görevli dışarı çıkar ve tozu ayakkabısıyla içeri taşır.
+Fırına yakın camın sıcaklığını elinizle değil ölçerek öğrenin. Güneş olmayan akşam saatinde bile cam sıcak kalıyorsa kaynak üretimdir. Güneş filmi o ısıya çözüm olmaz, üstelik ürünün dayanma sınırı aşılabilir. Masayı uzaklaştırmak, araya duvar koymak ya da büroyu taşımak konuşulmalıdır. Cam bazen yalnızca haberi veren yerdir.
+## Çeltik tarlaları
+Gökırmak boyunda yaz başı tarlalar suyla kaplanır ve gökyüzünü yansıtır. Karşıdaki evin alt camı parlar. Sular çekilince parlama biter. Takvimi bilen kişi bu birkaç haftayı perdeyle geçirir. Yıl boyu süren bir göz yorgunluğunuz varsa başka bir ışık kaynağı arayın; belki karşı deponun yeni sac çatısıdır.
+## Durağan ve Saraydüzü
+Baraj gölü kıyısında rüzgâr azdır, su öğlenleri düz bir aynaya döner. Evin balkonu göle, kapısı yola bakar. Yolu gören camda mahremiyet, gölü görende ise renk önemlidir. İkisini aynı rulodan çıkarmaya çalışmak birini mutlaka küstürür. Küçük parçalarda farklı ürün seçmek çoğu zaman bütçeyi zorlamaz.
+#### Boyabat Kalesi manzarası
+Kaleyi gören pencere akşam ışıklandığında güzelleşir. Koyu cam o saatte kaleyi de söndürür. Örneği mutlaka kalenin ışıkları yandıktan sonra bir kez daha görün.
+# Ayancık, Türkeli, Erfelek ve orman köyleri
+## Ayancık
+Ahşap ve keten evlerde işin dili yumuşaktır. Kalın keten perde, parlak bir yüzeyden daha çok yakışır. Banyo gibi perdenin sürekli ıslandığı yerde ise mat cam anlam kazanır. Ahşap pencere yağmurda şişiyorsa önce marangozu çağırın. Zor kapanan kanat, kenarına yapışan her şeyi zamanla koparır.
+## Türkeli
+Yazın dolup kışın boşalan sahil sitelerinde komşu balkonlar yan yanadır. Aradaki cam bölme şeffafsa iki aile aynı sofradaymış gibi oturur. Bu yan bölmeyi mat yapmak manzaraya hiç dokunmaz. Denize bakan ön cam olduğu gibi kalır. Yan komşunuza önceden söylemek, yapılacak işin en kolay ve en önemli adımıdır.
+## Erfelek ve Dikmen
+Şelale yolundaki köy evinde temmuz bile serindir, ağaç gölgesi pencereye kadar uzanır. Burada güneş filmi değil, belki daha fazla ışık konuşulur. Yaprakla dolan oluk taşınca su cama akar. Oluğu temizlemek görüntüyü bir günde değiştirir. Patikadan geçenler rahatsız ediyorsa yalnız o yönün küçük penceresine bakın.
+# Sinop’ta film türüne göre uygulama
+## Sinop aynalı cam filmi uygulaması
+Sahil yoluna bakan kapalı balkon ve gündüz çalışan büro için düşünülebilir. Denizden gelen kuvvetli ışık etkisini artırırken gri bir öğleden sonra azaltır. Yansımanın yandaki balkonda oturanı rahatsız edip etmediğini de sorun. Kale ve sur çevresinde parlak cephe yerine içeriden çözüm aramak çoğu zaman daha uygun olur.
+## Sinop buzlu cam filmi uygulaması
+Pansiyon banyosu, yan balkon bölmesi, muayenehane ve mutfak kapısı için kullanılabilir. Nemli evde camı akşam silip sabah kontrol edin; yeniden ıslanmışsa beklemek gerekir. Balkon bölmesinde dışarıdan gelen yağmurun hangi yüze vurduğunu bulun. Kuru kalan yüz, hem uygulama hem bakım için daha güvenlidir.
+## Sinop güneş kontrol cam filmi uygulaması
+Yarımadada sabah cephesi ile akşam cephesi ayrı ayrı ele alınmalıdır. Liman lokantasında, yazlıkta ve fabrikada ışığın kaynağı farklıdır. Açık tondan başlayın, iki bulutlu gün bekleyin. Kitap okumak için lambaya uzanıyorsanız ton fazladır. Camınızın çift mi tek mi olduğunu yazmadan kesin ürün seçmek doğru değildir.
+## Sinop kumlama cam filmi uygulaması
+Pansiyon adı, kaptan kamarası gibi oda isimleri ya da sade bir tekne çizgisi [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Maket teknenin bütün iplerini çizmeye kalkmayın; gövde ve yelken yeter. Denizden gelen parlak ışığın önünde ince çizgi kaybolur. Kalın ve az çizgi, uzaktan daha çok tekneye benzer.
+# Evde dört odanın dört cevabı
+## Salon
+Sabah doğudan, akşam batıdan ışık alan salon bu şehre özgü bir zenginliktir. [Ev cam filmi](ev-cam-filmi) ile ikisini de kısmak odayı sıradanlaştırır. Hangi saatte evde değilseniz o cepheyi unutun. Evde olduğunuz saatte rahatsız eden tek bir cam kalacaktır. Onun da yarısını kâğıtla örtüp bir hafta bekleyin.
+## Mutfak
+Balık kızartılan akşam camlar açılır, koku sokağa karışır. Açık camda film görev yapmaz. Ertesi sabah camın iç yüzünde yağ tabakası kalır; film düşünüyorsanız önce bunu çıkarın. Tezgâh komşunun penceresiyle aynı hizadaysa küçük bir mat alt bölüm, gündüz ışığını azaltmadan rahat bir çalışma yeri sağlayabilir.
+## Yatak odası
+Deniz fenerinin ya da balıkçı teknelerinin ışığı romantiktir ama uyutmayabilir. Bunun cevabı kalın ve yanlardan taşan bir perdedir. Yazın pencere açık uyunuyorsa sineklik de listeye girer. Film ancak gündüz, kapalı camda, dışarıdan görünmek rahatsız ediyorsa düşünülür. Çoğu yatak odasında bu üç şart bir araya gelmez.
+## Banyo
+Denizden dönen herkes önce banyoya girer; kum, tuz ve ıslak mayo camın önünde toplanır. Askıyı duvara taşıyın. Camın kuruduğundan emin olmadan mat ürün uygulamayın. Yazlıkta bu işi ağustosun en kalabalık haftasında değil, haziranın sakin günlerinde yapmak hem camı hem aile barışını korur.
+# Sinop’ta montaj ve uygulama nasıl planlanır?
+## Yazlıkta
+Evin anahtarı, suyu ve elektriği hazır olmalı, en az bir kişi beklemelidir. Plaja gidilen saatte uygulama yapmak güzel bir fikirdir, ama dönüşte ıslak çocukların cama dayanmaması gerekir. Kapıya asılan küçük bir “dokunma” resmi, okuma bilmeyenler için bile yeterli olur. Ertesi gün camı birlikte kontrol edin.
+- Sabah ve akşam koltuğunun yeri işaretlendi
+- Tuz tatlı suyla durulandı
+- Panellerin açık kaldığı aylar yazıldı
+- Yan komşuya haber verildi
+- Evin kapanmasına en az bir hafta var
+## Fabrika ve iş yerinde
+Kırmızı toz çökmeden işe başlanmaz. Kapı altını kapatın, klimanın filtresini değiştirin, masayı örtün. Lokantada ise öğle servisiyle akşam arasındaki iki saat yetmeyebilir; kapalı olduğunuz günü seçin. Camın önüne koyacağınız masa yeni filme yaslanmasın. İş bittikten sonra ilk müşteriyi değil, ilk güneşi bekleyip bakın.
+# Sinop’tan hayalî üç örnek
+Bu sahneler gerçek kişilere ait değildir; bir kararın nasıl verildiğini anlatır.
+## İki güneşli ev
+Emekli öğretmen bütün camlara aynı ürünü istiyor. Sabahları yürüyüşte, akşamları evde olduğu anlaşılıyor. Doğu cephesi hiç rahatsız etmiyor çünkü orada kimse yok. Yalnız batıdaki okuma köşesinin camı deneniyor. Sabah güneşi mutfağa girmeye devam ediyor, çiçekler yerinden oynamıyor.
+## Yan balkon
+Türkeli’de iki aile her yaz aynı cam bölmeden birbirine bakıyor. İkisi de diğerinin rahatsız olduğunu düşünüp söyleyemiyor. Sonunda biri konuyu açıyor, diğeri gülerek kabul ediyor. Bölme mat yapılıyor, masraf ikiye bölünüyor. Denize bakan camlara dokunulmuyor ve iki masa da artık daha uzun süre açık kalıyor.
+## Fırının sıcağı
+Boyabat’taki büroda öğleden sonra bunalan görevli güneş filmi istiyor. Yağmurlu bir günde de camın sıcak olduğu görülüyor. Duvarın arkasındaki fırın bacası fark ediliyor. Masa karşı köşeye, arşiv dolabı baca tarafına alınıyor. Cam için hiçbir şey alınmıyor ama şikâyet ilk kez gerçekten bitiyor.
+# Deniz kenarında film ve cam bakımı
+Tuz suyu çeker, su kenarı yumuşatır. Bu zinciri durulama ve kurulama keser. Dış cam için hortum, iç cam için yumuşak bez yeterlidir. Tuzlu bezi ikinci kez kullanmayın. Balkon rayındaki suyun aktığı küçük delikleri çöp şişle açın; tıkanınca su geri döner ve filmin alt kenarında bekler.
+Yazlıkta ilk gün ve son gün, merkezde ise her mevsim dönümünde köşelere bakın. Kalkan yer bir kibrit çöpünden küçükken fark edilirse ne yapılacağı rahatça konuşulur. Üzerine koli bandı yapıştırmak tuzu ve suyu altına hapseder. Fotoğraf çekip göndermek, bant aramaktan daha kısa sürer.
+# Sinop siparişi için ölçü, fiyat ve kargo
+## Ölçü
+Doğu, batı, yan bölme ve banyo diye dört başlık açın. Her başlığın altına en ve boyu yazın, [metraj hesaplama](#metraj) bölümünde toplayın. Balkon panellerini soldan başlayarak numaralayın. Kışın boş duran yazlıkta ölçü almak için komşunuz yardımcı olacaksa ona metreyi nereden tutacağını gösteren bir fotoğraf gönderin.
+## Fiyat
+Film bedelleri tablodadır, gönderi ücretini alıcı öder, montaj ayrıca hesaplanır. Yılda kırk gün kullanılan balkon için bütün panelleri kaplamak yerine oturduğunuz iki paneli yazın. Küçük listeyle başlamak ileride eklemeye engel değildir. Gereksiz kaplanan bir manzarayı geri almak ise her zaman daha zahmetlidir.
+## Gönderim
+Kargo yazlık siteye kışın uğramayabilir; şubeden teslim seçeneğini sorun. Kutuyu bagajda güneşin altında bekletip denize gitmeyin. Evdeki en kuru oda genellikle mutfak değil, kullanılmayan yatak odasıdır. Ruloyu orada yatay bekletin. Açınca adı, adedi ve uçları kontrol edip uygunsa uygulama gününü kesinleştirin.
+! balkon-aynali-surme-cam|Aynalı sürme camlı balkon
+# Sinop’ta okul, yurt ve ortak yapılar
+## Denize bakan derslik
+Dalga sesi duyulan bir sınıfta çocuğun gözü zaten pencerededir. Camı kapatmak dikkati geri getirmez, yalnız odayı karartır. Sıraların yönünü değiştirmek, tahtayı pencerenin yanındaki duvara almak daha iyi sonuç verebilir. Öğlen tahtada kalan parlama varsa onu oluşturan tek camı bulup örneği orada deneyin.
+## Öğrenci evi ve yurt
+Üniversiteli öğrenci eylülde denize giren yazlıkçıların boşalttığı evlere yerleşir. Yazlık olarak yapılmış bu evlerde kış nemi yüksek olabilir. İlk ay film değil, nem ölçer ve havalandırma düşünün. Camlar sabah kuru kalmaya başlayınca bakış sorununu konuşun. Haziranda evi yine yazlıkçıya bırakacağınızı da unutmayın.
+## Sahil sitesi yönetimi
+Yazlıkçılar dağılmadan yapılacak ağustos toplantısı, cephe kararı için en iyi zamandır. Herkes oradadır, güneş ve kalabalık gözünün önündedir. Yan bölmelere tek bir mat ürün, ön cephede ise serbest ama ölçülü bir sınır belirlenebilir. Kararı yazıp panoya asın; kışın telefonda yeniden tartışmak gerekmez.
+# Sinop’ta ürün seçmeden önce üç küçük deneme
+## Şapka denemesi
+Pencerenin önünde otururken siperli bir şapka takın. Rahatladınız mı? Işık yukarıdan geliyordur, dıştaki küçük bir gölge işe yarar. Rahatlamadıysanız ışık sudan, aşağıdan yükseliyordur. O zaman korkuluğun önüne saksı koymak ya da camın alt bölümünü denemek gerekir. Bu deney herkesin dolabındaki bir şapkayla yapılabilir.
+## Kartpostal denemesi
+En sevdiğiniz manzaranın fotoğrafını, biri örneğin arkasından biri açık camdan olmak üzere iki kez çekin. Uzakta yaşayan bir arkadaşınıza hangisinin Sinop’a benzediğini sorun. O hangisini seçerse gözünüz de bir ay sonra onu arayacaktır. Alışırım diye düşündüğünüz renk farkı, deniz kenarında kolay alışılan bir şey değildir.
+## Misafir denemesi
+Evinize gelen ilk misafire hiçbir şey söylemeden nereye oturduğuna bakın. Doğrudan pencere önüne gidiyorsa orası hâlâ evin en güzel yeridir. Kenara çekiliyorsa nedenini sorun: güneş mi, rüzgâr mı, yoldan geçenler mi? Yabancı bir göz, yıllardır alıştığınız rahatsızlığı ilk beş dakikada size söyleyebilir.
+#### Denemelerin sırası
+Önce tuzu yıkayın, sonra şapkayı takın, ardından fotoğraf çekin. Kirli camda yapılan deneyin cevabı yalnız kiri anlatır.
+# Sinop için ek okuma ve son söz
+Balkonda akşam oturuyorsanız [aynalı cam filmi gece gösterir mi](aynali-cam-filmi-gece-gosterir-mi) yazısını siparişten önce mutlaka okuyun; yazlıkçıların en çok şaşırdığı konu odur. Koltuğun kumaşı bir yanından açılıyorsa [eşyalar neden solar](esyalar-neden-solar) yazısı, hangi önlemin önce alınacağını adım adım gösterir.
+Bu şehirde pencere, evin en çalışkan eşyasıdır. Sabah bir denizi, akşam öbürünü getirir. Ona bir şey eklemeden önce neyi eksilttiğinizi de düşünün. Eksilen yalnız rahatsızlıksa doğru yoldasınız demektir. Denizin rengi de eksiliyorsa durun, bir ton açığını isteyin ve akşam çayını yine aynı koltukta için.
+# Sinop’ta yazlığını kiraya verenler için
+## Her hafta yeni misafir
+Cumartesi biri çıkar, öteki girer. Arada üç saatlik temizlik vardır ve cam en sona kalır. Kiralık evde bakımı kolay olan çözüm, en güzel görünenden daha değerlidir. Yere yakın camlara ürün koymayın, çocukların kumlu elleri oradadır. Kullanma kılavuzuna tek satır ekleyin: “Camları nemli bezle siliniz, kazımayınız.”
+## İlandaki fotoğraf
+Denizi gösteren kareyi camdan çekiyorsanız ürün uygulandıktan sonra yenileyin. Yan bölmenin mat olduğunu da yazın; birçok aile bunu bir kusur değil, rahatlık olarak görür. Gizlenen bir ayrıntı kötü yoruma, açıkça yazılan aynı ayrıntı ise doğru misafire dönüşür. Dürüst bir ilan, evin en ucuz reklamıdır.
+## Kış kiracısı
+Yazın turiste, kışın öğrenciye verilen evde iki farklı ihtiyaç vardır. Yazın bakış, kışın ışık ve kuruluk öne çıkar. Hareketli perde iki kiracıya da uyar. Kalıcı ürünü yalnız banyo ve yan bölme gibi yıl boyunca aynı görevi gören camlara ayırın; böylece her eylülde bir şey sökmek gerekmez.
+# Sinop’taki camınız hangi denize bakıyor?
+İç liman mı, açık deniz mi, orman mı, fabrika sahası mı? Fotoğraf, ölçü ve saat bilgisiyle birlikte yazın. Filmi göndermemizi mi, montajını da yapmamızı mı istediğinizi belirtin. Kışlık eviniz başka bir ildeyse [kargo ile gönderim](kargo-ile-gonderim) sayfasından oraya da bakabilirsiniz.
