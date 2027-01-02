@@ -72,3 +72,6 @@ Yayın: `bash yayinla.sh "mesaj"`.
 
 ## Üçüncü il grubu
 - 35 il yayında. Yeni: Çanakkale, Edirne, Kırklareli, Yalova, Bolu, Düzce, Zonguldak, Ordu, Rize, Kahramanmaraş. Kalan 45 il.
+
+## Dördüncü il grubu
+- 45 il yayında. Yeni: Afyonkarahisar, Kütahya, Uşak, Isparta, Burdur, Bilecik, Giresun, Artvin, Osmaniye, Mardin. Kalan 35 il.
