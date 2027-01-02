@@ -1,0 +1,113 @@
+@Kırıkkale|kirikkale|İç Anadolu|cam-cepheli-dukkan
+T Kırıkkale Cam Filmi | Ofis, Fabrika, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Kırıkkale cam filmi: ofis, fabrika, aynalı, buzlu ve güneş kontrol film. Merkez, Yahşihan, Keskin için montaj ve kargo ile gönderim.
+H ofis, fabrika, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Yahşihan’da öğrenci dairesi, merkezde çarşı bürosu, sanayide idari bina. Camınızı yazın; filmi Kırıkkale’ye gönderelim ya da montajını yapalım.
+N Yol kavşağı, sanayi ve kampüs|Ofis, aynalı
+K Ankara,Çankırı,Çorum,Yozgat,Kırşehir
+C Yahşihan’da kampüs dairesi|Karşı blok gündüz masayı seçemez.|aynali
+C Sanayide idari bina|Koridor açık, ekran kapalı kalır.|ofis
+C Merkezde tıp merkezi|Bekleyenler muayene koltuğunu görmez.|buzlu
+C Yol üstünde lokanta|Öğle masaları yeniden dolar.|gunes-kontrol
+? Kırıkkale’de hangi ilçelere gönderiyorsunuz?|Merkez, Yahşihan, Keskin, Delice, Sulakyurt, Bahşılı, Balışeyh, Karakeçili ve Çelebi adreslerine cam filmi gönderebiliriz.
+? Kırıkkale’de montaj yapıyor musunuz?|Evet, Kırıkkale’de montaj hizmetimiz mevcut. Camların yerini, ölçüsünü ve sanayi alanındaysa giriş şartlarını mesajınıza ekleyin.
+? Askerî ya da özel güvenlikli tesiste uygulama yapılır mı?|Yalnız tesisin kendi izni ve kuralları içinde değerlendirilir. Fotoğraf çekmek yasaksa bina içini göndermeyin; cam ölçüsü ve tipi yeterli olabilir.
+? Öğrenciler için az miktar film satılıyor mu?|Ölçünüzü yazmanız yeterlidir. Tek pencere için gereken miktarı, fire ve kargoyla birlikte konuşabiliriz.
+? Ankara’daki evime de aynı siparişle film alabilir miyim?|Aynı kutuda ayrı paketler hazırlanabilir. Her pencereyi ait olduğu adresle yazın ve teslimin hangi şehirde yapılacağını belirtin.
+? Uygulama ne kadar sürer?|Cam sayısı, yükseklik ve temizlik durumuna göre değişir. Fotoğraf ve ölçü görmeden kesin saat vermek doğru olmaz.
+# Kırıkkale’de cam, gelip geçen insanların gözündedir
+Kırıkkale’den bir günde binlerce araç geçer. Kimi çarşıya sapar, kimi yalnız ışıklara bakıp yoluna devam eder. Yol kenarındaki işletme için cam bir tabela kadar konuşur. Birkaç sokak içerideki evde ise aynı hareketten saklanmak istersiniz. Aynı şehirde, iki yüz metre arayla, zıt iki istek vardır.
+Bir de haftanın ritmi vardır. Yerleşkede hafta içi kalabalık, cuma akşamı otobüse koşan öğrenci, pazar sessizliği. Sanayide vardiya, çarşıda öğle arası. Camınızı rahatsız eden saat büyük olasılıkla bu ritimlerden birine bağlıdır. Ritmi bulduğunuzda ürünün kaç saat çalışması gerektiğini de bulmuş olursunuz.
+Kızılırmak’a inen yamaçlarda oturanlar için üçüncü bir bakış daha eklenir: karşı yamaç. Uzaktaki evler akşam birer birer ışık yakarken sizinki de onlara ışık olur. Uzaklık yeterliyse kimse yüzünüzü seçemez. Perdeyi kapatmadan önce gerçekten görünüp görünmediğinizi karşıdan bir kez kontrol etmek yeterlidir.
+## Haftalık ritim çizelgesi
+Yedi sütunlu bir kâğıda yalnız rahatsız olduğunuz saati yazın. Beş gün aynı saat, hafta sonu boş çıkıyorsa kaynak okul ya da iştir. Her gün aynı saat çıkıyorsa güneştir. Dağınık çıkıyorsa belki cam değil ses, koku ya da yorgunluktur. Çizelge ürün satmaz ama yanlış ürün almayı önler.
+! cam-cepheli-dukkan|Cam cepheli dükkân
+## Yaz sıcağı ve kış ayazı
+Ağaçsız bir cephede temmuz öğleden sonrası serttir. Şubatta ise aynı cephe evin en sevilen yerine dönüşür. İki mevsimin ortasını bulmak için açık tondan başlayın. Koyu ürün almak her zaman mümkündür, fakat bir kez takılan koyuluğu kışın geri almak söküm demektir. Azla başlayıp çoğaltmak daha güvenli bir yoldur.
+## Rüzgârın getirdiği is
+Trafiğin yoğun olduğu kavşaklarda dış cam kararır. İçeriden bakınca cam zaten filmliymiş gibi görünür. Önce yıkayın ve iki gün bekleyin. Bazı müşteriler temizlikten sonra perdelerini değiştirmek istemez, bazıları ise kirin kendilerini gizlediğini fark eder. İkinci durumda gerçek gizlilik ihtiyacı ilk kez ortaya çıkar.
+# Yahşihan ve yerleşke çevresinde daireler
+## Yeni bloklar
+Birbirine benzeyen apartmanlar, birbirine bakan masalar doğurur. [Aynalı cam filmi](aynali-cam-filmi) gündüz ders çalışan öğrencinin karşıdan izlenme hissini azaltabilir. Akşam ışıklar yanınca ise cam tersine çalışır gibi görünür. Lambayı masanın önüne değil yanına koymak ve kısa bir perde kullanmak bu saatleri rahatlatır.
+Üç kişilik evde kimin odası hangi yöne bakıyorsa masraf da ona göre konuşulmalıdır. Kuzeye bakan odada oturan, güneş filmi için para vermek istemeyebilir. Ortak banyo herkesi ilgilendirir; oradan başlamak ev arkadaşlığını da korur. Küçük camı birlikte kaplamak, büyük pencere için iyi bir deneme olur.
+## Ev sahibi için kalıcı çözüm
+Her yaz değişen kiracı, camda farklı bantların izini bırakır. Banyoya sade bir mat yüzey ve salona sağlam bir stor koymak bu döngüyü durdurabilir. İlana “banyo camı mahremiyetli” yazmak da küçük bir artıdır. Çok koyu ya da desenli ürün ise bazı kiracıları daha kapıdan çevirebilir.
+## Kız ve erkek yurtları
+Yola bakan giriş katında odaların perdeleri gün boyu kapalı kalıyorsa mesele bellidir. Alt camda mat ürün, üstte açık bölüm gündüz ışığını geri getirebilir. Denemeyi yönetim odasında değil, perdesi en çok kapalı duran odada yapın. Orada kalan öğrencinin bir hafta sonraki tek cümlesi yeterli bir rapordur.
+#### Cuma otobüsü
+Uygulama ya da teslim gününü cuma öğleden sonrasına koymayın. Ev boşalır, kapıyı açacak kimse kalmaz ve kutu hafta sonunu şubede geçirir.
+# Merkezde çarşı, sağlık ve hukuk büroları
+## Cumhuriyet Meydanı ve çevresi
+Meydana bakan birinci kat büro, hem en iyi yer hem en çok bakılan yerdir. Tabelanız görünsün, masanız görünmesin istersiniz. [Ofis cam filmi](ofis-cam-filmi) masanın hizasında dar bir bölümde kullanılırsa pencere yine pencere kalır. Tabela camın üst kısmındaysa çizgiyi onun altından başlatmak iki işi karıştırmadan ayırır.
+## Tıp merkezi ve eczane
+Muayeneden çıkan kişi reçetesini alırken bekleme alanından geçer. Görülmek istemeyeceği bir an olabilir. [Buzlu cam filmi](buzlu-cam-filmi) koltuğu gizlerken, kapıda sıra numarası ve hekim adı okunaklı durmalıdır. Eczanede ise nöbet listesi gece dışarıdan okunabilmeli; orayı kaplamak işlevi ortadan kaldırır.
+## Lokanta ve kahvaltı salonu
+Öğlen güneşi alan dört masa boş kalıyor, garson herkesi arkaya oturtuyorsa kaybınız her gün dört masadır. Önce bu masaları pencereden ayırın ya da tenteyi indirin. Yetmezse [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneğini o bölümde deneyin. Yoldan geçenin içeriyi dolu görmesi için ton açık kalmalıdır.
+! gunesli-cam-cepheli-bina|Güneş alan cam cepheli bina
+# Sanayi, rafineri çevresi ve idari binalar
+## İdari bina
+Uzun koridorda onlarca oda, hepsinde cam bölme vardır. Herkes kendi kapısını kapattırırsa koridor karanlık bir tünele dönüşür. Ortak bir yükseklik seçin: oturan kişinin ekranını örten, koridora ışık bırakan bir hat. İstisna isteyen oda nedenini yazsın. Çoğu zaman istisna, yanlış yere konmuş bir masadan çıkar.
+## Güvenlikli alanlar
+Bazı tesislerde fotoğraf, ölçü ve malzeme girişi izne bağlıdır. Bize bina içini göstermeniz gerekmez. Camın eni, boyu, tek mi çift mi olduğu ve hangi yöne baktığı çoğu zaman yeterlidir. İzin almadan çekilen fotoğrafı ne bize ne başkasına gönderin. Kuralı koyan birimin yazısı, uygulama gününün de ilk belgesidir.
+Yanıcı madde bulunan yerde kullanılan temizlik sıvısı, elektrikli alet ve havalandırma ayrıca sorulmalıdır. Uygulama gereken camın bulunduğu bölümü bilen bir güvenlik görevlisi olmadan işe başlanmaz. Basit görünen bir pencere, tesis için özel bir sınırın parçası olabilir; kararı orada çalışan uzman verir.
+## Küçük sanayi sitesi
+Oto tamircisinin bürosu, lastik ve yağ kokusunun ortasında küçük bir cam kutudur. Cam yağ tutar, el izi tutar. [İş yeri cam filmi](isyeri-cam-filmi) düşünmeden önce kapıya bir kol takın ve camı yağ çözücüyle arındırın. Müşteri aracını izlemek istiyorsa o tarafı açık bırakmak güven verir.
+#### Ziyaretçi masası
+Kimlik bırakılan masada başkalarının kimliği görünür duruyorsa cam değil kutu gerekir. Kapaklı bir düzen, bütün bölmeyi kaplamadan sorunu bitirir.
+# Keskin, Delice, Sulakyurt ve diğer ilçeler
+## Keskin
+Eski çarşıda dükkânın üstü evdir. Aşağıda görünmek, yukarıda saklanmak istenir. Aynı binanın iki katı için iki ayrı liste yapın. Alt katın tabelası akşam ışığı verirken üst kattaki yatak odasını aydınlatabilir. Tabelanın ışığını geceleri kısmak, üst kata ürün almaktan daha kısa bir yol olabilir.
+## Delice ve Balışeyh
+Ana yol boyunca giden sürücü için tesisinizin açık olduğu üç saniyede anlaşılmalıdır. Camın parlayıp içeriyi kapattığı saatleri bulun. O saatlerde içerideki lambaları yakmak görüntüyü geri getirebilir. Kavun karpuz tezgâhını camın önüne dizmek de en etkili davettir; bunun için hiçbir malzeme gerekmez.
+## Sulakyurt ve Karakeçili
+Köy evinde pencereden koyun sürüsünün dönüşü izlenir. O pencereye mat yüzey yapmak günlük bir keyfi bitirir. Yola bakan odanın perdesi her zaman kapalıysa onu konuşalım. Kızılırmak kıyısındaki bağ evinde ise sivrisinek için kapatılan pencereyle gizlilik için kapatılanı ayırın; birine sineklik yeter.
+## Bahşılı ve Çelebi
+Baraj ve ırmak manzarası olan evde hafta sonu misafiri çoktur. Salon penceresi evin hediyesidir, açık kalsın. Kapının yanındaki dar cam ise gelenin elindeki tepsiden önce sizin pijamanızı gösterir. Oraya küçük bir mat parça yapmak, koca salonu kaplamaktan daha çok teşekkür alacağınız bir iştir.
+# Kırıkkale’de film türlerine göre uygulama
+## Kırıkkale aynalı cam filmi uygulaması
+Kampüs daireleri, cadde büroları ve karşılıklı bloklar için gündüz seçeneğidir. Yoğun trafikte sürücülerin gözüne ışık gönderip göndermediğini kavşağın iki yönünden kontrol edin. Gece çalışan büroda ayrıca perde bulunmalıdır. Aynı apartmanda başka bir yansıtıcı ürün varsa renginin yanında sizinkinin nasıl durduğuna bakın.
+## Kırıkkale buzlu cam filmi uygulaması
+Tıp merkezi, yurt, banyo ve uzun koridorlu idari bina için uygundur. Koridor boyunca aynı yüksekliği korumak düzenli bir görüntü verir. Yerden ölçerken zeminin eğimli olup olmadığına bakın; on metre sonra çizgi iki santim kaymış görünebilir. Bir ip gerip gözle kontrol etmek eski ama güvenilir bir yöntemdir.
+## Kırıkkale güneş kontrol cam filmi uygulaması
+Lokantanın güneşli masaları, batı cepheli daire ve ekran kullanılan oda ilk adaylardır. Isıdan mı parlamadan mı şikâyet edildiğini ayırın. Klima doğrudan müşterinin başına üflüyorsa boş masanın nedeni güneş olmayabilir. O masaya siz oturun, yemeğinizi yiyin ve neyin rahatsız ettiğini kendiniz yaşayın.
+## Kırıkkale kumlama cam filmi uygulaması
+Birim adı, büro tabelası, otobüs firması logosu ya da sade bant [kumlama cam filmi](kumlama-cam-filmi) ile yapılabilir. Resmî birimde kısaltma kullanırken dışarıdan gelen vatandaşı düşünün. Üç harfli ad içeridekiler için açık, kapıda bekleyen için bulmacadır. Altına küçük de olsa tam adı yazmak yerinde olur.
+# Evde pencere pencere bakmak
+## Salon
+Yola bakan salonda ses, ışık ve bakış birlikte gelir. Film bunlardan en çok bakış ve parlama için konuşulur. [Ev cam filmi](ev-cam-filmi) seçmeden önce bir akşam televizyonu kapatıp oturun. Sizi rahatsız eden şey aslında korna ve frense, paranızı fitil ve çift cama ayırmak daha mutlu eder.
+## Mutfak
+Öğrenci evinde mutfak, üçüncü ders çalışma odasıdır. Camı buharlı, masası ekmek kırıntılıdır. Uygulama istiyorsanız o gün yemek pişirilmesin. Karşı daireyle aynı hizada bir mutfak camı için alt yarım yeterli olabilir. Üstünü açık bırakın, çünkü kızartma yapılan her akşam pencere açılacaktır.
+## Yatak odası
+Vardiyadan sabah dönen kişi için gündüz gecedir. Karartma perdesi tavandan başlamalı, yanlardan taşmalıdır. Film bunun yerini tutmaz. Eşi aynı odada gündüz kitap okumak istiyorsa belki de iki kişinin iki ayrı odaya ihtiyacı vardır. Camı, evdeki vardiya düzenini çözmeden suçlamayın.
+## Banyo
+Apartman boşluğuna bakan banyo camı karşı dairenin camına bir kol mesafesinde olabilir. Burada mat yüzey en net faydayı verir. Boşluk zaten loştur, camın ışığını tamamen kesen koyu ürün seçmeyin. Küçük kanadın açılması gerekiyorsa filmi fitile sıkıştırmadan, cam kenarından biraz içeride bitirmek gerekir.
+# Montaj ve uygulama gününe hazırlık
+## İş yerinde
+Öğle arasına sığar sanılan iş çoğu zaman sığmaz. Camın önü boşaltılacak, temizlenecek, uygulanacak ve kuruyacaktır. Müşterisi az olan günü seçin. Kapıya kısa bir not asın: “Camımız yenileniyor, yan kapıdan buyurun.” Bu cümle hem kimseyi kaçırmaz hem çalışan kişinin dirseğine çarpılmasını önler.
+- Haftalık ritim çizelgesi dolduruldu
+- Koridorun eğimi iple kontrol edildi
+- Güvenlikli alan için yazılı izin alındı
+- Kavşaktan iki yönde bakıldı
+- Teslim günü cuma dışında seçildi
+## Öğrenci evinde
+Uygulamayı final haftasına koymayın. Bir kişi ders çalışırken diğerinin su püskürtmesi ikisini de mutsuz eder. Dönem başında, oda henüz dolmamışken yapmak en rahatıdır. Yatağı çekin, prizi örtün, pencereyi kapatın. Bittiğinde bir gece boyunca çamaşır askısını o odaya sokmamak yeterli bir özen olur.
+# Kırıkkale’den üç hayalî örnek
+Kişiler, firmalar ve olaylar kurgudur; gerçek bir uygulama sonucu olarak sunulmaz.
+## Boş kalan dört masa
+Lokantacı güneşten şüpheleniyor ve bütün cephe için fiyat istiyor. Bir öğlen o masaya kendisi oturuyor. Yüzüne güneş değil klima üflüyor. Kanatlar yukarı çevriliyor, üç masa doluyor. Dördüncü masa gerçekten güneş alıyor ve yalnız onun camında açık bir örnek deneniyor.
+## Koridordaki dokuz kapı
+Dokuz memur dokuz ayrı yükseklik istiyor. Koridora ip gerilip ortak bir çizgi bulunuyor. İki oda yine itiraz ediyor; ikisinin de masası kapıya çok yakın çıkıyor. Masalar çevrilince ortak çizgi onlara da yetiyor. Koridor aydınlık kalıyor ve kimse yanlış odaya girmiyor.
+## Kampüste iki arkadaş
+Öğrenciler büyük pencereyi kendileri kaplamaya karar veriyor. İlk denemeyi banyo camında yapıyorlar. Filmin altında kedi tüyü kaldığını görünce büyük pencereden önce odayı iyice temizlemeleri gerektiğini anlıyorlar. Kediyi komşuya bırakıp yeniden deniyorlar. Küçük camdaki hata, büyük camı kurtarmış oluyor.
+# Trafik ve sanayi yanında film bakımı
+Egzoz isi yağlıdır, yalnız suyla çıkmayabilir. Dış camda uygun temizleyici kullanın, filmli iç yüze ise onu sıçratmayın. İki yüz arasında bezi değiştirmek iyi bir alışkanlıktır. Cama bant, duyuru ya da takvim yapıştırmayın. Sökülen bant, filmin yüzeyinden küçük parçalar götürebilir.
+Koridorda yüzlerce kişinin geçtiği kapıda yıpranma kolun değdiği hizada başlar. Tutamağın çevresini ayda bir inceleyin. Öğrenci evinde ise kontrolü kira günüyle eşleştirin; o gün zaten evi düşünürsünüz. Küçük bir açılmayı görmek, bütün parçayı değiştirmekle bir köşeyi korumak arasındaki farktır.
+# Kırıkkale siparişinde metraj, fiyat ve kargo
+## Ölçü
+Koridordaki kapıları girişten başlayarak numaralayın ve her birini ayrı ölçün. Aynı modelden iki kapı bile farklı çıkabilir. [Metraj hesaplama](#metraj) alanında hepsini topladığınızda fire dahil sonucu görürsünüz. Ankara’daki eviniz için de sipariş veriyorsanız şehir adını her satırın başına ekleyin.
+## Fiyat
+Tablodaki fiyat yalnız filmindir. Kargo alıcıdan tahsil edilir, montaj ayrı olarak konuşulur. Öğrenci evinde tek pencere için büyük rulo almak gereksizdir. Dokuz kapılı koridorda ise toplam metreye göre rulo daha anlamlı olabilir. İki uç arasında nerede olduğunuzu söyleyecek olan şey yine ölçü listesidir.
+## Gönderim
+Yol kavşağında olmak kargonun hızlı geleceğini garanti etmez; takip numarasına bakın. Sanayide güvenlik kulübesine bırakılan kutunun kime ait olduğu üzerinde yazmalıdır. Öğrenci evinde komşu esnafla anlaşın. Kutuyu dik koymayın, üzerine oturmayın ve açınca etiketle siparişi karşılaştırmadan kesime başlamayın.
+# Kırıkkale’deki camınızın saatini bize yazın
+Rahatsız olduğunuz günü, saati ve pencerenin baktığı yönü belirtin. Ölçüyü ve izin verilen yerlerde çektiğiniz fotoğrafı ekleyin. Gönderim mi, montaj mı istediğinizi söyleyin. Başka bir ildeki adresiniz için [kargo ile gönderim](kargo-ile-gonderim) sayfası size ilgili ili gösterir.
