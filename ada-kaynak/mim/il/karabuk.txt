@@ -1,0 +1,141 @@
+@Karabük|karabuk|Karadeniz|mat-camli-gorusme-odasi
+T Karabük Cam Filmi | Safranbolu Konak, Ofis, Aynalı ve Buzlu Cam Filmi
+D Karabük cam filmi: konak, ofis, aynalı, buzlu ve güneş kontrol film. Merkez, Safranbolu, Yenice, Eskipazar için montaj ve kargo.
+H konak, ofis, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Safranbolu’da konuk odası, merkezde demir ticareti bürosu, 100. Yıl’da öğrenci evi. Camınızı yazın; filmi Karabük’e gönderelim ya da montajını yapalım.
+N Çelik kenti ve Safranbolu konakları|Konak, ofis
+K Bartın,Kastamonu,Çankırı,Bolu,Zonguldak
+C Safranbolu’da konuk odası|Banyo kapanır, çatı manzarası kalır.|buzlu
+C Merkezde çelik ticareti bürosu|Teklif listesi bekleme koltuğundan okunmaz.|ofis
+C 100. Yıl’da öğrenci evi|Karşı blok gündüz çalışma masasını zor seçer.|aynali
+C Eskipazar’da yol üstü ev|Batı penceresinin sertliği azalır.|gunes-kontrol
+? Karabük’te hangi ilçelere film gönderiyorsunuz?|Merkez, Safranbolu, Yenice, Eskipazar, Eflani ve Ovacık için cam filmi gönderimi planlayabiliriz.
+? Karabük’te montaj hizmetiniz var mı?|Evet, Karabük’te de montaj hizmetimiz var. Safranbolu’daki konaklarda aracın yaklaşabildiği noktayı ve izin durumunu ayrıca bildirin.
+? Safranbolu evinin camına film takmak için izin gerekir mi?|Yapının korunma durumuna göre gerekebilir. Özellikle dışarıdan görülen değişikliklerde ilgili kurumdan cevap almadan uygulamaya başlamayın.
+? Film demir tozunun camı aşındırmasını önler mi?|Standart dekoratif film böyle bir koruma için satılmaz. Tozu suyla indirmek ve camdaki pas izinin nedenini incelemek gerekir.
+? Öğrenci evinde film sonradan çıkarılabilir mi?|Ürüne, camın durumuna ve geçen süreye göre değişir. Ev sahibinden izin alın, sökme koşulunu uygulamadan önce sorun.
+? Konaktaki küçük camlar tek tek mi ölçülür?|Evet. Eski doğramada yan yana duran camlar eşit görünse de farklı olabilir. Her birine numara verip en ve boyunu ayrı yazın.
+# Karabük’te bir yanda çelik, bir yanda ahşap pencere var
+Gece fırının kızıllığını gören bir daire ile gündüz kiremit çatılara bakan bir konak, birkaç kilometreyle birbirinden ayrılır. Karabük’te cam filmi konuşurken bu iki dünyayı aynı cümleye sığdırmak zordur. Birinde metal tozu ve vardiya, ötekinde dar sokak ve misafir vardır. Ortak olan, ikisinin de pencerede kendine ait bir huzur aramasıdır.
+Merkezde cam işlevseldir: ekran okunsun, teklif görünmesin, gece çalışan gündüz uyusun. Safranbolu’da ise cam bir görünüşün parçasıdır; küçük bir parlaklık bütün sokağın dengesini değiştirebilir. Bu sayfada çelik kentini, konakları ve ormana yaslanan ilçeleri ayrı ayrı ele aldık. Kendi sokağınıza en çok benzeyen bölümden başlayın.
+Bir çelik levhanın kalınlığı nasıl ölçülmeden kesilmezse, bir pencere de kullanılmadan değerlendirilmez. Önce saatini, sonra bakışını, sonra yüzeyini tanıyın. Bu üçü belli olduğunda film seçimi kısa sürer. Belli değilken on ayrı kartelaya bakmak yalnızca zihni yorar ve çoğu zaman en koyu örneğin en iyi sanılmasına neden olur.
+## Saat, bakış, yüzey
+Kâğıda üç kelimeyi alt alta yazın. Saatin yanına rahatsızlığın başladığı dakikayı, bakışın yanına kimin gördüğünü, yüzeyin yanına camın temiz, çatlak ya da nemli olduğunu ekleyin. Üç satırdan biri boşsa henüz sipariş vermeyin. Boş satır, birkaç gün sonra pahalı bir soruya dönüşebilecek küçük bir bilgidir.
+! mat-camli-gorusme-odasi|Mat camlı görüşme odası
+## Vadide sıkışan hava
+Karabük’ün çukur yapısında bazı sabahlar hava kıpırdamaz. Camda ince bir perde varmış gibi bir donukluk oluşur. Bu günde seçilen ton, rüzgâr sonrası açık günde çok farklı görünür. Örneği iki ayrı havada tutun. Dışarıyı zaten az gördüğünüz bir gün, hangi filmin ne kadar karartacağını anlatmaya uygun değildir.
+## Kızıl toz ve pas izi
+Pencere pervazında kahverengi bir iz varsa hemen sanayiyi suçlamayın. Balkon demiri, vida ya da oluk da paslanıyor olabilir. İzin başladığı yeri yukarıya doğru takip edin. Metal parça akıtmayı sürdürdükçe temiz cama yapılan hiçbir yüzey düzgün kalmaz. Önce kaynağı boyayın, sonra camı değerlendirin.
+# Safranbolu’da konak, otel ve çarşı
+## Cinci Han çevresi ve Çarşı bölgesi
+Arnavut kaldırımında yürüyen ziyaretçi bir kapıyı, bir de pencereyi fotoğraflar. Konuk odasının camı kadraja girer ama içerideki kişinin yüzü çoğu zaman karanlıkta kalır. Gerçekten görünen yer banyo ya da zemin katsa [buzlu cam filmi](buzlu-cam-filmi) orada konuşulabilir. Cepheyi değiştirecek her düşünceyi izinden sonra başlatın.
+Çok sayıda küçük pencere, toplam alanı olduğundan büyük gösterir. Oysa misafirin kullandığı kanat bir ya da ikidir. Keten perde, tahta kepenk ve doğru yerdeki lamba hâlâ bu evlerin en doğal mahremiyetidir. Yeni malzeme, eskinin yetmediği tek noktada söz almalıdır; bütün evi baştan anlatmaya çalışmamalıdır.
+## Bağlar mahallesi
+Yazlık bahçeli evlerde pencere ceviz ve çınar yaprağına bakar. Temmuzda yapraklar perde olur, kasımda dökülünce yol görünür. Ölçüyü kasım bakışıyla alın. Dalın gölgesi sürdüğü halde içerisi hâlâ çok sıcaksa çatıyı, duvarı ve hava akışını da sorun. Bazen en az suçlu olan, bahçeyi gösteren camdır.
+## Lokumcu, bakırcı ve yemenici
+Safranlı lokumun sarısı, bakırın kızılı ve derinin dokusu gerçek ışık ister. Vitrini koyulaştırmak üçünü de benzer renge çeker. Hazırlık odasının kapısı görünüyorsa [iş yeri cam filmi](isyeri-cam-filmi) yalnız burada düşünülsün. Bakır döven ustanın camı açık kalsın; sokaktaki tıkırtının nereden geldiğini gören kişi içeri girer.
+#### Safran hasadı
+Kısa süren çiçek mevsiminde misafir artar, sonra sokak yine boşalır. Birkaç haftalık kalabalık için hareketli bir iç perde yeterli olabilir; yıllık kararı sakin bir ayda verin.
+! desenli-cam-yuzey|Desenli cam yüzey
+# Karabük merkezde çelik, büro ve vardiya
+## Demir ticareti ofisleri
+Gün içinde değişen fiyat listesi ekranda açık durur. Karşı koltuktaki müşteri, bir öncekine verilen rakamı okuyabilir. [Ofis cam filmi](ofis-cam-filmi) koridorda yararlı olsa da aynı odada oturanı durdurmaz. Ekranı ters çevirin, sayfayı kapatma tuşunu alışkanlık edinin. Bundan sonra kalan koridor bakışı için küçük bir bölüm yeterlidir.
+## Haddehane ve üretim ofisi
+Vinç hareketinin görüldüğü pencere güvenlik için açıktır. Tozdan dolayı şikâyet varsa camı örtmeyin; temizliğin sıklığını değiştirin. Sıcak levhanın kızıllığı ekrana vuruyorsa masayı yana alın. Güneş gitse bile süren sıcaklıkta malzeme uygunluğunu uzmanına sorun. Her parlak ışık pencerenin dışından gelen güneş değildir.
+## Gece çalışanın gündüz uykusu
+Sabah eve gelen kişi, şehir tam uyanırken yatmak ister. Koyu cam filmi kararma ve ses konusunda yetmez. Kalın perdeyi yan duvara kadar uzatın, telefonu sessize alın, kapı altını kapatın. Gündüz pencereyi açık tutamadığınız için oda havasız kalıyorsa uyku öncesi havalandırmayı da plana yazmanız gerekir.
+## Hürriyet Caddesi’nde muayenehane
+Bekleyen hasta, kapı açılmadan içerideki gölgeyi görüp sırasının yaklaştığını anlayabilir. Tam kapatmak bu bilgiyi yok eder. Mat bölümü yüz ve muayene masası hizasına koyun. Alttan ayakların, üstten lambanın görünmesi yeterlidir. Kapıya asılan kâğıt sürekli yere düşüyorsa onun için de sabit bir pano düşünün.
+# 100. Yıl ve üniversite çevresi
+## Karşılıklı öğrenci blokları
+Ders çalışılan masada gece yarısı lamba yanar. Gündüz için takılan [aynalı cam filmi](aynali-cam-filmi) o saatte karşı bloktan bakışı engellemez. Lambayı ekranın arkasına, masayı perdenin yanına alın. Gündüz etkisi yine isteniyorsa yalnız en yakın pencereyi deneyin; üç odanın bütün camını birden kaplatmak öğrenci bütçesini zorlar.
+## Ortak ev ve depozito
+Dört kişi yaşadığında biri aydınlık, biri karanlık sever. Kalıcı üründen önce ev toplantısı yapın. Bir hafta kartonla yaşayın ve hangisinin kartonu indirdiğini izleyin. Ev sahibine yazılı sorun. Haziranda taşınırken film çıkarmak için yarım gününüz olmayabilir; söküm koşulu ilk günden belli olsun.
+## Kafe ve etüt salonu
+Uzun süre oturan öğrenci pencereyi değil prizi takip eder. Masalar priz yüzünden güneşe sıkışmış olabilir. Güvenli bir uzatma ve yeni yerleşim, yarım günlük parlamayı bitirebilir. Hâlâ aynı masa boşsa oradaki camın önünde bir örnek deneyin. Boş masanın yalnızca kapı soğuğu yüzünden seçilmediğinden de emin olun.
+# Yenice, Eflani, Eskipazar ve Ovacık
+## Yenice ormanları
+Kayın ve göknarın arasından süzülen ışık yazın bile yumuşaktır. Burada daha koyu cam, gündüz lamba yakmak anlamına gelebilir. Tren yoluna bakan oda ise birkaç saniyelik bir bakış yaşar. Vagon geçerken perdeyi indirmeniz gerekmeyebilir; içeride ışık yoksa yolcu sizi çoğu zaman seçemez. Denemeden karar vermeyin.
+## Eflani göletleri
+Serin yaylada sabah buğusu geç çözülür. Suya bakan pencere, yazın kısa bir süre fazla parlayabilir. Aynı gün içinde yalnız yirmi dakika sürüyorsa kahve sandalyesini çevirin. Hafta sonu evinde camın önünde en çok vakit geçiren kişi kim, onu sorun. Evi yapan değil, orada oturan belirleyici olmalıdır.
+## Eskipazar ve yol kenarı
+Ankara yönünden gelen araçların farı gece duvarda ilerler. Gündüz ise açık yamaçtan gelen güneş odayı ısıtır. İkisini ayırın. Batı penceresinde [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) için açık bir örnek görülebilir. Gece farını perde keser. Aynı pencerenin iki derdi olması, tek ürünün iki görevi yapacağını göstermez.
+## Ovacık
+Dağınık köy yerleşiminde pencere çoğu zaman yalnız ormana ve komşunun yoluna bakar. Yaban hayvanı gece bahçeye gelirse camdan görmek istersiniz. Görüşü kapatmak huzur yerine merak getirebilir. Yalnız dış tuvalet ya da banyo penceresi yola açılıyorsa küçük ve sade bir bölüm, bütün evi etkilemeden yeter.
+#### Ormanda teslimat
+Yol ayrımındaki çeşme ya da okul, navigasyondan daha iyi tarif olabilir. Kısa bir video yerine işaretli bir fotoğraf gönderin; internet zayıf olduğunda daha kolay açılır.
+# Hangi film, hangi pencere?
+## Karabük aynalı cam filmi uygulaması
+Üniversite çevresindeki karşılıklı bina ve merkezde gündüz bürosu için düşünülür. Safranbolu’nun tarihî sokağında parlayan bir cephe uygun olmayabilir. Gece vardiyasında içeride ışık yandığı için etkisine güvenmeyin. Örneği karşı bloktaki arkadaşınızın penceresinden izleyin; kendi odanızdaki güzel görünüş cevabın yarısıdır.
+## Karabük buzlu cam filmi uygulaması
+Konak banyosu, muayenehane, görüşme odası ve giriş katı için değerlendirilebilir. Eski cam dalgalıysa yüzeye tam oturmayabilir. Camın kendisi değerliyse korumak öncelik olmalıdır. Yeni binada ise mat bölümü kapı kolundan başlatmak temizlikte iz bırakabilir; dokunulan hizayı ayrı bir kâğıtla birkaç gün deneyin.
+## Karabük güneş kontrol cam filmi uygulaması
+Batıya bakan daire, yol üstü ev ve sürekli ekran kullanılan büro için açık örnekle başlayın. Vadideki puslu günü değil, açık günü esas alın. Endüstriyel sıcaklıkla güneşi ayırmadan seçim yapmayın. Kışın kısa süren güneşin masaya gelmesini istiyorsanız dıştan gölgeleme daha esnek bir yol sunabilir.
+## Karabük kumlama cam filmi uygulaması
+Konak adı, oda numarası, safran çiçeği ya da sade bir metal profil [kumlama cam filmi](kumlama-cam-filmi) ile çizilebilir. Çiçeğin üç ince telini uzaktan seçilecek kadar kalınlaştırın. Çelik firmasında profil kesiti güzel bir işaret olabilir. Safranbolu evinin bütün pencerelerini çizmek yerine tek çatı çizgisi daha zarif kalır.
+# Evde odaların farklı ihtiyaçları
+## Salon
+Gece şehrin ışığını seyreden biri için cam, televizyondan daha ilginç olabilir. Koyu örneği akşam da tutun. Kızıl ışık rahatsız ediyorsa perdeyi kullanın; hoşunuza gidiyorsa dokunmayın. [Ev cam filmi](ev-cam-filmi) gündüz ekranı okunmaz hale getiren bölüm için ayrılmalıdır. Aynı cam, iki saatte iki ayrı değere sahip olabilir.
+## Mutfak
+Peruhi haşlanırken, bükme açılırken cam buharla dolar. Tezgâhı arka evden gören bir komşu varsa önce tezgâh ışığını sıcak ve aşağı dönük hale getirin. Gündüz alt bölüm hâlâ görünüyorsa mat örnek deneyin. Hamur açan kişinin ışığını azaltan çizgiyi, dışarıdan ne kadar güzel görünürse görünsün, indirmek gerekir.
+## Yatak odası
+Vardiyalı evde bu oda haftanın bir bölümünde gündüz, bir bölümünde gece kullanılır. Takvimi dolabın içine asın. Yalnız gündüz uykusu varsa karartma perdesi, yalnız görünme varsa alt bölüm konuşulur. İkisi de varsa önce perdeyi alın. Gözünüzü kapattığınızda camın dışarıdan nasıl göründüğü artık ikinci sıraya düşer.
+## Banyo
+Konaklarda banyo bazen sonradan dolabın içine yapılmıştır. Küçük hacimde buhar hızla yükselir, ahşap bunu sessizce emer. Cam filmi sormadan önce havanın nereye çıktığını bulun. Cam kuruduğu halde bakış varsa mat bölüm düşünülür. Kurumuyorsa küçük fan ve doğru kapı aralığı ilk sırayı almalıdır.
+# Montaj ve uygulama günü nasıl hazırlanır?
+## Konakta
+Taş sokakta araç bırakılacak yeri bulun, uzun kutuyu kimlerin taşıyacağını belirleyin. Oda boş olsun, döşeme örtülsün. Eski tahta gıcırdıyorsa merdivenin ayağını sabitleyin. Çam tavana su sıkmayın. Uygulama bitince aynı gece misafir almamak, kenarın bir ıslak havluya ya da meraklı parmağa kurban gitmesini önler.
+- Saat, bakış ve yüzey satırları dolduruldu
+- Pasın başladığı nokta bulundu
+- Korunan yapı için izin durumu öğrenildi
+- Vardiya takvimi işaretlendi
+- Her küçük cama ayrı numara verildi
+## Çelik işletmesinde
+Baret, yelek, giriş eğitimi ve fotoğraf izni gerekiyorsa baştan söyleyin. Yüksek camda yalnız ofis merdivenine güvenmeyin. Üretim sürerken vinç altında çalışılmaz. Tozlu alana açılan kapıyı kapatın. Film bitince ekran açık ve sahada hareket varken bir kez daha bakın; boş bir saatte doğru görünen çizgi yetmeyebilir.
+# Karabük’ten üç uydurma örnek
+Hiçbiri gerçek bir kişinin hikâyesi değildir. Kararın farklı yönlerini göstermek için düşünülmüştür.
+## Safran rengi vitrin
+Lokumcu camdaki sarı paketler solmasın diye koyu ürün istiyor. Komşusu ona safranın sokaktan griye döndüğünü söylüyor. Kutular içeriye alınıyor, vitrine boş gösterim paketi konuyor. Gerçek lokum serin rafta kalıyor. Cam değişmiyor ve turist sarıyı yine ilk bakışta seçebiliyor.
+## Fiyat listesi
+Çelik bürosunda patron camın ardındaki bekleme koltuğunu sorun sayıyor. Çalışan, listenin aslında karşı sandalyeden okunduğunu gösteriyor. Masa çevriliyor, yazıcıdan çıkan teklif ters konuyor. Koridorda küçük bir mat şerit kalıyor. İlk gün alınan büyük ölçü, yeni düzende dörtte bire iniyor.
+## Dört öğrencinin kartonu
+Aynı evde biri kartonu takıyor, biri indiriyor. Her sabah yeniden başlayan bu sessiz kavga bir toplantıyla bitiyor. Çalışma masası içeri alınıyor, yatak odasına perde geliyor. Kartona ihtiyaç kalmıyor. Dördü de kartonun aslında camı değil, aralarında konuşulmayan saatleri kapattığını sonradan fark ediyor.
+# Metal tozunda ve ahşap evde bakım
+Metal tozunu parmakla sürtmek cam üzerinde küçük çizgiler yapabilir. Bol suyla başlayın. Ahşap kasada ise bol su tam tersine zarar verir; bezi ayrı yerde ıslatıp sıkın. Aynı şehirde iki farklı temizlik yöntemi bu yüzden gereklidir. Yüzeyin altındaki malzemeyi bilmeden deterjan seçmeyin.
+Konağın penceresini ayda bir, fabrikanın ofis camını daha sık gözleyin. Köşede kahverengi iz varsa pas mı, su mu, yapıştırıcı mı olduğunu ayırın. Fotoğrafı gündüz çekin. Lamba altında üçü de benzer görünür. Nedenini bilerek yaptığınız küçük onarım, yeni film almaktan daha değerlidir.
+# Karabük siparişinde ölçü, fiyat ve kargo
+## Ölçü
+Konakta her kanadı, dairede her odayı, fabrikada her bölmeyi adlandırın. Ölçü ve adedi [metraj hesaplama](#metraj) alanına girin. Yirmi küçük cam varsa bir fotoğrafın üzerine numara yazın. On birinci kanadın ölçüsünü altıncının yerine göndermek, eski evde en kolay yapılan hatalardan biridir.
+## Fiyat
+Tablodaki sayı film ücretidir; kargo alıcıya, montaj ayrı plana aittir. Çok küçük parçalarda fire, büyük tek camdan farklı hesaplanabilir. Yalnız metrekareyi değil, ölçülerin tamamını paylaşın. Çelikte kesim planı nasıl malzeme kazandırıyorsa filmde de parçaların nasıl yerleşeceğini bilmek aynı faydayı sağlar.
+## Gönderim
+Safranbolu’da kapıya araç giremiyorsa çarşı girişinde buluşun. Fabrikaya gelen koliye departman ve kişi adını yazdırın. Öğrenci evinde ders saatinde kimse olmayabilir; şube teslimini düşünün. Ruloyu demir profillerin yanına dikmeyin. Kuru odada yatay tutmak, hem köşeleri hem kutunun üzerindeki etiketi korur.
+! farkli-ton-cephe-camlari|Farklı tonlarda cephe camları
+# Karabük’te konaklama işletmeleri için ayrı bir plan
+## Oda oda yenilemek
+Konağı baştan sona aynı hafta değiştirmeyin. Bir odada deneyin, üç farklı misafirin anahtar teslimindeki ilk sözünü not edin. “Çok güzel” değil, “duşta rahat ettim” ya da “sabah karanlık geldi” gibi cümleler işinize yarar. İkinci odayı bu cümlelere göre düzenlemek, kataloğa bakmaktan daha güvenlidir.
+## Çalışanın gözünden
+Kat görevlisi pencereyi her gün açar, perdeyi her gün toplar. Yeni bölüm perde halkasına ya da mandala takılıyorsa bunu ilk o görür. Uygulamadan önce ondan bir kez pencereyi açmasını isteyin. Mandalın çevresinde bir parmak boşluk gerekiyorsa çizime yazın; misafir bunu fark etmez ama çalışan her sabah hatırlar.
+## Kışın sakin odalar
+Kar yağdığında turist azalır, soba ve kalorifer çalışır. Bu dönem iç uygulama için uygun olabilir, yeter ki oda ısıtılmış ve kuru olsun. Kapalı duran bölümde küçük bir su izi bulursanız çatıdan başlayın. Boş oda, hem onarım hem bekleme için size yazın hiç bulamayacağınız bir zaman verir.
+# Karabük’te kararın son sınaması
+## Dışarıdaki kişiyi değiştirin
+İlk fotoğrafı siz çektiyseniz ikincisini karşıdaki komşu, üçüncüsünü daha kısa boylu biri çeksin. Üçü de aynı ayrıntıyı görüyorsa orası gerçek bir açıklıktır. Yalnız siz görüyorsanız içeride ne olduğunu bildiğiniz için zihniniz görüntüyü tamamlıyor olabilir. Yabancı göz, gereksiz harcamayı azaltan iyi bir yardımcıdır.
+## İçerideki işi değiştirin
+Bir gün bilgisayar, bir gün kitap, bir gün yemek masası kurun. Parlama yalnız bilgisayarda varsa ekranın kaplaması ve yönü konuşulmalıdır. Üç işte de varsa cam daha ciddi bir adaydır. Masanın üzerindeki nesneyi değiştirmeden bütün odanın sorununu pencereye yüklemek, hızlı ama eksik bir karar olur.
+## Karanlığı da sayın
+Karabük’ün kış öğleden sonrasında güneş vadiden erken çekilir. Örneği taktıktan sonra hangi dakikada lambaya uzandığınızı yazın. Takmadan önceki günle karşılaştırın. Yirmi dakikalık fark sizin için önemsiz olabilir, bir öğrenci için ise ders saatidir. Karanlığın bedelini kullanan kişi belirlemelidir.
+#### Son satır
+“Bunu neden yaptık?” sorusunun cevabını ürün etiketinin arkasına yazın. Evi devralan ya da yeni gelen yönetici, çıkarıp çıkarmayacağını bu tek cümleden anlayabilir.
+# Karabük için okunacak iki kısa yol
+Kiralık evde gündüz ve gece bakışını ayırmak istiyorsanız [dışarıdan içeriyi göstermeyen film](disaridan-iceriyi-gostermeyen-cam-filmi) yazısını okuyun. Konak kapısına isim hazırlatacaksanız [logo dosyası hazırlama](kumlama-logo-icin-dosya-hazirlama) yazısı, ince safran çizgisinin neden kalınlaştırılması gerektiğini de anlamanızı sağlar.
+Okuduktan sonra üç satırınıza yeniden bakın. Saat değişmişse mevsimi, bakış değişmişse komşuyu, yüzey değişmişse onarımı düşünün. Hiçbiri değişmemişse artık ölçü almak için acele etmeden ilerleyebilirsiniz. Çelikte de ahşapta da sağlam iş, ilk kesimden önce harcanan dikkatli birkaç dakikayla başlar.
+# Karabük’te apartman, okul ve maç günü
+## Apartman girişi
+Vardiya değişiminde kapı gece on ikide de açılır. Uykulu bir komşunun kolu ve eşiği görmesi gerekir. Mat çizgiyi yere değil, el hizasının üstüne koyun. Zil panosunun lambası yanmıyorsa önce onu değiştirin. Karanlıkta bulunan bir düğme, ışıkta beğenilen bir desenden daha çok teşekkür alır.
+## Okul koridoru
+Demir çelik işçisinin çocuğu da konak sahibinin çocuğu da aynı kapıdan girer. Sınıf camında öğretmen yüzü görünsün, yazılı kâğıdı görünmesin. Bunun için kapıyı değil masayı çevirmek yetebilir. Koridora asılan resimler cama yakınsa güneşli haftalarda yerlerini değiştirin; çocukların boyası sandığınızdan çabuk solabilir.
+## Maç akşamı
+Salonda bütün ışıklar yanar, perde açık unutulur, sesler sokağa taşar. Ertesi gün “evimiz görünüyor” denir. Yılda birkaç akşam için camı değiştirmek yerine perdeyi çekecek kişiyi önceden seçin. Bu küçük görev çocuklardan birine verilirse hiç unutulmaz ve ev, pencereye dokunulmadan rahatlamış olur.
+# Karabük’teki pencerenizi bize üç satırla anlatın
+Saat, bakış ve yüzey. Yanına ölçü ile fotoğraf ekleyin; yalnız film mi, montaj da mı istediğinizi belirtin. Karabük dışındaki eviniz ya da otel şubeniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasında diğer ilin yazısını bulabilirsiniz.

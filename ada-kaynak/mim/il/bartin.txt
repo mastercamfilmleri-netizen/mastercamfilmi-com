@@ -1,0 +1,131 @@
+@Bartın|bartin|Karadeniz|cam-korkuluklu-teras
+T Bartın Cam Filmi | Amasra Pansiyon, Ev, Aynalı, Buzlu ve Balkon Filmi
+D Bartın cam filmi: pansiyon, ev, aynalı, buzlu ve balkon film. Merkez, Amasra, Kurucaşile, Ulus için montaj ve kargo.
+H pansiyon, ev, aynalı, buzlu ve balkon filmi uygulaması
+L Amasra’da deniz gören oda, merkezde ahşap ev, İnkumu’nda yazlık balkon. Camınızı yazın; filmi Bartın’a gönderelim ya da montajını yapalım.
+N Amasra, nehir ve yağmurlu kıyı|Pansiyon, balkon
+K Zonguldak,Karabük,Kastamonu
+C Amasra’da pansiyon|Banyo kapanır, koy açık kalır.|buzlu
+C İnkumu’nda yazlık balkon|Plaj yolundan geçen gündüz masayı zor seçer.|balkon
+C Merkezde cadde bürosu|Evrak camın önünden okunmaz.|ofis
+C Kutlubey’de öğrenci evi|Karşı pencere gündüz odayı zor görür.|aynali
+? Bartın’da hangi ilçelere film gönderilir?|Merkez, Amasra, Kurucaşile ve Ulus için cam filmi gönderebiliriz. Köy ve sahil adresinde açık bir tarif ekleyin.
+? Bartın’da montaj hizmetiniz bulunuyor mu?|Evet, Bartın’da montaj hizmetimiz var. Pansiyonda boş oda günlerini, yazlıkta ise evde olacağınız tarihleri belirtin.
+? Yağmurlu havada cam filmi takılır mı?|İç yüz kuru ve oda uygun sıcaklıktaysa çoğu iç uygulama yapılabilir. Islak pervaz ya da cam varsa önce kurutulmalıdır.
+? Deniz kenarındaki camda film çabuk kalkar mı?|Tuz, nem ve sürekli su kenarı zorlayabilir. Doğru yüzey, kuru kasa ve düzenli temizlik kullanım süresini etkiler.
+? Amasra’da bütün pansiyon aynı gün yapılabilir mi?|Oda sayısı ve doluluğa bağlıdır. Boş odaları gruplamak ve her gruba bekleme süresi bırakmak daha rahat olur.
+? Ahşap tekne camına da film gönderiyor musunuz?|Tekne camının malzemesi ve eğimi bilinmeden uygun ürün söylenemez. Fotoğraf ve cam bilgisini ayrıca göndermeniz gerekir.
+# Bartın’da pencereye önce yağmur, sonra manzara gelir
+Bartın’da camın üzerinde çoğu zaman bir damla vardır. Damlanın ardında nehir, koy, orman ya da komşunun kırmızı çatısı görünür. Yağmur burada misafir değil ev sahibidir. Bu yüzden film konuşmasına renkle değil suyla başlıyoruz. Su nereden geliyor, nerede duruyor ve pencere kaç saatte kuruyor?
+Yazın aynı pencere başka bir role geçer. Amasra’ya inen yol dolar, pansiyon odaları birbirine yaklaşır, balkonlar sokağa karışır. Kışın hiç düşünmediğiniz mahremiyet haziranda her akşam konuşulur. Bir şehrin iki ayrı nüfusu olduğunda tek mevsimde verilen karar genellikle öteki mevsimi şaşırtır. İkisini de burada yan yana koyuyoruz.
+Merkezin temposu ise kıyıdan ayrıdır. Nehir boyunda yürüyüş, galla pazarı, memur mesaisi ve öğrenci evi bütün yıl sürer. Yazlıkçı için geçici olan rahatsızlık, burada yaşayan için günlük olabilir. Önce hangi Bartın’da oturduğunuzu seçin: her gün yaşanan şehir mi, yılda bir ay açılan deniz evi mi?
+## Damla defteri
+Yağmurdan sonra camda kalan son damlanın kuruduğu saati üç gün yazın. Dış yüz mü, iç yüz mü ıslaktı, ayırın. İçeride damla varsa havayı; dışarıda akan iz varsa oluğu izleyin. Üç günün sonunda pencerenin uygulamaya hazır olup olmadığını hava durumundan daha güvenilir biçimde anlayabilirsiniz.
+! cam-korkuluklu-teras|Cam korkuluklu teras
+## Gri günün hakkı
+Bulutlu bir öğlende pencerenin önünde oturup gazete okuyabiliyorsanız bu ışığı koruyun. Yazın rahatsız eden yarım saat için bütün griyi koyulaştırmak evi küçültebilir. Açık örneği özellikle yağmurlu günde masaya tutun. Gazetenin küçük yazısı zorlaşıyorsa güneşli günde ne kadar hoş görünürse görünsün seçim yanlış yöndedir.
+## Denizden ve nehirden gelen parlama
+Deniz geniş bir parlaklık, nehir ise hareketli bir çizgi gönderir. İlkinde camın tamamı, ikincisinde yalnız alt köşesi rahatsız edebilir. Avucunuzu yatay tutup aşağıdan yukarı kaldırın. Gözünüzün rahatladığı yükseklik, sorunun nereden geldiğini gösterir. Her su manzarası için boydan boya ürün gerekeceğini düşünmeyin.
+# Amasra’da pansiyon, balkon ve çarşı
+## Kale içindeki oda
+Dar merdivenden çıkan ziyaretçi bir an pencerenizin hizasına gelir. İçerideki kişi giyiniyorsa o bir an yeter. [Buzlu cam filmi](buzlu-cam-filmi) banyo ve çok yakın alt cam için düşünülebilir; yatak odasının denize bakan kısmı ayrı kalmalıdır. Kale çevresinde görünümü değiştirmeden önce koruma iznini öğrenin.
+## Büyük Liman ve Küçük Liman
+Bir limandan sabah, diğerinden akşam daha çok ışık alan evler vardır. Pansiyon odasına konuk kaçta giriyor, ne zaman çıkıyor? Öğlen kimse yoksa öğlen parlaması sizi yanıltmasın. Akşamüstü perde açık kalıyorsa misafirin oturduğu sandalyeyi izleyin. Geldiği ilk dakikada nereye baktığı en iyi örnek yeridir.
+## Salata ve balık masası
+Renkli salatanın geldiği masa fotoğraf ister, balığın piştiği mutfak ise biraz uzaklık. [İş yeri cam filmi](isyeri-cam-filmi) iki bölümün arasında kullanılabilir. Ön camda denizin rengini değiştirmeyin. Yağ buharı cama ulaşıyorsa ürün almadan önce davlumbazın gerçekten dışarıya üfleyip üflemediğini kontrol edin.
+#### Çekiciler çarşısı
+Ağaç işi oyuncakların dokusunu yakın ışık gösterir. Vitrine büyük bir desen eklemek yerine üç oyuncağı öne, diğerlerini geriye alın. Boşluk, el işini daha görünür yapar.
+# İnkumu, Çakraz ve sahil balkonları
+## Plaj yoluna bakan balkon
+Terlikle geçen biri, kahvaltı masasındaki zeytini bile görebilir. [Balkon cam filmi](balkon-cam-filmi) ancak panel kapalıyken bu bakışı azaltır. Yazın paneller açıksa alçak bir saksı dizisi daha çok çalışır. Ağustosta hangi panelin bütün gün kapandığını yazın; yalnız onun için ölçü almak yeterli olabilir.
+## Yazlık ev açılırken
+Haziran başında panjur kalkınca kışın bütün izleri ortaya çıkar. Camı o gün kaplamaya çalışmayın. Önce tuz, küf ve ahşap tozunu temizleyin. Denizden dönüp ıslak mayoyu pencere önüne asma alışkanlığı varsa askıyı değiştirin. İkinci hafta, evin gerçekten kuruduğunu gördüğünüzde uygulama günü seçin.
+## Kumsal ve mutfak
+Dışarıdan gelen çocuk doğruca sürgülü camı açar. Kum rayda ses çıkarır, sonra köşeye taşınır. Süs bandını onun tuttuğu yere yapmak her gün küçük bir onarım yaratır. Kola yakın alanı boş bırakın. Mahremiyet gereken bölüm daha yukarıdaysa bandı oraya taşıyın; eller, gözler ve bakış aynı hizada değildir.
+! balkon-aynali-surme-cam|Aynalı sürme balkon camı
+# Bartın merkezde ev, büro ve günlük alışveriş
+## Asma ve ahşap evler
+Nehir kıyısına yakın eski evde alt kata nem, üst kata güzel ışık gelir. Alt pencerede bakış vardır, üst pencerede çoğunlukla yoktur. Bütün cepheye aynı ürünü yaymayın. Pencere kasası yumuşaksa marangozdan, yapı korunuyorsa kurumdan cevap alın. Ahşabı güzel gösterenin boya değil, kuru kalması olduğunu unutmayın.
+## Cadde büroları
+Yağmurda insanlar saçağa sığınır ve birkaç dakika camın önünde durur. Yalnız yürüyen değil bekleyen biri de evrakınızı okuyabilir. [Ofis cam filmi](ofis-cam-filmi) masa hizasında düşünülürken bu bekleme noktası denenmelidir. Masayı iki karış içeri almak, yağmurlu günde de güneşli günde de çalışan kolay bir adımdır.
+## Galla pazarı ve küçük dükkânlar
+Köyden gelen ot, yumurta ve çilek ışıkta seçilir. Cama koyu yüzey koymak tazeliği gizler. Kasa ve borç defteri görünmesin isteniyorsa onları tezgâhın arkasına alın. Depo kapısı hâlâ açıkta kalıyorsa mat bölüm konuşulur. Pazarcının elindeki tazeliği, vitrindeki bir desenle anlatmak zorunda değilsiniz.
+## Kutlubey ve öğrenci hayatı
+Karşılıklı odalarda [aynalı cam filmi](aynali-cam-filmi) gündüz düşünülebilir, sınav gecesi ise lamba yüzünden etkisini yitirir. Kirada oturuyorsanız ev sahibine sorun. Yağmurdan sonra çamaşırı odada kurutuyorsanız önce pencerenin kuru saatini bulun. Camda su varken aldığınız ürün, evin en küçük değil en zor eşyasına dönüşür.
+#### Nehir taşkını bilgisi
+Daha önce su gören zemin katta film sormadan önce duvar, priz ve doğramanın kuruluğunu uzmanına kontrol ettirin. Mahremiyet güvenlikten sonra gelir.
+# Kurucaşile, Ulus ve orman yolları
+## Tekne atölyesi
+Ahşap tekne yapılırken talaş, tutkal ve vernik birlikte dolaşır. Ofis camına dokunmadan önce o günün işini öğrenin. Vernik kokusu varsa uygulamayı başka güne bırakın. Gemi omurgasını izleyen pencere açık kalsın; müşteri iş ilerliyor mu, oradan anlar. Teknenin kendi camı ise ev camı gibi kabul edilmemelidir.
+## Ulus yaylalarında ev
+Çam kokusu geldiğinde pencere açık kalır. Kapalı cama yapılan gizlilik, yazın kimsenin kapatmadığı kanatta boşa bekleyebilir. Kışın içeri giren zayıf güneş için üst bölümü koruyun. Yola açılan banyo varsa oraya küçük bir örnek asın. Uzun orman manzarasının kime ait olduğunu düşünmek için acele etmeyin.
+## Köylerde bayram kalabalığı
+Yıl boyunca iki kişi yaşayan eve bayramda on dört kişi gelir. Arka oda bir anda yatak odası olur, avlu çocuklarla dolar. Dört günlük sorunu bir örtüyle geçirin. Bayram dışında da perde kapalı duruyorsa o pencere gerçek adaydır. Kalabalığın kendisi değil, ertesi gün sürmesi karar sebebi olmalıdır.
+# Bartın’da hangi film nerede kullanılır?
+## Bartın aynalı cam filmi uygulaması
+Kutlubey’deki karşılıklı oda, cadde bürosu ve kapalı gündüz balkonu için düşünülebilir. Gri gökyüzünde yansıma azalabilir. Kale içinde parlak görünüş uygun olmayabilir. Yağmur yağarken karşı kaldırımdan, akşam lamba yandıktan sonra kendi sokağınızdan bakın. Bartın’da güneşli öğlen yalnızca hikâyenin bir bölümüdür.
+## Bartın buzlu cam filmi uygulaması
+Pansiyon banyosu, muayenehane, küçük depo ve giriş katı için uygundur. Nemi yönetmeden başlamayın. Camın dışındaki tuzu iç yüzden temizleyemezsiniz; her iki tarafı da ayrı kontrol edin. Mat bölümü kale merdiveninden geçen birinin yüksekliğine göre, yalnız odadaki aynaya göre değil gerçek bakış yönüne göre belirleyin.
+## Bartın güneş kontrol cam filmi uygulaması
+Denize bakan sabit cam, çalışma masası ve batı odası için [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) incelenebilir. Gri günler uzun olduğundan açık örnekten başlayın. Yazlık yalnız ağustosta açılıyorsa koyu cam için günlük kullanım hesabı yapın. Dıştan şemsiye ya da perde, serin aylarda ışığı geri alabilir.
+## Bartın kumlama cam filmi uygulaması
+Pansiyon odası, kale çizgisi, küçük bir balık ya da işletme adı [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Kapıya bütün Amasra’yı sığdırmayın. Kemer ve tek dalga, şehri hatırlatmaya yeter. Işığın arkasında ince kalacak ip ve merdiven çizgilerini kaldırarak ana biçimi büyütün.
+# Evde dört küçük gözlem
+## Salon
+Yağmurun camdan indiğini seyreden kişi koltuğunu pencereye yaklaştırmıştır. Ona bu zevki geri vermeyen koyu bir ürün gerekmez. [Ev cam filmi](ev-cam-filmi) ekranı bozan yan pencere için düşünülsün. Aynı odada bir ışık kaynağı dinlendirir, diğeri yorar. İkisini birlikte kapatmadan önce yalnız yoranı ayırmak en doğru adımdır.
+## Mutfak
+Pum pum çorbası kaynarken cam hemen beyazlar. Yemek boyunca perdeye gerek kalmaz, yemekten sonra cam açıldığında içerisi görünür. Buharın dağıldığı ana kadar bekleyin. Tezgâh altı ışığı azaltıldığında hâlâ bakış varsa mat bölüm düşünün. Çorba tenceresini izleyen kişi, camı ne zaman görmek istediğini en iyi bilir.
+## Yatak odası
+Denize bakan oda geceleri tamamen kararmaz; tekne ve sokak ışığı dolaşır. Bunu kesmek için uzun ve yanlardan taşan perde alın. Gündüz dinlenirken plaj yolundan bakılıyorsa alt kısım ayrı incelenir. Aynı örtüyle hem denizi hem karanlığı istemek çoğu zaman ikisini de tam verememekle sonuçlanır.
+## Banyo
+Küçük fan çalışsa bile hava nereye gidiyor? Boru çatı arasına açılıyorsa su evin başka yerine taşınır. Temiz camdan önce boruyu izleyin. Kuruyan pencerede [mahremiyet cam filmi](mahremiyet-cam-filmi) yazısındaki seçenekleri düşünün. Gerçekten komşu mu var, yoksa karşı duvar mı? Bir adım dışarı çıkmak buna hemen cevap verir.
+# Yağmurlu şehirde montaj ve uygulama
+## Pansiyonda
+Boş odaları üçlü gruplara ayırın. İlkinde uygulama, ikincisinde temizlik, üçüncüsünde kontrol yapılsın. Misafirin yeni camı denemesi için ilk gün oda vermeyin. Dar sokakta merdivenin önünü kapatıp kapatmadığınızı düşünün. Ahşap basamakta ıslak ayakkabı, camdaki kaymış çizgiden çok daha büyük sorun çıkarabilir.
+- Damlanın kuruduğu üç saat yazıldı
+- Deniz ve nehir parlaması ayrıldı
+- Korunan evin izni soruldu
+- Balkon paneli açık ve kapalı görüldü
+- Uygulama sonrası oda boş kalacak
+## Yazlık evde
+Evde olduğunuz günü birden çok kez onaylayın. Kar temizlenmiş olsa da merdivenin üstü yosunlu olabilir. Su, elektrik ve kuru çalışma alanını hazırlayın. Ekip gelmeden plaja inmeyin. Uygulamadan sonra bir gece daha kalmak, yağmurun köşeye gelip gelmediğini yalnız fotoğraftan tahmin etmekten iyidir.
+# Bartın için hayal edilmiş üç karar
+Gerçek bir pansiyon ya da müşteri anlatılmıyor. Sahneler, seçenekleri daha kolay karşılaştırmak için kuruldu.
+## Son damla
+Misafir banyo camı görünür diye şikâyet ediyor. İşletmeci mat ürün hazırlıyor. Çalışan, camın sabah ona kadar ıslak kaldığını gösteriyor. Fan borusu açılınca damla sekizde kuruyor. Ancak o zaman küçük bölüm uygulanıyor. Oda yeniden açıldığında konuk ne fanı ne filmi konuşuyor, yalnız rahat ettiğini söylüyor.
+## Balkondaki altı sardunya
+İnkumu’nda aile masayı gizlemek istiyor. Paneller bütün yaz açık. Çocuk altı saksıyı yan yana dizince geçen kişi yalnız çiçekleri görüyor. Eylülde paneller kapanıyor ve bu kez aynalı örneği deniyorlar. Aynı masa için iki mevsimde iki farklı çözüm oluşuyor, kimse yazı kapalı camın arkasında geçirmiyor.
+## Ahşap teknedeki misafir
+Atölye sahibi ofis camını boydan boya kapatmayı düşünüyor. Kızı, misafirin teknenin iskeletini görünce sohbete başladığını fark ediyor. Kişisel hesaplar kapalı dolaba geçiyor. Yalnız yazıcı köşesi örtülüyor. Tekne camın ardında büyümeye devam ettikçe ofis, içeride oturan kişiden önce kendi işini anlatıyor.
+# Damla, tuz ve ahşabın bakım sırası
+Denizden dönen dış camı önce suyla indirin. Ahşap çerçevede akıttığınız suyu hemen alın. Nehir boyundaki kumu kuru süpürgeyle toplayın, ıslak bezle üstünü kazımayın. Filmli iç yüzey için ayrı bir kuru bez tutun. Bezin kokusu değiştiyse uzun süre kapalı kapta kalmış olabilir, yenisini kullanın.
+Her mevsimde bir gün damla defterini yeniden açın. Kuruma saati gecikmeye başladıysa camı örtmeyin, havayı ve kasayı kontrol edin. Küçük kabarcık da yağmur izi gibi uzaktan fark edilmez. Masanın yan tarafından güneşe doğru bakın; böylece su, toz ve kalkan kenarı birbirinden daha kolay ayrılır.
+# Bartın siparişinde ölçü, fiyat ve kargo
+## Ölçü
+Oda, balkon ve sokak yönünü ayrı ayrı yazın. Sürme camda iki kanadı üst üste değil, açık konumda ölçün. [Metraj hesaplama](#metraj) ile toplam miktarı görebilirsiniz. Yazlıkta kışın kimse yoksa ezberden sayı vermeyin. Anahtarı olan komşu metreyi camın önünde tutarken bir fotoğraf çekip gönderebilir.
+## Fiyat
+Film bedeli tablodadır; kargoyu alıcı karşılar, montaj ayrıca konuşulur. Bir pansiyonun on odası varsa onuna da aynı malzemeyi almak zorunda değilsiniz. Hangisi sokağa yakınsa ondan başlayın. Diğer dokuzunun fotoğrafı durur. İlk odanın kışı geçirdiğini görmek, sonraki kararı daha sağlam hale getirir.
+## Gönderim
+Amasra’nın dar sokağında kurye kutuyla dönemeyebilir; liman yakınında teslim alacağınız yeri belirtin. Yağmurda paketi açık kapı önüne bıraktırmayın. Yazlığa gelmeden önce kargo şubesinin saatini sorun. Kutuyu tuzlu balkonda değil kuru iç odada açın, ürün adını ve iki ucunu birlikte kontrol edin.
+! gece-isikli-ev-penceresi|Gece ışıklı ev penceresi
+# Bartın’da okul, çalışma ve ortak yaşam
+## Yağmurda açık kalan etkinlik
+Meydandaki açık etkinlik yağmurla içeri taşınınca küçük salonun camında kalabalık birikir. Bir süre sonra iç yüz buğulanır ve kimse dışarıyı göremez. Böyle bir akşamda “film mi koysak” demeden kapıyı ve fanı açın. Etkinlik dağıldıktan sonra cam berraksa aradığınız ihtiyaç gizlilik değil, anlık hava akışıdır.
+## Öğretmen ve veli odası
+Kapının camından içerideki çocuğun yüzü görünmemeli, ama odanın dolu olduğu anlaşılmalıdır. Mat bölüm çocukla oturulan masaya göre, yazı ise ayakta bekleyen veliye göre yerleştirilir. Okulun rengiyle uyum hoş görünür, fakat kapıya ilk bakan kişinin nereye gideceğini bilmesi her zaman daha büyük ihtiyaçtır.
+## Ortak merdiven
+Sahilde kumlu, merkezde yağmurlu ayakkabı aynı merdivende iz bırakır. Giriş camındaki mat çizgi, kaygan yeri saklamamalıdır. Çocukların tuttuğu noktaya keskin kenar koymayın. Komşular her yıl aynı köşeyi temizliyorsa önce paspası büyütün; küçük kumaş, camı boydan boya kapatan bir bant kadar fark yaratabilir.
+# Bartın’da kararınızı yağmurdan sonra sınayın
+## Üç ışık kartı
+“Yağmur”, “güneş” ve “lamba” yazılı üç kart hazırlayın. Her birini gerçekten o ışık varken örneğin önüne koyun. İkisinde iyi, birinde kötü görünüyorsa bunu gizlemeyin. Belki o üçüncü saat sizin için en önemli andır. Kartların tarihini yazın; hafta sonra hangisini ne zaman çektiğiniz unutulmasın.
+## Dışarıda bekleyen komşu
+Komşunuz kısa bir süre camın önünde beklesin. Bakmaya çalışmadan gözü nereye gidiyor? Ekrana mı, yatağa mı, çiçeğe mi? İlk gördüğü şey sorunsa onu uzaklaştırın. Her şeyi fark etmesi için camın önünde beş dakika arama yapması gerekiyorsa siz belki içeride daha rahat oturabilirsiniz.
+## Pencerenin sevdiği şey
+Son bir soru sorun: “Bu camdan hiçbir şey eksilmesin isteseydim neyi bırakırdım?” Deniz, damla, sokak ya da gökyüzü cevap olabilir. Ürün onu azaltıyorsa başka alan seçin. Çünkü iyi uygulama, rahatsızlığı kapatırken pencerenin size verdiği en güzel şeyi de yanına alıp götürmemelidir.
+#### Kartların yeri
+Kartları çöpe atmayın. Uygulama bittiğinde aynı üç ışıkta bir kez daha bakın; öncesiyle sonrası arasında gerçekten değişen şey yalnız ürünün rengi olmamalı.
+# Bartın için iki yararlı okuma
+Gece balkonda ya da öğrenci evinde görünmek istemiyorsanız [aynalı cam filmi gece gösterir mi](aynali-cam-filmi-gece-gosterir-mi) yazısını önce okuyun. Yazlıkta koltuğun neden bir yanının solduğunu merak ediyorsanız [eşyalar neden solar](esyalar-neden-solar) yazısı, cam dışında yapılabilecek önlemleri de anlatır.
+Okuduktan sonra damla defterine dönün. Cam iki yağmurdan sonra da aynı saatte kuruyor ve rahatsızlık üç farklı günde sürüyorsa hazırsınız demektir. Kuruma saati değişiyorsa biraz daha bekleyin. Bartın’da iyi zaman çoğu zaman güneşin çıktığı ilk saat değil, suyun gerçekten çekildiği ikinci sabahtır.
+# Bartın’da damlanın kuruduğu saati bize yazın
+Bu saati fotoğraf, ölçü ve pencerenin baktığı yerle birlikte gönderin. Yalnız film mi, montaj da mı istediğinizi belirtin. Başka kıyı ya da şehirdeki eviniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasından diğer illerin yazılarına geçin.

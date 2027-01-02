@@ -1,0 +1,142 @@
+@Çorum|corum|Karadeniz|cam-cepheli-dukkan
+T Çorum Cam Filmi | İş Yeri, Fabrika Ofisi, Aynalı, Buzlu ve Ev Filmi
+D Çorum cam filmi: iş yeri, fabrika ofisi, aynalı, buzlu ve ev film. Merkez, Sungurlu, Osmancık, Alaca için montaj ve kargo.
+H iş yeri, fabrika ofisi, aynalı, buzlu ve ev filmi uygulaması
+L Merkezde leblebi dükkânı, sanayide makine ofisi, Osmancık’ta Kızılırmak manzaralı ev. Camınızı yazın; filmi Çorum’a gönderelim ya da montajını yapalım.
+N Leblebi, makine sanayisi ve Hitit mirası|İş yeri, ofis
+K Sinop,Samsun,Amasya,Yozgat,Kırıkkale,Çankırı,Kastamonu
+C Saat Kulesi yakınında dükkân|Depo gizlenir, leblebi tezgâhı açık kalır.|isyeri
+C Sanayide proje ofisi|Makine çizimi koridordan okunmaz.|ofis
+C Osmancık’ta ırmak evi|İkindi ışığı oturma köşesinden çekilir.|gunes-kontrol
+C Merkezde giriş katı|Yürüyen kişi gündüz salonu zor seçer.|aynali
+? Çorum’un hangi ilçelerine gönderim yapılıyor?|Merkez, Sungurlu, Osmancık, İskilip, Alaca, Bayat, Mecitözü, Kargı, Ortaköy, Uğurludağ, Dodurga, Oğuzlar, Laçin ve Boğazkale için bilgi gönderebilirsiniz.
+? Çorum’da montaj hizmeti var mı?|Evet, Çorum’da montaj hizmetimiz var. Dükkânın kapanış saatini, fabrikanın giriş koşullarını veya evin kat bilgisini ölçüyle birlikte yazın.
+? Leblebi kavrulan dükkânda film uygulanır mı?|Isı, yağ ve duman kaynağına uzak, temiz camda değerlendirilebilir. Kavurma makinesinin yanındaki sıcaklık ölçülmeden ürün seçilmemelidir.
+? Makine çizimlerini saklamak için cam filmi yeterli mi?|Tek başına yeterli sayılmamalıdır. Çizimi kaldırma, ekran kilidi, kapı düzeni ve görüş açısı birlikte ele alınmalıdır.
+? Giriş katında gece de görünmeyi önler mi?|Aynalı film gece içeride ışık yanarken bunu garanti etmez. Kalın perde ve lambanın yerini değiştirmek gerekir.
+? Aynı gün ev ve dükkân için uygulama planlanır mı?|Alan büyüklüğü, hazırlık ve mesafeye bağlıdır. İki adresi, ölçüleri ve kullanılabilir saatleri ayrı ayrı yazın.
+# Çorum’da camın önünde koku, arkasında makine vardır
+Çorum’da bir dükkânın önünden geçerken önce kokuyu duyar, sonra camdaki sıcak leblebiyi görürsünüz. Birkaç kilometre ötede başka bir camın ardında un değirmeni parçaları çizilir. Birinin işi göstermek, diğerinin işi korumaktır. Aynı şehirde iki pencereye aynı ürünü önermek bu farkı hiç anlamamış olmak demektir.
+Evde de benzer bir ikilik yaşanır. Salonun ön penceresi komşuya selam verir, arka pencere bahçedeki dağınıklığı gösterir. Hepsini kapatmak düzenli görünse de selamı ortadan kaldırır. İyi bir cam kararı, gösterilecek olanla korunacak olanı ayırır. Burada verdiğimiz her örnek bu basit ayrımın etrafında ilerliyor.
+Çorum’un ilçeleri ise kararı yeniden karıştırır. Sungurlu’dan geçen uzun yol, Osmancık’ın ırmağı, İskilip’in yamacı ve Boğazkale’nin açık ören yeri başka ışıklar taşır. Merkezdeki kuzeninizin memnun kaldığı film sizde işe yaramayabilir. Önce aynı pencereye sahip olup olmadığınızı sorun; çoğu zaman yalnız şehir adınız aynıdır.
+## Göster ve koru çizelgesi
+Sayfayı ikiye bölün. Soluna müşterinin, misafirin ya da çocuğun görmesi gerekenleri yazın. Sağına yalnız sizin bilmeniz gerekenleri koyun. Aynı nesne iki tarafta yer alıyorsa kararınız henüz hazır değildir. Leblebi solda, müşteri defteri sağdadır; ikisi yan yana duruyorsa cam değil, önce tezgâh değişmelidir.
+! cam-cepheli-dukkan|Cam cepheli dükkân
+## Rüzgârın bıraktığı iz
+Açık tarladan gelen toz, caddedeki araç isiyle birleşince camda gri bir kat oluşur. Dükkân sahibi görüntü kötü diye yeni film isterken sorun iki kova suyla bitebilir. Dış yüzü temizledikten sonra aynı saatte fotoğraf çekin. Temiz halini görmeden örtülen cam, size aslında ne kadar müşteri kaybettirdiğini hiç söylemez.
+## Aynı saatte üç ışık
+Öğlen caddede güneş, mağazada sıcak ampul, depoda beyaz floresan birlikte yanabilir. Filmin rengi her ışıkta değişir. Örneği kapının önünde değil takılacağı yerde tutun. Kasadaki yüzün, leblebinin ve duvar yazısının rengi aynı karede doğal görünüyorsa deneme iyi başlamış demektir; bir de akşam bakın.
+# Leblebi, kuruyemiş ve cadde mağazaları
+## Kavurma ocağının görünmesi
+Dönen sıcak tambur, kapıda satılan kartondan daha iyi reklamdır. Onu buzlu yüzeyin arkasına koymayın. Arkadaki ham çuval, kutu ve temizlik kovası görünmesin isteniyorsa [iş yeri cam filmi](isyeri-cam-filmi) depo ayrımında düşünülür. Ocak ile film arasında güvenli mesafe ve üreticinin sıcaklık sınırı muhakkak incelenmelidir.
+## Gazi Caddesi’nde vitrin
+Saat Kulesi’ne doğru yürüyen kalabalık vitrine yandan yaklaşır. Cama tam karşıdan tasarlanan kampanya yazısı bu yürüyüşte okunmayabilir. Yazıyı indirip iki ürünü kenara yaklaştırın. Yansıma sürüyorsa raf lambasını çevirin. Camın yönünü değiştiremezsiniz ama müşterinin ilk gördüğü ürünün yönünü beş dakikada düzeltebilirsiniz.
+## Hediyelik paket hazırlama bölümü
+Müşterinin ismi yazılan kutular, adresler ve ödeme belgeleri tezgâhın arkasında durur. Yeni bir bölme yapmadan önce evrakı renkli kapaklı kutuya alın. Yine gizlenmesi gereken bir hizaya ihtiyaç varsa kısa bir mat yüzey düşünün. Paketin güzel bağlandığını gören misafir, markanıza güvendiğini bir kez daha hissedebilir.
+#### Kavurma makinesinin sesi
+Camdaki film sesi kesmez. Gürültü rahatsız ediyorsa makine ayağı, kapı ve fan bakımına bakın; görüntü çözümü ile ses çözümünü aynı teklif satırına yazmayın.
+# Makine, tuğla ve gıda sanayisinde ofisler
+## Değirmen ve makine çizimi
+Camlı proje odasına giren ziyaretçi, duvardaki ölçüyü konuşma bitmeden okuyabilir. [Ofis cam filmi](ofis-cam-filmi) koridor yönünü azaltabilir, fakat toplantı kapısı açıldığında perde kalkmış olur. Yeni çizimi kapaklı panoya alın. Ekranda açık kalan dosya için bekleme süresini kısaltın ve masayı koridordan başka yöne çevirin.
+## Yumurta ve yem işletmesi
+Tavuk çiftliği bürosunda toz ince, koku kalıcı, trafik erken başlar. Görevli dışarıdaki aracı görmelidir. Bütün camı kapatmak yerine giriş kartlarının bulunduğu masayı değiştirin. Uygulama düşünülüyorsa biyogüvenlik ve çizme değişim kurallarını önceden sorun. Ölçü için bile girilen alan, işletmenin sıradan koridoru sayılmamalıdır.
+## Tuğla fabrikası
+Sıcak fırının çevresindeki parlak hava bazen uzaktaki camdan güneş gibi görünür. Camın altındaki sıcaklığı farklı saatlerde ölçün. Kaynak fırınsa [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) doğru beklenti yaratmaz. Kaynak batıdan gelen gerçek güneşse açık örneği, makineler dururken ve çalışırken ayrı ayrı deneyebilirsiniz.
+! mat-camli-gorusme-odasi|Mat camlı görüşme odası
+## Satış ofisi ve müşteri görüşmesi
+Yeni makine almaya gelen kişi, fiyatı başka alıcının yanında konuşmak istemeyebilir. Görüşme odasının kapısında alçak ve yatay bir mat bölüm işe yarayabilir. Oda uygun mu, dolu mu, dışarıdan anlaşılmalıdır. Fiyat listesinin ekrandaki büyük puntosu sürdükçe yalnız cama güvenmek yine eksik bir çözüm olarak kalır.
+# Çorum merkezde ev ve apartman hayatı
+## Bahçelievler ve giriş katları
+Kaldırıma yakın salon için [aynalı cam filmi](aynali-cam-filmi) gündüz ışığında incelenebilir. Akşam perdeyi kapatmadan önce komşudan karşı kaldırımda durmasını isteyin. Siz rahat otururken o nereyi görüyor? Görünen televizyonsa onu çevirin. Görünen yüzünüzse perde uzunluğunu düzeltin, ürün kararını bir sonraki gün verin.
+## Yeni sitelerde karşı balkon
+Aynı gün boşalan, aynı gün dolan balkonlar göz göze gelir. Tamamen kapatılan panellerin arkasında oturmak çoğu ailenin hayali değildir. Yan kısımda mat bir bölüm sohbeti ayırabilir. Ön camda ise manzara ve ışık kalır. Yönetim kuralını kontrol edip yalnız bir paneli görünür bir saatte denemek adildir.
+## Çepni ve eski mahallelerde pencere
+Perdenin arasından bakan büyükanne, sokaktaki çocuğun okuldan döndüğünü görür. Ona daha koyu bir cam değil, daha rahat bir sandalye gerekebilir. Yatak odasının arka penceresinde yabancı bakış varsa küçük bir bölüm konuşulabilir. Sokakla kurulan bağ kaybolmadan mahremiyet sağlamak, tam kapatmaktan daha çok düşünce ister.
+## Muayenehane bekleme alanı
+Hastanın adı açık duran kâğıtta, tansiyonu da ekranda görünüyorsa kapı camı tek suçlu değildir. Kâğıdı dosyaya koyun, ekranı çevirin. Bundan sonra içeride oturan yüz hâlâ seçiliyorsa [buzlu cam filmi](buzlu-cam-filmi) değerlendirilir. Çocuğun boyunda açık bırakılan alt boşluk, kapının arkasında kimin beklediğini de gösterebilir.
+# Osmancık, Kargı ve Kızılırmak kıyısı
+## Çeltik kokusu ve yaz ışığı
+Osmancık’ta çeltik sulandığında akşam güneşi tarlada ikinci bir gökyüzü kurar. Camdaki parlama birkaç hafta sonra su çekilince azalabilir. Yağmurdan sonra da sürüyorsa nedenini yeniden arayın. Irmağa bakan evi sırf mayıs ışığına göre koyulaştırmayın; ekimde tarla kahverengiye, pencere sakin bir tabloya dönüşebilir.
+## Kargı yaylası
+Yazlık evin penceresi kapalıyken kimse, açıldığında yayla havası vardır. Camı akşam kapatan aile yakındaki kamp ateşinden görünüyorsa kalın perde daha uygundur. Gündüz kamp yolu çok yakınsa [buzlu cam filmi](buzlu-cam-filmi) yalnız banyo için düşünülebilir. Yayla manzarasını kapatmadan bir hafta sonu konuk davet edip görüşünü sorun.
+## Dodurga ve Oğuzlar
+Cevizin ağartıldığı, kömür aracının geçtiği yollarda toz başka renkte olabilir. Camdaki lekeyi örtmek yerine kaynağını bulun. Kalın toz yola bakan alt camda, ince toz çalışılan atölyede birikir. Kuruyan cevizlerin bulunduğu masaya doğrudan güneş vuruyorsa önce sergiyi taşımanın işe yarayıp yaramadığını deneyin.
+#### Irmakta puslu sabah
+Sisli bir günün güzelliği bir filmin başarısı değildir. Hava açınca aynı kareyi tekrar çekin; kararınızı gerçekten gören gözle verin.
+# Sungurlu, Alaca ve Boğazkale
+## Yol üstü lokantaları
+Uzaktan gelen sürücü mutfağı, çayı ve boş masayı görünce durur. Parlak cephe onu çekebilir ama yakından içerisi görünmüyorsa kararsız kalır. Et hazırlığı ayrı bölmede tutulabilir. Müşteriye hangi kapıdan girileceğini gösteren yazı ise gece bile okunmalıdır. Camın kapladığı yer, yol işaretinin yerini almamalıdır.
+## Alaca ovası
+Açık tarla, tahıl kamyonu ve alçak büro aynı pencereye sığar. Görevli aracın plakasını okuyorsa o kısım açık kalmalıdır. Öğleden sonra ekrana düşen yansımayı masa çevirmeden önce bir kartonla kesin. Karton işe yararsa yukarıdan sarkan dar bir gölgelik de film kadar incelemeye değer bir seçenek olur.
+## Boğazkale ve Ortaköy
+Antik alanların yakınındaki küçük konukevi için geniş gökyüzü değerlidir. Odadan geçen turist çekiniyorsa önce yatakla cam arasındaki mesafeyi açın. Banyoda sade bir mat bölüm düşünülebilir. Dışarıda parlak bir çizgi oluşturmadan önce yerel koruma koşulunu öğrenin. Hitit güneşini bütün odalara çizmek de fazla gelebilir.
+## İskilip yamaçları
+Dolma kazanı pişerken mutfak kalabalıktır, buhar camı kaplar. Buğulu cam o gün mahremiyet sağlar sanılabilir. Ertesi sabah temizlenince asıl durum ortaya çıkar. Yokuşun üst tarafından bakış geliyorsa mat bölümün yeri ortadan değil, yukarıdan başlayabilir. Denemeyi yokuşun gerçekten kullanılan yönünden yapmak gerekir.
+# Çorum’da cam filmi türlerini ayırmak
+## Çorum aynalı cam filmi uygulaması
+Giriş katı, büro ve caddeye bakan oda için gündüz uygundur. Makinelerin güçlü ışığı akşam içeride yanıyorsa etki ters dönebilir. Saat Kulesi yönüne bakan bir dükkânda parlayan yüzey, içerideki ürünü görmeyi azaltabilir. Müşteriyi çağıracak camla saklanacak camı gerçekten ayırmadan bu türe karar vermeyin.
+## Çorum buzlu cam filmi uygulaması
+Görüşme odası, muayenehane, banyo, depo ve konukevi bölmesi değerlendirilebilir. Fabrikada yağın sıçradığı kapıda önce temizlik usulünü sorun. Mat kısımda gölgeler kalabilir. Gece ışıkla bir kez daha görün. Kapının üstünde acil yön işareti, altında kedi geçişi ya da çocuk görünürlüğü varsa düzeni ona göre ayarlayın.
+## Çorum güneş kontrol cam filmi uygulaması
+Osmancık’taki açık pencere, Alaca’daki kantar ofisi ve merkezdeki batı salonu için incelenebilir. Tarladan, tambur lambasından ya da fırından gelen ışığı güneşle karıştırmayın. Çift camın kaplamasını öğrenin. Kışın mutfakta elma soyarken daha çok lamba yakıyorsanız seçilen ton fazla koyu olabilir; açık örneğe geri dönün.
+## Çorum kumlama cam filmi uygulaması
+Firma adı, küçük bir leblebi, sade bir dişli ya da Hitit çizgisi [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Üçünü aynı kapıya koymak kalabalık yapar. Makineci dişliyi, dükkâncı leblebiyi seçsin. Yazı, resmin yanından değil resim çıkarıldığında da anlaşılacak kadar net olsun.
+# Evde oda oda karar
+## Salon
+Ailenin aynı anda sessizleştiği koltuğu bulun. Güneş mi, televizyondaki ışık mı, sokaktan geçen adım mı konuşmayı bölüyor? [Ev cam filmi](ev-cam-filmi) yalnız camdan gelen sorunu hedeflemelidir. Ses ya da dağınık eşya çözülmeden takılan film, salonun havasını değiştirmez; yalnızca asıl rahatsızlığı biraz daha zor görünür hale getirir.
+## Mutfak
+İskilip dolması gibi uzun pişen yemekte kapılar açılıp kapanır, buhar yer bulur. Akşam temizlenen camı ertesi sabah kontrol edin. Mahremiyet ihtiyacı yemek yaparken mi, çay içerken mi var? Kâğıt örnek iki durumda da rahatsa kalıcı ürüne yaklaşabilirsiniz. Ocağın üstüne yakın yeri ise malzeme sınırı belli olmadan seçmeyin.
+## Yatak odası
+Fabrikadan gece dönen kişiyle okula giden çocuk aynı odanın farklı saatlerini kullanabilir. Birine karanlık, öbürüne aydınlık gerekir. Sabit koyu camı değil, kolay değişen perdeyi düşünün. Gündüz sokaktan bakılıyorsa yalnız alt kısımda ek gizlilik sorulabilir. Aynı oda iki kişiye tek bir çözüm dayatmak zorunda değildir.
+## Banyo
+Küçük boşluğa bakan pencere gerçekten karşı eve mi açılıyor, yoksa yalnız duvara mı? Önce dışarıdan bakın. Duvara bakan camda gizlilik almak gerekmez. Açık bir pencere görünüyorsa mat bölüm için gövde hizasını belirleyin. Hava alan üst kanadı engellemeden çalışmak, nem ve rahatlık arasında doğru dengeyi kurar.
+# Dükkânda, fabrikada ve evde montaj günü
+## Dükkânda kapanış sonrası
+Kavurma makinesini kapatın, kabuğu ve kömürü toplayın. Sıcak kazan soğumadan yanına merdiven koymayın. Gece ışığıyla çalışırken camın tam yerini gündüzden işaretlemek iyi olur. Açılış sabahı ürünleri yeniden dizerken kartonu yeni yüzeye dayamayın. İlk alışverişi yapan müşteri bile kapı koluna nasıl ulaştığını gösterir.
+- Gösterilecek ve korunacak şeyler ayrıldı
+- Kavurma ısısı güvenli mesafede
+- Çizimler kapatıldı, proje odası boşaldı
+- Gerçek bakış yönü fotoğraflandı
+- Uygulama sonrası sabah denetimi ayarlandı
+## Fabrikada ve evde
+Fabrikada koruyucu ayakkabı, giriş izni ve makine duruş saatini öğrenin. Evde perdeyi çıkarın, odada bir kişi kalsın. İki yer aynı gün planlanacaksa aradaki mesafeyi ve hazırlığı yazın. Montaj bitince fabrikada koridordan, evde sokaktan bakın. Aynı yöntemi kullanan iki kişi farklı sonuç görüyorsa not ekleyin.
+# Çorum’dan kurmaca üç karar
+Kişiler ve iş yerleri hayalîdir; okurken kendi kararınızla karşılaştırmanız için düşünüldü.
+## Leblebicinin görünmeyen tezgâhı
+Dükkân sahibi depodaki çuvallar yüzünden bütün vitrini örtmek ister. Müşteri, kaynayan tezgâhı görmeyince kapalı sanır. Çuvallar arkaya taşınıp yalnız depo kapısı mat yapılır. Tezgâhın önündeki lamba sıcak renge çevrilir. Kokudan önce bile dükkânın açık olduğu anlaşılır ve vitrin yeniden sohbet başlatır.
+## Kapıdaki makine çizimi
+Mühendis koridordaki misafire çizimin göründüğünü fark eder. Bütün cama film istemeden önce çizimi ters çevirir. Yine masadaki ölçüler okunur. Kapalı pano ve iki karış mat şerit birlikte kullanılır. Misafir odanın boş olduğunu görür, yeni projeyi göremez. Gizlilik de ilk kez çalışanın işini zorlaştırmadan kurulur.
+## Irmak evinde üçüncü örnek
+Osmancık’taki aile sabah açık, öğlen koyu, akşam orta tonu beğenir. Üçü de başka saatte doğru görünür. Masayı bir pencere ilerletip kâğıt örneği tekrar tutarlar. Açık tonda çocuk defterini okuyabilir, yan koltukta ışık göz almaz. Üç ürün almak yerine tek örnek bütün günün ortak cevabı olur.
+# Yağ, toz ve buğdaydan sonra bakım
+Kavurma yağı cama incecik yapışır; kuru bez onu yayar. Uygun temizlik maddesini küçük bir yerde deneyin. Unun ve yem tozunun bulunduğu alanda basınçlı hava kullanıp tozu filmin kenarına itmeyin. Suyla ıslatmak uygun değilse işletmenin temizlik yöntemini öğrenin. Hızlı temizlik bazen kenarın asıl düşmanıdır.
+Aynalı ya da mat yüzde tek bir çizgi sürekli yeniden çıkıyorsa temizliği değil, oradan geçen eşyayı izleyin. Büyük leblebi çuvalı, sandalye ya da açılan kapı kenara değiyor olabilir. Yolu bir karış genişletmek, aynı hafta yapılan üç silmeden daha kalıcıdır. Bir ay sonra tekrar kontrol edin.
+# Çorum siparişi için metraj, fiyat ve kargo
+## Ölçü
+Göster-koru çizelgesindeki her cama en ve boy ekleyin. [Metraj hesaplama](#metraj) yaklaşık alanı çıkarır. Depodaki büyük camla banyodaki küçük camı aynı ürün diye yazmayın. Kapının açılma yönünü belirtin. Fabrikada birden çok bölme varsa fotoğraf üzerinde harf kullanmak, sayıları sonradan eşleştirmekten daha güvenilirdir.
+## Fiyat
+Tablodaki ücret filmi, ayrı bilgi montajı gösterir; kargoyu alıcı öder. Üretim ofisi için kullanılan filmin güvenlik, yanmazlık ya da başka bir özelliği de isteniyorsa önceden açıkça yazın. Sadece “çizim görünmesin” dediğinizde, o özelliklerin otomatik geldiğini varsaymayın. Her isteğin karşısında aynı ürün bulunmayabilir.
+## Gönderim
+Leblebi ve un torbalarının arasına uzun rulo sıkıştırmayın. Nemli üretim bölümü yerine temiz deponun düz köşesini ayırın. Sungurlu’da yol üstü iş yeriniz varsa kamyon teslimat saatini, Kargı yaylasındaysanız açık olan adresi yazın. Teslim aldıktan sonra kutuyu bir de ürün etiketiyle kontrol edin.
+! gunes-alan-salon|Güneş alan salon
+# Çorum’da okul, müze ve ortak kullanım
+## Müze mağazası ve ziyaretçi alanı
+Çömlek, tablet ve yazı örneği küçük vitrinde yan yana durduğunda camın parıltısı önemlidir. Fakat koruma kararını mağaza görevlisi tek başına vermemelidir. Uzman, ışığın ne kadar geldiğini ve malzemenin buna nasıl tepki verdiğini değerlendirir. Ziyaretçi bilet ekranını okuyamıyorsa bu ayrı sorun için masanın yönü değiştirilebilir.
+## Okul atölyesi
+Çocukların yaptığı dişli maket camdan görünürse koridor canlanır. Aynı atölyede keskin alet varsa öğretmenin içeriyi bir bakışta kontrol etmesi de gerekir. Mat bölüm maketi değil, kişisel notları koruyacak yere gelsin. Küçük öğrencilerin boyunu hesaba katmadan açık bırakılan çizgi yetişkinler için doğru, çocuklar için yanlış olabilir.
+## Apartman girişi
+Kışın ayakkabılık, yazın bisiklet, hafta sonu misafir kalabalığı olur. Kapı camı bir ayda dört farklı hayat görür. Bina numarasını, zil düğmelerini ve çıkış kolunu her durumda açık tutun. “Gizlilik” için yapılan desen, yangın günü dışarı çıkan yaşlı bir komşunun kararsız kalmasına neden olmamalıdır.
+# Çorum’da karar vermeden iki vardiya gözlemi
+## Dükkânın öğlen vardiyası
+Öğle arası kalabalıkta müşteriler yan yana sıraya girer. Depoyu görürken tezgâha bakmaya çalışan kişinin başını nasıl çevirdiğini izleyin. Açmak istediğiniz görüşle kapatmak istediğiniz görüşün çizgisi orada belirir. Masanızı değil müşterinin adımını takip edin. Bir adım geri çekilince yazı okunuyorsa sorun daha kolay çözülebilir.
+## Dükkânın akşam vardiyası
+Hava karardığında makinenin içindeki ışık dışarıdan daha güçlü olur. Gündüz kapattığınızı sandığınız köşe yeniden görünür. Kasiyerden dışarı çıkıp kendi defterini aramasını isteyin. Adresi okuyabiliyorsa kâğıdı yerinden kaldırın. Her vardiyanın eksiği farklıysa aynı filmi iki kez koyulaştırmak yerine iki ayrı önlem alın.
+## Evin iki nöbeti
+Anne sabah ders çalışırken, babası akşam aynı masada yemek yer. Birinin önündeki ışık ötekinin sırtına düşer. Masayı ortada tutmak ikisini de eşit rahatsız edebilir. Sabah ve akşam sandalyesini değiştirin. Aynı pencere bu kez ikisine de hizmet ediyorsa ölçü yerine ertesi hafta yalnızca yeni düzeni deneyin.
+#### Çizelgeyi kapatmadan
+Sağ sütunda yazılı ama camdan hiçbir zaman görünmeyen bir eşya varsa onu çıkarın. Sol sütunda bulunup müşterinin hiç bakmadığı şeyi de ilk fırsatta başka yere taşıyın.
+# Çorum için okunacak iki yazı
+Vitrinin ne kadar açık kalacağını düşünüyorsanız [dükkân cam kaplama](dukkan-cam-kaplama) yazısı, müşteriye açık ve çalışana özel bölümleri ayırmanıza yardımcı olur. Akşam salonunuzda görünmekten çekiniyorsanız [mahremiyet cam filmi](mahremiyet-cam-filmi) yazısındaki gece bölümünü de karar vermeden önce inceleyin.
+Son olarak dükkândaki en yeni müşteriye bir soru sorun: “İçeri girmeden önce neyi gördünüz?” Cevap leblebiyse camınız görevini yapıyordur. “Çuvalları” derse depoyu düzeltin. “Hiçbir şey” derse önce lambayı, sonra camı düşünün. En yalın cevabı veren kişi, çoğu zaman kapıdan ilk kez bakan kişidir.
+# Çorum’da neyi göstermek, neyi korumak istiyorsunuz?
+Bu iki cümleyi fotoğraf ve ölçüyle birlikte yollayın. Film ya da montajlı uygulama isteyebilirsiniz. Başka bir ilde mağazanız varsa [kargo ile gönderim](kargo-ile-gonderim) sayfasından onun iline geçin; her dükkânın göstereceği şey aynı olmak zorunda değildir.
