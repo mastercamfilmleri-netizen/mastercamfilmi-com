@@ -1,0 +1,122 @@
+@Mardin|mardin|Güneydoğu Anadolu|gunesli-bina-pencereleri
+T Mardin Cam Filmi | Taş Ev, Otel, Güneş Kontrol, Buzlu ve Aynalı Filmi
+D Mardin cam filmi: taş ev, otel, güneş kontrol, buzlu ve aynalı film. Artuklu, Kızıltepe, Midyat, Nusaybin için montaj ve kargo.
+H taş ev, otel, güneş kontrol, buzlu ve aynalı film uygulaması
+L Midyat’ta butik otel, Kızıltepe’de mağaza, Yenişehir’de güneşli daire. Camınızı yazın; filmi Mardin’e gönderelim ya da montajını yapalım.
+N Taş konaklar ve ova güneşi|Güneş kontrol, buzlu
+K Diyarbakır,Şanlıurfa,Batman,Siirt,Şırnak
+C Midyat’ta butik otel|Cam banyo kapanır, taş kemer görünür.|buzlu
+C Yenişehir’de güney daire|Salon öğleden sonra da oturulur kalır.|gunes-kontrol
+C Kızıltepe’de tarım bürosu|Bekleyen çiftçi hesap ekranını görmez.|ofis
+C Nusaybin’de cadde katı|Gündüz karşı kaldırım içeriyi zor seçer.|aynali
+? Mardin’in hangi ilçelerine gönderim yapıyorsunuz?|Artuklu, Kızıltepe, Midyat, Nusaybin, Derik, Mazıdağı, Ömerli, Savur, Dargeçit ve Yeşilli için ölçünüzü yazabilirsiniz.
+? Mardin’de cam filmi montajı var mı?|Evet, Mardin’de montaj hizmetimiz var. Taş binalarda yolun son bölümünü, merdiveni ve camın yerden yüksekliğini de yazmanızı isteriz.
+? Eski Mardin’de dış cama aynalı film takılabilir mi?|Koruma altındaki yapılarda dış görünüş izne bağlı olabilir. Önce yetkili kuruma sorun; iç bölmelerdeki mat uygulama çoğu zaman daha kolay değerlendirilir.
+? Kemerli cama film kesilir mi?|Kesilebilir, ancak kâğıt kalıp gerekir. Yalnız en ve boy, kemerin eğimini anlatmaz. Kalıbın ön yüzünü ve üst noktasını işaretleyin.
+? Yazın Mardin’de günün hangi saatinde uygulama yapılır?|Cam gölgedeyken yapılır. Çoğu yerde erken sabah uygundur; kesin saat pencerenin yönüne göre belirlenir.
+? Toz taşınımı olan günde film yapılır mı?|Yapılmaması iyi olur. İnce toz kapalı odaya da girer. Hava temizlenip oda silindikten sonra yeni bir gün seçilmelidir.
+# Mardin’de cam filmi taşın yanında sessiz durmalıdır
+Eski Mardin’de duvarın rengi sabah açık, akşam bal gibidir. Bu taşın ortasında mavi parlayan bir cam hemen göze çarpar. Burada iyi uygulama, fark edilmeyen uygulamadır. Yenişehir’de ise geniş pencereli apartmanlar vardır ve konu çoğunlukla ovadan gelen güneştir. Aynı ilin iki yakasına tek cevap verilemez.
+İlk soru bu yüzden “hangi film” değil “hangi Mardin” olmalıdır. Kalın duvarlı, küçük pencereli bir odada ışık zaten azdır. Onu daha da azaltmak istemezsiniz. Yeni binada ise salonun yarısı cam olabilir. Ölçü göndermeden önce yapının hangi gruba girdiğini ve pencerenin ovaya mı sokağa mı baktığını yazın.
+## Ovaya açılan pencere
+Güneye bakan terasın önünde güneşi kesecek hiçbir şey yoktur. Işık sabahtan akşama yer değiştirir ama kaybolmaz. Bu cephede kısa süreli bir parlama değil, uzun bir gün konuşulur. Yine de pencerenin önünde oturan olmadığı odada filmi aceleyle istemeyin; önce o odanın ne zaman kullanıldığını yazın.
+! gunesli-bina-pencereleri|Güneş alan bina pencereleri
+## Abbaralar ve dar sokaklar
+Sokağın üstü kapandığında gölge, açıldığında keskin ışık başlar. Birkaç adımda değişen bu aydınlık, aynalı yüzeyin etkisini de değiştirir. Gölgeli sokakta dışarısı içeriden karanlık kalırsa beklenen gizlilik oluşmaz. Böyle bir pencerede mat alt bölüm ya da ahşap kepenk daha doğru bir cevap olabilir.
+## Taşınan toz
+Güneyden gelen ince toz camın iki yüzüne de yerleşir. Siz farkına varmadan oda loşlaşır ve ışık sarıya döner. Camı yıkadıktan sonra bir gün bekleyip yeniden bakın. Parlama sandığınız bulanıklık geçmişse film için acele etmeniz gerekmez; geçmemişse artık gerçek sorunu temiz camda görüyorsunuzdur.
+# Taş konak, butik otel ve avlulu yapılar
+## Kemerli odada cam banyo
+Eski odaya yapılan cam banyo mekânı bölmeden ferah bırakır, ama konukların rahatını azaltabilir. [Buzlu cam filmi](buzlu-cam-filmi) gövde hizasında kullanılınca kemerin üst kısmı görünür kalır. Taş duvarın önündeki ışık camı arkadan aydınlatıyorsa gölge büyür. Bunu ancak akşam, lamba açıkken anlayabilirsiniz.
+Banyonun havası çoğu zaman tek bir küçük delikten çıkar. Nem taş duvarda da camda da iz bırakır. Filmden önce havalandırmayı sınayın: sıcak suyu on dakika açıp kapatın ve camın ne kadar sürede kuruduğunu ölçün. Uzun sürüyorsa kenarı ıslak kalacak bir uygulama yerine önce hava çıkışını düzeltin.
+## Avluya bakan odalar
+Kahvaltı masaları avludaysa bütün oda pencereleri aynı kalabalığa bakar. Misafir perdeyi kapatıp karanlıkta hazırlanır. Alt camda mat bölüm, üstte gökyüzü bırakmak bu durumu yumuşatabilir. Masayı pencereden iki metre uzaklaştırmak da bir çözümdür. İkisini aynı hafta denerseniz hangisinin yettiğini görürsünüz.
+## Ahşap doğrama ve kepenk
+Kepengi çalışan bir pencerede güneş zaten dışarıda durdurulur. Bu, en eski ve çoğu zaman en iyi yöntemdir. Kepenk sıkışıyorsa marangoza göstermek ilk iştir. Film, kepengin kapatılamadığı ya da manzaranın gün boyu izlenmek istendiği pencerede düşünülür; eski bir düzeni gereksiz yere emekli etmez.
+#### Koruma izni
+Tescilli yapıda camın rengini dışarıdan değiştirecek bir işe başlamadan önce yetkili kuruldan bilgi alın. “Komşu yaptı” sözü sizin yapınız için izin yerine geçmez.
+# Yenişehir ve yeni mahallelerde ev
+## Güney cepheli daire
+Klima çalışırken bile pencere önü boşalıyorsa cam ele alınabilir. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) için açık ve orta tonu aynı pencerede yan yana deneyin. Kışın ovadan gelen ışık odayı ısıtır, bunu unutmayın. Ağustosta sevdiğiniz koyuluk, şubat öğleninde lambayı yaktırıyorsa ton ağır kalmıştır.
+## Karşılıklı bloklar
+Ön blok yakınsa gündüz için [aynalı cam filmi](aynali-cam-filmi) denenebilir. Yaz gecesi pencereler açık, ışıklar yanıktır; o saatte aynalı yüzeye güvenmeyin. Aile kalabalıksa ve salon gece de dolu oluyorsa kalın bir perde yerinde durmalıdır. Film gündüzün, perde akşamın görevini üstlenir.
+## Dam ve teras kapısı
+Yazın dama ya da terasa çıkılan kapı gün boyu açılıp kapanır. Alt camı ayakla itilen, tepsiyle geçilen bir kapıda film kenarı çabuk yorulur. Önce kapının kullanımını düzenleyin. Üst bölümde küçük bir uygulama yeterliyse yere yakın camı çıplak bırakmak bakım açısından daha rahattır.
+! gunes-alan-salon|Güneş alan salon
+# Kızıltepe’de tarım, ticaret ve mağaza camları
+## Zahire ve gübre bürosu
+Hasat günlerinde kapıda sıra olur. Çiftçi tartının sonucunu görmek ister, başkasının borcunu görmesi ise doğru değildir. [Ofis cam filmi](ofis-cam-filmi) yalnız masanın önünde kullanılırsa iki istek de karşılanır. Ekranı içeri çevirmek yetiyorsa camı açık bırakın; güven, çoğu zaman görünür bir masayla başlar.
+## Kumaş ve giyim
+Ova güneşi vitrindeki kumaşı birkaç haftada yorabilir. Parlak renkli elbiseyi dönüşümlü asmak, öğle saatinde tente indirmek ilk iki adımdır. [İş yeri cam filmi](isyeri-cam-filmi) düşünülürse renk değişimi kaldırımdan kontrol edilmelidir. Düğün alışverişine gelen müşteri, kırmızının tonunu camın arkasından da doğru görmek ister.
+## Oto yedek parça ve sanayi
+Yağlı elin değdiği kapıda mat yüzey çabuk lekelenir. Kolun geldiği yere tutamak koymak, filmden daha uzun ömürlü bir çözümdür. Camın yukarısında gizlenmesi gereken bir şey varsa yalnız orası ele alınır. Kaynak ve taşlama yapılan alanın yanındaki camda ise kıvılcım uzaklığı önceden sorulmalıdır.
+## Kuyumcu
+Altının rengi ışığa çok duyarlıdır. Gri ya da mavi bir film, ürünü soluk gösterebilir. Vitrin yerine pazarlık yapılan iç bölmeyi düşünün. Müşteri hangi parçayı aldığını dışarıdan herkesin görmesini istemeyebilir. Güvenlik camı ve kamera açıları için ise ayrı uzmanlık gerekir; film bunların yerini tutmaz.
+# Midyat, Nusaybin, Savur ve Derik
+## Midyat
+Telkâri ustası ince teli görmek için gün ışığına yaklaşır. Atölyenin camını koyulaştırmak işini zorlaştırır. Satış bölümünde güneş camlı dolaba vuruyorsa dolabın yönünü çevirin. Taş konukevlerinde ise avlu, kemer ve cam banyo birlikte değerlendirilmelidir; her odada çizginin yeri biraz değişebilir.
+## Nusaybin
+Düz ve sıcak bir yerde sokak akşamüstü canlanır. Gündüz rahat olan alt kat, tam serinlikte görünür hale gelir. Pencere o saatte açık duruyorsa film değil perde ve sineklik iş görür. Kapalı kalan cadde bürosunda ise gündüz bakışını azaltan bir örnek, öğle ışığında denenebilir.
+## Savur
+Yamaca dizilen evlerde birinin damı, ötekinin penceresinin önüdür. Bakış karşıdan değil yukarıdan gelir. Yukarıdaki komşunun damına çıkıp kendi pencerenize bakmadan yükseklik belirlemeyin. Vadiye açılan büyük pencere boş gökyüzüne bakıyorsa onu olduğu gibi bırakmak evin en güzel yanını korur.
+## Derik ve Mazıdağı
+Zeytin hasadında avlu kalabalık, kışın sakindir. Yalnız birkaç hafta için kalıcı bir yüzey seçmek gerekmez. Yüksekteki evde kış soğuk geçer ve pencereden gelen güneş sevilir. Ovadaki akrabanızın kullandığı koyuluğu buraya taşımadan önce bir ocak öğlenini gözünüzün önüne getirin.
+## Ömerli, Yeşilli ve Dargeçit
+Bağ evi ve köy evinde en yakın komşu uzakta olabilir. Orada sorun gizlilik değil, öğle saatinin sertliğidir. Asma çardağı pencerenin önünde doğal gölge yapar. Asma büyüyene kadar hasır ya da kumaş kullanabilirsiniz. Kalıcı ürün, gölgesi hiç olmayan ve her gün kullanılan odaya ayrılmalıdır.
+#### Yol bilgisi
+Dar sokakta araç belirli bir noktaya kadar girebilir. Ruloyu taşıyacağınız merdivenin dönüşünü önceden ölçmek, uzun kutunun kapıda kalmasını önler.
+# Mardin’de film türlerine göre uygulama
+## Mardin aynalı cam filmi uygulaması
+Yenişehir, Kızıltepe ve Nusaybin’de gündüz aydınlık caddeye bakan camlarda düşünülebilir. Tarihî dokuda parlak cephe çoğu zaman uygun değildir. Yansımanın karşı evin salonuna düşüp düşmediğine bakın. Ramazan akşamları gibi geç saate kadar oturulan günlerde perdenin yine gerekeceğini aileye baştan söyleyin.
+## Mardin buzlu cam filmi uygulaması
+Otel banyosu, muayenehane, avukat odası ve alt kat için uygundur. Kemerli camda düz bir çizgi, taşın eğimiyle çatışabilir. Çizginin kemerin başladığı yerde bitmesi daha düzgün görünür. Kâğıdı bu hizaya yapıştırıp odanın karşı duvarından bakın; göz rahat ediyorsa ölçü oradan alınır.
+## Mardin güneş kontrol cam filmi uygulaması
+Güneye bakan salon, ofis ve vitrin için güneşin girdiği ve çıktığı saati yazın. Camın çift mi tek mi olduğunu, üzerinde kaplama bulunup bulunmadığını belirtin. Yanlış ürün bazı camlarda ısı gerilimine yol açabilir. Bu bilgi alınmadan en koyu seçeneği istemek doğru bir başlangıç değildir.
+## Mardin kumlama cam filmi uygulaması
+[Kumlama cam filmi](kumlama-cam-filmi) ile oda adı, otel logosu ya da taş süslemeden esinlenen sade bir şerit hazırlanabilir. Taş işçiliğini aynen kopyalamaya çalışmayın; yanında gerçeği dururken kopya zayıf kalır. Tek bir motifi büyütüp boşluk bırakmak, duvarla daha iyi anlaşan bir görüntü verir.
+# Evin odalarında neye bakılmalı?
+## Salon
+Misafir kalabalık oturur, sedir duvar boyunca uzanır. Güneş hangi mindere düşüyorsa önce onun kumaşı solar. Minderleri döndürmek kolaydır. [Ev cam filmi](ev-cam-filmi) ancak bu döndürme ve perde yetmediğinde sıraya girer. Salonu uzun akşamlar kullanıyorsanız gündüz parlamasının payını abartmayın.
+## Mutfak
+Kaburga dolması saatlerce pişerken pencere açık durur. Açık pencerenin gizliliği perdeyle sağlanır. Kapalı kalan yan camda komşunun merdiveni görünüyorsa alt kısım mat olabilir. Yazlık salça ve kurutmalık hazırlanan günlerde camı uygulama için değil, yalnız temizlik için düşünün.
+## Yatak odası
+Öğle uykusu sıcak yerde bir ihtiyaçtır. Oda o saatte gerçekten karanlık olsun istiyorsanız kepenk ya da karartma kumaşı gerekir. Film göz kamaşmasını azaltabilir, geceyi getirmez. Dama açılan pencerede ise gece serinliği için kanat açık kalır; kaplamanın kenarı bu hareketten zarar görmemelidir.
+## Banyo
+Su sertse her damla beyaz bir nokta bırakır. Mat yüzeyde noktalar zamanla gri bir perdeye dönüşür. Duştan sonra çekçek kullanın. Filmi, mümkünse suyun gelmediği yüze planlayın. Küçük tepe penceresi yalnız gökyüzünü görüyorsa ona hiçbir şey yapmayın; ışığın en temiz geldiği yer orasıdır.
+# Mardin’de montaj ve uygulama hazırlığı
+## Eski şehirde
+Otel ya da evin kapısına araç yanaşmıyorsa malzeme elde taşınır. Kutunun boyunu, sokağın en dar yerini ve merdiven sayısını yazın. Taş duvar ince ince dökülüyorsa cam kenarını önce fırçayla, sonra nemli bezle temizleyin. Süpürge tozu kaldırır; uygulama günü onu kullanmayın.
+- Dış görünüş için izin durumu soruldu
+- Kemer için kâğıt kalıp çıkarıldı
+- Camın gölgede kaldığı saat yazıldı
+- Banyonun kuruma süresi ölçüldü
+- Merdiven dönüşü ve taşıma yolu belirlendi
+## Yeni binada
+Güneye bakan cam öğleye doğru elle tutulmayacak kadar ısınabilir. Erken başlayın ve perdeyi bir gece önceden kapalı bırakın. Asansör arızalıysa ruloyu kaçıncı kata çıkaracağınızı hesaplayın. İş bittiğinde klimayı doğrudan cama çevirmeyin; kenarın dengeli kuruması için odayı kendi halinde bırakın.
+# Mardin’den üç kurgusal örnek
+Aşağıdaki kişiler ve yerler gerçek müşterileri anlatmaz; düşünme biçimini göstermek için yazıldı.
+## Kemer altındaki banyo
+Otel sahibi cam banyoyu baştan aşağı kapatmak istiyor. Örnekte kemer yarıda kesilmiş gibi duruyor. Çizgi kemerin başladığı taşın hizasına indiriliyor. Konuğun rahatlığı sağlanırken odanın en çok fotoğraflanan köşesi değişmiyor. Diğer odalarda kemer daha alçak olduğu için her biri ayrı ölçülüyor.
+## Ovaya bakan salon
+Aile en koyu filmi istiyor. İki örnek yan yana takılıyor ve bir hafta bekleniyor. Koyu olanın yanında akşam yemeğinde ışığı erken açtıklarını fark ediyorlar. Açık örnek seçiliyor, dışarıya ayrıca tente konuyor. Öğle saatinde iki önlem birlikte çalışıyor, akşam tente toplanınca ova yeniden görünüyor.
+## Hasat bürosu
+Masadaki defter herkese açık. Büro sahibi camı boydan boya kapatmayı düşünüyor. Çiftçilerden biri tartıyı göremezse rahat etmeyeceğini söylüyor. Defter masanın iç tarafına, tartı ekranı cama yaklaştırılıyor. Kalan küçük boşluk için dar bir mat şerit yeterli oluyor ve kimsenin güveni zedelenmiyor.
+# Tozlu ve sert sulu yerde bakım
+Toz taşınımından sonra cama kuru bez sürmeyin; önce suyla indirin. Filmli yüz için yumuşak ve temiz bir bez ayırın. Kireç noktalarını jiletle kaldırmak çizik bırakır. Otelde sirke ya da tuz ruhu kullanan görevliye hangi yüzeyde film bulunduğunu küçük bir işaretle gösterin.
+Yaz boyu klima, kış boyu soba çalışan odada cam sık sık ısınıp soğur. Mevsim başında dört köşeye birer kez bakın. Açılma görürseniz parmakla bastırıp geçmeyin, fotoğrafını çekin. Güneşte yıllarca duran film bir gün yaşlanır; onu sökerken camı kazımak yerine uygun yöntemi önceden sorun.
+# Mardin siparişinde metraj, fiyat ve gönderim
+## Ölçü
+Düz camın enini ve boyunu, kemerli camın ise kalıbını hazırlayın. [Metraj hesaplama](#metraj) alanında kemerli parçayı en geniş ve en yüksek yerinden dikdörtgen gibi yazın; fire böylece hesaba girer. Otelde oda numarasını, evde yönü belirtin. Kâğıt kalıbın hangi yüzünün içeri baktığını da üstüne yazın.
+## Fiyat
+Tablodaki tutarlar filme aittir, kargoyu alıcı öder, montaj ayrıca konuşulur. Kemerli kesimde artan parça düz camdan fazladır, bunu baştan bilin. On odalı bir otelde önce tek odayı bitirip bir hafta kullanmak, on kalıbı aynı yanlış yükseklikle kesmekten çok daha ucuzdur.
+## Gönderim
+Eski şehirde adres tarif etmek zorsa bilinen bir meydan ya da otel adı ekleyin. Kurye geldiğinde kutuyu güneş alan damda bekletmeyin. Parça sayısını, rengi ve uçları açıp kontrol edin. Uygulama gecikecekse ruloyu taş odanın serin köşesinde, yatay ve kuru biçimde saklayabilirsiniz.
+# Mardin’de film seçmeden önce son kontroller
+## Kepenk, tente, perde
+Üçünü de denediniz mi? Kepenk sıcağı dışarıda tutar, tente güneşin yolunu keser, perde geceyi kapatır. Film bunların arasında sessizce duran dördüncü seçenektir. Hangisinin hangi saatte çalıştığını yazarsanız evde zaten bulunan bir şeyin yeterli olduğunu görebilir ya da filme gerçekten ihtiyaç duyduğunuzu anlarsınız.
+## Gündüz ve gece
+Ovadan bakınca ışıklı bir gerdanlık gibi görünen şehirde geceleri bütün pencereler parlar. Sizin pencereniz de onlardan biridir. Gündüz seçtiğiniz ürünün akşam ne yaptığını görmek için karşı yoldan kendi salonunuza bakın. Bu konuda [aynalı filmin gece görünümü](aynali-cam-filmi-gece-gosterir-mi) yazısı ayrıntılı bilgi verir.
+## Önce bir pencere
+Evin en zor penceresini bulun ve yalnız onunla başlayın. Bir ay sonra hâlâ memnunsanız ikinciye geçin. Cam filmi hakkında temel bilgileri [cam filmi nedir](cam-filmi-nedir) yazısında bulabilirsiniz. Taşın, güneşin ve ailenin alışkanlığını birlikte dinleyen karar, kataloğun ilk sayfasından seçilen renkten daha uzun yaşar.
+# Mardin’deki camınızı taşıyla birlikte gönderin
+Camın yakın fotoğrafını, çevresindeki duvarı, ölçüyü ve güneş saatini paylaşın. Kemer varsa kalıbını da çekin. Yalnız film mi, montaj da mı istediğinizi ekleyin. Başka bir ildeki eviniz ya da işletmeniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasından ilinizi açabilirsiniz.
