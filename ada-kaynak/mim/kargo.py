@@ -51,8 +51,9 @@ fqs2=lambda q:'<div class="fq">'+''.join(f'<details><summary>{a}</summary><p>{b}
 # Kargo ile film satis fiyatlari (kullanici 1 Ocak 2027'de soyledi). Uygulama haric.
 # (sayfa, aciklama, m2 fiyati, rulo fiyati)
 KD=' <i>+ KDV</i>'
-KTUR=[('aynali','Rulo: 152 cm x 30 m, 45 m²','350 TL'+KD,'200 $'+KD),('gunes-kontrol','Isıyı ve parlamayı azaltır','350 TL'+KD,'8.000 TL'+KD),
-('buzlu','Rulo: 122, 137 ve 152 cm; 30 ve 50 m','300 TL','10.000 TL'),('kumlama','Rulo: 122, 137 ve 152 cm; 30 ve 50 m','300 TL','10.000 TL')]+[(s,n,'300 TL','8.000 TL'+KD) for s,n in(('iceriyi-gostermeyen','Mahremiyet için'),('balkon','Katlanır ve sürme camlar'))]
+KTUR=[('aynali','Rulo: 152 cm x 30 m, 45 m²','350 TL'+KD,'10.000 TL'+KD),('gunes-kontrol','Isıyı ve parlamayı azaltır','350 TL'+KD,'10.000 TL'+KD),
+('buzlu','Rulo: 122, 137 ve 152 cm; 30 ve 50 m','300 TL','9.000 TL'),('kumlama','Rulo: 122, 137 ve 152 cm; 30 ve 50 m','350 TL','9.000 TL'),
+('iceriyi-gostermeyen','Mahremiyet için','350 TL','10.000 TL'+KD),('balkon','Katlanır ve sürme camlar','350 TL','8.000 TL'+KD)]
 KNOT='Fiyatlar film satış fiyatıdır, montaj dahil değildir. Kargo ücreti alıcıya aittir.'
 from urllib.parse import quote
 def kfy(a):

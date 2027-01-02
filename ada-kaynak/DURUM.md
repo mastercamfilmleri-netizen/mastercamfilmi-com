@@ -85,3 +85,6 @@ Yayın: `bash yayinla.sh "mesaj"`.
 ## Yedinci (son) il grubu
 - İstanbul hariç 80 ilin tamamı yayında. Yeni: Ağrı, Ardahan, Batman, Bingöl, Bitlis, Hakkari, Iğdır, Kars, Kilis, Muş, Siirt, Şırnak, Tunceli. Kalan il yok.
 - Kullanıcıdan beklenen: 300 TL ve 10.000 TL için KDV, rulo ölçüsüne göre 10.000 TL, 8.000 TL'lik ruloların ölçüsü (kargo.py KTUR/KNOT).
+
+## 2 Ocak 2027 - kargo fiyatları (kullanıcı söyledi)
+- m²: aynalı, güneş kontrol, kumlama, içeriyi göstermeyen, balkon 350 TL; buzlu 300 TL. Rulo: aynalı, güneş kontrol, içeriyi göstermeyen 10.000 TL; buzlu, kumlama 9.000 TL; balkon 8.000 TL (değişmedi). Önceki açık fiyat sorularının yerine geçer. KDV yazıları eskisi gibi bırakıldı, kullanıcıdan teyit bekleniyor.
