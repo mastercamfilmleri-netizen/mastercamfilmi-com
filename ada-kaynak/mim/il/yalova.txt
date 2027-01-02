@@ -140,4 +140,4 @@ Deniz tarafındaki masalar hafta sonu erkenden dolar. Öğleden sonra boşalıyo
 #### Site panosuna asılacak kısa not
 Birkaç daire birlikte film düşünüyorsa panoya ürün adını, deneme yapılan daireyi ve bakılabilecek saati yazın. Meraklı komşular aynı örneği görür, herkes ayrı numune istemek zorunda kalmaz. Listeye katılmak isteyenler kendi ölçüsünü ekleyebilir ve kararını acele etmeden verir.
 # Yalova’daki balkonunuzu ya da pencerenizi gösterin
-Oturduğunuz yerden dışarıya, sonra dışarıdan içeriye birer fotoğraf çekin. Panel sayısını, katı ve güneşin geldiği saati yazın. Montaj mı kargo mu istediğinizi ekleyin. Körfezin öteki yakası ya da başka iller için [kargo ile gönderim](kargo-ile-gonderim) sayfasında il listesini bulabilirsiniz.
+Oturduğunuz yerden dışarıya, sonra dışarıdan içeriye birer fotoğraf çekin. Panel sayısını, katı ve güneşin geldiği saati yazın. Montaj mı kargo mu istediğinizi ekleyin. Körfezin öteki yakası ya da başka iller için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasında il listesini bulabilirsiniz.

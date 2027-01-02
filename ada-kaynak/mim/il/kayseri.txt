@@ -149,4 +149,4 @@ Sökülen film başka cama yeniden uygulanmaz. Yapışkanı bozulur, yüzeyi uza
 #### Boş daire yankı ve ışık yanıltır
 Eşyasız oda olduğundan parlak görünür. Halı, perde ve koyu mobilya gelince ışık azalır. Ton seçimini eşyalar yerleştikten sonra yapmak daha doğru sonuç verir.
 # Kayseri’de camınız için ilk adım
-Mağazaysa vitrinin yönünü ve ürünün ne kadar süre aynı yerde durduğunu, evse odanın en zor saatini yazın. Hesaplayıcıda çıkan sonucu WhatsApp’a aktarın. Camınıza uygun seçeneği netleştirip filmi kargoya verelim. Çevre iller için [kargo ile gönderim](kargo-ile-gonderim) listesine göz atabilirsiniz.
+Mağazaysa vitrinin yönünü ve ürünün ne kadar süre aynı yerde durduğunu, evse odanın en zor saatini yazın. Hesaplayıcıda çıkan sonucu WhatsApp’a aktarın. Camınıza uygun seçeneği netleştirip filmi kargoya verelim. Çevre iller için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) listesine göz atabilirsiniz.

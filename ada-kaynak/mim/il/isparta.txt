@@ -141,4 +141,4 @@ Kararı verdikten sonra camın ilk hâlini fotoğraflayın. Aylar sonra değişi
 Aynı kareyi yine aynı saatte çekmeye özen gösterin; farklı saatte alınmış iki görüntü sizi yanıltabilir, çünkü güneşin yönü değişince cam da başka görünür.
 Fotoğrafın yanına tarihi yazmak yeterlidir.
 # Isparta’daki pencerenizin saatini gönderin
-Göl, yol ya da karşı blok; camın önünde ne olduğunu yazın. Oturduğunuz yerden ve dışarıdan birer fotoğraf çekin. Film ya da montaj istediğinizi belirtin. Başka bir ildeki adres için [kargo ile gönderim](kargo-ile-gonderim) sayfasını kullanabilirsiniz.
+Göl, yol ya da karşı blok; camın önünde ne olduğunu yazın. Oturduğunuz yerden ve dışarıdan birer fotoğraf çekin. Film ya da montaj istediğinizi belirtin. Başka bir ildeki adres için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasını kullanabilirsiniz.

@@ -148,4 +148,4 @@ Bütçeyi bölmek istiyorsanız aynı cephede yarım iş bırakmak yerine katı 
 Aynı firma iki yıl sonra yeni kata geçtiğinde eski sipariş bilgisini arar. Cam krokisini, ürün etiketinin fotoğrafını ve bant yüksekliğini satın alma dosyasına ekleyin. Yeni sorumlu baştan başlamak zorunda kalmaz.
 Kroki güncel değilse üzerine tarihi yazın, yeni ölçüyü ayrıca alın.
 # Kocaeli siparişinizi planlayalım
-İlçenizi, yapının türünü ve camın önündeki çalışma alanını gösteren fotoğrafı gönderin. Evse güneş ve komşu yönü, tesisse görüş ve güvenlik ihtiyacı başa yazılsın. Ürün ve ölçü netleşince film kargoya hazırlanır. Diğer illeri [kargo ile gönderim](kargo-ile-gonderim) sayfasında görebilirsiniz.
+İlçenizi, yapının türünü ve camın önündeki çalışma alanını gösteren fotoğrafı gönderin. Evse güneş ve komşu yönü, tesisse görüş ve güvenlik ihtiyacı başa yazılsın. Ürün ve ölçü netleşince film kargoya hazırlanır. Diğer illeri [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasında görebilirsiniz.

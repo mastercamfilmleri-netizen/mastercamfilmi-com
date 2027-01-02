@@ -146,4 +146,4 @@ Fabrikanın satın alma sorumlusu teslim tarihini, yazlık sahibi ise manzarayı
 Herkes büyük cepheye bakarken merdiven camı, servis kapısı ya da arka banyo unutulur. Binayı bir kez dışarıdan dolaşın. Yürürken içerisini en rahat gördüğünüz pencereyi işaretleyin. Sonra aynı turu akşam ışıkları açıkken tekrarlayın. İki turda da işaretlenen cam, listenizin ilk satırını hak eder.
 Bu iki kısa turun notunu bize gönderdiğinizde, hangi camdan başlamanın daha anlamlı olduğunu birlikte konuşabiliriz.
 # Tekirdağ’daki pencere için mesajınızı hazırlayın
-Fabrikada çalışma alanını, yazlıkta bahçe yolunu, evde karşı binayı gösteren bir kare ekleyin. Yön, kat ve saat kısa bir not olarak yeterli. Montaj ya da yalnız film tercihinizi yazın. Başka illerdeki ihtiyaçlar için [kargo ile gönderim](kargo-ile-gonderim) sayfasını açabilirsiniz.
+Fabrikada çalışma alanını, yazlıkta bahçe yolunu, evde karşı binayı gösteren bir kare ekleyin. Yön, kat ve saat kısa bir not olarak yeterli. Montaj ya da yalnız film tercihinizi yazın. Başka illerdeki ihtiyaçlar için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasını açabilirsiniz.

@@ -92,3 +92,7 @@ for _p in _g.glob(S+'ada-son/**/*.html',recursive=True):
   _t=open(_p).read();_y=re.sub(r'(assets/ada\.js)(\?v=\w+)?"',r'\1?v='+_v+'"',_t)
   if _y!=_t:open(_p,'w').write(_y)
 print('betik surumu',_v)
+
+# eski kargo adresi yeni adrese gider
+os.makedirs(O+'kargo-ile-gonderim',exist_ok=True)
+open(O+'kargo-ile-gonderim/index.html','w').write('<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Montaj ve Kargo ile Gönderim | Ada Cam Filmi</title><link rel="canonical" href="https://adacamfilmi.com/montaj-ve-kargo-ile-gonderim/"><meta http-equiv="refresh" content="0;url=/montaj-ve-kargo-ile-gonderim/"><script>location.replace("/montaj-ve-kargo-ile-gonderim/"+location.hash)</script></head><body><a href="/montaj-ve-kargo-ile-gonderim/">Montaj ve kargo ile gönderim</a></body></html>')

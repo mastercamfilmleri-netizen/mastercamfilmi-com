@@ -139,4 +139,4 @@ Her gün dışarı çıkan kişiyle evde kalan kişinin notu aynı değildir. Ya
 #### Notları saklamak
 Yedi günün kâğıdını atmayın. Yayla sezonu başladığında ya da sahildeki perdeleri yenilerken aynı nota döner, hangi pencereyi neden ertelediğinizi hatırlarsınız. Ölçü değişmediyse yalnız ürün adını kontrol etmek yeterli olur; değiştiyse yanlış parça istemekten kurtulursunuz. Aile büyüğüne de bir kopya bırakın.
 # Ordu’daki evinizin ya da iş yerinizin yerini anlatın
-Sahil mi, şehir içi mi, köy ya da yayla mı? İlk cümlede bunu yazın. Ardından ölçü, yön ve sizi rahatsız eden saati ekleyin. Kargo ya da montaj seçin. Başka illerdeki yakınınız için [kargo ile gönderim](kargo-ile-gonderim) sayfasını açabilirsiniz.
+Sahil mi, şehir içi mi, köy ya da yayla mı? İlk cümlede bunu yazın. Ardından ölçü, yön ve sizi rahatsız eden saati ekleyin. Kargo ya da montaj seçin. Başka illerdeki yakınınız için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasını açabilirsiniz.

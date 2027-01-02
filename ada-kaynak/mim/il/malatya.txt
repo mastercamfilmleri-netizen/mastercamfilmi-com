@@ -146,4 +146,4 @@ Aynı cephede birkaç daire benzer sorun yaşıyorsa bir örneği sırayla deney
 #### Taşınma gününe bırakmayın
 Nakliyeciler kapıyı açıp eşyaları taşırken temiz bir uygulama yapılamaz. Film için ya eşyadan önceki boş günü ya da koliler bittikten sonraki sakin bir günü seçin.
 # Malatya’daki yeni camınız için yazın
-İçeriden pencerenin tamamını, dışarıdan da size bakan yeri fotoğraflayın. Binanın durumu, yön ve kat bilgisi öneriyi hızlandırır. Film ya da montaj tercihinizi ekleyin. Diğer iller için [kargo ile gönderim](kargo-ile-gonderim) bölümünü kullanabilirsiniz.
+İçeriden pencerenin tamamını, dışarıdan da size bakan yeri fotoğraflayın. Binanın durumu, yön ve kat bilgisi öneriyi hızlandırır. Film ya da montaj tercihinizi ekleyin. Diğer iller için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) bölümünü kullanabilirsiniz.

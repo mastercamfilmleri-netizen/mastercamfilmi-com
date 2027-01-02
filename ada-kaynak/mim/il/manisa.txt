@@ -143,4 +143,4 @@ Aynı binadan birkaç daire birlikte karar verdiğinde ölçüler tek listede am
 #### Ustanın bilmesi gereken
 Kilitli odaları ve çalışılamayacak saatleri baştan yazın.
 # Manisa’daki ev ya da fabrikanız için ilk bilgi
-Bize camın yönünü, en zor saati ve odada ne yapıldığını yazın. Fotoğrafa bir kapı ya da masa girerse ölçeği daha kolay anlarız. Montaj ya da yalnız film seçeneğini belirtin. Diğer şehirlerde şubeniz varsa [kargo ile gönderim](kargo-ile-gonderim) sayfası bütün illeri bir arada gösterir.
+Bize camın yönünü, en zor saati ve odada ne yapıldığını yazın. Fotoğrafa bir kapı ya da masa girerse ölçeği daha kolay anlarız. Montaj ya da yalnız film seçeneğini belirtin. Diğer şehirlerde şubeniz varsa [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfası bütün illeri bir arada gösterir.

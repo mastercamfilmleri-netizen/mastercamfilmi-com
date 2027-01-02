@@ -142,4 +142,4 @@ Camın adını, ölçüsünü, sorununu ve denenen çözümü dört sütuna yaz�
 ## Karar verirken misafirin yerine geçmek
 İşletmeciyseniz bir gece kendi odanızda kalın, sabah perdeyi siz açın, banyoyu kendiniz kullanın. Gözünüze takılan ilk cam büyük olasılıkla misafirin de ilk fark ettiği yerdir. Evdeyse aynı oyunu misafir koltuğunda oynayın. Her gün baktığınız pencereyi başka bir yerden görmek, yıllardır alıştığınız küçük bir eksikliği ortaya çıkarabilir.
 # Afyonkarahisar’daki camınız için bilgi gönderin
-Otel, tesis, showroom ya da ev olduğunu ilk cümlede belirtin. Camın ıslanıp ıslanmadığını, ölçüsünü ve güneş saatini ekleyin. Montaj isteyip istemediğinizi de not düşün. Başka bir şehirdeki işletmeniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasından ilinizi bulabilirsiniz.
+Otel, tesis, showroom ya da ev olduğunu ilk cümlede belirtin. Camın ıslanıp ıslanmadığını, ölçüsünü ve güneş saatini ekleyin. Montaj isteyip istemediğinizi de not düşün. Başka bir şehirdeki işletmeniz için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasından ilinizi bulabilirsiniz.

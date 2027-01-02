@@ -143,4 +143,4 @@ Müşterinin evine götürdüğü tabak mağazadakinden farklı görünmemelidir
 Denemeyi bitirdiğinizde örneği iki gün daha camda bırakın ve kimseye ne olduğunu söylemeyin. Evden ya da mağazadan biri rengi, loşluğu ya da yansımayı kendiliğinden fark ediyorsa onun sözünü ciddiye alın. Kimse bir şey söylemiyorsa ürün çevreye uymuş demektir; geriye ölçüyü kesinleştirmek kalır.
 Şüpheniz kalırsa bir gün daha bekleyin.
 # Kütahya’daki camınızın gerçek rengini görelim
-İçeriden ve dışarıdan birer fotoğraf, ölçü ve güneşin geldiği saati gönderin. Mağazanızdaysa satılan ürünün rengini de yazın. Montaj ya da gönderim tercihinizi belirtin. Başka bir şehre ürün götürüyorsanız [kargo ile gönderim](kargo-ile-gonderim) sayfasındaki il listesine bakabilirsiniz.
+İçeriden ve dışarıdan birer fotoğraf, ölçü ve güneşin geldiği saati gönderin. Mağazanızdaysa satılan ürünün rengini de yazın. Montaj ya da gönderim tercihinizi belirtin. Başka bir şehre ürün götürüyorsanız [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasındaki il listesine bakabilirsiniz.

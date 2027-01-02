@@ -151,4 +151,4 @@ Böylece gördüğünüz renk ile satın aldığınız görünüm birbirini tuta
 ## Örneği nerede saklamalı?
 Küçük parçayı seçimden sonra atmayın. Arkasına ürün adını ve baktığınız tarihi yazın. Aylar sonra başka bir oda için sipariş verirken rengi hafızanızdan değil, bu parçadan kontrol edersiniz. Konuşmayı da hızlandırır.
 # Konya için ölçünüzü gönderin
-İlçenizi, camın yönünü ve sizi rahatsız eden saati yazın. Birkaç fotoğrafla yaklaşık ölçü eklemeniz yeterli. Size uygun film seçeneklerini ve farklarını sade biçimde anlatalım. Başka ildeki yakınlarınız için bütün illeri [kargo ile gönderim](kargo-ile-gonderim) sayfasında bulabilirsiniz.
+İlçenizi, camın yönünü ve sizi rahatsız eden saati yazın. Birkaç fotoğrafla yaklaşık ölçü eklemeniz yeterli. Size uygun film seçeneklerini ve farklarını sade biçimde anlatalım. Başka ildeki yakınlarınız için bütün illeri [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasında bulabilirsiniz.

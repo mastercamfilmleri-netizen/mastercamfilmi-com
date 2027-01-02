@@ -137,4 +137,4 @@ Karar sabah da aynıysa metreyi alın; değilse çayınızı tazeleyip bir gün 
 Aynı rafta oturan büyükanneniz de büyük olasılıkla böyle yapmıştı: önce izlemiş, sonra perdesini dikmiş, en son ustayı çağırmıştı.
 Siz de öyle yapın.
 # Kars’taki pencerenizde oturup bize yazın
-Sırtınız mı, gözünüz mü, mahremiyetiniz mi rahatsız? Cevabı ölçü ve fotoğrafla gönderin. Filmi kendiniz mi takacaksınız, montajı bize mi bırakacaksınız, onu da ekleyin. Başka bir ilde oteliniz veya eviniz varsa [kargo ile gönderim](kargo-ile-gonderim) sayfasından onun sayfasına geçin.
+Sırtınız mı, gözünüz mü, mahremiyetiniz mi rahatsız? Cevabı ölçü ve fotoğrafla gönderin. Filmi kendiniz mi takacaksınız, montajı bize mi bırakacaksınız, onu da ekleyin. Başka bir ilde oteliniz veya eviniz varsa [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasından onun sayfasına geçin.

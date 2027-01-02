@@ -139,4 +139,4 @@ Evde en düzenli olan kişiyi değil, pencerenin önünden en çok geçen kişiy
 Fotoğrafların altına yalnız tarih yazın; yorum sonraya kalabilir.
 Gelecek yıl aynı tarihlerde yeniden çekerek iki kışı yan yana koyabilirsiniz.
 # Yozgat’taki evinizin penceresini bize tanıtın
-Kim oturuyor, hangi aylarda oturuyor ve cam neye bakıyor? Bu üç cevabı ölçüyle birlikte gönderin. Yalnız film mi, montajlı hizmet mi istediğinizi ekleyin. Büyük şehirdeki eviniz de varsa [kargo ile gönderim](kargo-ile-gonderim) sayfasından o ilin sayfasına geçebilirsiniz.
+Kim oturuyor, hangi aylarda oturuyor ve cam neye bakıyor? Bu üç cevabı ölçüyle birlikte gönderin. Yalnız film mi, montajlı hizmet mi istediğinizi ekleyin. Büyük şehirdeki eviniz de varsa [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasından o ilin sayfasına geçebilirsiniz.

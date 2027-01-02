@@ -139,4 +139,4 @@ Ev ya da ofis değiştirirseniz çizelgeyi yanınızda götürün, filmi değil.
 Kararsız kaldığınız tek bir pencere varsa onu sona bırakın. Diğerleri bittikten sonra yeniden baktığınızda cevabı çoğu zaman kendiliğinden ortaya çıkar; çıkmazsa da acelesi yok demektir.
 Beklemek de bazen doğru bir karardır.
 # Kırıkkale’deki camınızın saatini bize yazın
-Rahatsız olduğunuz günü, saati ve pencerenin baktığı yönü belirtin. Ölçüyü ve izin verilen yerlerde çektiğiniz fotoğrafı ekleyin. Gönderim mi, montaj mı istediğinizi söyleyin. Başka bir ildeki adresiniz için [kargo ile gönderim](kargo-ile-gonderim) sayfası size ilgili ili gösterir.
+Rahatsız olduğunuz günü, saati ve pencerenin baktığı yönü belirtin. Ölçüyü ve izin verilen yerlerde çektiğiniz fotoğrafı ekleyin. Gönderim mi, montaj mı istediğinizi söyleyin. Başka bir ildeki adresiniz için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfası size ilgili ili gösterir.

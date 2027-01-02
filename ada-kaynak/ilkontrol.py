@@ -1,7 +1,7 @@
 # il makaleleri hizli denetim: kelime, baslik, uzunluk, gecersiz link/gorsel, sayfalar arasi tekrar cumle
 import glob,re,os,collections
 S='/tmp/claude-0/s/583914717325/scratchpad/';R=collections.defaultdict(set);n=0;K=open(S+'mim/kargo.py').read()
-SL=set(os.listdir(S+'ada-son'))|{'kargo-ile-gonderim'}
+SL=set(os.listdir(S+'ada-son'))|{'montaj-ve-kargo-ile-gonderim'}
 for f in sorted(glob.glob(S+'mim/il/*.txt')):
   t=open(f).read();a=os.path.basename(f)[:-4];H=[];G=[];gov=[];n+=1
   for z in t.split('\n'):

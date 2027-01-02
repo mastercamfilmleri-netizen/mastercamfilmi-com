@@ -3,5 +3,5 @@ const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await
 await Promise.all(Array.from({length:5},async()=>{const p=await b.newPage({viewport:{width:390,height:844}});let u='';p.on('pageerror',e=>bad.push([u,e.message]));while(S.length){u=S.shift();await p.goto('http://localhost:8123/'+u,{waitUntil:'load'});
 if(await p.locator('#ml').count()){n++;const F=p.locator('[data-m=film]');if(await F.count())await F.selectOption({index:1});await p.fill('[data-m=en]','120');await p.fill('[data-m=boy]','200');await p.fill('[data-m=adet]','3');await p.click('.me');
 const m=decodeURIComponent((await p.locator('.mk .b').getAttribute('href')).split('text=')[1]||'');if(await p.locator('.mr').count()!=2||!m.includes('120 x 200 cm, 3 adet')||!m.includes('7,20 m²')||((await F.count())&&!/Film: .+/.test(m)))bad.push([u,'mesaj',m])}
-if(u=='kargo-ile-gonderim/'){await p.fill('#ilara','ankara');const k=await p.locator('.kb li:not([hidden])').count();if(k!=1)bad.push([u,'arama',k])}}}));
+if(u=='montaj-ve-kargo-ile-gonderim/'){await p.fill('#ilara','ankara');const k=await p.locator('.kb li:not([hidden])').count();if(k!=1)bad.push([u,'arama',k])}}}));
 console.log(top+' sayfa, '+n+' hesaplayici, hata '+bad.length,bad.slice(0,6));await b.close();process.exit(bad.length?1:0)})()

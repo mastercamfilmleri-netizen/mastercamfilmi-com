@@ -146,4 +146,4 @@ Filmin türü, toplam metrekare ve rulodan çıkan fire tutarı belirler. Küç�
 Cam filmi klimanın yerini tutmaz, onun yükünü azaltmaya yardım eder. Ses yalıtımı yapmaz. Rüzgâr alan eski doğramayı onarmaz. Ağustos ayında kapalı kalan bir odayı tek başına serin tutamaz. Gölgelik, havalandırma ve film birlikte düşünüldüğünde sonuç daha iyi olur.
 Çatlak camın üzerine film sipariş etmeyin, önce camı değiştirin. Telli ya da çok eski camlarda da koyu film risklidir. Böyle bir camınız varsa mesajınıza mutlaka yazın.
 # İzmir için siparişinizi başlatın
-Ölçü, fotoğraf ve kısa bir cümle yeterli. Hangi ilçede olduğunuzu, camın yönünü ve kaç adet olduğunu ekleyin. Uygun film seçeneklerini yazalım, siz karar verdikten sonra İzmir’deki adresinize kargolayalım. Diğer şehirler için [kargo ile gönderim](kargo-ile-gonderim) sayfasından ilinizi seçebilirsiniz.
+Ölçü, fotoğraf ve kısa bir cümle yeterli. Hangi ilçede olduğunuzu, camın yönünü ve kaç adet olduğunu ekleyin. Uygun film seçeneklerini yazalım, siz karar verdikten sonra İzmir’deki adresinize kargolayalım. Diğer şehirler için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasından ilinizi seçebilirsiniz.

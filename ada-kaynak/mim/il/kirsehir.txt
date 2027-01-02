@@ -139,4 +139,4 @@ Okuma bitince on dakikalık izlemeyi bir kez daha yapın. Artık neye baktığı
 Yazdığınız notu evdeki birine yüksek sesle okuyun. Dinleyen kişi hangi pencereden söz ettiğinizi hemen anlıyorsa bize de yeterlidir. Anlamıyorsa odanın adını, yönünü ya da katını ekleyin. “Küçük cam” herkese göre başka bir camdır; “banyo kapısının üst camı” ise tek bir yeri anlatır. Açık yazılmış bir cümle, telefonda geçecek uzun bir soruşturmanın yerini alır.
 Kısa, açık ve eksiksiz bir mesaj yeterlidir.
 # Kırşehir’deki camınız için bize iki dakika ayırın
-Sabah ve akşam çektiğiniz iki fotoğrafı, ölçüyü ve camın hangi odada olduğunu gönderin. Yalnız ürün mü, montajla birlikte mi istediğinizi yazın. Başka bir ildeki yakınınızın evi için [kargo ile gönderim](kargo-ile-gonderim) sayfasında şehir listesini bulabilirsiniz.
+Sabah ve akşam çektiğiniz iki fotoğrafı, ölçüyü ve camın hangi odada olduğunu gönderin. Yalnız ürün mü, montajla birlikte mi istediğinizi yazın. Başka bir ildeki yakınınızın evi için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasında şehir listesini bulabilirsiniz.

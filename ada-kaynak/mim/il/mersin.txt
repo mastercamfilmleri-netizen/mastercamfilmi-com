@@ -155,4 +155,4 @@ Komşunun camı gri, sizinki yeşilimsi olabilir. Aynı film iki camda değişik
 Karar verirken acele etmeyin.
 Bir gün beklemek size zaman kazandırır.
 # Mersin adresinize film gönderelim
-Denizi görüp görmediğinizi, balkonun açık mı kapalı mı olduğunu ve rahatsız olduğunuz saati yazın. Camlarınızı küçük çizimle numaralandırın. Uygun seçeneği netleştirip siparişinizi kargoya hazırlayalım. Türkiye’deki diğer illere [kargo ile gönderim](kargo-ile-gonderim) sayfasından ulaşabilirsiniz.
+Denizi görüp görmediğinizi, balkonun açık mı kapalı mı olduğunu ve rahatsız olduğunuz saati yazın. Camlarınızı küçük çizimle numaralandırın. Uygun seçeneği netleştirip siparişinizi kargoya hazırlayalım. Türkiye’deki diğer illere [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasından ulaşabilirsiniz.

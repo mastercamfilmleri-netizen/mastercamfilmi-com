@@ -137,4 +137,4 @@ Bir hafta boyunca saat üçte odanın sıcaklığını, perdenin halini ve klima
 Güneş batıp pencere açıldığında evdekilere tek bir soru sorun: “Bugün hangi odadan kaçtık?” Yedi akşamın cevabı aynı odaysa ölçüye oradan başlayın. Cevaplar değişiyorsa sorun tek cam değildir. Belki ev bütünüyle yeni gölgeler istiyordur: bir tente, bir ağaç, bir asma ve biraz da sabır.
 Gölge büyüdükçe cam da rahatlar.
 # Adıyaman’da sizi en çok zorlayan saat hangisi?
-O saati, pencerenin yönünü, en ve boyu yazın; fotoğraf ekleyin. Yalnız film gönderelim mi, montajını da yapalım mı? İkisi de mümkündür. Başka bir ilde kalan yakınlarınız için [kargo ile gönderim](kargo-ile-gonderim) sayfasında onların şehrini de bulabilirsiniz.
+O saati, pencerenin yönünü, en ve boyu yazın; fotoğraf ekleyin. Yalnız film gönderelim mi, montajını da yapalım mı? İkisi de mümkündür. Başka bir ilde kalan yakınlarınız için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasında onların şehrini de bulabilirsiniz.

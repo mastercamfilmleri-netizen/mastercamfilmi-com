@@ -145,4 +145,4 @@ Bir kişi uyurken mutfakta günlük hayat sürer. Koridora ışık veren camlı 
 Servis aracının geldiğini görmek için her sabah perdeyi aralıyorsanız pencerenin o köşesini açık bırakın. Gizlilik isteyen bölüm ile yol gözlenen bölüm aynı camda yan yana durabilir. Köşeyi hangi yükseklikten kullandığınızı işaretleyin; küçük bir boşluk, bütün camı yeniden açtırma isteğini baştan önleyebilir.
 Küçük bir kâğıtla bu boşluğu bir hafta önceden denemek mümkündür.
 # Uşak’taki camınızı ve ürününüzün rengini yazın
-Mağaza ya da fabrika ise hangi kumaşın görüneceğini, ev ise hangi odanın kullanıldığını belirtin. Ölçü, yön ve fotoğraf ekleyin. Gönderim mi montaj mı istediğinizi seçin. Başka adresler için [kargo ile gönderim](kargo-ile-gonderim) sayfasından ilgili ili açın.
+Mağaza ya da fabrika ise hangi kumaşın görüneceğini, ev ise hangi odanın kullanıldığını belirtin. Ölçü, yön ve fotoğraf ekleyin. Gönderim mi montaj mı istediğinizi seçin. Başka adresler için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasından ilgili ili açın.

@@ -141,4 +141,4 @@ Aynı firmanın şehirdeki ofisi sokaktan saklanmak, sahadaki ofisi aracını g�
 ## Sorumlu kişi
 Siparişi merkez verir, kutuyu saha alır, uygulamayı üçüncü biri bekler. Bu zincirde en küçük bilgi kaybolabilir. Kutunun üzerine oda adını ve arayacağınız kişiyi yazdırın. Uygulama bitince aynı kişi fotoğraf göndersin. Merkezdeki yönetici, hiç görmediği ofisin camını o fotoğraftan kontrol edebilir ve listeyi kapatabilir.
 # Aksaray’daki pencerenizin gördüğü ufku gönderin
-Camın içinden çektiğiniz bir fotoğraf, bize neye baktığınızı anlatır. Dışarıdan çekilen ikinci fotoğraf kimin size baktığını gösterir. Ölçüyü ve montaj isteğinizi ekleyin. Aksaray dışındaki bir adres için [kargo ile gönderim](kargo-ile-gonderim) sayfasındaki illere bakabilirsiniz.
+Camın içinden çektiğiniz bir fotoğraf, bize neye baktığınızı anlatır. Dışarıdan çekilen ikinci fotoğraf kimin size baktığını gösterir. Ölçüyü ve montaj isteğinizi ekleyin. Aksaray dışındaki bir adres için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasındaki illere bakabilirsiniz.

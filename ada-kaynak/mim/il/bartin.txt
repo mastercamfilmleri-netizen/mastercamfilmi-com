@@ -141,4 +141,4 @@ Haziranda çilek, ekimde kestane toplanır; arada geçen dört ay evin en kalaba
 Yağmur izin verirse konuşun.
 Kalan günü kıyıda geçirin.
 # Bartın’da damlanın kuruduğu saati bize yazın
-Bu saati fotoğraf, ölçü ve pencerenin baktığı yerle birlikte gönderin. Yalnız film mi, montaj da mı istediğinizi belirtin. Başka kıyı ya da şehirdeki eviniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasından diğer illerin yazılarına geçin.
+Bu saati fotoğraf, ölçü ve pencerenin baktığı yerle birlikte gönderin. Yalnız film mi, montaj da mı istediğinizi belirtin. Başka kıyı ya da şehirdeki eviniz için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasından diğer illerin yazılarına geçin.

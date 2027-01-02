@@ -141,4 +141,4 @@ Gündüz görünme sorunu kalıyorsa [içeriyi göstermeyen cam filmi](iceriyi-g
 Bu sürede telefonunuzdaki ölçü fotoğrafını silmeyin. Cam yenilenir ya da doğrama yeniden ayarlanırsa eski rakamı kullanmak yerine aynı noktadan tekrar ölçmeniz yeterlidir. Değişiklik yoksa notunuzu olduğu gibi gönderebilirsiniz.
 Emin olmadığınız rakamın yanına soru işareti koyun.
 # Kahramanmaraş’taki pencerenizin son hâlini gönderin
-Ev tamamlandı mı, hangi oda kullanılıyor ve güneş ya da bakış hangi saatte rahatsız ediyor? Kısa not, ölçü ve iki fotoğraf yeterlidir. Montaj ya da film gönderimi istediğinizi yazın. Başka iller için [kargo ile gönderim](kargo-ile-gonderim) listesini kullanabilirsiniz.
+Ev tamamlandı mı, hangi oda kullanılıyor ve güneş ya da bakış hangi saatte rahatsız ediyor? Kısa not, ölçü ve iki fotoğraf yeterlidir. Montaj ya da film gönderimi istediğinizi yazın. Başka iller için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) listesini kullanabilirsiniz.

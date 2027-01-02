@@ -146,4 +146,4 @@ Cam çatlaksa, çift camın arası buğuluysa ya da doğrama yakında değişece
 ## Son bir kontrol
 Ölçü listesini ertesi gün bir kez daha okuyun. Dinlenmiş gözle bakınca unutulan kapı camı ya da yanlış yazılan rakam hemen fark edilir.
 # Bursa siparişinizi bize yazın
-Fotoğrafı, ölçüyü ve şikâyetinizi gönderin. Camınıza uyan iki ya da üç seçeneği, farklarını da açıklayarak yazalım. Kararınızı verdiğinizde siparişiniz Bursa’daki adresinize kargolansın. Başka bir ildeki eviniz ya da şubeniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasındaki listeye bakabilirsiniz.
+Fotoğrafı, ölçüyü ve şikâyetinizi gönderin. Camınıza uyan iki ya da üç seçeneği, farklarını da açıklayarak yazalım. Kararınızı verdiğinizde siparişiniz Bursa’daki adresinize kargolansın. Başka bir ildeki eviniz ya da şubeniz için [montaj ve kargo ile gönderim](montaj-ve-kargo-ile-gonderim) sayfasındaki listeye bakabilirsiniz.
