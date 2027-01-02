@@ -126,7 +126,7 @@ Muayenehane ve kliniklerde bekleme alanıyla görüşme odasını ayıran cam, h
 ? Araç giremeyen sokakta hizmet alınır mı?|Film rulo hâlinde taşınır, büyük malzeme gerekmez. Sokağın erişim durumunu önceden yazmanız yeterlidir.
 @Bakırköy|bakirkoy|Avrupa|balkon|Bahçelievler,Zeytinburnu,Küçükçekmece,Bağcılar
 L Ataköy'ün deniz gören balkonları, Yeşilköy'ün bahçeli evleri, çarşının vitrinleri. Bakırköy'de güneş denizden de yansır.
-D Bakırköy'de Ataköy, Florya ve Yeşilköy evleri, balkonlar ve çarşı mağazaları için cam filmi seçimi ve teklif.
+D Bakırköy'de Ataköy, Florya ve Yeşilköy evleri, balkonlar ve çarşı mağazaları için aynalı, buzlu ve güneş kontrol cam filmi. Fiyat ve teklif alın.
 N Site bloğu, bahçeli ev, çarşı|Güney güneşi ve deniz yansıması
 # Bakırköy’de güneş kontrol cam filmi
 Bakırköy'ün Marmara kıyısı gün boyu güneş alır. Ataköy bloklarında güney cephesindeki salon sabahtan akşama ısınır, deniz yüzeyi de ışığı yukarı doğru yansıtır. Tente üstten gelen güneşi keser ama sudan gelen parlamayı kesemez. Güneş kontrol filmi bu ikinci ışığı camda karşılar.

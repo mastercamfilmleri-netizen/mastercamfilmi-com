@@ -1,5 +1,6 @@
 # son SEO adimi: ilce linkleri, okuma onerileri, tekrar temizligi, alt metinleri, yapisal veri, degisim tarihi
 import hashlib,datetime;YAY="2026-12-31"
+YT_={**{x:"2027-01-02" for x in("guvenlik-cam-filmi","pencere-cam-filmi","gece-iceriyi-gostermeyen-cam-filmi","cift-cama-cam-filmi-yapilir-mi")},**{x:"2027-01-01" for x in("dukkan-cam-kaplama","mahremiyet-cam-filmi","disaridan-iceriyi-gostermeyen-cam-filmi","isi-yalitimli-cam-filmi")}}
 oku=lambda s:open(O+(s+'/' if s else '')+'index.html').read()
 def yz(s,t):open(O+(s+'/' if s else '')+'index.html','w').write(t)
 HZS=[h['s'] for h in HZ];ILK=sorted(ILCE,key=lambda x:(AVR+AND_).index(x['a']));YZ=[r['s'] for r in REHBER];SAY=['']+HZS+EK+[x['s'] for x in ILK]
@@ -81,7 +82,7 @@ TF=S+'mim/tarih.json';TR=json.load(open(TF)) if os.path.exists(TF) else {};bg=da
 for s in SAY:
   t=oku(s);k=hashlib.md5((re.search('<title>.*?</title>',t)[0]+t[t.index('<main'):t.index('</main>')]).encode()).hexdigest();r=s+'/' if s else ''
   if TR.get(r,[''])[0]!=k:TR[r]=[k,bg]
-  t=t.replace('"@type": "Article",',f'"@type": "Article", "datePublished": "{YAY}", "dateModified": "{TR[r][1]}",',1)
+  t=t.replace('"@type": "Article",',f'"@type": "Article", "datePublished": "{YT_.get(s,YAY)}", "dateModified": "{TR[r][1]}",',1)
   t=t.replace('"@type": "LocalBusiness", "@id": "'+ALAN+'/#firma", "name": "Ada Cam Filmi",','"@type": "LocalBusiness", "@id": "'+ALAN+'/#firma", "name": "Ada Cam Filmi", "image": "'+ALAN+'/assets/paylas/gunesli-cam-cepheli-bina.jpg", "logo": "'+ALAN+'/assets/ada-simge.svg",')
   yz(s,t)
 json.dump(TR,open(TF,'w'),indent=0,sort_keys=True)

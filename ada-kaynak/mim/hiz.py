@@ -104,3 +104,35 @@ for _f in _g.glob(O+'**/*.html',recursive=True):
         _k=_t.rindex('<footer');_y=_t[:_k]+_cep(_t[_k:])
     else:_y=_cep(_t)
     if _y!=_t:open(_f,'w').write(_y)
+# firma semasinda telefon her sayfada ayni; sabit hat iletisim sayfasinda gorunur metin olarak kalir
+_p=O+'iletisim/index.html';_t=open(_p).read();_t=_t.replace('"telephone": "+902122940918"','"telephone": "+905398303887"');open(_p,'w').write(_t)
+for _f in _g.glob(O+'**/index.html',recursive=True):
+    _t=open(_f).read();_y=_t
+    # yayinci logosu
+    _y=_y.replace('"publisher": {"@type": "Organization", "name": "Ada Cam Filmi", "url"','"publisher": {"@type": "Organization", "name": "Ada Cam Filmi", "logo": {"@type": "ImageObject", "url": "https://adacamfilmi.com/assets/simge-512.png", "width": 512, "height": 512}, "url"')
+    # gorunen yol ile sema ayni olsun: Ana sayfa / Hizmetler / ...
+    _m=re.search(r'"position": 2, "name": "([^"]+)", "item": "([^"]+)"\}\]',_y)
+    if _m and '<a href="../hizmetler/">Hizmetler</a>' in _y[_y.find('aria-label="Sayfa yolu"'):][:400]:
+        _y=_y.replace(_m[0],'"position": 2, "name": "Hizmetler", "item": "https://adacamfilmi.com/hizmetler/"}, {"@type": "ListItem", "position": 3, "name": "'+_m[1]+'", "item": "'+_m[2]+'"}]',1)
+    if _y!=_t:open(_f,'w').write(_y)
+# 404: ziyaretciyi siteye geri dondur
+_t=open(O+'404.html').read()
+if '/hizmetler/' not in _t:
+    _t=_t.replace('a{color:#74dcec}','a{color:#74dcec}ul{margin:6px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px}li a{display:block;padding:10px 16px;border:1px solid #2c4358;border-radius:99px;text-decoration:none}').replace('</body>','<ul>'+''.join(f'<li><a href="{a}">{b}</a></li>' for a,b in(('/','Ana sayfa'),('/hizmetler/','Hizmetler'),('/#fiyatlar','Fiyatlar'),('/#ilceler','Hizmet bölgeleri'),('/montaj-ve-kargo-ile-gonderim/','Montaj ve kargo'),('/blog/','Blog'),('/iletisim/','İletişim')))+'</ul></body>')
+    open(O+'404.html','w').write(_t)
+# alt bolum gorunmeye yaklasinca cizilir (ilk cizim hafifler); logo etiketi gorunen yaziyla ayni
+for _f in _g.glob(O+'**/index.html',recursive=True):
+    _t=open(_f).read()
+    if '</style>' in _t and '<footer' in _t and 'footer{content-visibility' not in _t:
+        _t=_t.replace('</style>','footer{content-visibility:auto;contain-intrinsic-size:auto 900px}</style>',1).replace('<span><b>ADA</b>Cam Filmi</span>','<span><b>ADA</b> Cam Filmi</span>').replace('aria-label="Ada Cam Filmi ana sayfa"','aria-label="ADA Cam Filmi ana sayfa"')
+        open(_f,'w').write(_t)
+# ana sayfa: ekran altindaki bolumler yaklasinca cizilir. Capa atlamasi kaymasin diye ilk tiklamada, adreste # varken ve geri donuste kapatilir.
+_p=O+'index.html';_t=open(_p).read()
+if 'html:not(.v)' not in _t:
+    _t=_t.replace('</style>','html:not(.v) main>section:nth-of-type(n+3){content-visibility:auto;contain-intrinsic-size:auto 900px}</style>',1)
+    _t=_t.replace('</head>',"<script>(d=>{const v=()=>d.classList.add('v'),n=performance.getEntriesByType('navigation')[0];if(location.hash||n&&n.type=='back_forward')v();addEventListener('click',v,{capture:true,once:true});addEventListener('hashchange',v,{once:true})})(document.documentElement)</script></head>",1)
+    open(_p,'w').write(_t)
+# kart linklerinin dokunma alani en az 24px
+for _f in _g.glob(O+'**/index.html',recursive=True):
+    _t=open(_f).read();_y=_t.replace('style="color:var(--a);font-weight:600"','style="color:var(--a);font-weight:600;display:inline-block;padding:5px 0"')
+    if _y!=_t:open(_f,'w').write(_y)
