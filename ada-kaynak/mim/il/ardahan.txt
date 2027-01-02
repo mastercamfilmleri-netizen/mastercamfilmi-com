@@ -1,0 +1,129 @@
+@Ardahan|ardahan|Doğu Anadolu|gokyuzu-yansitan-bina
+T Ardahan Cam Filmi | Ev, Mandıra, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Ardahan cam filmi: ev, mandıra, aynalı, buzlu ve güneş kontrol film. Merkez, Göle, Çıldır, Hanak, Posof için montaj ve kargo.
+H ev, mandıra, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Merkezde zemin kat, Göle’de peynir işletmesi, Çıldır’da göl kıyısı konaklaması. Camınızı yazın; filmi Ardahan’a gönderelim ya da montajını yapalım.
+N Yayla, Çıldır Gölü ve uzun kış|Ev, iş yeri
+K Artvin,Kars,Erzurum
+C Merkezde zemin kat|Gündüz kaldırımdan oda zor seçilir.|aynali
+C Göle’de satış ofisi|Hesap masası gizlenir, peynir rafı görünür.|isyeri
+C Çıldır’da konuk odası|Buzdan dönen ışık masayı daha az yorar.|gunes-kontrol
+C Posof’ta köy evi|Yola bakan banyo sade biçimde kapanır.|buzlu
+? Ardahan’da hangi ilçelere gönderim yapılıyor?|Merkez, Göle, Çıldır, Hanak, Posof ve Damal için cam filmi gönderebiliriz. Kışın teslim alınabilecek merkez adresi yararlı olur.
+? Ardahan’da montaj hizmeti veriyor musunuz?|Evet, Ardahan’da montaj hizmetimiz var. Yolun açık olduğu günü, camların ölçüsünü ve mekânın ısıtılıp ısıtılmadığını yazın.
+? Çıldır Gölü donunca camdaki parlama artar mı?|Kar ve buz ışığı yansıtabilir. Açık bir kış öğleninde ve yazın aynı pencereyi fotoğraflayarak farkı görmek en doğru yoldur.
+? Mandıranın üretim bölümüne film takılır mı?|Sıcak, ıslak ve gıda üretilen alanda uygunluk ayrıca incelenmelidir. Büro ve satış bölümü genellikle üretimden ayrı ele alınır.
+? Kapalı yayla evine kışın film yapmalı mıyım?|Isıtılmayan evde uygulamayı ertelemek daha rahat olur. Evi açtığınız dönemde cam kuruduktan sonra karar verebilirsiniz.
+? Ardahan’a gelen film soğukta bozulur mu?|Kutuyu soğukken açmamak önemlidir. Oda sıcaklığına yaklaşana kadar bekletin, sonra katlanma ya da ezilme olup olmadığına bakın.
+# Ardahan’da pencere yaylayı eve kadar getirir
+Ardahan’da bazı pencerelerin önünde bina yoktur; çayır başlar, ufka kadar gider. Mayısta yeşil, ağustosta sarı, aralıkta bembeyazdır. Böyle bir manzaraya perde bile fazla gelebilir. Bu yüzden cam filmi düşüncesini, önü açık evlerde değil önünden insan geçen camlarda başlatmayı öneriyoruz. Yayla sizi izlemez, yol izleyebilir.
+Merkezde Kura Nehri’nin iki yanında hayat daha yakındır. Zemin kattaki oda kaldırıma, büro kahveye, dükkân dolmuş durağına bakar. Aynı şehirde biri ufka, diğeri bir metre ötedeki insana göre yaşar. Bir komşudan alınan tavsiye bu yüzden önce şu soruyla karşılanmalıdır: senin pencerenin önünde ne var?
+Uzun kış ise herkesin ortak konusudur. Sobanın ya da peteğin ısıttığı odada camın kenarı en soğuk çizgidir. Orada su birikir, buz olur, yeniden erir. Cam filmi bu çizgiyi yok etmez. Çizginin nedenini bulan, kışın içeri giren az güneşi koruyan ve ancak sonra rahatsız eden bölümü seçen kişi acele etmemiş olur.
+## Pencerenin önündeki ilk şey
+Dışarı bakın ve ilk gördüğünüz şeyi yazın: çayır, yol, komşu, su ya da duvar. Çayır yazdıysanız büyük olasılıkla mahremiyet gerekmez. Yol yazdıysanız saatini, komşu yazdıysanız uzaklığını ekleyin. Duvar yazdıysanız ışığı azaltacak ürünleri unutun. Tek kelimelik bu cevap seçenekleri yarıya indirir.
+! gokyuzu-yansitan-bina|Gökyüzünü yansıtan bina
+## Karın altındaki sessiz parlama
+Kar günlerce erimeden kalınca evin önünde büyük beyaz bir örtü oluşur. Güneş alçaktan gelir, ışık odanın içine kadar uzanır. Masanın altı bile aydınlanır. Gözünüz yoruluyorsa örtüyü değil masayı hareket ettirin. Duvar önüne geçen masa bütün kış yerinde kalabilir, nisanda yeniden pencereye döner.
+## Açık yaylada rüzgâr yönü
+Perde kapalı pencerede kıpırdıyorsa rüzgâr içeridedir. Küçük bir kâğıtla kenarı dolaşın. En çok titrediği yeri tebeşirle işaretleyin. Film bu çizgiyi örtmez, fitil örter. Fitil değişince odadaki soğuk azalır, su çizgisi de küçülür. O kış başka hiçbir şey yapmasanız bile pencere size teşekkür etmiş olur.
+# Merkezde zemin kat, büro ve çarşı
+## Kongre Caddesi çevresi
+Yakın geçen insanların gündüz bakışını azaltmak için [aynalı cam filmi](aynali-cam-filmi) denenebilir. Aralıkta saat dört olmadan lamba yanıyorsa etki o anda zayıflar. Perdeyi kaçta çektiğinizi bir hafta yazın. Film size yalnız iki saat kazandırıyorsa küçük cam için uygun, bütün salon için gereksiz olabilir; hesap sizindir.
+## Küçük kamu bürosu
+Köyden gelen kişi evrakını masaya yayar, yanındaki akrabası okur, kapıdaki de merak eder. [Ofis cam filmi](ofis-cam-filmi) kapı yönüne yardımcı olabilir. Yine de önce bekleyenlere ayrı sandalye verin. Masada tek dosya kalınca bilgi azalır. İyi çalışan bir büro, camını kapatmadan önce masasını kapatmayı öğrenmiş olandır.
+## Kahve ve esnaf lokantası
+Kışın cam buğulanınca içerisi dolu mu boş mu anlaşılmaz. Donmuş el kapıyı denemeden geçip gidebilir. Camın ortasında temiz kalan bir bölüm için hava akışını düzenleyin. Mutfak kapısını gizlemek isterseniz onu ayrı düşünün. Yola bakan camın görevi, soğukta yürüyene içeride sıcak bir yer olduğunu haber vermektir.
+#### Kura kıyısında nem
+Nehir çevresindeki sabah pusu camın dışında kalabilir. İç yüz kuru, dış yüz ıslaksa telaş etmeyin; güneş çıktığında kuruma saatini not etmek yeterlidir.
+# Göle, mandıra ve peynir satışı
+## Kaşarın dinlendiği oda
+Olgunlaşan peynir serin ve loş bir yer ister. Burada cam filmi serinlik sağlayan makine ya da uygun depo yerine geçmez. Oda penceresi sonradan kapatılacaksa işletmenin üretim kuralları belirleyicidir. Satış bölümünde ise kesilen kaşarın rengini gösterin. İki oda yan yana olsa da biri karanlık, diğeri aydınlık olmalıdır.
+## Satış ofisindeki defter
+Müşteri tekerleği seçerken arkadaki borç defteri de açık durabilir. [İş yeri cam filmi](isyeri-cam-filmi) o arka bölümde düşünülürse vitrin etkilenmez. Defteri çekmeceye koymak ise bugün yapılabilir. Camdan önce alışkanlığı değiştirin. Bir hafta sonra hâlâ görünen başka evrak varsa yerini ölçün ve yalnız onu hedef alın.
+## Süt getiren araç
+Sabah beşte farlar büronun duvarında gezer, tartı ışığı yanar. Görevlinin gözleri karanlığa alışmışken beyaz lamba rahatsız edebilir. Lambanın yönünü aşağı verin. Gündüz ekrandaki parlama ise başka konudur. İki sorunu aynı kişi yaşasa da saatleri farklıdır. Saatler ayrıldığında çözümler de birbirine karışmadan seçilir.
+! mat-vitrin-dukkan|Mat vitrinli dükkân
+## Hayvan pazarı günleri
+Kalabalık haftada bir toplanır, kamyonlar sokağa dizilir. Evi pazar yoluna bakan aile o gün perdeyi kapatır, kalan altı gün açar. Böyle bir camda kalıcı ürün için acele etmeyin. Pazar sabahı takılan alçak bir perde yeterli olabilir. Altı gün boyunca sevdiğiniz manzarayı bir güne feda etmek adil değildir.
+# Çıldır Gölü ve konaklama
+## Donmuş gölde atlı kızak
+Buzun üstünden gelen kızak sesi odaya ulaşınca misafir perdeye koşar. O an camın açık olması gerekir. Öğlen parlaması masada göz yoruyorsa [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) yalnız alt kısımda denenebilir. Rengi değişen buz fotoğrafta hemen belli olur. Aynı kareyi hem açık camdan hem örnekten çekip yan yana koyun.
+## Balık lokantasının penceresi
+Sarı balık masaya gelirken camdan gölü görmek, hikâyenin tamamıdır. Izgara dumanı pencereye siniyorsa baca düzeltilsin. Temiz camda hâlâ parlama kalıyorsa iki masayı değiştirin. Ürün düşünülecekse balığın rengini bozmayan açık örnek aranmalıdır. Mutfaktaki temizleme tezgâhı ise misafirin değil, çalışanın görmesi gereken yerdir.
+## Yazın kamp ve karavan
+Göl kıyısında yazın karavanlar yan yana durur. Karavan penceresi cam değil plastik olabilir; ev filmi orada uygun olmayabilir. Kıyıdaki pansiyonun cam penceresi ayrı ele alınmalıdır. Akşam çadırların ışığı odaya geliyorsa perde kullanın. Çocuk sesinin geldiği yönü kapatmak, yazın burada bulunan neşeyi de biraz uzaklaştırabilir.
+#### Akçakale yönünde fotoğraf
+Su kuşlarını izleyen misafir camı açmak ister. Açılan kanadın sinekliği sağlamsa odada yapılacak en iyi iş bitmiş olabilir; gerisini manzaraya bırakın.
+# Hanak, Damal ve Posof
+## Damal’ın bebekleri
+El işi bebeğin kumaşındaki boncuk, yakın ve doğal ışık ister. Güneşte solmasın diye bebeği camdan ayırın ama camı karartmayın. Her hafta başka bebeği öne koyun. Küçük bir atölyenin içinde çalışan eller dışarıdan görülüyorsa bu belki de en güzel vitrindir. Görünmesini istemeyen usta için yarım perde kolaydır.
+## Gölgede Atatürk silueti izleyen kalabalık
+Haziran ve temmuzda tepede beliren gölgeyi görmek için gelenler yolun kıyısında toplanır. Yakındaki ev akşamüstü birkaç saat seyredilir gibi olur. Bu dönem için kumaş ya da hareketli panjur yeterli olabilir. Yıl boyunca bir kez yaşanan kalabalığı, evin kalıcı renginin nedeni yapmadan önce takvime bakın.
+## Posof’ta elma ve ılık hava
+Posof, çevresine göre daha ılımandır; bahçede elma, evde uzun bir yaz vardır. Batıya bakan camda gerçekten güneş yakınması oluşabilir. Merkezdeki kar deneyini burada kullanmayın. Yoldan görünen banyo için [buzlu cam filmi](buzlu-cam-filmi) ayrı düşünülür. Bahçe duvarı ile pencere arasındaki dal, belki zaten yazın gereken gölgeyi verir.
+## Hanak’ta yayla dönüşü
+Yaylacı aile eve döndüğünde kilimler yıkanır, yataklar güneşe çıkarılır. Evin bütün pencereleri aynı gün açılır. Böyle bir telaşta cam için karar verilmez. Eşya yerine yerleşsin, kapanan perdeler belli olsun. Bir hafta sonra hangi camın önünden geçerken çekindiğinizi sorun; cevap genellikle bir ya da ikidir.
+# Ardahan’da hangi film ne için düşünülür?
+## Ardahan aynalı cam filmi uygulaması
+Merkezde yakın kaldırım, gündüz çalışan büro ve karşılıklı oda için değerlendirilir. Önünde yayla olan evde gereği azdır. Kış akşamında lamba uzun yanar; bu saatlerde perde devreye girer. Parlak yüz komşunun penceresine ışık gönderiyorsa yerini değiştirin. Uygulama kararını en yakın kaldırımdan, en uzak çayırdan değil verin.
+## Ardahan buzlu cam filmi uygulaması
+Banyo, büro bölmesi, sağlık odası ve ıslanmayan depo kapısı için uygundur. Mandıranın buharlı bölümünü aynı listeye koymayın. Posof evinde bahçe, merkezde merdiven bakışını deneyin. Mat bölüm gece gölge gösteriyorsa ampulü kapıdan uzaklaştırın. Kapının dışındaki kişi içeride biri olduğunu bilmeli, yaptığı işi ayrıntısıyla görmemelidir.
+## Ardahan güneş kontrol cam filmi uygulaması
+Çıldır’daki göl masası, kar yansıyan büro ve Posof’taki yaz odası değerlendirilir. Oda sobanın yanında zaten karanlıksa en açık örneği bile fazla bulabilirsiniz. Çift camın türünü sorun. Şubatın güneşli öğleni size hoş geliyorsa pencereyi temmuz için değiştirmeden önce dışarıdan takılıp çıkarılan bir gölgeliği düşünün.
+## Ardahan kumlama cam filmi uygulaması
+Peynir markası, oda numarası, sade bir göl çizgisi ya da bebek başlığından tek motif [kumlama cam filmi](kumlama-cam-filmi) ile yapılabilir. Çizginin çevresinde boşluk bırakın. Kar beyazı dış görüntüde beyaz harf kaybolabilir. Örneği kışın pencereye karşı, yazın duvar önünde okuyarak iki arka planda da sınayın.
+# Evde kışla yaşanan odalar
+## Salon
+Aile sobaya yakın oturur, misafir pencereye yaklaşır. Aynı odada iki ayrı sıcaklık oluşur. [Ev cam filmi](ev-cam-filmi) herkesi ortaya getiremez; halı, koltuk ve kapı düzeni bunu daha iyi yapar. Herkes yerleştikten sonra yoldan görülen yüzü arayın. Kaldırımdan yalnız sandalye seçiliyorsa camı açık bırakmak daha doğru olabilir.
+## Mutfak
+Kaz eti pişerken, feselli açılırken camda akşama kadar buhar görülür. Kapının altı açık tutulursa buhar yatak odasına gider. Davlumbazı temizleyin, pencereyi kısa süre aralayın. Komşu tezgâha yakınsa mat bölüm düşünülür. Fakat karlı yaylaya bakan mutfakta gizlenecek bir bakış yoksa yemek yapan kişi bu manzarayı hak eder.
+## Yatak odası
+Soğuk oda için kalın perde yararlıdır, fakat sabah açılmazsa kenarı nemlendirir. Uyanınca perdeyi ve cam dibini kontrol edin. Gündüz bakış nedeniyle açılamıyorsa alt bölüm ayrı değerlendirilir. Karlı yolda temizlik aracının sarı ışığı yılda kaç gece geçiyor? Birkaç geceyse o renge belki de alışabilirsiniz.
+## Banyo
+Isıtılmayan banyo penceresinde kar donabilir. İç yüzdeki ince buzun üstüne uygulama yapılmaz. Küçük bir ısıtıcıyı güvenle kullanıp havanın dışarı çıktığını görün. Yola bakmayan, yalnız ahıra açılan pencerede kimden gizlendiğinizi düşünün. Bazen mahremiyet sorusunun cevabı, pencerenin önünde sessizce duran bir inektir.
+# Montaj ve uygulamayı havaya göre planlamak
+## Yaz için sıra
+Mayısta çatıyı ve kenarı gözleyin, haziranda ölçüyü alın, temmuzda uygulamayı düşünün. Yayla göçü varsa evde kalacak kişiyi belirleyin. Otlar biçilirken tozlu gün seçmeyin. Bu aylarda yapılan iş, kışa kadar dinlenir ve kenarın sağlam kaldığını görmek için size birkaç sakin hafta verir.
+- Pencerenin önündeki ilk şey yazıldı
+- Rüzgârın girdiği çizgi bulundu
+- Mandıra ve büro ayrı değerlendirildi
+- Kargo için merkezde alıcı belirlendi
+- Uygulamadan sonra ev sıcak kalacak
+## Kışta acil ihtiyaç
+Geçici kâğıt ya da perdeyle mart ayına ulaşabiliyorsanız bekleyin. Yine de sağlık odası gibi bekleyemeyen bir yer varsa mekân sürekli ısıtılsın, cam kurusun. Ekibin yola çıkma saatini gün ışığına göre verin. Aceleyle gelinen buzlu yolda kazanılan bir saat, hiçbir pencerenin sonucundan değerli değildir.
+# Ardahan için üç hayalî sahne
+Buradaki kişiler kurmacadır. Yayla, mandıra ve göl için farklı bir soru sormayı denedik.
+## Çayıra bakan pencere
+Ev sahibi komşusunun yaptırdığı filmi istiyor. Komşunun camı yola, onunki çayıra bakıyor. Pencerenin önüne geçip iki gün sayıyorlar: yedi inek, iki çocuk, bir dolmuş. Dolmuş çok uzakta. Cam olduğu gibi kalıyor. Ayrılan parayla pencereye geniş bir mermer değil, kışın oturulacak kalın bir minder dikiliyor.
+## Kaşarın karanlık odası
+Mandıracı peynir serin kalsın diye bütün dükkâna koyu film arıyor. Kızı dükkânla olgunlaştırma odasının aynı yer olmadığını hatırlatıyor. Peynir loşluğa, kasa arkasına geçiyor; satış camı açık kalıyor. İlk kez gelen müşteri kaşarın sarısını kapıdan görüyor. Serinlik de görünürlük de kendi odasını bulmuş oluyor.
+## Gölün ortasındaki kızak
+Konukevi sahibi öğlen ışığından şikâyet eden misafir için camın tamamını kaplatacak. Başka bir misafir kızak geçince pencereye koşuyor ve örneği eliyle kenara çekiyor. Yalnız masa hizasının alt bölümü deneniyor. Ayakta bakan hâlâ kızağı görüyor, oturan gözünü kısmıyor. İki misafir aynı camda anlaşabiliyor.
+# Uzun kışın ardından film bakımı
+Kar çekilince camın altında kül, tuz ve hayvan tüyü birlikte görülebilir. Önce eşikten başlayın, sonra camı silin. Soba külünü suyla karıştırıp filmli yüzde ovmayın; aşındırabilir. Yumuşak bir bez, ılık su ve ikinci temiz kova çoğu zaman yeter. Kirli suyla bitirilen cam, kuruyunca yeniden kirli görünür.
+İlk ilkbahar yağmurundan sonra kenarı bir kez daha kontrol edin. Buz kalkarken açılan küçük aralık yağmurda kendini gösterir. Islanan çizgiyi kurşun kalemle işaretleyip kurumasını izleyin. Aynı yerde geri geliyorsa çatı ya da fitil ustası gerekir. Kalkan film, çoğu zaman bu hikâyenin en son yazılan satırıdır.
+# Ardahan siparişi için ölçü, fiyat ve gönderim
+## Ölçü
+İlk gördüğünüz kelimeyi başlığa koyun: yol, komşu, göl ya da bölme. En, boy ve adedi [metraj hesaplama](#metraj) ile toplayın. Çayır yazan camlar listede kaldıysa nedenini bir daha sorun. Köyde ölçü alan kişi metrenin başladığı yeri fotoğrafta göstermelidir; aşınmış bir metre ilk santimi sessizce kaybettirebilir.
+## Fiyat
+Tablodaki ücret filme aittir, gönderiyi alıcı öder, montaj yol ve işe göre ayrıca konuşulur. Birkaç hanenin aynı gün planlanması mümkünse her evin ölçüsünü ayrı tutun. Yayla evi kışın kapalıysa onun yerine merkezdeki evi önce yapın. Yılda hangi camla daha çok yaşadığınız, paranın nereye gideceğini gösterir.
+## Gönderim
+Kışın gecikmeye karşı pay bırakın. Köye bağlanan yol kapalıysa paketi merkezde tutacak kişiye haber verin. Mandıranın soğuk ve nemli deposu kutu için uygun değildir. Kutuyu sıcak sobanın yanına da koymayın. Serin olmayan, kuru bir koridorda bekletip ertesi gün uçları ve etiketi inceleyin.
+! gunesli-bina-pencereleri|Güneşli bina pencereleri
+# Ardahan’da okul, misafirhane ve ortak yaşam
+## Taşımalı okul servisi
+Köyden gelen çocuk serviste uyuklar, sınıfa girdiğinde pencere kenarına oturmak ister. Güneş yüzünü ısıtır. Tahta parlıyorsa çocuğu değil tahtayı kaydırmayı deneyin. Perdeyi bütün gün kapalı tutmak bu küçük mutluluğu azaltır. Öğretmen sırayı her hafta değiştirirse güneş de sınıfta adil biçimde dolaşmış olur.
+## Misafirhane giriş kapısı
+Gece geç saatte gelen yolcu kapının hangi yöne açıldığını bilmez. Ortada duran mat bir bant kolu gizlememelidir. Gece görevlisi içeride uyukluyorsa küçük bir lamba onu gösterir. Zilin yerini ışıklı yapmak, kapıya yazılan uzun açıklamadan iyidir. Soğukta beklerken kimse üç satırdan fazlasını okumak istemez.
+## Köy konağında uzun kış
+Erkekler bir köşede sohbet ederken çocuklar cam kenarında kar sayar. Aynı pencerenin biri arkasını, diğeri yüzünü verir. Kapatma kararı çocukların payını da etkiler. Yalnız küçük görüşme odası için mahremiyet aranıyorsa ana salonu değiştirmeyin. Köy konağının camı, içeride soba yandığını bütün köye anlatan sessiz bir davettir.
+# Ardahan için okunacaklar ve üç gecelik deneme
+Merkezde zemin katta oturuyorsanız önce [gece görünürlüğü](aynali-cam-filmi-gece-gosterir-mi) yazısını okuyun; uzun kış akşamlarında beklentinizi doğru kurar. Hangi filmin ne işe yaradığını ilk kez öğreniyorsanız [cam filmi nedir](cam-filmi-nedir) yazısı, çayıra bakan pencerenin neden hiç film istemeyebileceğini de anlamanızı kolaylaştırır.
+## Birinci gece
+Lambayı her zamanki yerinde bırakın. Biri kaldırımdan yürüsün, durmadan geçsin. Evden ne hatırladığını sorun. Yalnız rengi hatırlıyorsa rahat olun. Masadaki yemeği sayabiliyorsa perdeyi uzatın. Durup dikkatle bakmasını istemeyin; sokakta kimse bir pencerenin önünde araştırma yapmaz, yalnız yoluna devam eder.
+## İkinci gece
+Büyük lambayı söndürün, köşedeki küçük ışığı yakın. Aynı kişi yeniden geçsin. Bu kez yalnız soba camındaki ateşi görebilir. Akşamın bu hali size yetiyorsa fazladan harcama gerekmez. Evde okuma yapan varsa onun lambasını sırtına değil yanına alın; ışık kitaba düşerken yüzü karanlıkta kalabilir.
+## Üçüncü gece
+Perdeyi üçte iki kapatın, üstten ay ışığını bırakın. Üç geceden hangisini her gün yaşayabileceğinizi sorun. En gizli gece değil, en az uğraştıran gece doğru olabilir. Çünkü her akşam üç ayrı şey düzeltmek isteyen çözüm, bir hafta sonra unutulur ve eski alışkanlık pencereye geri döner.
+# Ardahan’da pencerenizin önünde ilk ne var?
+Kelimeyi, ölçüyü ve fotoğrafı gönderin. Film sizden takılacaksa onu, montaj bizden istenecekse onu yazın. Uzakta okuyan çocuğunuzun evi için [kargo ile gönderim](kargo-ile-gonderim) sayfasında onun yaşadığı ili seçip ayrı bilgi alabilirsiniz.

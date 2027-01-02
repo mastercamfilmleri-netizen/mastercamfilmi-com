@@ -1,0 +1,138 @@
+@Kars|kars|Doğu Anadolu|yansitan-mavi-cephe
+T Kars Cam Filmi | Otel, Taş Bina, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Kars cam filmi: otel, taş bina, aynalı, buzlu ve güneş kontrol film. Merkez, Sarıkamış, Kağızman için montaj ve kargo.
+H otel, taş bina, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Merkezde taş otel, Sarıkamış’ta kayak konaklaması, Kağızman’da bahçe evi. Camınızı yazın; filmi Kars’a gönderelim ya da montajını yapalım.
+N Kar, taş binalar ve kış turizmi|Otel, buzlu
+K Ardahan,Iğdır,Ağrı,Erzurum
+C Merkezde taş otel|Banyo kapanır, yüksek pencere açık kalır.|buzlu
+C Sarıkamış’ta kayak oteli|Pistten gelen beyaz ışık masada azalır.|gunes-kontrol
+C Faikbey Caddesi’nde büro|Kaldırımdan evrak başlığı okunmaz.|ofis
+C Karşılıklı dairede salon|Gündüz pencereden oda zor seçilir.|aynali
+? Kars’ta hangi ilçelere cam filmi gönderiyorsunuz?|Merkez, Sarıkamış, Kağızman, Selim, Digor, Arpaçay, Akyaka ve Susuz için ölçü ve adres bilgisi gönderebilirsiniz.
+? Kars’ta montaj hizmetiniz var mı?|Evet, Kars’ta da montaj hizmetimiz mevcut. Kışın yol ve sıcaklık koşullarını, otelde ise boş odaları önceden konuşmak gerekir.
+? Eski taş binanın camına film takılabilir mi?|Yapının korunma durumu ve camın özelliği önce öğrenilmelidir. Dışarıdan fark edilecek bir değişiklik için ilgili kuruma danışın.
+? Çift sıra eski pencerede film hangi cama yapılır?|Nem, güneş ve kullanım yönüne göre değişir. İki camın ve aradaki boşluğun fotoğrafı görülmeden yüz belirlenmemelidir.
+? Çok soğukta film gönderilebilir mi?|Gönderilebilir, ancak soğuk ruloyu hemen açmayın. Kapalı kutuda oda sıcaklığına yaklaşmasını bekleyip uçlarını sonra inceleyin.
+? Karlı günlerde güneş filmi gerçekten işe yarar mı?|Parlama camdan geliyorsa azaltabilir. Yansımanın masa, duvar ya da ekrandan kaynaklanmadığını anlamak için önce küçük örnek deneyin.
+# Kars’ta pencere kalın duvarın içindeki ışıktır
+Kars merkezde eski bir taş binanın içine girdiğinizde pencereye değil, önce duvarın derinliğine bakarsınız. Cam neredeyse yarım metre geride durur, önünde geniş bir taş raf vardır. Bu raf güneşi tutar, çiçeği taşır, bazen bir misafirin oturduğu yer olur. Burada pencereye eklenen her şey o derinliğin parçasına dönüşür.
+Şehrin yeni mahallelerinde ise duvar incelir, cam büyür, karşı apartman yaklaşır. Aynı karlı gün birinde huzur, diğerinde göz yorgunluğu yaratabilir. Kars için tek film adı vermek bu yüzden eksik kalır. Taş bina, yeni daire, kayak odası ve köy evi için dört ayrı başlangıç noktası düşünmeniz gerekir.
+Kış uzun olduğundan gün ışığı neredeyse bir ısınma biçimidir. Kimse şubat güneşini sebepsiz yere dışarıda bırakmak istemez. Cam filmi bu güneşin yalnız göz yoran ucunu hedeflemelidir. Geri kalanına dokunmadan yapılan küçük bir müdahale, pencereyi boydan boya değiştiren büyük bir işten burada daha çok saygı görür.
+## Taş rafta oturma denemesi
+Pencere rafına bir minder koyun, sabah ve öğlen beşer dakika oturun. Sırtınız mı üşüyor, gözünüz mü yoruluyor, yoldan geçen mi bakıyor? Üç cevap üç farklı iş ister. Hiçbiri yoksa o pencereye çiçek koyun ve listenizden çıkarın. Evin en iyi köşesi, çoğu zaman ürün istemeyen köşesidir.
+! yansitan-mavi-cephe|Yansıtan mavi cephe
+## Kar günü ve açık ayaz
+Kar yağarken ışık dağınık ve yumuşaktır, hava açınca birden kılıç gibi keskinleşir. Örneği yağışlı günde beğenip ayazda şaşıran çok olur. Denemeyi mutlaka güneşli bir ayazda yapın. Aynı gün dışarı çıkıp içeri döndüğünüzde gözünüzün alışmasını bekleyin; ilk iki dakika hiçbir renk hakkında doğru konuşmaz.
+## Pencerenin iki katı
+Eski doğramalarda dışta bir, içte bir kanat bulunur; arada kuru yosun ya da pamuk görmüş olabilirsiniz. Arada buğu varsa sıcak hava içeriden kaçıyordur. İç kanadın fitilini yenileyin. Filmi hangi yüze yapacağınızı ondan sonra konuşun. Islak boşluğun içinde kapanan bir yüzey, gelecek kışın sorununu bugünden hazırlar.
+# Merkezde taş oteller, kafeler ve caddeler
+## Yüksek tavanlı konuk odası
+Tavan dört metreye çıktığında pencere de uzar, perde ağırlaşır. Misafir perdeyi çekemiyorsa oda gece huzur vermez. Önce rayı değiştirin. Banyoda sonradan yapılmış cam bölme varsa [buzlu cam filmi](buzlu-cam-filmi) orada düşünülebilir. Yüksek camın taç kısmına dokunmadan, yalnız insanın bulunduğu bölümü çözmek odanın karakterini korur.
+Taş cephenin üstünde parlayan tek pencere bütün sıranın düzenini bozar. İçeriden yapılan işin dışarıdan nasıl göründüğünü karşı kaldırımdan kontrol edin. Koruma kurulunun cevabı gelmeden malzeme kestirmeyin. Otelde bir oda farklı, diğerleri aynı kalacaksa bunun nedenini misafir değil, binanın kendisi sorar gibi durur.
+## Doğu Ekspresi yolcusu
+Trenden inen kişi saatlerce karlı ovaya bakmıştır, gözü beyazdan yorgundur. Öğlen girdiği odada yumuşak bir ışık iyi gelir. Kalın perde yarım çekili dursun. Cam filmi almadan önce ilk izlenimi perdeyle ayarlayın. Yolcunun akşam sorduğu soru ise büyük olasılıkla cam değil, sıcak suyun kaça kadar aktığı olacaktır.
+## Peynir ve bal dükkânları
+Gravyerin gözeneği, kaşarın sarısı, balın rengi beyaz ışıkta ayırt edilir. Camı renklendirmek tadına bakmadan önceki kararı zorlaştırır. Tekerlekler güneşe geliyorsa rafı geri alın. [İş yeri cam filmi](isyeri-cam-filmi) yalnız kesim bölümünün arkasında düşünülebilir. Camın buğusunu dışarı atmak, vitrine çizilecek inek resminden önce gelir.
+#### Kaz kurutma mevsimi
+Kışın asılan kaz, yanından geçen yabancıya ilginç gelir. Kimisi göstermek, kimisi saklamak ister. Hangisi olduğunuza karar verin; cam sizin yerinize bu kararı veremez.
+## Kafede pencere kenarı
+Donmuş caddeyi izlerken çay içmek isteyen herkes aynı masaya göz diker. Buğu o masayı değersizleştirir. Kapı önüne ikinci bir kapı, tavana sessiz bir fan ekleyin. Cam yeniden açıldığında dışarıdaki kişi de içerideki sıcaklığı görür. Kışın müşteri çağıran şey, pencerede kendini gösteren bu küçük sıcaklık farkıdır.
+# Büro, kamu ve sağlık alanları
+## Faikbey ve Atatürk caddeleri
+Dik açılarla kesişen sokaklarda köşe bürosu iki yönden görülür. Bir camı kapatınca diğeri aynı dosyayı göstermeye devam eder. [Ofis cam filmi](ofis-cam-filmi) ölçüsünden önce köşede durup iki kaldırıma da bakın. Masayı köşeden duvara almak, iki ayrı camda yapılacak işi tek hareketle küçültebilir.
+## Muayenehanede kalın giysiler
+Kışın hasta palto, kazak ve bot çıkarır; hazırlanması uzun sürer. Kapı o sırada açılırsa bekleyenler görür. Askıyı kapı arkasına, sandalyeyi yan duvara alın. Mat bölüm hazırlanma hizasını kapsasın. Üstte bırakılan açıklıktan lambanın yandığını gören kişi, içeriye girmeden önce kapıyı çalması gerektiğini anlar.
+## Devlet dairesinde köşe odası
+Taş binadaki odanın bir penceresi avluya, bir penceresi caddeye açılır. Avluda kimse yoksa gün ışığını oradan alın, masayı caddeye sırtını dönmeyecek biçimde çevirin. Evrak dolabı cadde tarafında hem siper hem raf olur. Kalan küçük açıklık için ürün sormak artık bir salonu değil, iki karışı konuşmak demektir.
+! mat-camli-gorusme-odasi|Mat camlı görüşme odası
+# Sarıkamış ve kış konaklaması
+## Sarıçam arasından gelen pist ışığı
+Kristal karın parıltısı öğlen yemek salonuna yayılır. Kayakçı gözlüğünü çıkarır çıkarmaz bunu hisseder. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneğini masada, yüzünüz piste dönükken deneyin. Çamların yeşili kararıyorsa tonu açın. Bu salonu dolduran şey yemekten çok, kayanları izleyebilmektir; o görüntü herkesin hesabına dahildir.
+## Kayak odası ve ıslak eldiven
+Kurutma odasında sıcak hava çalışır, cam durmadan terler. Bu odanın camına film değil iyi bir hava çıkışı gerekir. Kapısı koridora bakıyorsa kapı camı ayrı düşünülebilir. Ayakkabı raflarını camdan uzaklaştırın. Kar suyu aynı köşeye her gün aktığında en sağlam kenar bile bir mevsimi zor tamamlar.
+## Gece kayağı ve oda uykusu
+Pist aydınlatması geç saate kadar yanıyorsa odanın duvarı mavi beyaz olur. Karartma perdesi uykuya dönüş için yeterlidir. Misafir perdeyi açık unutuyorsa yatağın yanına küçük bir hatırlatma koyun. Cam filmi bu ışığı yok etmez, yalnız rengini değiştirebilir. Şikâyetin türünü bilmeden otel katına ürün sipariş etmeyin.
+#### Anma yürüyüşü günleri
+Kalabalık gelen gruplar odalara aynı anda girer. Uygulamayı o haftadan uzak tutun; boş kat, hem uygulama hem bekleme için tek gerçek fırsattır.
+# Kağızman, Digor ve ılık vadiler
+## Kağızman’ın bahçeleri
+Kars ayazdayken Kağızman’da kayısı açabilir. Uzun elmanın ağacı pencereye gölge verir, yaz ise gerçekten sıcaktır. Buradaki batı odası, merkezdeki taş evle aynı cümlede anlatılamaz. Hasat zamanı camın önünden geçen işçi bakışı artırır; ardından bahçe sessizleşir. Mevsimlik bakış için perde, yaz boyu süren parlama için örnek düşünün.
+## Aras’a inen yamaç
+Irmak tarafından gelen ışık öğleden sonra duvarı ısıtır. Duvara elinizi koyup akşam dokunun; hâlâ sıcaksa cam tek suçlu değildir. Gölgeyi dışarıdan kurun. Evin yola bakan penceresi zeminle aynı hizadaysa [aynalı cam filmi](aynali-cam-filmi) gündüz denenebilir. Lamba yanınca aynı yoldan geçip kendi evinize yabancı gibi bakın.
+## Digor’da açık plato
+Rüzgârın önünü kesen ağaç yoktur, toz ve kar yatay gelir. Sürgülü camın rayı dolarsa kanat zor kapanır. Kenara yapılan uygulama bu zorlamayla kalkabilir. Önce rayı temizleyin, sonra altındaki küçük tahliye deliğini açın. Hareketi rahat olmayan bir cam, üzerindeki her malzemeyi yavaş yavaş kendi sorununa ortak eder.
+# Selim, Arpaçay, Akyaka, Susuz ve köy evleri
+## Ani yolunda konukevi
+Harabelerden dönen misafir geniş gökyüzünü odasında da arar. Ovaya bakan camın önünde kimse yoksa onu açık bırakın. Avluda ortak masa varsa banyo penceresi oradan görünebilir. Ziyaretçi dağıldıktan sonra değil, masada otururken bakın. Küçük bir mat parça, hem avluyu hem banyoyu kullanan herkesi rahatlatır.
+## Arpaçay baraj kıyısı
+Buz kalınlaştığında göl ışığı kar gibi, çözülünce ayna gibi davranır. Üç hafta içinde iki ayrı görüntü oluşur. Nisanın bu hareketli döneminde karar vermeyin. Hazirandaki ve ocaktaki fotoğraf birbirine benziyorsa sürekli bir sorun vardır. Benzemiyorsa pencerenin önüne hareketli bir gölgelik koymak size daha çok özgürlük verir.
+## Çıldır yönünde rüzgâr
+Susuz ve Arpaçay’da fırtına günü dışarıdaki kar cama yapışıp pencereyi örtebilir. O gün dışarıdan kimse içeriyi göremez; ertesi gün güneş açar ve her şey değişir. Uç günleri hesaba katmayın. Sıradan bir çarşamba öğleni, evin gerçek ihtiyacını en gürültüsüz biçimde anlatan zamandır.
+## Selim’de mandıra bürosu
+Süt getiren araç sabah karanlığında gelir, farlarıyla kantarı aydınlatır. Görevli camdan plakayı görür. Ekran öğlen parlıyorsa masayı değiştirin; plakayı gösteren kısmı koyulaştırmayın. Büronun sütle ıslanan kapısı yerine kuru iç bölmesini düşünün. Numune kabındaki etiketin rengi, doğal ışıkta okunabilir kalmalıdır.
+#### Tandır evi
+Duman camın iç yüzüne siner ve sararma yapar. Bu izi film rengi sanmayın. Camı temizleyin, sonra tandırın hava çıkışını kontrol edin.
+# Kars’ta film türünü seçerken
+## Kars aynalı cam filmi uygulaması
+Yeni dairelerin karşılıklı cepheleri ve gündüz bürosu için değerlendirilir. Karlı öğlende dışarısı parlaktır, saat dörtte ise durum tersine döner. Taş cephede parlak yüz uygun olmayabilir. Kışın uzun akşamında perde gerektiğini baştan kabul edin. Gündüz dört saat için ödenen bedelin size değip değmediğini açıkça hesaplayın.
+## Kars buzlu cam filmi uygulaması
+Otel banyosu, hazırlık odası, muayenehane ve iç bölme için uygundur. Çift kanatlı pencerede buharın nerede toplandığını bilmeden başlamayın. Uzun camda mat bölümü insan boyunda bitirmek yüksek tavanı korur. Koridorda yanan lambanın gölge oluşturup oluşturmadığını, odaya palto giymiş biriyle girerek deneyin.
+## Kars güneş kontrol cam filmi uygulaması
+Sarıkamış salonu, ekran kullanılan büro ve Kağızman’daki yaz odası için açık örnekler düşünülebilir. Merkezde kış güneşine ihtiyacı olan oturma odasını bunlardan ayrı tutun. Kalın duvar zaten gölge verir. Aynı koyuluğun hem taş evde hem bahçe evinde iyi görünmesini beklemek, iki ayrı iklimi tek oda saymak olur.
+## Kars kumlama cam filmi uygulaması
+Otel adı, oda numarası, sade bir tren ya da kar tanesi [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Kar tanesinin altı kolu kalın ve temiz olsun. Taş binanın bezemesini kopyalayıp kapıya küçültmek yerine tek kemer seçin. Yazının karşısında koyu ahşap varsa harfler, beyaz duvar varsa çizgiler farklı görünür.
+# Evde taş, kar ve sıcak arasında
+## Salon
+Petek camın altındaysa perde onun üstüne inmesin; sıcak hava cam ile kumaş arasında kalır. Perdeyi kısaltınca oda ısınabilir ve kenar kurur. [Ev cam filmi](ev-cam-filmi) ancak geriye bakış ya da parlama kalıyorsa konuşulmalıdır. Kışın bir evde yerleştirilen kumaş, bazen camdan daha çok şey değiştirir.
+## Mutfak
+Hangel kaynarken, piti fırından çıkarken cam buğuyla kaplanır. Kapağı açan kişi bir adım geri çekilir, perde ıslanır. Davlumbazı önceden çalıştırın. Tezgâh karşı pencereden görünüyorsa mat bölüm buğu dağıldıktan sonra denenir. Soğuk iklimde buğuyu perde saymak, yanlış bir rahatlık duygusu verebilir.
+## Yatak odası
+Yün yorgan altında uyuyan kişi sabah ilk ışıkla uyanmak isteyebilir, çünkü gün kısadır. Karartma perdesini yalnız gerçekten ihtiyaç duyulan odaya takın. Yoldan bakış varsa alt yarıyı ayırın. Geceleri dışarıdaki eksi yirmi dereceyi düşünürken camın değil, kenarından giren havanın sizi üşüttüğünü bir kâğıt şeritle görebilirsiniz.
+## Banyo
+Taş evde banyo çoğu kez sonradan yapılmış, su borusu dış duvara yakındır. Donma riskini azaltacak işler camdan önce gelir. Mat görünüm düşünülüyorsa odanın ısındığından ve bölümün kuruduğundan emin olun. Yüksek pencere zaten kimse tarafından görülmüyorsa ışığı azaltmamak, soğuk sabaha yapılacak küçük bir iyiliktir.
+# Montaj ve uygulama gününün soğuk takvimi
+## Otelde
+Boş kat varsa iki gece üst üste kapatın. Birinci gün uygulama yapılırken ikinci odayı ısıtılmış malzeme odası olarak kullanın. Dışarıdan gelen herkes ayakkabısını değiştirsin. Yüksek pencerede sağlam iskele gerekebilir; yatak üstünde durarak çalışılmaz. Ertesi sabah güneş çıkmadan ve çıktıktan sonra kenara iki kez bakın.
+- Taş rafta beş dakika oturuldu
+- Kar sonrası açık hava denendi
+- Çift kanadın arası kontrol edildi
+- Rulo kapalı kutuda oda sıcaklığına yaklaştı
+- İki gece boş oda ayrıldı
+## Evde ve köyde
+Sobayı akşamdan yakın, sabah odanın dengeli ısındığını görün. Camın karşısına elektrikli ısıtıcı koymayın. Yolda buz varsa işi bir gün kaydırmak herkes için doğrudur. Köyde telefon çekmiyorsa buluşma saatini ve yerini önceden netleştirin. Ekip dönmeden önce kanadı açıp kapatın, perdeyi indirip kaldırın ve sıradan bir gün gibi yaşayın.
+# Kars’tan üç kurgu pencere
+Gerçek otel, aile ya da müşteri anlatılmıyor. Farklı pencereler aynı sorunun nasıl değiştiğini göstermek için tasarlandı.
+## Rafa konan minder
+Ev sahibi taş pencere için koyu ürün istiyor. Minderi koyup oturduğunda gözünün değil sırtının rahatsız olduğunu anlıyor. İç kanadın fitili değişiyor. Ertesi hafta aynı yerde kitap okuyor. Parlama hiç konuşulmuyor. Pencereye ürün yerine bir yastık kalıyor ve komşular artık onu hep orada görüyor.
+## Yemek salonundaki gözlük
+Sarıkamış’ta misafirler güneş gözlüğüyle yemek yiyor. İşletmeci bunu şıklık sanıyor, garson ise tabaklarını göremediklerini söylüyor. Pist tarafındaki dört masanın önünde açık örnek deneniyor. Kalan sekiz masa değişmiyor. Gözlükler çıkarılıyor, fotoğraf çekenler yine çamların yeşilini aynı pencereden alabiliyor.
+## İki yönlü köşe
+Muhasebeci cadde camını kapatıyor, ertesi gün yan sokaktan geçen arkadaşı dosyayı okuyor. Köşeye çıkan ikinci bakış unutulmuş. Masa bir metre kayıyor, dolap öne geliyor. Kapatılan camdaki kâğıt iniyor. İki pencere yeniden caddeyi gösterirken evrak artık ikisinin de ulaşamadığı yerde duruyor.
+# Tuzlu kar, is ve taş tozuna karşı bakım
+Yola atılan tuz ayakkabıdan taşa, taştan cama yürür. Girişteki camın altını sık silin. Sobadan gelen isi kuru bezle yaymayın. Taş duvardan dökülen ince taneler sert olabilir; fırçayla yumuşakça indirip sonra nemli beze geçin. Üç farklı kirin her biri farklı bir başlangıç ister.
+Mayıs geldiğinde çift kanadı tamamen açın ve aradaki kışı temizleyin. Ölü böcek, toz ve eski fitil parçası orada birikir. Film iç kanattaysa arka yüzün temizlendiğini de görün. Kenarda ıslanma izi varsa bir sonraki kıştan önce onarın; bu iş ekim soğuğunda yapılamayacak kadar değerlidir.
+# Kars siparişi için ölçü, ücret ve kargo
+## Ölçü
+Çift kanatta iç ve dış camı ayrı yazın. Yüksek pencerede yalnız yapılacak bölümü mü, tamamını mı ölçtüğünüzü belirtin. [Metraj hesaplama](#metraj) alanına girdiğiniz sayı kesim için tek başına yeterli değildir; şekil ve fotoğraf da gereklidir. Kemerli üst kısım için kâğıt kalıp çıkarmak en temiz yoldur.
+## Fiyat
+Tablodaki film bedeline kargo dahil değildir, montaj ayrıca değerlendirilir. Yüksek camda iskele ya da uzun çalışma gerekebilir; bunu fotoğraftan anlatın. Otel bütün katı istese bile önce bir odanın bir kış haftası yaşamasını bekleyin. Ardından kararı gelen şikâyete göre değil, biten şikâyete göre büyütün.
+## Gönderim
+Kış siparişine birkaç gün pay ekleyin. Paket şubede bekliyorsa aracınızın ısısını ve uzunluğunu hesaba katın. Kutuyu kar üzerinde sürüklemeyin. Otelde personel girişinden alın, sıcak petek üstüne değil serin iç koridora koyun. Oda sıcaklığına alışan paketi açıp etiketi, yüzeyi ve uçları birlikte inceleyin.
+! gece-isikli-ev-penceresi|Gece ışıklı ev penceresi
+# Kars’ta okul, yurt ve topluluk salonu
+## Âşıkların söylediği salon
+Saz başladığında herkes sahneye bakar, pencere unutulur. Gündüz aynı salonda toplantı yapılır ve perdeden sızan ışık yazıyı siler. Sahneye yakın camda iki ayrı perde kullanın. Bir gecelik etkinliği kalıcı ürünün tek sebebi yapmayın. Gündüz toplantısı haftada dört gün sürüyorsa ihtiyacı o dört gün anlatır.
+## Yatılı okul koridoru
+Öğrenci sabah karanlığında kalkar, dersten sonra yine karanlıkta döner. Camdan alacağı gün ışığı zaten azdır. Banyo bölümünde mahremiyet gerekir, koridorda görülmek güven verir. İkisini aynı matlıkla kaplamayın. Nöbetçi öğretmenin gece dolaşırken hangi kapıda kimin olduğunu değil, yardım gerekip gerekmediğini anlayacağı açıklığı koruyun.
+## Apartmanda kar temizliği
+Çatıdan düşen buz giriş camına çarpabilir. Film bu tehlikeyi gidermez. Üstteki saçağı ve yürüyüş yolunu düzenleyin. Kapının önünü uyarı bandıyla ayırmak gerekebilir. Güvenlik işi bittikten sonra kapıdan içerinin görünmesi konuşulsun; aksi sırada yapılan güzel bir giriş, yanlış yerde bekleyen insanı korumaz.
+# Kars için okuma ve son gözlem
+Kışın ısı beklentisiyle ürün arıyorsanız [ısı yalıtımlı cam filmi](isi-yalitimli-cam-filmi) yazısını okumadan sipariş vermeyin. Otel bölmesinde bant yüksekliğini düşünüyorsanız [bant mı tam kaplama mı](buzlu-cam-ofis-bant-mi-tam-kaplama-mi) yazısı, yüksek tavanlı odalarda neyi açık bırakacağınızı da düşündürür.
+## Son gözlemi akşam yapın
+Sokak lambası karı turuncuya boyadığında karşı kaldırıma geçin. Penceredeki çiçeği mi, oturan kişiyi mi, yalnız sıcak bir ışığı mı görüyorsunuz? Son cevap yeterince rahat olabilir. Kar altında yanan bir pencere, geçen herkese evde yaşam olduğunu söyler. Bütün bilgisini vermeden bu sıcaklığı korumak, aradığınız denge olabilir.
+## Sabah kararı değiştirin
+Gece yalnız yüzünüz göründü diye çok üzüldüyseniz kararı sabaha bırakın. Perdeyi takın, sıradan bir öğlen geçirin. Duygunun büyüklüğü ile gereken camın büyüklüğü aynı değildir. İki gün sonra hâlâ aynı üç karışı gösteriyorsanız ölçü hazırdır. Taş duvarın sabrı, acele eden kişiye de biraz bulaşabilir.
+Karar sabah da aynıysa metreyi alın; değilse çayınızı tazeleyip bir gün daha bekleyin. Pencereniz yüz yıldır orada duruyorsa iki gün için size hiç gücenmeyecektir ve siz de onu yeni bir gözle göreceksiniz.
+# Kars’taki pencerenizde oturup bize yazın
+Sırtınız mı, gözünüz mü, mahremiyetiniz mi rahatsız? Cevabı ölçü ve fotoğrafla gönderin. Filmi kendiniz mi takacaksınız, montajı bize mi bırakacaksınız, onu da ekleyin. Başka bir ilde oteliniz veya eviniz varsa [kargo ile gönderim](kargo-ile-gonderim) sayfasından onun sayfasına geçin.
