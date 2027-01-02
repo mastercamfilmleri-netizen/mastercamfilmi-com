@@ -100,3 +100,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Ana sayfa: markalar hızlı tekliften çıktı, hizmet düğmeleri ile hızlı teklif arasında ayrı şerit (.amr). Metraj hesaplama ile "Cam filmi ne işe yarar?" yer değiştirdi.
 - Hız ölçümü testlerden hemen sonra yapılırsa 98-99 çıkabiliyor; 15 sn bekleyip ölç. content-visibility denendi, menü bağlantılarını kaydırdığı için kullanılmadı.
 - Marka şeridinde orijinal logolar var (kaynak: ada-kaynak/logo/son, derlerken S/logo/son). Kullanıcıya bayilik belgesi olmadan şikâyet riski anlatıldı, logoları istedi.
+- 2 Ocak 2027: 4 yeni yazı: guvenlik-cam-filmi, pencere-cam-filmi, gece-iceriyi-gostermeyen-cam-filmi, cift-cama-cam-filmi-yapilir-mi (2.105-2.217 kelime). Metinler mim/bloguzun/6-9 ve 99.txt. Güvenlik yazısında filmin kurşun geçirmez yapmadığı açık yazılır (kullanıcı onayladı). Görseller Pexels: 33530412, 15521643, 11013502. Kalan taslak: cam filmi temizliği.
