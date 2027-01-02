@@ -95,3 +95,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Ana sayfa üst butonları "Ücretsiz keşif talebi" ve "10 yıl garanti" (yanıp söner) yayında. Kullanıcı 10 yıl garantinin bütün filmlerde geçerli olduğunu söyledi.
 - "Ücretsiz keşif talebi" ve "10 yıl garanti" butonları ana sayfa, 11 hizmet ve 39 ilçe sayfasında; ikisi de cep numarasını arar.
 - Sabit hat (0212) yalnız iletişim sayfasında görünür. Hemen ara, alt bilgi ve diğer her yer cep (hiz.py sonundaki _cep). WhatsApp aynı.
+- Ana sayfa hızlı teklif alanında "Amerikan cam filmleri, 10 yıl garantili": 3M, LLumar, SunTek, Madico (yazıyla; bayilik belgesi olmadığı için logo yok). Yalnız ana sayfada, kullanıcı böyle istedi.
