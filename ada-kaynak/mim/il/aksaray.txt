@@ -1,0 +1,130 @@
+@Aksaray|aksaray|İç Anadolu|cam-cepheli-bina
+T Aksaray Cam Filmi | Fabrika Ofisi, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Aksaray cam filmi: fabrika ofisi, aynalı, buzlu ve güneş kontrol film. Merkez, Ortaköy, Eskil, Güzelyurt için montaj ve kargo.
+H fabrika ofisi, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Organize sanayide kamyon sahasına bakan ofis, Güzelyurt’ta taş ev, merkezde daire. Camınızı yazın; filmi Aksaray’a gönderelim ya da montajını yapalım.
+N Tuz Gölü ışığı ve ağır sanayi|Güneş kontrol, ofis
+K Nevşehir,Niğde,Konya,Ankara,Kırşehir
+C Organize sanayide planlama odası|Montaj hattı görünür, çizim görünmez.|ofis
+C Eskil’de tarım bürosu|Bozkır parlaması masadan uzaklaşır.|gunes-kontrol
+C Güzelyurt’ta konukevi|Banyo kapanır, taş duvar açıkta kalır.|buzlu
+C Merkezde yeni daire|Karşı şantiye gündüz içeriyi zor görür.|aynali
+? Aksaray’ın hangi ilçelerine gönderim var?|Merkez, Ortaköy, Eskil, Gülağaç, Güzelyurt, Ağaçören, Sarıyahşi ve Sultanhanı için film gönderebiliriz.
+? Aksaray’da montaj yaptırabilir miyim?|Evet, montaj hizmetimiz Aksaray’da da var. Cam sayısını, yerden yüksekliği, sanayi tesisiyse giriş kurallarını ve uygun saatleri yazın.
+? Tuz Gölü’ne yakın yerde cam neden çabuk kirlenir?|Rüzgâr ince toprak ve tuz taşıyabilir. Kuru bezle silmeyin, önce suyla durulayın. Film uygulanacaksa yüzey tamamen arınmış olmalıdır.
+? Kamyon garajına bakan ofiste hangi film seçilir?|Önce sahayı görmeniz gerekip gerekmediğini belirleyin. Parlama için açık güneş kontrol, belge gizliliği için dar mat bant ayrı ayrı denenebilir.
+? Karavansaray çevresindeki dükkâna aynalı film olur mu?|Tarihî yapı yakınında dış görünüş için izin gerekebilir. Ayrıca parlak cephe dükkânın kapalı sanılmasına yol açabilir; önce örnek gösterin.
+? Kışın fabrikada uygulama yapılır mı?|Isınan, kuru ve tozdan arındırılan ofiste yapılabilir. Açık kalan büyük kapılar ve buz gibi cam çalışmayı zorlaştırır.
+# Aksaray’da ufuk geniş, gölge azdır
+Aksaray’dan Eskil’e doğru çıktığınızda gözünüzün takılacağı bina kalmaz. Tarla, yol ve gökyüzü birleşir. Bu açıklık evin camına da taşınır: ışık yalnız tepeden değil, açık renkli topraktan da gelir. Gölgesi olmayan bir pencerede yapılacak ilk iş, rahatsızlığın hangi yönden geldiğini ayırmaktır.
+Merkezde ve sanayide ise hikâye değişir. Büyüyen mahallede karşınıza yeni bir blok çıkabilir, sanayide camın önünden her saat kamyon geçer. Kimi zaman saklanmak, kimi zaman görmek istersiniz. Aynı gün iki isteği birden dile getiriyorsanız ürüne değil, pencerenin hangi yüksekliğinin ne iş yaptığına bakmanız gerekir.
+Hasan Dağı’nı gören bir evde ise üçüncü bir soru belirir: o manzarayı kaybetmeye hazır mısınız? Karlı zirve sabah pembeleşirken camın rengi önem kazanır. Koyu bir örnek, serinlik vaadiyle evin en güzel resmini karartabilir. Örneği öğlen değil, dağın en çok sevildiği saatte denemek bu yüzden gerekir.
+## Yerden gelen ışık
+Camın alt yarısını gazeteyle kapatıp masaya oturun. Gözünüz rahatlıyorsa parlama topraktan, bahçe betonundan ya da park eden araçtan geliyor olabilir. Üst yarıyı kapattığınızda rahatlıyorsanız güneş suçludur. Gazeteyle yapılan bu iki dakikalık deney, yanlış bölüme film almanın önüne geçer.
+! cam-cepheli-bina|Cam cepheli bina
+## Rüzgâr ve tuz
+Kuru yaz aylarında esen rüzgârın ardından dış camda beyazımsı bir tabaka kalabilir. Güneş bu tabakaya vurunca görüntü sütlenir. Önce bol suyla indirin. Ertesi gün aynı saatte bakın; parlama azalmışsa aradığınız ürün bir kova suymuş demektir. Azalmamışsa artık temiz camda film denemeye hazırsınız.
+## Uzun kış gecesi
+Lambalar erken yanar, perdeler erken kapanır. Gündüz gizliliği için takılan yansıtıcı yüzey bu saatlerde görevini bırakır. Akşam oturduğunuz odayla gündüz oturduğunuz oda farklıysa ikisine aynı para harcanmaz. Hangi odada, hangi saatte perde çektiğinizi bir hafta yazmak kararın yarısıdır.
+# Organize sanayi ve kamyon sahaları
+## Montaj hattına bakan oda
+Ağır araç üretiminde planlama ekibi hattı görmek, çizimleri ise ziyaretçiden saklamak ister. [Ofis cam filmi](ofis-cam-filmi) çizim masasının önünde dar bir alanda kullanılabilir. Masayı hatta dik çevirmek çizimi zaten görünmez yapıyorsa cama dokunmayın. Yerleşim değişecekse ölçüyü taşınma bittikten sonra almak doğru olur.
+Yan sanayide gün içinde matkap, taşlama ve boya sırayla çalışır. Her biri farklı bir kir bırakır. Uygulama için yalnız gürültünün değil, tozun da durması gerekir. Hafta sonu bakımında ofisin kapısını bantla kapatıp bir gece bekletin. Pazar sabahı yapılan temizlik, pazartesi kalabalığındaki işten daha temiz sonuç verir.
+## Kamyon camı değil, bina camı
+Bize bazen araç filmi sorulur. Bu sayfadaki ürünler ve hesap, ev, ofis ve bina camları içindir. Araç camında yasal geçirgenlik ve ayrı ürün kuralları vardır. Kamyon sahasındaki ofisin penceresi ise bizim konumuzdur; farların ve krom parçaların yansıdığı saati yazmanız yeterlidir.
+## Sevkiyat ve bekleme bölümü
+Şoför, aracının sırasını camdan izler. Camı kapatınca her beş dakikada bir kapıyı açar ve içeriye toz getirir. Gizlenmesi gereken şey masadaki irsaliyeyse onu bir rafın arkasına alın. Yetmezse masanın hizasına kısa bir mat bölüm yapın ve saha görüntüsünü bekleyenlere bırakın.
+#### Vardiya değişimi
+Öğlen ve akşam servis aracı aynı noktada durur. İnen kalabalığın hangi pencereye baktığını görmek için çay ocağında beş dakika oturun. Yönetim katından görünmeyen ayrıntıyı orada fark edersiniz.
+# Merkezde ev, çarşı ve kurum
+## Büyüyen mahalleler
+Bugün boş arsaya bakan salonun önünde gelecek yıl inşaat başlayabilir. Şimdiden koyu film almak yerine bekleyin. Bina yükselince hangi katın sizi gördüğünü bilirsiniz. Şantiye çalışırken [aynalı cam filmi](aynali-cam-filmi) gündüz rahatlatabilir, fakat vinç gittikten sonra ihtiyaç değişebilir. Geçici derde geçici çözüm de bir seçenektir.
+## Ulu Cami ve çarşı çevresi
+Tarihî dokunun yanındaki küçük dükkânda sadelik işe yarar. Parlayan bir vitrin yerine okunur bir tabela ve temiz bir cam müşteriyi daha çabuk çağırır. Arkada terzi prova yapıyorsa orayı kumaş ya da mat bölme ayırabilir. [İş yeri cam filmi](isyeri-cam-filmi) böyle küçük bir bölümde, dış görünüşe hiç dokunmadan görev yapar.
+## Sağlık ve danışma
+Bekleyen kişi çoğu zaman hastayı tanır, çünkü aynı mahallede otururlar. [Buzlu cam filmi](buzlu-cam-filmi) koltuğun hizasını örterse kapı açılmadığı sürece görüntü kapanır. Kapı açılınca yine görünüyorsa koltuğun yerini değiştirmek şarttır. Filmi, oda yerleşiminin yaptığı hatayı düzeltecek bir mucize gibi düşünmemek gerekir.
+! cam-bolmeli-toplanti-odasi|Cam bölmeli toplantı odası
+# Eskil, Sultanhanı ve ova işletmeleri
+## Eskil’de hayvancılık ve tarım bürosu
+Süt toplama, yem satışı ve muhasebe aynı küçük binada olabilir. Yıkanan zeminin yanındaki cam ile kuru büronun camını ayırın. Büroda öğlen ekran okunmuyorsa [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) için örnek isteyin. Yıkama alanında ise hijyen kuralı ve sürekli su, film fikrini çoğu zaman baştan eler.
+## Sultanhanı’nda halı onarımı
+Usta, kırk yıllık ipin rengini yenisiyle eşleştirmeye çalışır. Bunu yalnız gerçek gün ışığında yapabilir. Camına ton vermek, işini karanlıkta bırakmak gibidir. Güneş gözünü alıyorsa çalışma tezgâhını kuzeye bakan pencereye taşıyın. Satış bölümünde ise halıların yerini sık sık değiştirmek renklerin eşit yaşlanmasına yardım eder.
+## Yol üstü mola yeri
+Kervansaray yolundan geçen otobüs on dakika durur. Yolcu içeride boş masa görürse iner, görmezse yerinde kalır. Salonun camını karartmak bu kısa fırsatı kaçırır. Bulaşıkhane kapısındaki küçük pencere ise mat olabilir. Geceleri tabelanın altı aydınlık değilse önce ampulü değiştirin, sonra cam konuşalım.
+# Güzelyurt, Ihlara ve Gülağaç
+## Vadi kenarında konukevi
+Taş duvarın soğuğunu seven misafir, banyonun şeffaf camını sevmeyebilir. Mat bölümü bir odada deneyip gece lambayla bakın. Ihlara’ya yürüyüşten dönen kişi ıslak botuyla kapıyı iter; kapının alt camında film bu yüzden çabuk yorulur. Yere yakın bölümü boş bırakmak bakımı kolaylaştırır.
+## Güzelyurt’un taş evleri
+Kemerli pencerede hazır dikdörtgen parça işe yaramaz. Karton kalıbı camın iç tarafından alın ve üzerine “iç yüz” yazın. Cephe koruma altındaysa dışarıdan renk değiştirecek bir ürün için önce izin sorulur. İçerideki dolap camı ya da banyo kapısı ise evin taş yüzünü hiç etkilemeden ele alınabilir.
+## Gülağaç ve köyler
+Kabak çekirdeği kurutulan avluda güneş bir düşman değil iş arkadaşıdır. O yöne bakan pencereyi kapatmadan önce ürünü kontrol etmek için ne kadar sık dışarı baktığınızı düşünün. Avluyu görmek istiyorsanız camı açık tutun. Yola bakan oda için ayrı, daha küçük bir plan yapın.
+#### Ağaçören ve Sarıyahşi
+Baraj kıyısındaki yazlıkta yansıma sabah sudan, akşam gökyüzünden gelebilir. Evi kaç hafta kullandığınızı yazın; kısa süre için hareketli gölge daha mantıklı olabilir.
+# Aksaray’da film türüne göre uygulama
+## Aksaray aynalı cam filmi uygulaması
+Karşılıklı yeni bloklarda ve cadde üstü büroda gündüz denenir. Açık ovada ise sizi gören kimse yoksa yansıtmanın faydası azdır. Kamyon farları geceleri parlak yüzeyden geri dönebilir; yola yakın camda bunu özellikle kontrol edin. Sürücüyü rahatsız edecek bir cephe, sizin rahatınız için seçilmemelidir.
+## Aksaray buzlu cam filmi uygulaması
+Konukevi banyosu, muayene odası, terzi provası ve sanayideki ara bölme için uygundur. Tozlu sanayi ofisinde mat yüzey lekeyi daha az gösterir ama yine de temizlik ister. Çizgiyi belirlerken güvenlik camının üzerindeki uyarı etiketini kapatmamaya ve kapının yönünü gösteren işareti görünür bırakmaya dikkat edin.
+## Aksaray güneş kontrol cam filmi uygulaması
+Ova parlaması alan büro ve batıya bakan salon ilk adaylardır. Toprak açık renkliyse camın alt bölümünü de deneyin. Camın tek mi çift mi olduğunu bildirmeden koyu ürün istemeyin. Kışın güneşle ısınan bir odanız varsa bunu kazanç sayın ve daha açık seçenekten başlayın.
+## Aksaray kumlama cam filmi uygulaması
+Firma adı, bölüm yazısı ya da sade bir dağ çizgisi [kumlama cam filmi](kumlama-cam-filmi) ile kapıya işlenebilir. Sanayide isim değişmeyen bölümler için hazırlayın; her yıl taşınan birimin adını cama yazmak masraf çıkarır. Değişebilecek bilgi için küçük bir çerçeve ya da kartlık daha pratiktir.
+# Evde hangi pencere önce gelir?
+## Salon
+Hasan Dağı’na bakan koltukla yola bakan koltuk aynı odada olabilir. Televizyonda parlayan hangisinin camıysa onu bulun. [Ev cam filmi](ev-cam-filmi) için yalnız o pencere yazılır. Dağı izlediğiniz cam temiz ve açık kaldığında evin en ucuz tablosu da yerinde durmuş olur.
+## Mutfak
+Kışlık tarhana kururken pencere önü boş bırakılmaz. Bu dönemde uygulama planlamayın. Ocağın buharı cama yapışıyorsa davlumbazın borusu tıkalı olabilir. Temizlendikten sonra hâlâ karşı daire mutfağınızı görüyorsa alt bölüm mat yapılabilir; üstten gökyüzü ve havalandırma açık kalmalıdır.
+## Yatak odası
+Servis aracı sabah beşte geliyorsa yatma saatiniz erken demektir. Yaz akşamı güneş hâlâ dışarıdadır. Bu ışığı ince film değil kalın kumaş keser. Öğlen evde olan başka biri aynı odayı kullanıyorsa onun isteğini de sorun. Sabit çözüm iki kişiden birini her gün rahatsız etmemelidir.
+## Banyo
+Kuyu suyu kullanılan evde camdaki beyaz izler kireçtir. Mat ürün lekeyi gizlemez, yalnız görünüşünü değiştirir. Musluk suyunu arıtmayı ya da duş sonrası camı çekmeyi deneyin. Penceresi olmayan banyonun kapısındaki cam ise koridordan ışık alır; onu tamamen kapatmak içeriyi karanlık bir kutuya çevirebilir.
+# Montaj ve uygulama öncesi yapılacaklar
+## Sanayide
+Ziyaretçi kartı, baret ve ayakkabı kuralını önceden sorun. Merdivenin kurulacağı yerde transpalet durmasın. Yazıcı ve bilgisayarı örtün. Uygulamayı gören çalışanlar merakla cama dokunur; kısa bir not asmak bunu önler. İş bitince sahadaki en uzak noktadan bakıp işaretlerin hâlâ göründüğünü doğrulayın.
+- Gazete deneyi yapıldı, parlamanın yönü bulundu
+- Dış cam suyla yıkandı
+- Taşlama ve boya durduruldu
+- Kemerli pencere için karton hazırlandı
+- Giriş izni ve baret ayarlandı
+## Evde
+Rüzgârlı günde pencereyi açık unutmayın; içeriye giren ince toprak temiz yüzeye konar. Halıyı kaldırın, koltuğu çekin. Camın altına havlu serin. Uygulayan kişi çalışırken çocukların aynı odada oynaması hem tehlikeli hem tozludur. İki saatlik bir komşu ziyareti herkes için iyi bir plandır.
+# Aksaray’dan üç kurmaca örnek
+Burada anlatılanlar gerçek bir müşteri hikâyesi değildir, karar yolunu göstermek için hazırlanmıştır.
+## Planlama odası
+Ekip bütün bölmeyi kapatmak istiyor. Hattaki bir duruşu geç fark edecekleri söylenince vazgeçiyorlar. Çizim masası yan duvara alınıyor, yerine boş bir toplantı masası konuyor. Dışarıdan bakan kişi artık yalnız sandalyeleri görüyor. Cam için ayrılan bütçe, hattın öbür ucundaki güneşli bilgisayara aktarılıyor.
+## Ovadaki büro
+Muhasebeci öğlen ekranı göremiyor. Gazete deneyinde ışığın yerden geldiği anlaşılıyor; kapının önündeki beton yeni ve bembeyaz. Önüne birkaç büyük saksı diziliyor. Kalan parlama için camın alt yarısında açık bir örnek deneniyor. Üst yarı hiç kaplanmadığı için oda kışın da aydınlık kalıyor.
+## İnşaata bakan daire
+Aile karşıdaki işçilerden rahatsız olup aynalı ürün istiyor. Binanın altı ay sonra biteceği öğreniliyor. Bu süre için sökülebilir bir perde takılıyor. Bina bittiğinde karşıya yalnız merdiven boşluğu denk geliyor. Aile kalıcı bir ürün almadığı için seviniyor ve salonunun ışığını koruyor.
+# Kuru ve rüzgârlı yerde film bakımı
+Camı silmeden önce bezinizi silkeleyin. İçinde kalan bir kum tanesi uzun bir çizik açabilir. Filmli yüzü haftada bir değil, kirlendikçe ve nemli bezle silin. Dış yüz daha sık yıkanmalıdır. Sanayide el temizleme macununu cama yaklaştırmayın; içindeki küçük tanecikler yüzeyi matlaştırır.
+Mevsim dönerken çerçeve genişler ya da daralır. Köşede ince bir hava yolu görürseniz fotoğrafını çekip bir hafta izleyin. Büyüyorsa haber verin. Büyümüyorsa elinizle bastırıp durmayın. Bir köşeye her gün dokunan parmak, çoğu zaman rüzgârdan ve güneşten daha fazla zarar verir.
+# Aksaray siparişinde metraj, fiyat ve kargo
+## Ölçü
+Çelik metreyle üç noktadan alın; bez metre uzar ve yanıltır. Alt yarı için sipariş verecekseniz bunu “pencerenin altından şu kadar” diye yazın. Toplamı [metraj hesaplama](#metraj) bölümünden görün. Kemerli camda en yüksek noktayı esas alın, kartonu saklayın ve kopyasını fotoğraflayın.
+## Fiyat
+Tabloda film fiyatlarını bulursunuz. Kargo ücreti alıcınındır, montajın bedeli ise yere ve işe göre ayrıca bildirilir. Yalnız alt bölümü kaplamak malzemeyi yarıya indirebilir. Bu nedenle fiyat sormadan önce gazete deneyini yapın; en iyi indirim, gerekmeyen alanı listeden silmektir.
+## Gönderim
+Sanayide mal kabul saatini, evde telefonu açacak kişiyi yazın. Uzun kutunun üstüne rulman ya da metal parça konmasın. Rüzgârda boş kutu bile savrulur; teslim alınca hemen içeri taşıyın. Ürün adını, adedi ve kenarları kontrol etmeden eski kutuyu atmayın.
+! gokyuzu-yansitan-bina|Gökyüzünü yansıtan bina
+# Aksaray’da okul, yurt ve ortak alanlar
+## Ova okulu
+Rüzgârlı bahçede teneffüs biterken sınıfın camı toz içinde kalır. Öğretmen ışığı yakar, öğrenciler perdeyi çeker, kimse camı yıkamayı düşünmez. Önce bir temizlik günü yapın. Ardından tahtada kalan parlamayı en arka sıradan izleyin. Tek pencere suçluysa bütün sınıfın değil, yalnız onun çözümü aranmalıdır.
+## Öğrenci yurdu
+Üniversite çevresinde oda pencereleri otoparka bakabilir. Gece gelen araçların farı yatakları tarar. Öğrencinin istediği şey gizlilik değil karanlıktır. Kalın perde rayını yenilemek bunu çözer. Gündüz otoparkta bekleyenler odanın içini görüyorsa bunu ikinci bir sorun olarak yazın ve camın yalnız alt bölümünde deneme yapın.
+## Dinlenme tesisi lojmanı
+Çalışanların kaldığı odalar çoğu zaman tesisin arkasında, kamyon parkının yanındadır. Gündüz uyuyan garson için hem ses hem ışık vardır. Film sesi azaltmaz. Kapı fitili, karartma ve yatağın yönü birlikte düşünülmelidir. Pencereye en son gelin; insan uykusunu bölen ilk neden çoğu zaman kapının altındaki boşluktur.
+# Aksaray’da karar vermeden önce sorulacaklar
+## Ne kadarını gerçekten kullanıyorum?
+Geniş cephe güzel görünür, ama siz her gün onun hangi iki metresinin önünde oturuyorsunuz? Kâğıda camın resmini çizip oturduğunuz yeri işaretleyin. Kalan bölüm yalnız ışık veriyorsa ona dokunmayın. Böylece hem bütçe küçülür hem odanın havası değişmeden kalır ve ileride başka bir odaya para ayırabilirsiniz.
+## Bu ürün giderse ne olur?
+Bir gün taşınabilir, binayı satabilir ya da bölmeyi kaldırabilirsiniz. Temperli bölmeye yapılan özel kesim, başka kapıya uymaz. Uzun süre kalacağınız yerde bu sorun değildir. Bir yıllık kirada ise söküp götürebileceğiniz stor daha akıllıca görünür. Sürenin kendisi, ürün seçiminin gizli bir ölçüsüdür.
+## Kime soracağım?
+Apartmanda yöneticiye, sanayide iş güvenliği sorumlusuna, tarihî evde ilgili kuruma, kirada ev sahibine. Dördünün de cevabı farklı sürede gelir. En yavaş cevabı önce isteyin. Ruloyu aldıktan sonra gelen “olmaz” sözü, depoda yıllarca duracak bir kutu anlamına gelebilir.
+#### Küçük not defteri
+Gazete deneyi, temizlik, perde, örnek. Her birinin yanına tarih ve tek kelime yazın: rahat, aynı, kötü. Bu dört satır, ustaya yapacağınız uzun anlatımdan daha açık bir bilgi verir.
+# Aksaray için ek okuma önerileri
+Ovadan gelen ışık için ne kadar koyu ürün gerektiğini merak ediyorsanız [ton seçimi](gunes-kontrol-filminde-ton-secimi) yazısındaki örneklere bakın. Mağazanızın camında hangi bölümün kapatılabileceğini düşünüyorsanız [dükkân cam kaplama](dukkan-cam-kaplama) yazısı size sıralı bir plan verir. İkisini de kendi notlarınız yanınızdayken okumak daha yararlı olur.
+Uygulamadan sonra gazete deneyini bir kez daha yapın. Bu sefer hiçbir şey değişmiyorsa film işini görüyor demektir. Hâlâ rahatlama hissediyorsanız kapatılmamış bir ışık yolu kalmıştır. Yeni ürün istemeden önce o yolu bulun; belki karşıdaki aracın ön camı her öğlen aynı yere park ediyordur.
+# Aksaray’daki pencerenizin gördüğü ufku gönderin
+Camın içinden çektiğiniz bir fotoğraf, bize neye baktığınızı anlatır. Dışarıdan çekilen ikinci fotoğraf kimin size baktığını gösterir. Ölçüyü ve montaj isteğinizi ekleyin. Aksaray dışındaki bir adres için [kargo ile gönderim](kargo-ile-gonderim) sayfasındaki illere bakabilirsiniz.

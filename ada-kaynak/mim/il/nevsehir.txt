@@ -1,0 +1,140 @@
+@Nevşehir|nevsehir|İç Anadolu|genis-camli-yatak-odasi
+T Nevşehir Cam Filmi | Kapadokya Oteli, Buzlu, Aynalı ve Güneş Kontrol
+D Nevşehir cam filmi: otel, buzlu, aynalı ve güneş kontrol film. Merkez, Ürgüp, Göreme, Avanos, Uçhisar için montaj ve kargo.
+H otel, buzlu, aynalı ve güneş kontrol filmi uygulaması
+L Göreme’de taş oda, Avanos’ta çömlek atölyesi, merkezde güneşli daire. Camınızı yazın; filmi Nevşehir’e gönderelim ya da montajını yapalım.
+N Taş oda oteller ve balon manzarası|Buzlu, güneş kontrol
+K Kırşehir,Yozgat,Kayseri,Niğde,Aksaray
+C Göreme’de taş oda|Cam banyo kapanır, kaya dokusu görünür kalır.|buzlu
+C Uçhisar’da kahvaltı salonu|Sabah ışığı yumuşar, vadi kaybolmaz.|gunes-kontrol
+C Avanos’ta atölye mağazası|Hazırlık bölümü gizlenir, çark görünür.|isyeri
+C Merkezde cadde dairesi|Gündüz karşı kaldırım salonu zor seçer.|aynali
+? Nevşehir’de hangi ilçelere cam filmi gönderiyorsunuz?|Merkez, Ürgüp, Avanos, Gülşehir, Derinkuyu, Kozaklı, Acıgöl ve Hacıbektaş ile Göreme, Uçhisar, Ortahisar gibi beldelere gönderim yapılır.
+? Kapadokya’daki otele montaj yapıyor musunuz?|Evet, Nevşehir’de montaj hizmetimiz var. Oda sayısını, boş olacağı günleri, aracın yaklaşabildiği yeri ve cam banyoların fotoğrafını gönderin.
+? Kaya oyma odada buzlu film tutar mı?|Film kayaya değil cama uygulanır. Cam ve kenarı kuru olmalıdır. Kayadan tozuma ya da nem geliyorsa önce o kaynak giderilir.
+? Balon manzarası filmden etkilenir mi?|Her film ışığı bir miktar değiştirir. Gün doğumunda küçük bir örneğin arkasından bakın; renk bozuluyorsa o pencereyi açık bırakın.
+? Sit alanındaki dış cama film yapılabilir mi?|Dış görünüşü değiştiren uygulama izne bağlı olabilir. Önce yetkili kuruma sorulmalı, iç bölmeler ise ayrıca değerlendirilmelidir.
+? Otelde bütün odaları aynı anda yapmak gerekir mi?|Hayır. Bir örnek odayla başlayıp sonra boşalan odaları sırayla tamamlamak hem hatayı azaltır hem satışı durdurmaz.
+# Nevşehir’de cam, gün doğmadan önce işe başlar
+Kapadokya’da misafir alarmını karanlığa kurar. Balonlar havalanırken perdeyi açar ve o anı pencereden izlemek ister. Aynı odada, birkaç saat sonra güneş yatağın üstüne düşer. Akşam ise cam banyonun lambası bütün odayı aydınlatır. Tek bir gün içinde camdan üç ayrı şey beklenir ve hepsini aynı ürün veremez.
+Bu yüzden oda camını tek parça düşünmeyin. Manzaraya bakan pencere, banyo bölmesi ve koridora açılan kapı ayrı kalemlerdir. Birinde renk korunur, diğerinde görüntü örtülür, üçüncüsünde yalnız numara okunur. Üçünü aynı satıra yazmak, en değerli pencerenin en çok zarar gördüğü siparişe yol açabilir.
+Şehir merkezinde ise tablo daha tanıdıktır: karşı apartman, güneşli salon, cadde üstü büro. Turistik beldede işe yarayan çizgi burada gereksiz kalabilir. Nerede olduğunuzu, pencerenin neye baktığını ve orada kimlerin yaşadığını yazmanız, doğru soruları sormamız için yeterli bir başlangıç olur.
+## Gün doğumu sınaması
+Örneği akşamdan pencerenin yarısına tutturun ve sabah balonlara iki yarıdan da bakın. Turuncu gökyüzü örneğin arkasında griye dönüyorsa misafirinizin fotoğrafı da gri çıkar. Böyle bir pencerede film yerine kolay açılan bir perde daha iyi hizmet eder. Renk değişmiyorsa ürün bir şansı hak ediyor demektir.
+! genis-camli-yatak-odasi|Geniş camlı yatak odası
+## Kaya tozu
+Yumuşak tüf, el değdikçe incecik dökülür. Dün silinen pencere kenarında bugün yeniden açık renkli bir toz görürsünüz. Film, altında kalan her taneyi gösterir. Uygulamadan önce kenarı sıvayan ya da sağlamlaştıran ustayla konuşun. Toz sürüyorsa en iyi işçilik bile pürüzsüz bir yüzey veremez.
+## Kışın kar, yazın kuru sıcak
+Yüksek platoda kış sert, yaz günü parlak ve kurudur. Karla kaplı vadi ışığı odaya alttan gönderir. Temmuzda ise sorun tepeden gelir. Otel yıl boyu açıksa iki mevsimde de aynı odada oturup bakın. Yalnız birini dikkate alan seçim, yılın öbür yarısında şikâyete dönüşebilir.
+# Göreme, Uçhisar ve Ürgüp otellerinde
+## Cam banyolu taş oda
+Dar odalarda banyo camla ayrılınca mekân ferah görünür, ama iki arkadaş aynı odada kalınca işler değişir. [Buzlu cam filmi](buzlu-cam-filmi) gövde hizasını kapatırken kemerin altındaki kaya dokusunu görünür bırakabilir. Çizginin yerini ayakta, yatakta ve aynanın önünde durarak üç kez kontrol etmek gerekir.
+Aynaya dikkat edin. Banyodaki büyük ayna, kapattığınızı sandığınız görüntüyü açık kalan üst bölümden odaya geri gönderebilir. Lambayı yakıp yatağa uzanın ve aynaya bakın. Görüntü oradan dönüyorsa çizgiyi yükseltmek ya da aynanın yerini değiştirmek, bütün camı kapatmaktan daha zarif bir çözüm olabilir.
+## Jakuzili ve hamamlı süit
+Sıcak su uzun süre açık kaldığında camın her köşesi terler. Bu odada sıradan banyodan daha güçlü havalandırma gerekir. Film uygulanacaksa suyun doğrudan vurmadığı yüz seçilmelidir. Kurumayan bir kenarda inat etmek yerine camı değiştirmeyi ya da mat cam siparişini de masaya koyun; her sorunun cevabı film değildir.
+## Kahvaltı salonu ve teras
+Uçhisar’da sabah güneşi masaların yarısını aydınlatır, misafir öbür yarısına sıkışır. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) açık tonda denenirse vadinin rengi büyük ölçüde korunabilir. Önce hangi masaların kaçta boşaldığını garsona sorun. O bilgi olmadan bütün cepheyi kaplamak, seyir salonunu sıradan bir odaya çevirebilir.
+#### Oda fotoğrafları
+Uygulamadan sonra rezervasyon sayfasındaki resimleri yenileyin. Şeffaf banyo bekleyen misafir ile mahremiyet arayan misafir, doğru fotoğrafı görünce kendi odasını kendisi seçer.
+# Avanos’ta atölye, halı ve seramik mağazası
+## Çarkın başındaki usta
+Ziyaretçi, çamurun ustanın elinde yükselişini görmek için kapıda durur. Bu cam kapatılırsa dükkânın en iyi reklamı kaybolur. Kurutma rafları ve paketleme köşesi ise görünmek zorunda değildir. [İş yeri cam filmi](isyeri-cam-filmi) bu iki alanı ayıran iç bölmede kullanıldığında sahne ile kulis birbirinden ayrılır.
+Çamurlu el her yere değer. Kapının itildiği yere film uygularsanız birkaç haftada parmak izinden haritaya döner. Tutamağı belirginleştirin, mat bölümü elin ulaşmadığı yükseklikte başlatın. Atölye tozunu önce nemli bezle alın; kuru fırça ince kili yeniden havaya kaldırır ve temizlenmiş camın üstüne bırakır.
+## Halı ve kilim satışı
+Satıcı halıyı yere serer, müşteri ışığın altında iki yönden bakar. Renkli cam bu gösteriyi bozar. Güneş alan duvardaki parçaları haftalık olarak değiştirmek, hem vitrini canlı tutar hem solmayı bir köşede biriktirmez. Cam ancak yerinden oynatılamayan değerli bir parça varsa konuşulmalı, o zaman da müze uzmanına danışılmalıdır.
+## Seramik sırrı
+Mavi ve turkuaz sırlar günün saatine göre değişir. Dışarıdan geçen yolcu o parlaklığı görünce içeri girer. Koyu film bu davetiyeyi söndürebilir. İçeride müşterinin gözünü alan tek bir raf varsa onu yan duvara taşıyın. Rafı taşımak yarım saat, yanlış vitrini düzeltmek ise günler sürer.
+! cam-cepheli-dukkan|Cam cepheli dükkân
+# Nevşehir merkezde ev, büro ve sağlık
+## Cadde üstündeki daireler
+Atatürk Bulvarı çevresinde alt katlar kalabalıkla göz göze kalabilir. [Aynalı cam filmi](aynali-cam-filmi) parlak saatlerde dışarıdan seçilmeyi zorlaştırır. Kışın hava erken karardığında salonun lambası yandığı için etkisi azalır. O saatlerde perde çekilecekse filmden yalnız gündüz için yarar beklediğinizi baştan bilmek hayal kırıklığını önler.
+## Acente ve danışmanlık büroları
+Tur satan büroda afişler camı doldurur, müşteri içeride kimse olup olmadığını anlayamaz. Önce eski afişleri azaltın. Pasaport bilgisi yazılan masa kaldırımdan okunuyorsa [ofis cam filmi](ofis-cam-filmi) ile yalnız o hiza örtülebilir. Karşılayan kişinin yüzü görünür kaldığında içeri girmek yabancı biri için daha kolaydır.
+## Muayenehane
+Küçük bekleme odasında sandalyeler çoğu zaman kapının tam karşısındadır. Sandalyeyi çevirmek, kapıya ürün takmadan da bakışı değiştirebilir. Yine yetmiyorsa oturan hastanın baş hizasını esas alın. Ayakta duran görevlinin içeriyi görmesi, acil bir durumda kapıyı çalmadan fark edebilmesi için üst kısım açık kalabilir.
+# İlçelerde farklı pencere hikâyeleri
+## Derinkuyu ve Acıgöl
+Patates ve kabak çekirdeği taşınan avluda sonbahar hareketli, kış sessizdir. Evin yola bakan penceresi yalnız birkaç hafta rahatsız ediyorsa perde yeterlidir. Depo ile salonu karıştırmayın: ürünün ışık almaması gerekiyorsa çözüm kapalı bir depodur. Salonda ise gündüz ışığı uzun kışın en ucuz keyfidir.
+## Kozaklı
+Termal otellerde buhar, Göreme’deki taş odadan daha yoğundur. Havuz katındaki cam gün boyu ıslak kalıyorsa orada film konuşulmaz. Kuru koridor, tedavi odası kapısı ve oda banyosu ayrı incelenir. Tekerlekli sandalyeyle geçen misafirin göz hizası daha alçaktır; mat bölümün altını ve üstünü belirlerken onu da hesaba katın.
+## Hacıbektaş
+Ağustosta gelen kalabalık birkaç günde dağılır. Evinin önünden binlerce kişi geçen aile, yıl boyu kapalı bir salon istemeyebilir. O günler için kumaş, kalan zaman için açık cam daha dengelidir. Kültür evi ya da konuk odasında kapı camı sürekli rahatsız ediyorsa küçük bir mat bölüm kalıcı rahatlık sağlayabilir.
+## Gülşehir ve Ortahisar
+Yamaçta oyulmuş evin bir penceresi vadiye, diğeri komşunun damına açılır. Dam yaz akşamı oturma yeri olur. Vadi penceresini rahat bırakın, dama bakanı akşam ışığında inceleyin. Camı çok küçükse kaplama odayı tamamen loşlaştırabilir; bu durumda ahşap kepenk hem dokuya uyar hem istediğiniz zaman açılır.
+#### Üzüm bağı evleri
+Bağ bozumunda kapı hep açık, yılın kalanında kapalıdır. Açık kapıda çalışmayacak bir kaplama için bağ bozumu kalabalığını gerekçe göstermeyin.
+# Nevşehir’de film türlerine göre uygulama
+## Nevşehir aynalı cam filmi uygulaması
+Merkezdeki apartman ve bürolarda düşünülebilir. Peribacalarının arasında parlayan bir cam ise uzaktan dikkat çeker ve izin sorunu doğurabilir. Turistik beldede ön cepheyi değil, arkadaki ofis penceresini konuşmak daha uygundur. Örneği hem güneşte hem sokak lambasında deneyip iki sonucu aynı kâğıda yazın.
+## Nevşehir buzlu cam filmi uygulaması
+Otel banyosu, hamam soyunma bölümü, klinik ve ara kapı için kullanılabilir. Her taş odanın ölçüsü farklıdır; aynı katta bile bir oda ötekinden alçak çıkabilir. Çizgiyi yerden değil, yatağın ve aynanın konumuna göre belirleyin. Oda numarasına göre tek tek ölçmek bu işin en önemli hazırlığıdır.
+## Nevşehir güneş kontrol cam filmi uygulaması
+Kahvaltı salonu, güneye bakan daire ve acente ofisi için değerlendirilir. Camın üretici etiketi yoksa camcıya gösterin. Gün doğumunu satan bir otelde renk, serinlikten önce gelebilir. Salonu kullanan iki misafirden örneğin önünde ve açık camın önünde fotoğraf çekmelerini isteyin; farkı hemen söylerler.
+## Nevşehir kumlama cam filmi uygulaması
+Otel adı, oda ismi ya da balon ve vadi çizgisi [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Her odaya ayrı bir vadi adı vermek hoş bir fikirdir, fakat yabancı misafirin okuyacağı büyüklükte yazılmalıdır. Loş koridorda kâğıt örneği duvara tutup üç adım geriden okumayı deneyin.
+# Evde camı hangi sırayla ele almalı?
+## Salon
+Kışın sobaya ya da peteğe yakın koltuk güneşi de sever. Yazın aynı koltuk boş kalıyorsa onu duvar tarafına çekmek ilk adımdır. Taşıyacak yer yoksa [ev cam filmi](ev-cam-filmi) için tek camı deneyin. Kar yağdığı gün de bakmayı unutmayın; beyaz bahçe odayı beklediğinizden çok aydınlatabilir.
+## Mutfak
+Testi kebabı ve çömlek yemekleri uzun pişer, buhar saatlerce sürer. Ocağın yanındaki pencerede terleme normaldir, pervazda biriken su ise değildir. Davlumbazı çalıştırıp farkı görün. Kuru kalan arka pencere komşunun avlusuna bakıyorsa alt yarısını kapatmak, üstten hava almayı sürdürmenize engel olmaz.
+## Yatak odası
+Turistik beldede yaşayanlar sabah balon sesiyle uyanır. Film sesi kesmez, ışığı da geceye çevirmez. Uykunuzu bölen gün doğumuysa kalın perde ya da kepenk gerekir. Gündüz sokaktan geçen gruplar odanızı görüyorsa o zaman alt camda mat bir bölüm düşünmek anlamlıdır. İki derdi ayrı ayrı çözün.
+## Banyo
+Kireçli su, cam üzerinde küçük beyaz daireler bırakır. Bunları asitle sökmeye çalışmak filmi de doğramayı da yorar. Her kullanımdan sonra yumuşak lastikli çekçek yeterli olur. Eski taş evde banyonun penceresi avuç içi kadarsa gelen ışığı ölçmeden kaplamayın; gündüz bile lamba yakmak zorunda kalabilirsiniz.
+# Nevşehir’de montaj ve uygulama takvimi
+## Otelde iş planı
+Çıkış öğlen, giriş öğleden sonradır; arada kalan kısa süreye uygulama sığdırmaya çalışmayın. Odayı bir gece satıştan çekmek daha güvenlidir. Görevliye banyoda su açılmayacağını, kapının vurulmayacağını anlatın. Ertesi gün camı birlikte kontrol edin ve sonraki odaya ancak bu kontrolden sonra geçin.
+- Örnek oda seçildi ve bir gece kullanıldı
+- Aynadan dönen görüntü kontrol edildi
+- Kayadan dökülen toz temizlendi
+- Aracın yaklaşabildiği son nokta yazıldı
+- Oda numarasına göre ölçü listesi hazırlandı
+## Evde ve kışın
+Gece eksiye düşen havada cam sabah buz gibidir. Odayı yavaş yavaş ısıtın, rulo da aynı odada beklesin. Öğleden sonra başlamak çoğu evde daha rahattır. Dar ve karlı sokakta ruloyu tek kişinin omzunda taşımak tehlikeli olabilir; yardım edecek birini önceden ayarlayın.
+# Nevşehir’den kurgulanmış üç örnek
+Anlatılan yerler ve kişiler hayalîdir, gerçek bir otelin sonucu olarak okunmamalıdır.
+## Aynanın oyunu
+Otel sahibi cam banyoyu omuz hizasına kadar mat yaptırıyor. Gece odada kalan kardeşi, yatağa uzanınca aynadan bütün banyoyu gördüğünü söylüyor. Çizgi yükseltilmek yerine ayna yan duvara alınıyor. Üstteki açıklık ve kemer korunuyor. Diğer sekiz odada ayna zaten yan duvarda olduğu için hiçbir şey değişmiyor.
+## Çömlek dükkânı
+Usta dağınık raflar görünmesin diye vitrini kapatmak istiyor. Oğlu kapıda durup müşterilere neden girdiklerini soruyor. Hepsi çarkı gördüğünü söylüyor. Çark cama yaklaştırılıyor, raflar iç bölmenin arkasına geçiyor ve yalnız o bölme matlaşıyor. Dükkân dışarıdan daha düzenli ama hâlâ canlı görünüyor.
+## Merkezde emekli çift
+Çift akşamları perde çekmekten yorulduğu için aynalı ürün arıyor. Deneme gecesi komşu onları rahatça görüyor. Film fikri gündüz için bile gerekli bulunmuyor, çünkü gündüz zaten bahçedeler. Kolay kayan yeni bir perde rayı takılıyor. Cam için ayrılan para mutfağın davlumbazına harcanıyor.
+# Turistik yerde film bakımı
+Her gün başka birinin kullandığı banyoda camı kimin, neyle sildiği belli olmalıdır. Kat arabasına yumuşak bir bez ve uygun temizleyici koyun, üstüne “film” yazın. Tüf tozu düşen pencerede önce tozu suyla indirin. Kuru bezle bastırmak, küçük taneleri zımpara gibi gezdirmek anlamına gelir.
+Köşesi kalkan bir filmi misafir genellikle parmağıyla biraz daha açar. Küçük sorunu o hafta ele almak bu yüzden önemlidir. Oda numarası, tarih ve yakın fotoğraf yeterlidir. Aynı odada tekrar ediyorsa nem ya da çarpan kapı vardır; yeni parça istemeden önce nedeni bulun.
+# Nevşehir siparişi: ölçü, fiyat, kargo
+## Ölçü
+Taş odalarda cam dik açılı olmayabilir. Üç en, üç boy alın ve iki çaprazı da yazın; çaprazlar farklıysa cam çarpıktır. [Metraj hesaplama](#metraj) ile fire dahil miktarı görün. Kemerli parçalar için karton kalıp hazırlayın ve hangi odaya ait olduğunu kalemle üstüne yazın.
+## Fiyat
+Tabloda film bedeli bulunur, kargo alıcıya aittir, montaj ayrıca hesaplanır. Otel için toplam metreyi öğrenmeden rulo istemeyin. Örnek odada çizgi değişirse gerekli alan da değişir. On odanın her birinde yirmi santimetre azalan yükseklik, sonunda şaşırtıcı miktarda malzeme tasarrufu sağlayabilir.
+## Gönderim
+Dar sokaklı beldelerde kurye çoğu zaman meydanda durur. Karşılayacak kişinin telefonunu ve otelin bilinen adını yazın. Uzun kutu resepsiyonda ayakta bekletilmesin, bir bavulun altında kalmasın. Açınca adedi ve kenarları kontrol edin; eksik ya da ezik varsa uygulamaya başlamadan bildirin.
+# Nevşehir’de okul, yurt ve topluluk mekânları
+## Turizm okulu ve yurt
+Öğrenci sabah staja gider, öğlen uyur, akşam ders çalışır. Tek perdesi olan odada bu düzen zor kurulur. Yatağın yanına ayrı bir kumaş bölme, çalışma masasına iyi bir lamba koymak filmden önce gelir. Karşı yurttan yatak görünüyorsa o pencerenin alt yarısı için öğrencilerle birlikte bir örnek denenebilir.
+## Müze ve sergi evi
+Eski bir konakta sergilenen giysi ve yazma, yıllar boyunca gün ışığında kalmamalıdır. Kararı koleksiyondan anlayan kişi vermelidir. Film tek başına koruma planı sayılmaz. Parçayı karanlık bir bölüme almak, ışığı zamanlayıcıya bağlamak ve pencereye kumaş asmak bir arada düşünülür. Ziyaretçinin yürüdüğü koridor ise daha serbest bırakılabilir.
+## Düğün ve davet alanı
+Vadiye bakan davet salonunda gündüz çekimi de gece eğlencesi de yapılır. Fotoğrafçı renksiz cam ister. Hazırlık odasının camı ise kalabalığa bakıyorsa gelin için rahatsız edicidir. İki odayı ayırın. Hazırlık odasında mat bölüm, salonda açık cam ve hareketli tül, günün iki yarısına da uyan sade bir düzendir.
+# Nevşehir’de ev sahibi, işletmeci ve komşu için kararlar
+## Kiralık taş ev
+Evi işleten kişi ile sahibi farklıysa cam üzerindeki her iş için yazılı onay alın. Eski ahşap çerçevenin çizikleri işten önce fotoğraflanmalıdır. Sözleşme bitince film kalacak mı, sökülecek mi? Bu cümle bugün yazılırsa iki yıl sonra hatırlamak gerekmez. Özel ölçülü parça başka odada kullanılamaz, bunu da unutmayın.
+## Komşu otelle aranızdaki dam
+Sizin terasınız, komşunun süitinin penceresinin önü olabilir. Kalabalık kahvaltı oradaki misafiri rahatsız ediyorsa iki işletme birlikte çözüm bulabilir. Masaları yarım metre geri almak, saksı dizmek ya da komşunun camına mat bölüm yapmak aynı sorunun üç farklı cevabıdır. En ucuzu çoğu zaman masadır.
+## Yıllık bakım listesi
+Sezon kapanınca oda oda dolaşın. Cam, ayna, fan, kapı stoperi ve film için beş küçük kutu çizin, sağlam olanı işaretleyin. Boş kalan kutular kışın yapılacak işi gösterir. Nisanda misafir kapıdayken usta aramak yerine ocakta sakin sakin çalışmak hem bütçeyi hem uykunuzu korur.
+#### Tek cümlelik onay
+“Üç numaralı odanın banyo camı, yerden şu yüksekliğe kadar mat olacak.” Herkes bu cümleyi aynı biçimde anlıyorsa sipariş hazırdır. Anlamıyorsa kâğıt örnek biraz daha camda kalmalıdır.
+# Nevşehir için okunacak kısa rehberler
+Otel banyosunda çizgi mi, tam kaplama mı diye kararsızsanız [bant mı tam kaplama mı](buzlu-cam-ofis-bant-mi-tam-kaplama-mi) yazısındaki karşılaştırmaya bakın. Kapıya logo ya da oda adı işletecekseniz [dosya hazırlama](kumlama-logo-icin-dosya-hazirlama) adımları tasarımcınızla konuşmanızı kolaylaştırır. İki yazı da ölçü almadan önce okunursa daha çok işe yarar.
+Son olarak bir geceyi kendi odanızda misafir gibi geçirin. Bavulu açın, duşa girin, perdeyi çekin, sabah balonları bekleyin. Camla ilgili bütün sorular o birkaç saatte kendiliğinden sorulur. Cevaplarını not ettiğinizde elinizde herhangi bir otelin değil, sizin odanızın listesi olur.
+! cam-korkuluklu-teras|Cam korkuluklu teras
+# Nevşehir’de camı olduğu gibi bırakmanız gereken yerler
+## Seyir penceresi
+Misafirin odayı ayırtma nedeni o pencereyse en iyi uygulama temiz bir camdır. Dışını ayda bir yıkatın, içini her gün silin, önündeki ağır perdeyi kenara toplayacak bir askı takın. Yalnız güneşten rahatsız olanlar için ince bir tül ekleyin. Film satmak isteyen biri bile bu pencerede size beklemenizi söylemelidir.
+## Küçük kaya penceresi
+Avuç içi kadar bir açıklıktan gelen ışık, oyma odada bütün havayı değiştirir. Onu matlaştırmak görüntüyü değil gündüzü kapatır. Dışarıdan gerçekten görünüp görünmediğini karşı yamaçtan kontrol edin. Çoğu zaman yalnız karanlık bir nokta görürsünüz. Böyle bir camda yapılacak tek iş, kenarındaki tozu temizlemektir.
+## Yeni değişecek doğrama
+Önümüzdeki kış pencere yenilenecekse bugünkü cama ürün almayın. Ölçü de cam tipi de değişebilir. Yenileme sırasında banyo bölmesi için mat cam fiyatını sorun, sonra film seçeneğiyle yan yana koyun. İki teklifi beklemek birkaç hafta sürer, ama aynı işi iki kez ödemekten sizi kurtarır.
+# Nevşehir’deki odanızı gün doğumunda çekip gönderin
+Sabah manzarasını, akşam ışığını ve camın ölçüsünü paylaşın. Otelse boş günleri, evse rahatsız olduğunuz saati ekleyin. Film ya da montaj istediğinizi yazmanız yeterlidir. Başka bir ildeki tesisiniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasından devam edebilirsiniz.
