@@ -1,0 +1,142 @@
+@Kastamonu|kastamonu|Karadeniz|renkli-vitray-cam
+T Kastamonu Cam Filmi | Konak, Otel, Aynalı, Buzlu ve Ofis Cam Filmi
+D Kastamonu cam filmi: konak, otel, aynalı, buzlu ve ofis film. Merkez, Tosya, İnebolu, Taşköprü, Cide için montaj ve kargo.
+H konak, otel, aynalı, buzlu ve ofis filmi uygulaması
+L Merkezde restore edilmiş konak, Tosya’da kapı fabrikası, İnebolu’da sahil evi. Camınızı yazın; filmi Kastamonu’ya gönderelim ya da montajını yapalım.
+N Ahşap konaklar, orman ve sahil|Buzlu, ofis
+K Sinop,Çorum,Çankırı,Karabük,Bartın
+C Merkezde konak otel|İç kapı kapanır, cumba olduğu gibi kalır.|buzlu
+C Tosya’da kapı üreticisi|Teklif masası gizlenir, atölye izlenir.|ofis
+C İnebolu’da deniz dairesi|İkindi yansıması azalır, ufuk silinmez.|gunes-kontrol
+C Taşköprü’de cadde katı|Gündüz pazardan bakan içeriyi zor seçer.|aynali
+? Kastamonu’da hangi ilçelere cam filmi gönderiyorsunuz?|Merkez, Tosya, Taşköprü, İnebolu, Cide, Araç, Daday, Devrekani, Küre, Azdavay, Abana, Bozkurt, Çatalzeytin, İhsangazi ve diğer ilçeler için adresinizi yazabilirsiniz.
+? Kastamonu’da montaj yapıyor musunuz?|Evet, montaj hizmetimiz Kastamonu’da da mevcut. Merkez, sahil ya da yayla olduğunu, yolu ve cam ölçülerini belirtin.
+? Tarihî konağın penceresine film takılır mı?|Tescilli yapılarda dış görünüş için izin gerekebilir. Cam ince ya da macunu kırıksa önce onarılmalıdır. İç kapılar ayrıca değerlendirilir.
+? Ilgaz’daki otel için hangi dönem uygundur?|Kayak kalabalığı başlamadan, yolun açık ve odaların kuru olduğu dönem daha rahattır. Önce bir örnek oda yapılması önerilir.
+? Sarımsak deposunun camı karartılabilir mi?|Işık ve hava ihtiyacını ürünü saklayan uzmana sorun. Film depolama koşulu sağlamaz. Kuru büro penceresi ise ayrı incelenebilir.
+? Sahildeki evde film daha çabuk mu bozulur?|Ömrü kenarın kuruluğuna, güneşe ve bakıma bağlıdır. Deniz tuzu dış camdan durulanmalı, içteki yoğuşma önlenmelidir.
+# Kastamonu’da bir il, üç ayrı hava
+Ilgaz’da kar yağarken İnebolu’da yağmur, Tosya’da çeltik tarlasının üstünde güneş görebilirsiniz. Bu üç yerde yaşayan insanların cam hakkında aynı cümleyi kurması beklenemez. Dağdaki otel nemle, sahildeki ev tuzla, ovadaki fabrika tozla uğraşır. Ürün adı aynı kalsa da hazırlık her birinde baştan yazılır.
+Merkezde ise hava değil, geçmiş konuşur. Nasrullah Meydanı’ndan yukarı bakan biri, yan yana dizilmiş konakların küçük kareli pencerelerini görür. O camların bazısı dalgalıdır, bazısı sonradan yenilenmiştir. Böyle bir pencereye dokunmadan önce camın yaşını, çerçevenin sağlamlığını ve yapının korunup korunmadığını öğrenmek gerekir.
+Bu yüzden sayfayı yapı türlerine göre böldük: önce konaklar, ardından dağ, sahil ve ova. Kendi evinizi bulamazsanız en çok benzediği başlıktan başlayın. Her bölümün sonunda değil, başında bir soru vereceğiz. O soruya cevabınız “bilmiyorum” ise ölçü almaktan önce bir gün izlemeniz yararlı olur.
+## Camın yaşını anlamak
+Karşıdaki ağacın dalına bakıp başınızı yavaşça oynatın. Dal dalgalanıyorsa cam eski yöntemle yapılmış olabilir. Böyle camlar ince ve kırılgandır, yenisini bulmak da kolay değildir. Üzerine güçlü yapışan bir ürün koyup yıllar sonra sökmeye çalışmak onu kaybettirebilir. Önce fotoğrafını çekip bir restorasyon ustasına gösterin.
+! renkli-vitray-cam|Renkli vitray cam
+## Orman nemi
+Köknar ormanının içindeki evde hava temizdir ama odun da duvar da su çeker. Camın kenarında küçük yeşil bir iz görürseniz bu yosundur. Güneş almayan kuzey penceresinde daha sık çıkar. Temizlenip kurutulmadan üstü kapatılan iz yeniden büyür. Filmden önce o pencereyi haftada birkaç kez açmak ilk tedavidir.
+## Kısa kış ışığı
+Dağların arasındaki vadide kış güneşi öğlen birkaç saat görünür. O saatlerde salonun perdesi açılsın ki oda canlansın. Yaz parlamasını bahane edip bu kısa ziyareti kapatmayın. Yazın zorlandığınız günleri sayın; on beş günü geçmiyorsa kalın bir tül, kalıcı bir üründen daha iyi yol arkadaşıdır.
+# Konaklar, konak oteller ve iç kapılar
+## Cumba ve ön cephe
+Cumba, sokağı görmek için yapılmıştır. Onu dışarıya kapatmak evin diliyle çelişir. Eskiler kafes ve tül kullanırdı; bugün de tül aynı işi zarifçe yapar. Ön cephede film düşünmeden önce kurumdan izin sorun. Çoğu konakta gerçek ihtiyaç zaten cumbada değil, sonradan eklenen banyodadır.
+## Sonradan yapılan banyo
+Eski odanın köşesine yerleştirilen cam banyo, döşemeyi yormaz ama içini gösterir. [Buzlu cam filmi](buzlu-cam-filmi) ahşap tavanı ve pencereyi görünür bırakacak yükseklikte kullanılabilir. Kapı eşiği eğri olabilir; çizgiyi yere göre değil, su terazisine göre çekin. Yoksa oda düzgün, mat bölüm yamuk görünür.
+Ahşap yapıda su en büyük düşmandır. Uygulamada kullanılan su az ve kontrollü olmalı, döşemeye akmamalıdır. Kapının altına naylon değil, suyu emen bir örtü serin. Duşun tahtayı ıslattığını görürseniz filmi bırakıp önce tesisatçıyı arayın. Bir bardak suyun yıllar içinde bir kirişe yaptığı zarar, camdan çok daha pahalıdır.
+## Renkli ve bölmeli camlar
+Küçük kırmızı, mavi karelerle yapılmış bir kapı camı odanın mücevheridir. Hepsini mat yapmak onu sıradanlaştırır. Yalnız göz hizasındaki şeffaf kareleri örtmek çoğu kez yeter. Her kare ayrı ölçülür, çünkü elle yapılmış çerçevede ikiz parça bulunmaz. Kâğıda kapının krokisini çizip karelere numara verin.
+#### İzin belgesi
+Tescilli yapıda yapılacak iş için alınan yazının bir kopyasını uygulama günü yanınızda bulundurun. Komşunuzun ya da görevlinin sorusuna vereceğiniz en kısa cevap odur.
+# Merkezde çarşı, büro ve üniversite çevresi
+## Nasrullah Meydanı
+Meydandaki işletme, caminin avlusuna gelen ziyaretçiye bakar. Çekme helva tepsisi camın önündeyse hiçbir şey onu gölgelemesin. Güneş tepsiye geliyorsa önce tepsinin yerini değiştirin; ürün tazeliğini camdan değil doğru saklamadan alır. Arka imalat bölümünün kapısında [iş yeri cam filmi](isyeri-cam-filmi) düşünülebilir, ön vitrin ise davetkâr kalmalıdır.
+## Büro katları
+Eski hanların üst katındaki bürolarda pencere küçük, koridor loştur. Kapı camını kapatmak koridoru büsbütün karartır. [Ofis cam filmi](ofis-cam-filmi) burada ince şeritler hâlinde denenebilir: masayı kesik kesik gösterirken ışığı geçirir. Şerit aralığını seçerken okunabilen bir yazı boyunu esas alın; harf araya sığıyorsa aralık geniştir.
+## Kuzeykent ve öğrenci daireleri
+Yeni bloklarda camlar büyümüş, aralar daralmıştır. [Aynalı cam filmi](aynali-cam-filmi) gündüz iki blok arasındaki bakışı azaltabilir. Kışın öğleden sonra dörtte hava kararırken etkisi de söner. Öğrenci evde en çok akşam bulunuyorsa parasını kalın perdeye ayırsın. Gündüz evden çalışan biri ise ürünü gerçekten kullanacaktır.
+! mat-camli-surme-kapi|Mat camlı sürme kapı
+# Ilgaz ve yayla tarafında dağ evleri
+## Kayak oteli
+Misafir ıslak tulumuyla odaya girer, bütün nem cama yürür. Sabaha kadar akan damlalar pervazda birikir. Kuruma odası açmak ya da koridora askı koymak bu suyu odadan uzak tutar. Banyo bölmesindeki mat çizgiyi ise kayak dönüşü kalabalığında deneyin. Boş otelde verilen karar, dolu odada eksik kalabilir.
+## Kar parlaması
+Güneşli bir kış öğleninde dağdaki cam kenarına güneş gözlüksüz oturmak zordur. Yemek salonunda [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneğini tam o saatte görün. Ertesi gün tipi varken yeniden bakın. İki görüntüde de dışarıdaki çocuğunuzu seçebiliyorsanız ürün hem rahatlatıyor hem görevini engellemiyor demektir.
+## Daday ve Azdavay çiftlikleri
+At binmeye gelen konuk, ahşap odanın penceresinden padoğu izler. Camı gizlilik için kapatmak bu keyfi bitirir. Odanın yola bakan yan penceresi ayrı konudur. Çizme, saman ve toprak kapıdan içeri taşındığı için alt camlarda film hızla kirlenir. Yerden diz boyu yukarıdan başlamak kullanımı kolaylaştırır.
+## Küre dağlarında kanyon evi
+Valla ve Horma yönünde patikaya yakın evde yabancı bir grup birden pencerenin önünde belirebilir. Bu, yazın her gün; kışın hiç yaşanmaz. Mevsimlik kalabalık için ahşap kepenk iyi bir yerel çözümdür. Kepengi kapatınca kararan tek oda banyoysa orada mat cam, hem ışığı hem rahatlığı geri verir.
+# İnebolu, Cide, Abana ve sahil ilçeleri
+## İnebolu evleri
+Aşı boyalı yüksek evlerin pencereleri denize bir tiyatro locası gibi bakar. Parlak ve mavi bir cam kırmızı cepheyle kavga eder. Deniz yansıması rahatsız ediyorsa önce içeriden çekilen keten bir perdeyi deneyin. Kalıcı ürün düşünülecekse rengi en az değiştiren seçenek istenmeli ve cephe izni sorulmalıdır.
+## Cide ve Gideros
+Yaz evinde ağustosta kapı hiç kapanmaz, ekimden mayısa hiç açılmaz. Kapalı kalan sekiz ay cam için zor geçer: nem içeride kalır. Evi kapatırken pervaza nem alıcı koymak ve perdeyi yarım bırakmak işe yarar. Filmi haziran başında yaptırırsanız kuruma dönemini evde olduğunuz zamana denk getirirsiniz.
+## Bozkurt, Abana ve Çatalzeytin
+Selden etkilenmiş ya da zemini ıslak kalmış yapılarda cam en son konudur. Duvarın kuruduğunu, doğramanın oturduğunu ve elektriğin güvenli olduğunu uzmanlar söylemeden kaplama işine başlamayın. Yenilenen evlerde yeni silikonun kürlenmesi de beklenmelidir. Aceleyle takılan film, altta kalan nemi aylarca saklayabilir.
+#### Balıkçı lokantası
+Denizi seyreden masa ile balık temizlenen tezgâh aynı camın iki ucundaysa bir ucunu örtün. Müşteri dalgayı görsün, hazırlığı görmesin; ikisi için tek bir ton aramayın.
+# Tosya, Taşköprü, Araç ve ova işletmeleri
+## Tosya’da kapı ve ahşap sanayisi
+Talaş her yere girer, bilgisayarın tuşlarının arasına bile. Büro camına film yapılacaksa fabrikanın sustuğu pazar sabahı en uygun zamandır. Emiş sistemini bir saat daha çalıştırıp sonra kapatın. Kendi ürettiği camlı kapının üstünde mat örneği görmek isteyen üretici için küçük bir kapı, en iyi katalog sayfası olur.
+## Pirinç ve çeltik dönemi
+Çeltik tavalarının suyu haziranda ayna gibi parlar, hasattan sonra tarla matlaşır. Aynı pencere iki ay arayla farklı görünür. Parlama yalnız su varken geliyorsa süresini yazın. Birkaç hafta için tezgâhı çevirmek yeterli olabilir. Yıl boyu bilgisayarla çalışan büronun güneşli camı ise kalıcı bir deneme hak eder.
+## Taşköprü’de sarımsak zamanı
+Örgü sarımsaklar saçakta kururken sokak hareketlenir, alıcılar kapı kapı dolaşır. Evin alt katı o günlerde dükkâna döner. Kalabalık bitince yine ev olur. Kalıcı mat yüzey için bu birkaç haftayı değil, yılın geri kalanını düşünün. Kokuyu azaltmak için açılan pencerede ise filmin zaten bir etkisi olmaz.
+## Araç, İhsangazi ve Devrekani
+Siyez ekilen yüksek düzlükte rüzgâr serbesttir, kışın kar savrulup pencerenin önüne yığılır. Camın dışı aylarca temizlenemeyebilir. Evin arka tarafındaki kapalı verandayı ise herkes kullanır. Ürünü ön pencereye değil, gerçekten oturulan verandaya düşünün. Orada da önce güneşin kaç saat kaldığını öğrenmek gerekir.
+# Kastamonu’da film çeşitleri ve doğru yer
+## Kastamonu aynalı cam filmi uygulaması
+Kuzeykent daireleri, cadde katları ve modern iş yerleri için düşünülebilir. Konak cephelerinde uygun değildir. Kapalı ve yağışlı günlerde dışarısı loş kaldığından etkisi azalır. Bu ilde yılın önemli bir bölümü böyle geçer. Örneği güneşli bir gün değil, sıradan bir salı günü değerlendirmeniz sizi daha gerçekçi bir sonuca götürür.
+## Kastamonu buzlu cam filmi uygulaması
+Konak banyosu, otel kapısı, klinik ve eski handaki büro için kullanılır. Ahşap çerçevenin su almaması için uygulama az suyla ve özenle yapılmalıdır. Elle yapılmış küçük kareli camlarda her parçaya numara verin. Yerden değil terazi çizgisinden ölçmek, eğri eşikli odalarda düzgün görünümün tek yoludur.
+## Kastamonu güneş kontrol cam filmi uygulaması
+Ilgaz’da kar parlaması, İnebolu’da deniz, Tosya’da çeltik suyu birer neden olabilir. Üçünde de ışık aşağıdan gelir. Camın alt bölümünü denemeden bütün yüzeyi kaplamayın. Kışın lambaya daha erken uzanmanıza yol açan bir ton seçmişseniz bir kademe açığını isteyin; bu coğrafyada aydınlık kolay harcanmaz.
+## Kastamonu kumlama cam filmi uygulaması
+Otel adı, oda numarası, büro logosu ya da yerel bir taş baskı motifi [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Taş baskının bütün desenini değil, tekrarlayan tek parçasını seçin. Onu büyütüp aralıklı dizmek camı boğmaz. Ahşabın damarıyla yarışan ince çizgilerden kaçınmak da görüntüyü sakinleştirir.
+# Evde odaların kendi cevabı
+## Salon
+Soba başı kış boyu dolu, cam kenarı boştur; yazın tersi olur. [Ev cam filmi](ev-cam-filmi) bu iki düzenin ancak birine yardım edebilir. Yazın kaç akşam cam kenarında oturduğunuzu hatırlayın. Az ise perdeyle yetinin. Çok ise sorun büyük olasılıkla karşı evin lambasıdır ve gündüz filminin konusu değildir.
+## Mutfak
+Banduma, etli ekmek ve pastırma yapılan evde mutfak camı sık açılır. Açılan kanada yapılan ürün, açıkken kimseyi gizlemez. Sabit kalan kanat komşuya bakıyorsa yalnız onu ele alın. Ahşap pencerenin altında biriken buhar suyunu her akşam silmek, pervazın ömrünü herhangi bir kaplamadan daha çok uzatır.
+## Yatak odası
+Ormana bakan odada sabah perdeyi açınca geyik görme ihtimaliniz varsa o camı açık bırakın. Merkezde dar sokağa bakan odada ise karşı pencere beş adım ötededir. Aynı şehirde iki yatak odasının iki zıt cevabı olur. Sokaktaki ev için gündüz mat alt bölüm, gece mutlaka perde düşünülmelidir.
+## Banyo
+Kış boyu kapalı tutulan küçük pencere küfün sığınağıdır. Havlu kurutma askısını camın altından alın. Küfü temizledikten sonra iki hafta bekleyin, geri geliyorsa havalandırma yetersizdir. Kuru kalan camda küçük bir mat parça güvenle denenebilir. Nemli camda ise en iyi ürün bile ilkbaharı görmeden kenarından kalkabilir.
+# Montaj ve uygulama için yola çıkmadan
+## Dağ, sahil ve merkez için ayrı plan
+Ilgaz geçidinde kar, sahil yolunda heyelan, merkezde dar sokak olabilir. Adres verirken bu üçünden hangisinin sizi ilgilendirdiğini yazın. Montaj sabah başlayacaksa bir gece önce hava durumuna birlikte bakalım. Ertelenen bir gün herkes için can sıkıcıdır, yolda kalmak ise daha kötüdür; tarihi esnek tutun.
+- Camın dalgalı olup olmadığına bakıldı
+- Koruma izni soruldu
+- Çizgi su terazisiyle belirlendi
+- Talaş ya da yosun temizlendi
+- Yol ve hava durumu konuşuldu
+## Ahşap evde çalışma
+Merdiveni eski döşemenin ortasına değil, kirişin üstüne kurun. Çekiçle çivi çakılan, kapının çarpıldığı bir odada camla çalışmayın. Macunu gevşek cam elde kalabilir. Usta her karenin dört kenarına hafifçe dokunup sesini dinler. Tıkırdayan kareyi işaretleyin, onarılana kadar o parçaya hiçbir ürün uygulamayın.
+# Kastamonu’dan kurmaca üç sahne
+Adı geçen kişi ve yerler hayalîdir, gerçek bir müşterinin yaşadıkları değildir.
+## Kırmızı kareli kapı
+Konak sahibi çocukluğundan kalan renkli kapıyı mat yaptırmak üzere. Kızı yalnız iki şeffaf kareden içeri bakıldığını fark ediyor. O iki kare örtülüyor, kırmızılar ve maviler yerinde kalıyor. Öğleden sonra halının üstüne düşen renkler hiç değişmiyor. Kapı hem eskisi gibi hem de artık daha rahat.
+## Çeltik mevsiminde muhasebe
+Muhasebeci yaz başında ekranını göremediğini söylüyor. Eylülde şikâyet kesiliyor. Tarladaki su çekilmiştir. Ertesi haziranda masa üç hafta yan duvara alınıyor ve kimse ürün sözü etmiyor. Büro sahibi takvime küçük bir not düşüyor: “Su gelince masayı çevir.” Notun maliyeti bir kalem.
+## Ilgaz’da ıslak tulum
+Otelde film iki kış üst üste kalkıyor. Ürün değişiyor, sonuç değişmiyor. Temizlik görevlisi her akşam banyo kapısına ıslak tulumların asıldığını söylüyor. Koridora askılı bir kurutma odası açılıyor. Üçüncü kış film yerinde duruyor. Çözümü bilen kişi, yıllardır o kapıyı silen kişidir.
+# Nemli ormandan tuzlu sahile bakım
+Sahilde dış camı tatlı suyla durulayın, ormanda yosunu erken yakalayın, ovada talaşı nemli bezle alın. Üç yerde de filmli yüzde sert fırça kullanmayın. Yaylada aylarca gidilmeyen evin camına ilk gün dokunmadan önce kumu akıtın. Kuru bezle çekilen tek çizgi, yıllarca gözünüze takılabilir.
+Ahşap çerçeve mevsimle oynar. Kışın sıkışan kanadı zorla kapatınca filmin kenarı ezilebilir. Marangozun küçük bir rendesi bunu çözer. Yılda bir kez kapı ve pencereyi yağlamak, kiri değil gıcırtıyı alır ama filme de dolaylı yardım eder: zorlanmayan kanat, çarpmayan kenar demektir.
+# Kastamonu siparişinde ölçü, fiyat ve gönderim
+## Ölçü
+Kareli pencerede krokiyi, düz camda en ve boyu gönderin. Küçük parçaların toplamını [metraj hesaplama](#metraj) ile bulabilirsiniz. Kare sayısı arttıkça fire de artar. Her parçanın numarasını krokideki yerine yazın. Uygulama günü otuz küçük parçanın hangisinin nereye gideceğini aramak, kesmekten uzun sürebilir.
+## Fiyat
+Tabloda film bedeli bulunur, kargo alıcının ödemesidir, montaj ayrıca değerlendirilir. Otuz küçük kare ile tek büyük cam aynı metrekareyi tutsa da emeği aynı değildir. Bu fark montaj konuşulurken ortaya çıkar. Yalnız göz hizasındaki kareleri seçmek hem emeği hem malzemeyi azaltan en doğal yöntemdir.
+## Gönderim
+Kutunun merkezde, sahilde ya da dağda teslim edileceğini yazın; süreler değişebilir. Yazlık evde kimse yoksa bir esnaf adı verin. Ruloyu odunluğa, deniz malzemesinin yanına ya da nemli mahzene koymayın. Açınca parça sayısını krokiyle karşılaştırın ve eksik varsa uygulamayı başlatmadan haber verin.
+! gunesli-oturma-odasi|Güneş alan oturma odası
+# Kastamonu’da okul, yurt ve topluluk yapıları
+## Köy okulu
+Az öğrencili sınıfta sobanın borusu pencereye yakın geçebilir. Isınan camın yanına ürün düşünmeden önce mesafeyi ölçün. Kışın bütün sınıf o tek ışıklı köşeye toplanır. Karartılacak bir cam aramak yerine sıraları güneşin geldiği yere taşımak, hem çocukları ısıtır hem lambayı daha geç açtırır.
+## Öğrenci yurdu
+Yağmurlu haftada çamaşır odası yetmeyince kazaklar kalorifere asılır, camlar akşama kadar terler. Yönetimin ilk yatırımı kurutma makinesi olmalıdır. Kuru kalan giriş katı penceresinde alt bölüm için mat ürün konuşulabilir. Öğrencilerin odasına girip ölçü alacaksanız bunu bir gün önce duyurmak da mahremiyetin parçasıdır.
+## Müze ve el sanatları çarşısı
+Taş baskı örtüler, ahşap oymalar ve bakır kaplar ışığa aynı biçimde tepki vermez. Kumaş solar, ahşap kurur, bakır kararır. Hepsini tek bir camla koruyacağını söyleyen bir öneriye kuşkuyla bakın. Duyarlı parçaları içeri, dayanıklı olanları cama yerleştirmek sergi düzeninin en eski ve hâlâ en iyi kuralıdır.
+# Kastamonu’da konak işletenler için oda planı
+## Her odanın bir kusuru, bir güzelliği vardır
+Bir odanın tavanı alçak ama işlemesi eşsizdir, diğerinin banyosu dar ama manzarası kaleyi görür. Oda listesine iki sütun açın. Film yalnız “kusur” sütunundaki bir şeyi azaltıyorsa düşünülmeli, “güzellik” sütunundakine ise dokunmamalıdır. Bu basit tablo, on odaya tek ürün alma alışkanlığını bozar.
+## Misafirin gecesi
+Ahşap konakta her adım duyulur, kapı aralığından ışık sızar. Yorumlarda “mahremiyet” diye geçen şikâyet bazen camdan değil sesten söz eder. Yorumları okurken hangi kelimelerin geçtiğini sayın. “Görünüyor” diyen için mat cam, “duyuluyor” diyen için halı ve fitil gerekir. Yanlış çözüm aynı yorumu geri getirir.
+## Kapı numarası ve isim
+Odalara semt ya da yemek adı vermek hoştur, misafir ise karanlık koridorda numara arar. İkisini birlikte yazın. Mat bölüm üzerine yazı işlenecekse arkadan gelen ışıkta ters ya da soluk görünüp görünmediğini denemek gerekir. Kâğıda basılmış bir örnek bunu bir akşamda gösterir.
+#### Restorasyon ustasının sözü
+Camcı “olur”, film ustası “olur”, restoratör “bekleyin” diyorsa bekleyin. Üç meslekten en yavaşı, yapıyı en uzun süre düşünendir.
+# Kastamonu’da karar vermeden önce yürünecek kısa yol
+Evinizden çıkın ve sokağın başına kadar gidip geri dönün. Kaç pencere dikkatinizi çekti, sizinki onların arasında mıydı? Hiç fark etmediyseniz başkaları da fark etmiyordur. Gözünüz doğrudan kendi salonunuza gittiyse nedenini bulun: parlak lamba mı, açık perde mi, büyük cam mı? Cevap size yapılacak işi söyler.
+Sahilde bu yürüyüşü bir de kumsaldan, dağda kayak pistinin dibinden yapın. Yukarı bakan kişi yalnız tavanı görür, uzaktan bakan ise ışığı. Yüzünüzün seçildiği tek bir nokta bulamıyorsanız satın alacak bir şey de yoktur. Bulduysanız orada durup fotoğraf çekin; bize gönderilecek en değerli kare odur.
+Mahremiyetin gündüz ve gece nasıl değiştiğini [mahremiyet cam filmi](mahremiyet-cam-filmi) yazısında okuyabilirsiniz. Eski bir camın neden böyle özel olduğunu ise belki dedenize sormanız gerekir. İki bilgi bir araya geldiğinde ya doğru ürünü seçersiniz ya da o pencereyi olduğu gibi sevmeye devam edersiniz. İkisi de iyi bir karardır.
+# Kastamonu’daki pencerenizin hikâyesini yazın
+Konak mı, yayla evi mi, sahil mi, fabrika mı? İlk cümlede bunu söyleyin, sonra ölçü ve fotoğraf ekleyin. Film ya da montaj isteğinizi belirtin. Başka bir şehirde de camınız varsa [kargo ile gönderim](kargo-ile-gonderim) sayfasında bütün illeri bulabilirsiniz.
