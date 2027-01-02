@@ -1,0 +1,134 @@
+@Bingöl|bingol|Doğu Anadolu|renkli-vitray-cam
+T Bingöl Cam Filmi | Ev, Ofis, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Bingöl cam filmi: ev, ofis, aynalı, buzlu ve güneş kontrol film. Merkez, Solhan, Genç, Karlıova, Kiğı için montaj ve kargo.
+H ev, ofis, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Genç Caddesi’nde büro, yeni mahallede güneşli daire, kaplıca yolunda konuk odası. Camınızı yazın; filmi Bingöl’e gönderelim ya da montajını yapalım.
+N Yüzen adalar, bal ve kaplıca|Ev, ofis
+K Muş,Erzurum,Erzincan,Tunceli,Elazığ,Diyarbakır
+C Yeni mahallede batı odası|İkindi ışığı çocuk masasından çekilir.|gunes-kontrol
+C Genç Caddesi’nde büro|Kaldırımdan dosya ve ekran okunmaz.|ofis
+C Kaplıca yolunda oda|Islak bölüm ayrılır, pencere aydınlık kalır.|buzlu
+C Karşılıklı bloklarda mutfak|Gündüz tezgâh öbür evden zor seçilir.|aynali
+? Bingöl’de hangi ilçelere gönderim yapıyorsunuz?|Merkez, Genç, Solhan, Karlıova, Kiğı, Adaklı, Yayladere ve Yedisu için cam filmi gönderebiliriz.
+? Bingöl’de montaj hizmetiniz var mı?|Evet, Bingöl’de montaj hizmetimiz var. Köy veya uzak ilçe için yolun durumunu, şehir içinde kat ve cam sayısını yazmanız yeterlidir.
+? Cam filmi deprem için alınır mı?|Dekoratif ve güneş filmi yapıyı güçlendirmez. Cam kırılması konusunda özel beklentiniz varsa ayrı ürün ve uzman değerlendirmesi gerekir.
+? Bal süzülen odanın camı kaplanabilir mi?|Gıda hazırlanan yerde temizlik ve malzeme uygunluğu önemlidir. Arı ve süzme döneminde değil, oda boş ve temizken değerlendirin.
+? Tek bir mutfak camı için sipariş verilir mi?|Verilebilir. Ölçüyü, ürünü ve adresi yazın. Aynı pakete girecek başka gerçek ihtiyacınız varsa birlikte hesaplamak kargoda kolaylık sağlar.
+? Taşındığım evde film var, üstüne yenisi yapılır mı?|Önce eskisinin türü ve durumu görülmelidir. Kat kat uygulamak yerine eski ürünün uygun biçimde çıkarılması gerekebilir.
+# Bingöl’de küçük bir cam büyük bir odayı değiştirebilir
+Bingöl merkezde caddeler birbirine yakın, yeni mahalleler ise yukarıya ve açıklığa doğru büyür. Biri kaldırımdan geçen tanıdığı, öteki uzaktaki karlı sırtı görür. Cam filmi isteyen iki kişinin evi aynı şehirde, derdi ise başka yerdedir. Bu yazıda büyük sözlerden çok, tek bir pencerenin evdeki günü nasıl değiştirdiğine bakacağız.
+Solhan’da su üstünde yüzen adacıklar ağır ağır yer değiştirir. Evde de eşya öyledir: masa güneşe yakalanır, koltuk kaçar, perde iner. Bir süre sonra kimse eski düzeni hatırlamaz. Camı kaplamadan önce eşyanın nereye yüzdüğünü bulun. Her şey aynı köşeden uzaklaşıyorsa o köşedeki pencere size bir şey söylüyordur.
+İlçelere doğru dağ yükselir, yol uzar. Karlıova’da bahar geç gelir, Genç’te Murat boyu daha ılıktır, Kiğı ve Yedisu’da ceviz gölgesi vardır. Bu farkı bilmeden “Bingöl için şu ton” demek kolaydır ama doğru değildir. Aşağıda şehir, ev, kaplıca, yayla ve dükkân için ayrı ayrı, yavaş ilerleyen adımlar yazdık.
+## Yüzen eşya planı
+Odanın planını kareli kâğıda çizin. Koltuk, masa ve sehpayı küçük kâğıtlardan kesip üstüne koyun. Her akşam gerçek yerlerine göre oynatın. On gün sonra kâğıtların biriktiği taraf rahat, boş bıraktığı taraf sorunludur. Ölçüyü almak için artık bütün odayı değil, yalnız o boşluğa bakan pencereyi konuşursunuz.
+! renkli-vitray-cam|Renkli vitray cam
+## Güneşin Karlıova’dan doğduğu gün
+Kala tepesinde gündoğumunu görmek için insanlar gece yola çıkar. Evde ise aynı güneş kimini erken uyandırır. Uyku için perde, çalışma için masa yönü, manzara için açık cam gerekir. Üçünü tek ürüne yüklemeyin. Güneşi uzaktan izlemek isteyen kişi, kendi yatağının başında neden ondan kaçtığını da bir an düşünür.
+## Vadi, yayla ve kar
+Merkezde erimiş kar yukarıda haftalarca kalır. Karşı sırtın beyazı öğlen odaya ışık gönderir. Masanın ucuna koyduğunuz beyaz tabak gözünüzü alıyorsa tabağı kaldırın, rahatlama olup olmadığına bakın. Parlayan şey bazen dağ değil, yemek masasındaki parlak yüzeydir. Cam örneği tutmadan önce odadaki küçük aynaları toplamak gerekir.
+# Merkezde cadde, büro ve konut
+## Genç Caddesi’nde günlük kalabalık
+İkindi vakti caddeden yavaş geçen herkes birini tanır ve durur. Büro camının önü kısa sohbet yerine döner. [Ofis cam filmi](ofis-cam-filmi) masaya gelen bakışı azaltabilir. Dosyayı kapatma alışkanlığı da onunla birlikte başlasın. Çalışan dışarıdaki tanıdığa selam verebiliyorsa camın üst kısmı doğru bırakılmış demektir.
+## Yeni mahallede ilk güneş
+Yüksek apartmanda daha önce gölge veren komşu bina yoktur. Öğleden sonra çocuk odasında perde iner, ders masası duvara çekilir. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) tam bu masa için sorulabilir. Masayı geri getirin, örneği takın, defteri açın. Çocuk başını eğmeden okuyabiliyorsa oda hem ışıklı hem kullanışlı kalmıştır.
+## Karşılıklı mutfaklar
+Aynı saatte iki evde çay suyu konur, iki kadın aynı anda pencereye döner. Gündüz [aynalı cam filmi](aynali-cam-filmi) bu karşılaşmayı azaltabilir. Birbirlerini seviyorlarsa buna gerek yoktur. Akşam ise ocak lambası yanınca iç taraf yeniden görünür. Komşuluğun ne kadarını camdan, ne kadarını kapıdan yaşamak istediğinizi kendiniz seçersiniz.
+#### Eski filmin izi
+Taşındığınız evde kabarmış film varsa jiletle bir köşeden sökmeye başlamayın. Camın türünü ve kalan yapışkanı öğrenmek, yeni bir çizikle uğraşmaktan daha kolaydır.
+## Kışın şehir içi
+Kaldırımdan kalkan kar camın önüne yığılınca yürüyen kişi daha yukarıdan bakar. Bir ay sonra yığın gider. Perdeyi geçici olarak uzatın, kalıcı çizgiyi baharda ölçün. Gündüz zaten kısa iken camı koyulaştırmak evde daha çok lamba yaktırabilir. Lamba arttıkça da gece dışarıdan görünürlük artar; biri diğerini besler.
+# Bal, kavurma ve çarşı dükkânları
+## Bal satan vitrin
+Kavanozun arkasındaki ışık balı altın gibi gösterir. Koyu cam, çiçek balını kestane balından ayırmayı zorlaştırır. Kavanozlar sıcak güneşte kalıyorsa rafı gölgeye alın, önüne yalnız bir örnek bırakın. Petek kesilen arka bölüm için [iş yeri cam filmi](isyeri-cam-filmi) düşünülebilir. Tadım kaşığının durduğu masa ise mutlaka dışarıdan seçilsin.
+## Kavurma ve kasap dükkânı
+Kesim yapılırken müşteri yalnız temizliği görmek ister, bütün işi değil. Bölmenin boyunu çalışanın elinden değil, müşterinin gözünden ölçün. Yağ sıçrayan camda ürün uygunluğunu sorun. Parlak lambayı biraz geri çekmek etin rengini de doğrultur. Camın arkasında her şey kusursuz görünürken dükkânın zemini kaygan kalmamalıdır.
+## Küçük kırtasiye
+Okul açıldığında kapı durmaz, çocuklar cama yaslanıp kalemleri seçer. O yükseklik dükkânın en iyi satış alanıdır; mat yüzeyle kapatmayın. Arkadaki fotokopi ve kimlikler görünüyorsa makineyi çevirin. Hâlâ görünüyorsa küçük bölümü değerlendirin. Çocuğun burnunun bıraktığı iz her gün silinir, kaybettiği kalem ise bütün gün aranır.
+! desenli-toplanti-odasi-cami|Desenli toplantı odası camı
+# Kaplıca, konaklama ve sağlık alanları
+## Ilıcalar yolundaki oda
+Sıcak sudan gelen misafir havlusunu ilk boş yere asar. Orası pencere koluysa kenar sürekli ıslanır. Duvara iki sağlam kanca takın. [Buzlu cam filmi](buzlu-cam-filmi) ıslak bölüm ile yatak arasında düşünülebilir. Birden çok kişinin kaldığı odada kapının açılma yönünü de değiştirmek, görünürlüğü film kadar azaltabilir.
+## Fizik tedavi ve bekleme alanı
+Uzun süre aynı hareketi yapan kişi izlenmekten çekinir, yardım çağırmaktan değil. Kapı camı gövdeyi örtsün, görevli bir bakışta orada biri olduğunu anlasın. Bekleme sandalyesini kapının tam karşısına koymayın. Duvardaki saat çalışıyorsa içeriye sık sık bakan azalır; zamanı bilen kişi sırasını kapıdan aramak zorunda kalmaz.
+## Yayla yolunda küçük konaklama
+Gündoğumuna giden konuk sabaha karşı ayrılır, öğlen geri gelip uyur. Ona film değil karanlık ve sessiz bir oda gerekir. Ertesi konuk ise öğlen manzaraya bakar. Hareketli perde ikisine de uyar. Banyo camı her gün aynı işi yaptığı için kalıcı ürün orada daha anlamlıdır; ihtiyacı değişmeyen yeri önce bulun.
+# Solhan, Genç ve Murat boyu
+## Yüzen adaların yanında
+Göle gelen ziyaretçi adanın gerçekten hareket edip etmediğini görmek için uzun süre bakar. Yakındaki evin penceresi de bu kalabalıktan payını alır. Hafta sonu ile hafta içini ayırın. Hafta içi kimse yoksa hareketli perde yeter. Her gün yürüyüş yapılan patika varsa hangi odanın göründüğünü patikadan, yürüyerek kontrol edin.
+## Genç’te demiryolu ve ırmak
+Tren geçerken vagonlardan bakan gözler bir an evinizi yakalar. Yolcu için siz bir saniyelik görüntüsünüz. Bu an için camı kapatmaya değer mi? Banyo penceresi açık değilse çoğu zaman hayır. Irmaktan gelen öğlen ışığı ise daha uzun kalabilir. Trenle güneşi aynı listeye yazarsanız saniyeyle saati birbirine karıştırırsınız.
+## Kös yolunda çay
+Yol kenarındaki çay bahçesinde camlı bölüm yalnız soğukta kullanılır. İçerideki ocak, camı hızla buğulandırır. Ocağın bacası düzeltilince dışarısı yeniden görünür. Öğlen hâlâ tek masa parlıyorsa sandalyeyi çevirin. Çay bahçesinde müşterinin istediği çoğu zaman gizlilik değil, arabasının nerede durduğunu görebilmektir.
+# Karlıova, Kiğı, Adaklı, Yayladere ve Yedisu
+## Karlıova’da uzun kış
+Yayla düzlüğünde kar rüzgârla yürür, pencerenin bir yanını kapatıp diğerini açık bırakır. O açık parçadan giren ışık kıymetlidir. Gözü yoran parlama yalnız kar açık öğlenlerinde varsa masayı değiştirin. Hayvancılık bürosunda bütün kış sürüyorsa açık bir örnek görülebilir. Fırtınalı gün ise hiçbir deneme için uygun değildir.
+## Kiğı’da ceviz gölgesi
+Ceviz yaprağı sıktır ve yazın gerçek bir serinlik verir. Dışarıdan görülen oda o zaman ağacın arkasında kalır. Kasımda yaprak düştüğünde yol ortaya çıkar. Aynı pencere için yaz ve kış perdesi dikmek, kalıcı bir üründen daha anlamlı olabilir. Ceviz kabuğu boyasının bulaştığı elle cama dokunmamayı da çocuklara öğretin.
+## Adaklı ve Yayladere evleri
+Uzun süre kapalı kalan evde örümcek ağı ile pencere arasında kimse yaşamıyordur. Yazın gelen aile üç hafta oturur. Bütün camı yenilemek yerine ilk iki gün açık hava verin. Yola bakan tek yatak odası her yıl aynı perdeyle kapanıyorsa orası adaydır. Diğerleri, dönüş günü örtülen koltuklar gibi sessizce bekleyebilir.
+## Yedisu’da sıcak dere
+Dağların ortasındaki ılık vadide bahçe erken yeşerir. Gündüz yaz gibi, gece ayaz olabilir. Cam bir günde hem ısınır hem soğur. Kenar sağlam değilse bu hareketi hemen gösterir. Uygulamadan önce kanadı birkaç kez açıp kapatın, sıkışan yeri düzeltin. İki mevsimi aynı günde yaşayan evde acele, daha çabuk fark edilir.
+#### Dengbejin oturduğu köşe
+Uzun anlatı dinlenen odada kimse pencereye bakmaz. Lamba konuşanın yüzünü aydınlatmalı, dışarıya taşmamalıdır. Perdeyi çekmek bu akşam için yeterli olabilir.
+# Bingöl’de hangi film nasıl seçilir?
+## Bingöl aynalı cam filmi uygulaması
+Karşı mutfak, zemin kat ve gündüz bürosu değerlendirilebilir. İkindi sohbetinin olduğu caddede selam vermek istiyorsanız üst kısmı açık düşünün. Kışın erken yanan lamba etkisini azaltır. Örneği iki tanıdığa gösterin: biri sizi merak etsin, diğeri yalnız geçsin. İkisinin gördüğü arasındaki fark size gerçeği anlatacaktır.
+## Bingöl buzlu cam filmi uygulaması
+Kaplıca odası, tedavi bölümü, banyo ve iç büro kapısı için uygundur. Eski film varsa önce yüzeyi öğrenin. Havlu değen ya da sürekli ıslanan kenarı düzenleyin. Mat bölümün arkasında bir kalem tutun; yazısını okuyamıyor, kalem olduğunu anlıyorsanız çoğu oda için denge kurulmuştur. Gece aynı denemeyi lambayla yineleyin.
+## Bingöl güneş kontrol cam filmi uygulaması
+Yeni mahallede çocuk masası, batı salonu ve uzun çalışılan büro için açık örnek görülebilir. Kar parlaması ile yaz sıcağını ayrı yazın. Çift camın etiketi yoksa camcıdan bilgi isteyin. Masa eski yerine dönüyor ve gündüz lamba yanmıyorsa seçim dengelidir. Masa hâlâ kaçıyorsa üründen önce planınızı yeniden çizin.
+## Bingöl kumlama cam filmi uygulaması
+Bal markası, oda numarası, küçük bir ada ya da büro adı [kumlama cam filmi](kumlama-cam-filmi) ile hazırlanabilir. Petek için üç altıgen yeter; bütün kapıyı arı kovanına çevirmeyin. Adanın altına su çizgisi koyunca daha kolay anlaşılır. Yazıyı çizginin içine değil, sakin bir boşluğa yerleştirin.
+# Evde kâğıt planla dolaşmak
+## Salon
+Planınızda koltuk bir köşeye sıkıştıysa herkes televizyona yandan bakıyordur. Pencereyi değil, sehpanın yerini değiştirip yol açın. [Ev cam filmi](ev-cam-filmi) koltuk asıl yerine dönmek istediğinde ama güneş izin vermediğinde konuşulmalıdır. Aile bir haftada yeni düzene alışırsa kâğıtları saklayın; kışın güneş alçaldığında yeniden kullanırsınız.
+## Mutfak
+Mastuva hazırlanırken yoğurt, otlar ve pirinç beyaz ışıkta daha iyi görünür. Karşıdan tezgâh okunuyorsa camın alt yirmi santimini kâğıtla deneyin. Yemek yapan kişi kâğıdı kenara itiyorsa çizgi ona fazla gelmiştir. Birlikte on santim indirin. Ölçüyü akşam boş mutfakta değil, tencere gerçekten ocaktayken yazın.
+## Yatak odası
+Yatağı duvara çevirmek ışığı gözünüzden alabilir. Dolap yüzünden çevrilemiyorsa perdeyi uzatın. Gündüz dinlenen biri yoldan görünüyorsa alt cam düşünülür. Aynı odada iki kardeş kalıyorsa biri gündoğumunu, diğeri uykuyu seçer. Pencere tarafındaki yatağı erken kalkana vermek, bazen bütün perdelerden daha akıllı bir çözümdür.
+## Banyo
+Yeni evde banyo penceresi büyük tasarlanmış olabilir. Komşu aynı hizadaysa tam mat akla gelir. Önce aynanın karşısında kimin durduğunu düşünün; üstten on beş santim açık kalırsa gündüz lamba gerekmez. Havalandırma çalışıyor ve kenar kuruyorsa bölüm seçilebilir. Çalışmıyorsa önce fanın önündeki inşaat bandını çıkarın.
+# Montaj ve uygulama gününe doğru
+## Şehirde
+Cadde üstünde aracı nereye koyacağınızı önceden sorun. Büronun son müşterisi çıkmadan camı ıslatmayın. Fotokopi makinesini örtün, kablosunu toplayın. Evde planınızdaki eşyayı gerçek yerine alın ki camın önü açık olsun. Uygulama bitince eşyayı eski köşesine değil, denediğiniz yeni yerine yerleştirin.
+- On günlük eşya planı tamamlandı
+- Parlayan yüzeyler odadan kaldırıldı
+- Eski filmin türü öğrenildi
+- Islak havlu için kanca takıldı
+- Uzak ilçede buluşma yeri seçildi
+## Uzak ilçede
+Yolun durumuna sabah yeniden bakın, güne yalnız bir iş koyun. Köyde anahtar başka evdeyse onu önceden alın. Su donmuşsa temiz su taşıyın. Camı açan kişi kanadın huyunu ekip gelmeden anlatmalıdır. İşten sonra en az bir gece evde kalın; dağ havası gündüz güzel görünen kenarı gece yeniden sınayabilir.
+# Bingöl için üç kurmaca hikâye
+Gerçek müşteri ve işletme bilgisi yoktur; eşya, ışık ve bakış üzerinden düşünülmüş örneklerdir.
+## Kaçan ders masası
+Çocuk masasını her hafta başka köşeye çekiyor, annesi dağınıklık sanıyor. Plan çizilince bütün yolların pencereden uzaklaştığı görülüyor. İkindi yansıması tek kanattan geliyor. Açık örnekten sonra masa üç gün yerinde kalıyor. Dördüncü gün yine kayıyor; bu kez nedeni güneş değil, prizin öbür duvarda olması çıkıyor.
+## Görünen bal
+Dükkâncı vitrini karartınca çiçek balı ile kestane balı aynı renge dönüyor. Müşteri etiket sormaya başlıyor. Örnek iniyor, sıcak lambanın yeri değişiyor. Petek kesme köşesi küçük bir kapının ardına alınıyor. Dükkâncı o günden sonra iki kavanozu yan yana koyuyor ve farkı anlatmasına gerek kalmadan satıyor.
+## Ada nereye gitti?
+Solhan’daki ev sahibi pencereden baktığında adanın yer değiştirdiğini söylüyor, misafiri filmden sonra hayal gördüğünü sanıyor. Dışarı çıkıyorlar, ada gerçekten kaymış. Camda ise hiçbir film yok; yalnız temizlenmiş. Yıllardır lekeden göremedikleri hareketi bir kova su göstermiş. Sipariş kâğıdı çay bardağının altında kalıyor.
+# Balmumu, çamur ve buhar için bakım
+Balmumunu jiletle kazımak yerine yumuşatacak uygun yöntemi sorun. Yazın çamur, kışın tuz kapıdan gelir; girişte ayrı bezler tutun. Kaplıca odasında deterjanı filmin değil, zeminin ihtiyacı belirliyorsa camı o anda örtün. Kimyasal damla camda beklemesin. Her şey için kullanılan tek bez, hiçbir yere gerçekten iyi gelmez.
+Ayda bir eşya planını değil, camın çevresini gezin. Kanca yerinden çıktı mı, perde halkası değiyor mu, petek kenarı ısıtıyor mu? Filmin kalktığı yerde bu üçünden birini bulursanız neden elinizdedir. Yeniden yapıştırmadan önce o küçük temas kesilmelidir; yoksa aynı nokta aynı hikâyeyi yeniden anlatır.
+# Bingöl siparişi için metraj, ücret ve gönderim
+## Ölçü
+Planınıza cam numarası yazın. En, boy ve adedi [metraj hesaplama](#metraj) alanında toplayın. Eski film varsa bunu ölçü satırının yanına ekleyin. Kaplıca odasında kapı kolu ve menteşe payını fotoğraflayın. Yuvarlatılmış köşe varsa dikdörtgen ölçü yetmez; kâğıdı cama yaslayıp köşenin izini çıkarın.
+## Fiyat
+Film bedeli tabloda, kargo ücreti müşteride, montaj ise ayrı görüşmededir. Tek mutfak camı küçük görünebilir; yine de kesim ve gönderim ister. Planınızda başka hiçbir işaret yoksa sırf metraj büyüsün diye eklemeyin. Küçük ama her gün kullanılan bir iyileştirme, büyük ve unutulan bir işten daha değerlidir.
+## Gönderim
+Karlıova ve uzak köylerde kış gecikmesi için yedek gün bırakın. Paketi merkezdeki dükkânda tutacaksanız balın sıcağından, kasabın suyundan uzak bir yer söyleyin. Kurye geldiğinde uçları açıkça görün. Eve taşırken kutuyu araç camından dışarı sarkıtmayın; rüzgâr ve tek bir dönüş bütün ruloyu kırıştırabilir.
+! modern-villa-bahce|Bahçeli modern villa
+# Bingöl’de okul, yurt ve ortak alanlar
+## Üniversite odasında dört masa
+Dört arkadaş aynı pencereyi paylaşır ama yalnız biri önünde oturur. Her ay yer değiştirmek, kimin nerede zorlandığını açıkça gösterir. Aynı masa herkesi rahatsız ediyorsa cam konuşulur. Yalnız bir kişi yakınıyorsa ekran parlaklığına ya da gözlüğüne de bakmak gerekir. Pencere, suçlanması en kolay arkadaştır; çünkü cevap vermez.
+## Ortaokulun müzik köşesi
+Camda titreyen bir ses duyulduğunda herkes filmi sorar. Oysa gevşeyen çıta olabilir. Davul çalınırken elinizi kenara koyun. Titreşim kesiliyorsa camcı o çıtayı sıkıştırsın. Koridordan görülen çalgılar çocukları davet ediyorsa camı açık bırakın. Yalnız dolabın içindeki notalar korunmak isteniyorsa dolabın kapağı yeter.
+## Apartmanda ortak balkon
+Kışlık odun, çocuk arabası ve eski sandalye aynı yere birikmiştir. Camı matlaştırmak görüntüyü saklar, geçişi açmaz. Önce yarım gün birlikte toplayın. Kalanlar yangın yolunu kapatmıyorsa düzen sürer. Ortak alanda yapılan her uygulama için komşu kararı gerekir; güzel desen, izinsiz işi haklı çıkarmaz.
+# Bingöl için okuma ve son kâğıt
+Mutfakta karşı komşuyla aranızı nasıl düzenleyeceğinizi düşünüyorsanız [mahremiyet cam filmi](mahremiyet-cam-filmi) yazısındaki gündüz ve gece ayrımını okuyun. Film türlerini yeni tanıyorsanız [cam filmi nedir](cam-filmi-nedir) yazısı size hangi adı yazacağınızı değil, hangi soruyu soracağınızı öğretir.
+## Son kâğıdı buruşturmayın
+Kestiğiniz küçük koltuk ve masa kâğıtlarını bir zarfa koyun. Kışın aynı planı açtığınızda her şey başka yere yüzebilir. Yazın doğru görünen pencere o zaman hiç sorun çıkarmayabilir. İki mevsimde de boş kalan kare varsa oraya kırmızı nokta koyun. Bize göndereceğiniz fotoğrafta en önemli yer odur.
+## Plandan gerçeğe dönün
+Çizgiler bitince odaya girin ve çocuğunuzun gerçekten nereye oturduğuna bakın. Kâğıt her şeyi bilmez; kedinin sevdiği minderi, dedenin yolu gördüğü aralığı siz bilirsiniz. Ürün bu iki küçük mutluluğu bozuyorsa daha dar bir bölüm seçin. Evin planı, içindekiler rahat ettiğinde tamamlanır.
+# Bingöl’de eşyanız hangi pencereden kaçıyor?
+Planınızın fotoğrafını, camın ölçüsünü ve saatini bize yazın. Yalnız film göndermemizi ya da uygulamayı da yapmamızı seçebilirsiniz. Başka ildeki bir eviniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasına geçip o şehrin örneklerine göz atın.

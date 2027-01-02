@@ -1,0 +1,136 @@
+@Bitlis|bitlis|Doğu Anadolu|banyo-buzlu-pencere
+T Bitlis Cam Filmi | Taş Ev, Otel, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Bitlis cam filmi: taş ev, otel, aynalı, buzlu ve güneş kontrol film. Merkez, Tatvan, Ahlat, Güroymak için montaj ve kargo.
+H taş ev, otel, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Merkezde vadi evi, Tatvan’da göl manzaralı otel, Ahlat’ta taş konuk evi. Camınızı yazın; filmi Bitlis’e gönderelim ya da montajını yapalım.
+N Nemrut Krateri, Ahlat taşı ve göl kıyısı|Otel, ev
+K Van,Ağrı,Muş,Batman,Siirt
+C Tatvan’da sahil oteli|Banyo ayrılır, göl penceresi açık kalır.|buzlu
+C Dar vadide karşılıklı evler|Gündüz öbür yamaçtan oda zor seçilir.|aynali
+C Ahlat’ta göl salonu|Öğlen sudan gelen ışık yumuşar.|gunes-kontrol
+C İskele yakınında büro|Yük evrakı bekleyenlerce okunmaz.|ofis
+? Bitlis’te hangi ilçelere cam filmi gönderiyorsunuz?|Merkez, Tatvan, Ahlat, Adilcevaz, Güroymak, Hizan ve Mutki için gönderim bilgisi hazırlayabilirsiniz.
+? Bitlis’te montaj hizmeti var mı?|Evet, Bitlis’te montaj hizmetimiz var. Vadi içindeki evlerde merdiveni, kışın ise yolu ve taşınacak mesafeyi fotoğrafla göstermek yararlıdır.
+? Ahlat taşından yapılmış evde film kullanılabilir mi?|Cam ve doğrama uygunsa düşünülebilir. Korunan yapılarda dış görünüşü etkileyen uygulamadan önce ilgili kurumun cevabı gerekir.
+? Derin pencerede film güneş ışığını azaltır mı?|Derin duvar zaten gölge yapar. Bu nedenle önce odaya kaç saat güneş girdiğini ölçün ve çok açık örnekle deneyin.
+? Göl kıyısındaki otelde hangi cam önce yapılmalı?|Genellikle duş bölmesi ile manzara camı ayrılmalıdır. En sık yazılan misafir şikâyetinin ait olduğu camdan başlayın.
+? Kar çok yağınca alt kat camı nasıl korunur?|Film karın ağırlığına karşı çözüm değildir. Kar birikimini, camın sağlamlığını ve evin hava alan açıklıklarını ayrıca kontrol edin.
+# Bitlis’te pencere bazen yola, bazen çatıya açılır
+Bitlis merkez derin bir vadinin iki yamacına asılı gibidir. Bir evin kapısı aşağıdaki sokağa, damı yukarıdaki sokağa değer. Pencerenizden karşı yamacın mutfağını, onlar da sizin salonunuzu görebilir. Düz bir şehirde alınan “birinci kat” ölçüsünün burada hiçbir anlamı yoktur; kat değil bakışın çıktığı basamak önemlidir.
+Yirmi dakika ötede Tatvan’da vadi biter, göl başlar. Güneş bir anda çoğalır, rüzgâr yön değiştirir, sahil yürüyüşü pencerenin önüne gelir. Ahlat’ta koyu kızıl taş, Adilcevaz’da ceviz ve kumsal, Mutki’de bal ve orman vardır. Bitlis’ten söz ederken tek bir pencere anlatmak, beş minareyi tek minareye indirmek gibidir.
+Kışın bu farkların hepsi karın altında kalır. Tüneller açılır, kapılar kürekle bulunur, alt kat birkaç hafta gündüz karanlığı yaşar. Cam filmi kararı o günlerde verilmez. Mayısta vadinin iki yanında perdeler yeniden açıldığında kimin kime nereden baktığını herkes hatırlar ve ölçü almak için en dürüst zaman da gelmiş olur.
+## Basamak haritası
+Evinizin karşısındaki merdivenin basamaklarına numara verin. Birini aşağıdan yukarı yürütün, siz pencerede durun. Hangi basamakta yüzünüz görünüyor, hangisinde kayboluyor? İki sayı arasında kalan bölüm camdaki çizginizdir. Kâğıda metre değil basamak yazmak tuhaf görünür, ama bu şehirde metreye giden en doğru yol oradan geçer.
+! banyo-buzlu-pencere|Buzlu banyo penceresi
+## Vadinin kısa güneşi
+Dik yamaçta güneş öğlene doğru gelir, ikindide çekilir. Camın koyulaşması gereken süre kimi evde iki saati bulmaz. Karşı yamaç güneşteyken siz gölgede kalabilirsiniz; o zaman yansıyan ışık size ulaşır. Avucunuzla karşı yamacı kapatın. Oda sakinleşiyorsa rahatsızlık gökyüzünden değil, taş duvarların aydınlığından geliyordur.
+## Dere boyunun nemi
+Derenin hemen kıyısındaki evde alt kat sabahları nemli bir bez gibidir. Ahşap kasa şişer, kanat sürtünür. Usta kanadı rendelemeden önce suyun nereden geldiğini sorsun. Kuruduktan sonra hâlâ sürtünüyorsa ayar yapılır. Film en son gelir. Bu sırayı bozan, aynı pencereyi iki kez söktürüp iki kez takar.
+# Merkezde vadi evleri, minareler ve çarşı
+## Karşı yamaç
+Gündüz karşı pencerede silkelenen halıyı görüyorsanız onlar da sizi görür. [Aynalı cam filmi](aynali-cam-filmi) gündüz bu karşılıklılığı azaltabilir. Akşam vadi ışıklandığında ise her pencere küçük bir sahneye döner. Perdeyi kapatın ya da lambayı arka duvara alın. Gecenin güzelliği için karşı yamacın da birkaç ışığa ihtiyacı olduğunu unutmayın.
+## Damı yol olan ev
+Yukarıdaki sokaktan yürüyen kişi başını eğince banyonuzu görebilir. Alt yarıyı kapatan standart çizim bu evde tam ters sonuç verir. [Buzlu cam filmi](buzlu-cam-filmi) üstten aşağıya düşünülmelidir. Basamak haritası hangi santimde duracağınızı söyler. Alttan giren azıcık ışık, derin duvarın içindeki küçük odayı gündüz yaşanır tutar.
+## Büryan fırını ve çarşı
+Kuyudan çıkan etin buharı sabah erkenden sokağı uyandırır. Camın bu anı göstermesi gerekir. Arkadaki kesim ve bulaşık bölümü için [iş yeri cam filmi](isyeri-cam-filmi) ara kapıda düşünülür. Yağlı buhar değen yüzeye hemen uygulama istemeyin. Müşterinin gördüğü ilk şey kuyu, ikincisi temiz bir bıçak olmalıdır; gerisi perde arkasında kalabilir.
+#### Beş minareyi çizmek
+Bir kapıda beş ince çizgi şehri anlatmaya yeter. Şerefeleri, külahları ve kapıları eklemek, uzaktan bakıldığında birbirine yaslanmış çubuklar bırakır.
+## Medrese ve eski taş yapı
+Kalın duvarın içinde küçük cam, içeriye ışığı ince bir kılıç gibi sokar. O ışığın gezdiği halıyı izlemek bile güzeldir. Koruma kararı olan yapıda hiçbir malzemeyi sormadan kullanmayın. Serginin altındaki kumaş soluyorsa yer değiştirmek ve uzman görüşü almak, pencerenin yüzüne yabancı bir renk koymaktan önce gelmelidir.
+# Tatvan’da sahil, iskele ve konaklama
+## Göl gören otel odası
+Trenle gelen yolcu feribotu sabah penceresinden arar. Oda camı onun haritasıdır. Banyo ise aynı odanın içinde açık bir cam kutu olabilir. İki camı ayırın; göl açık, duş mat. İlk odada gerçek bir çift ya da arkadaş bir gece kalsın. Ertesi sabah hangisinin nerede beklediğini sorduğunuzda çizginin boyu belli olur.
+## Sahil caddesinde apartman
+Yaz akşamı yürüyenler çekirdek çıtlatarak geçer, hız yavaş, bakış uzundur. Birinci katın gündüzü sakin, gecesi kalabalıktır. Gündüz filmi beklenen hizmeti vermeyebilir. Masayı bir metre içeri alın, perdeyi alttan kaldırın. Üstten göl, alttan kumaş görünsün. Yoldan geçen çekirdek çıtlatmayı sürdürür, siz de çayınızı.
+## İskelede bekleyen büro
+Yük belgeleri, plaka ve kimlik aynı bankoda durur. Gemi beklenirken kalabalık büroya dolar. [Ofis cam filmi](ofis-cam-filmi) arka masaya yakın camda düşünülürken ön banko açık kalmalıdır. Görevlinin yüzü görünmezse herkes sesini yükseltir. Bir sıra numarası, camdaki on santimlik mat bölümden daha çok sessizlik getirebilir.
+! cam-korkuluklu-teras|Cam korkuluklu teras
+## Nemrut’a çıkan ve kayak yapanlar
+Kraterden dönen misafir yazın tozlu, kışın karlı gelir. Ayakkabı odanın camlı bölmesine yaslanırsa kenar yıpranır. Kapıya sert bir fırça ve geniş bir tepsi koyun. Kahvaltı salonunda göl ile kar aynı anda parlıyorsa iki masanın yönünü değiştirin. Kalan yansımayı oturarak bulun; ayakta karar veren işletmeci müşterinin gözünü unutur.
+# Ahlat ve Adilcevaz’da göl evleri
+## Kızıl taşla çevrili pencere
+Ahlat taşı güneşte sıcak bir renge döner ve cam kenarını da boyar. Mavi ya da gri görünüm veren ürün bu uyumu keser. Konukevi sahibi önce taşın fotoğrafını, sonra örneğin fotoğrafını yan yana koysun. Taşın rengi kaçıyorsa ton fazla demektir. Ustasının elle yonttuğu cephenin yanında cam, sesini biraz kısmalıdır.
+## Selçuklu mezarlığına bakan oda
+Günün sonunda anıtların uzun gölgeleri çayıra yayılır. Konuk bunu sessizce izler. Koyu cam, gölgeyle çayırın arasındaki farkı yutar. Öğlen ışığı için küçük bir stor yeter. Cam filmi yalnız içeriden çalışan birinin ekranı sürekli siliniyorsa konuşulsun. Bazı pencerelerde insan kendini değil, zamanı seyretmek için oturur.
+## Adilcevaz kumsalı
+Çocuk suya girer, annesi evden el sallar. Bu cam bir güvenlik hattıdır; alt bölümü kapatmak çocuğu gözden kaybettirebilir. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) için öğlen sudan gelen ışığı en açık örnekle deneyin. Çocuğun mayosu hangi renkte görünüyorsa camdan da aynı renk görünmelidir. Bu basit karşılaştırma yeter.
+## Ceviz altında veranda
+Büyük cevizin gölgesi, yaz boyunca hiç hareket etmeyen bir perde gibidir. Verandayı kapatmadan önce ağacın size verdiğini hesaplayın. Kış gelince yaprak düşer, güneş döner; tam da istediğiniz anda. Yalnız yola bakan yan cam rahatsız ediyorsa onu seçin. Cevizin altında tam koyu bir cam, gölgenin üstüne gölge eklemektir.
+#### Süphan’ın karı
+Uzakta beyaz duran zirve, örnek için iyi bir ölçüdür. Camın arkasında kar sararıyorsa ya da maviye dönüyorsa renginden önce rafınıza geri koyun.
+# Güroymak, Hizan ve Mutki
+## Budaklı kaplıcası ve tuğla renkli ova
+Sıcak sudan çıkan kişi odada uzun süre kurulanır. Kapı ile pencere arasında akım varsa üşür ve perdeyi sıkıca kapatır. Akımı durdurmak ilk iştir. Sonra banyo penceresinin önünde gerçekten bir yol var mı, bakın. Varsa mat bölüm konuşulur; yoksa dışarıdaki geniş çayır, misafirin en rahat komşusudur.
+## Hizan’da fındık ve dar vadi
+Ağaçların arasından süzülen güneş benek benek gelir. Bu hareketli ışık ekranı zorlar, sohbeti zorlamaz. Masanın yerini değiştirin. Karşı yamaç çok yakınsa gündüz bakışını basamakla değil, yolun kıvrımıyla ölçün. Kıvrımı dönen kişi üç saniye görüyorsa belki hiç iş yapmayacaksınız; otuz saniye görüyorsa küçük bir bölüm anlamlı olur.
+## Mutki’de kovan ve orman
+Bal süzülen oda temiz, kapalı ve aydınlık ister. Arı ışığa gider, camda toplanır. Film yapacağınız gün süzme günü olmasın. Köy yolundan görünen yatak odası ise başka bir kapıdır. Kışın aylarca kimse geçmiyorsa kalıcı ürün yerine yaz perdesi yeterli olabilir. Arıcının kovanı gördüğü cama ise hiç dokunmayın.
+# Bitlis’te film türü nasıl ayrılır?
+## Bitlis aynalı cam filmi uygulaması
+Karşı yamaca bakan gündüz odası, yakın sokak ve büro için değerlendirilir. Taş cephede ve sit alanında önce izin konuşulur. Vadide gölge erken indiğinde etkisi de erken azalır. Karşıdaki evin duvarında ışık oyunu oluşuyorsa komşuyu çağırın. İki yamaç birbirine bu kadar yakınken, bir pencere hep iki evin işidir.
+## Bitlis buzlu cam filmi uygulaması
+Dam yolundan görülen banyo, otel duşu, danışma bölmesi ve sağlık odası uygundur. Üstten mi, ortadan mı, alttan mı? Bu soruyu sormadan kesim yapılmaz. Nemli alt katta kuruma için daha çok gün bırakın. Mat bölüm bittiğinde haritanızdaki basamakları yeniden çıkın; sonuç duvardan değil, merdivenden görünür.
+## Bitlis güneş kontrol cam filmi uygulaması
+Göl kıyısındaki salon, Ahlat yazlığı ve ekran masası için açık örnek aranır. Derin duvarlı vadi evinde çoğu zaman gerek olmaz. Cam kalınlığını, çift katını ve kaplamasını öğrenin. Kışın kar odayı karartırken üstüne koyuluk eklemek istemezsiniz. Yaz ikindisini dışarıdaki çardakla aşabiliyorsanız camı mevsimlere açık bırakın.
+## Bitlis kumlama cam filmi uygulaması
+Otel odası, beş minare, kümbet külahı ya da büro adı [kumlama cam filmi](kumlama-cam-filmi) ile sadeleştirilebilir. Mezar taşındaki geometriyi kapı süsü yapmadan önce yerin anlamını düşünün. Kümbetin çatısı daha rahat bir simge olabilir. Yazıyı çizime yaslamayın; aralarında iki parmak boşluk kalsın ki uzaktan ikisi de ayrı okunsun.
+# Evde basamak basamak odalar
+## Salon
+Derin pencerenin içine minder konduğunda salon bir kişilik daha büyür. O kişi sırtını vadiye, yüzünü eve döner. Dışarıdan yalnız omzu görünür. [Ev cam filmi](ev-cam-filmi) için acele etmeyin. Televizyonun yansıması aynı pencereden geliyorsa minderin sahibini değil ekranı kaydırın. Evin en küçük köşesi bazen en çok sevilen yeridir.
+## Mutfak
+Büryan evde değil çarşıda pişer, ama avşor evi saatlerce doldurur. Buhar derin pencerenin içinde bekler, çünkü duvar onu tutar. Kısa aralıkla iki pencere açmak akımı başlatır. Karşı mutfakla aranızda yalnız dere varsa gündüz bölümünü deneyin. Yemek kaynarken seslenen komşuya hâlâ cevap verebiliyor olmak da bir ölçüdür.
+## Yatak odası
+Dere sesi uyutur, karşı yamacın lambası uyutmaz. Perdeyi tavandan başlatın; derin nişte kenarlar kendiliğinden kapanır. Film almadan önce bu avantajı kullanın. Dam yolundan görünen oda ise üstten bir önlem ister. Hangisi olduğunu anlamak için gece değil, öğlen yatakta uzanıp dışarıdaki ayakları sayın.
+## Banyo
+Taş duvarın soğuk yüzünde su önce duvardan, sonra camdan akar. Duvarı kurutmayan fan camı da kurutamaz. Fanı uzun çalıştırın. Yol üstten geliyorsa kapatılacak bölüm de üsttedir. Aynanın üstüne küçük lamba koyun ki mat cam ışık azalttığında yüzünüz görünsün. Yeni bir sorun yaratmayan çözüm, doğru çözümdür.
+# Montaj için vadi ve göl hazırlığı
+## Merdivenli mahallede
+Aracın durduğu yerden eve kaç basamak var, sayın. Uzun kutu dar dönüşe çarpmasın diye bir kişi önden yürüsün. Islak taş basamakta acele edilmez. Su, örtü ve ışık yukarıda hazır olsun. Kesim artığını aşağı indirmek de işin içindedir. Ekip gitmeden karşı yamaçtaki tanıdığınız telefon edip gördüğünü söylesin.
+- Basamak haritası çıkarıldı
+- Dereden gelen nem üç gün izlendi
+- Sit ve taş yapı için cevap alındı
+- Otelde duş ve göl camı ayrıldı
+- Uzun kutunun geçeceği yol yürüdü
+## Göl kıyısında
+Öğleden sonra rüzgârı çıkmadan bitirin. Kumlu havlu, ıslak şort ve deniz yatağı camdan uzakta dursun. Misafir varsa o katı kapatın. Uygulamadan sonra gölü kısa boylu biri de, uzun boylu biri de görsün. Aradaki çizgi ikisinden birini her sabah eğilmeye zorluyorsa henüz doğru yerde değildir.
+# Bitlis için kurgulanmış üç olay
+Anlatılanlar gerçek değildir. Vadinin, gölün ve taşın aynı kararı nasıl değiştirdiğini gösterirler.
+## On dördüncü basamak
+Kadın banyonun alt camını örtmüş ama rahat değil. Oğlu karşı merdiveni çıkarken sayıyor; dokuzda hiçbir şey, on dörtte lavabonun üstü görünüyor. Bölüm alttan çıkıp üste taşınıyor. Alt camdan giren ışık çamaşır makinesine düşüyor. Kadın artık düğmeleri görebildiğini söylüyor, sonra perdeyi ilk kez tamamen açıyor.
+## Feribotu bekleyen oda
+Otelci göl camına koyu film sipariş edecekken misafir “feribot geldi mi?” diye soruyor. Örneğin arkasından bakıyorlar, gri suda gri gemi seçilmiyor. Açık camdan hemen görünüyor. Koyu film kutusuna dönüyor. Resepsiyona sefer saatlerini gösteren bir kâğıt asılıyor ama misafirler yine önce pencereye bakıyor.
+## Kızıl taşın karşısında
+Konukevi yeni camları şık görünsün diye gümüş renkli bir yüz istiyor. Taş ustası örneği duvara dayayıp iki adım çekiliyor. Duvar soluk kalıyor. Usta başını sallıyor, konuşmuyor. Gümüş fikri unutuluyor. Yola bakan tek tuvalet camı içeriden mat yapılıyor. Cephenin önünden geçenler yine yalnız taşı fotoğraflıyor.
+# Taş tozu, dere nemi ve göl tuzuna bakım
+Ahlat taşının tozu yumuşak görünür, yine de kuru sürtmeyin. Gölden gelen damlada mineral olabilir; ilk gün silinen iz ikinci haftadakinden daha kolaydır. Vadide camın altındaki yosuna bakın. Üçünün de ortak çözümü az su, yumuşak bez ve erken davranmaktır. Sert ürün, geç kalmanın bedelidir.
+Karlar çekildiğinde haritadaki basamakları temizlik için de kullanın. Karşıdan kendi pencerenize bakın; kalkan kenar, leke ve çarpık perde oradan daha iyi seçilir. Sonra eve gelip yakından onarın. Yılda bir kez komşunun gözünden bakmak, camın bakımını yalnız içerideki parlaklığa göre yapmaktan kurtarır.
+# Bitlis siparişi için ölçü, fiyat ve gönderim
+## Ölçü
+En ve boya “üstten”, “ortadan” ya da “alttan” sözünü ekleyin. [Metraj hesaplama](#metraj) toplamı verir, fakat yönü bilmez; onu siz yazmalısınız. Derin nişte metre eğilir, fotoğrafı tam karşıdan çekin. Ahlat’taki geniş camla vadideki küçük kanadı aynı ürünle düşünmeden önce iki ayrı satır açın.
+## Fiyat
+Film bedelleri tabloda, kargo alıcıda, montaj bilgisi ayrıdır. Merdivenli mahallede taşıma ve çalışma alanını baştan yazmak sonradan sürpriz yaşanmasını önler. Otelde on iki duş, on iki göl camı varsa yalnız ilk on ikiyi hesaplayın. Manzaraya ayrılmayan para, daha iyi bir kahvaltıya ya da kalın bir havluya gidebilir.
+## Gönderim
+Kışın tünel, geçit ve çığ haberleri takvimi değiştirebilir. Tatvan’daki adresiniz varsa merkez yerine orası daha kolay olabilir. Paketi iskele önünde rüzgârda bırakmayın. Vadiye inecek aracın nerede duracağını yazın. Kutuyu kuru odaya aldığınızda etiket, adet ve iki ucu aynı ışık altında kontrol edin.
+! cam-korkuluklu-balkonlar|Cam korkuluklu balkonlar
+# Bitlis’te okul, yurt ve ortak merdivenler
+## Yamaçtaki okul
+Alt kapıdan giren birinci sınıf, üst kapıdan giren dördüncü sınıf aynı koridorda buluşur. Her iki girişte kapının yönü başka türlü anlaşılır. Cama büyük bir ok ve sınıf rengi koyun, çocuk boyunda açık yer bırakın. Öğretmen koridorun ucundan kapıyı görebilmelidir. Yamaç okulunda süsten önce yön gelir.
+## Rahva düzlüğündeki yerleşke
+Tipi düzlükte görüşü dakikalar içinde kapatır, sonra güneş geri gelir. Camdan dışarıyı görmek, öğrencinin yola çıkıp çıkmayacağına karar vermesine yardım eder. Koyu cam bu bilgiyi geciktirebilir. Ders çalışılan masanın parlamasını perdeyle çözün. Servis bekleme odasında ise tamamen açık ve temiz bir pencere en doğru tercihtir.
+## Ortak merdivenin lambası
+Mahalle merdiveninde lamba tam pencerenizin önüne konmuş olabilir. Her gece odanız aydınlanır. Belediyeye ışığın yönünü sormak, film almadan önce atılacak güzel bir adımdır. Lambanın başı biraz çevrildiğinde merdiven daha aydınlık, yatak odası daha karanlık olur. Aynı küçük hareketten iki taraf da memnun kalır.
+# Bitlis için okuma ve son yürüyüş
+Karşı yamaçtan gece görünmek sizi üzüyorsa [aynalı film gece gösterir mi](aynali-cam-filmi-gece-gosterir-mi) yazısını vadinin ışıkları yandığında okuyun. Duş bölmesinin boyunu tartışıyorsanız [bant mı tam kaplama mı](buzlu-cam-ofis-bant-mi-tam-kaplama-mi) yazısındaki karşılaştırma, basamak haritanızla güzelce birleşecektir.
+## Haritayı ters çevirin
+Siz aşağıdayken komşunuz yukarıda dursun. Onun penceresinden sizin merdiveniniz görünüyorsa bakışın tek yönlü olmadığını anlarsınız. Belki aynı gün iki ev de perde boyunu değiştirir. Birlikte alınan karar, bir tarafın ışığını öbür tarafın duvarına yollamaz ve karşılıklı pencereler yeniden birbirine selam verebilir.
+## Son basamakta durun
+En yukarı çıktığınızda bütün vadiyi, göl tarafında ise bütün kıyıyı görürsünüz. Kendi pencereniz o kalabalıkta küçük bir kare olur. Kimse yalnız ona bakmıyordur. Bu düşünce sizi rahatlatıyorsa çizgiyi biraz indirin. Hâlâ rahatsız eden tek bir basamak varsa numarasını yazın; bize anlatmanız gereken şey odur.
+# Bitlis’te göç eden ailelerin yazlık evi
+## İki haftalık ziyaret
+Büyük şehirden gelen aile eve girer girmez bütün pencereleri açar. İki haftada hem özlem giderilir hem onarım yapılır. İlk gün ölçü değil, koku ve nem dinlensin. Üçüncü gün kanatları, beşinci gün merdiveni kontrol edin. Film gerekiyorsa dönüşten en az dört gece önce bitmelidir; yoksa kenarın nasıl durduğunu telefondan sorarak öğrenirsiniz.
+## Kışın evde kalanlar
+Yaşlı anne babanın pencere önünde kurduğu düzen, uzaktan gelen fikirlerden daha değerlidir. Onlar karın nereye yığıldığını, hangi kanadın açılmadığını bilir. “Size daha güzel yapalım” demeden önce bir sabah onların saatinde kalkın. Çayı pencerenin önünde içtiklerinde neye baktıklarını görürseniz, dokunulmayacak camı da bulmuş olursunuz.
+## Yıldan yıla not
+Dolap kapağının içine küçük bir liste asın: çatı, fitil, kanat, banyo, yol. Her ziyarette yapılanın yanına yıl yazılsın. Film satırı birkaç yıl boş kalabilir ve bunda kötü bir şey yoktur. Dolan satırlar evin yaşadığını, boş satırlar ise hâlâ sakin ve acelesiz bir yazın sizi beklediğini gösterir.
+# Bitlis’te sizi hangi basamaktan görüyorlar?
+Basamağı ya da sahil yolunu, ölçüyü ve saati yazıp fotoğraf ekleyin. Yalnız filmi gönderebiliriz, isterseniz yerinde uygulamayı da planlarız. Başka bir şehirde oteliniz ya da yakınınız varsa [kargo ile gönderim](kargo-ile-gonderim) sayfasında onun için ayrı bir yol bulursunuz.
