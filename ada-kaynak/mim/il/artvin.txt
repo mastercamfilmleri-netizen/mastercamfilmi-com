@@ -1,0 +1,117 @@
+@Artvin|artvin|Karadeniz|sehir-manzarali-genis-cam
+T Artvin Cam Filmi | Yamaç Evi, Otel, Buzlu, Aynalı ve Ofis Cam Filmi
+D Artvin cam filmi: yamaç evi, otel, buzlu, aynalı ve ofis film. Merkez, Hopa, Borçka, Arhavi, Yusufeli için montaj ve kargo.
+H yamaç evi, otel, buzlu, aynalı ve ofis filmi uygulaması
+L Hopa’da nakliye bürosu, Borçka’da konaklama, merkezde yamaca dayalı daire. Camınızı yazın; filmi Artvin’e gönderelim ya da montajını yapalım.
+N Vadi, baraj gölü ve sınır yolu|Buzlu, aynalı
+K Rize,Erzurum,Ardahan
+C Merkezde viraj altı daire|Üst yoldan geçen gündüz salonu zor seçer.|aynali
+C Hopa’da gümrük bürosu|Bekleyen şoför masadaki evrakı okuyamaz.|ofis
+C Borçka’da ahşap konaklama|Banyo kapanır, orman penceresi açık kalır.|buzlu
+C Yusufeli’nde yeni konut|Öğle parlaması seçilen camda azalır.|gunes-kontrol
+? Artvin’in hangi ilçelerine cam filmi gönderirsiniz?|Merkez, Hopa, Arhavi, Borçka, Şavşat, Yusufeli, Ardanuç, Murgul ve Kemalpaşa adresleri için ölçü gönderebilirsiniz.
+? Artvin’e montaj için geliyor musunuz?|Evet, Artvin’de montaj hizmetimiz var. Dağ yolunun durumu ve cam sayısı önemli olduğu için tarih, bu bilgilerle birlikte belirlenir.
+? Ahşap evin camına film uygulanır mı?|Cam sağlam ve çerçeve kuruysa düşünülebilir. Ahşap şişiyorsa ya da su alıyorsa önce doğramanın onarılması gerekir.
+? Yolu kışın kapanan köye nasıl gönderim yapılır?|Yolun açık olduğu merkezde paketi alacak birini yazabilirsiniz. Filmi kar altında ya da ıslak bir depoda bekletmeyin.
+? Baraj gölüne bakan camda hangi film olur?|Gölden gelen ışık ve manzara beklentisine göre açık örnek denenir. Her göl gören camın koyu filme ihtiyacı yoktur.
+? Küçük otelde tek oda için deneme yapılır mı?|Evet, önce bir odayla başlamak doğru olur. Banyo ışığını, koridoru ve orman manzarasını aynı odada birlikte kontrol edebilirsiniz.
+# Artvin’de her pencere başka bir yüksekliğe bakar
+Artvin merkezde bir evin çatısı, yukarıdaki sokağın kaldırımıyla aynı hizada olabilir. Aşağıdan erişilmez görünen pencereye virajdan geçen herkes yakından bakar. Bu nedenle kat bilgisini sormak yetmez. Binanın önündeki, yanındaki ve üstündeki yolu da bilmek gerekir; gerçek bakış çizgisi bu üç yerden birindedir.
+Vadinin güneşi de düz ovadaki gibi davranmaz. Karşı dağ erken gölge verir, sonra bulut aralığından birkaç dakika güçlü ışık gelir. Kısa bir parıltı için salonu yıl boyunca karartmak istemeyebilirsiniz. Işığın odada kaldığı süreyi tutmak, sıcaklık hakkında tahmin yapmaktan daha öğreticidir.
+## Virajdan bakma denemesi
+Evde bir kişi koltuğa otursun, diğeri üst virajda güvenli bir yerde dursun. Görülen şey tavan mı, yüz mü, televizyon mu? Cevaba göre çözüm değişir. Yalnız tavan seçiliyorsa malzemeye para harcamadan perdeyi açabilirsiniz. Yüz görünüyorsa o hizayı küçük bir kâğıtla işaretleyin.
+! sehir-manzarali-genis-cam|Şehir manzaralı geniş cam
+## Nemli çerçeve
+Orman kokusu güzel, kapalı banyodaki su ise yorucudur. Ahşap pervaz parmağınızın altında yumuşuyorsa film seçmeye başlamayın. Marangoz, cam macunu ve havalandırma önce gelir. Sağlam çerçevede bile banyo kapısını açık bırakıp kuruma süresini izlemek, kenarın ileride nasıl davranacağı hakkında iyi bir fikir verir.
+## Sis ve açık hava
+Sabah beyaz olan vadi öğlen yeşile dönebilir. Örneği sis varken beğenmek, açık günde aynı sonucu vermez. Bir fotoğraf beyaz havada, bir fotoğraf güneşte çekin. İki karede de içeriden dışarıyı rahat seçiyorsanız ürün manzaraya uygundur. Biri bulanık kalıyorsa kararı biraz daha bekletin.
+# Merkezde daire, okul ve çalışma alanları
+## Yamaçtaki apartmanlar
+Yol ile pencere arasında yalnız birkaç metre kalıyorsa [aynalı cam filmi](aynali-cam-filmi) gündüz için denenebilir. Karşı bakış yukarıdan geldiğinden film örneğini aşağı kaldırımdan izlemek yanıltır. Aynı apartmanda yola bakmayan daire için ürün gerekmeyebilir. Komşunuzun camı, sizinkinin hazır cevabı değildir.
+## Çarşıdaki büro
+Dik yokuşta yürüyen kişi kapıda dinlenirken ekranınızı görebilir. Masayı yan çevirmek ilk adımdır. Sonra yalnız okunabilen bölümü [ofis cam filmi](ofis-cam-filmi) ile örtmek düşünülebilir. Kapı numarasını ve açık olduğunuzu gösteren işareti kapatmamak, yabancı gelenlerin yolunu kolay bulmasını sağlar.
+## Okul ve yurt
+Karlı günde odaya giren beyaz ışık ile yazın yeşil gölgesi aynı değildir. Ders masasını pencereye dikine yerleştirip iki gün bekleyin. Öğrencinin oturduğu saatte göz kamaşması sürüyorsa örnek isteyin. Derslik, koridor ve yatak odası için tek ürün seçmek kullanım farkını yok sayacağı için acele karar olur.
+#### Otobüs durağının karşısı
+Bekleyen kişi bazen on dakika boyunca aynı camı görür. Yanlış yere film yapmadan önce durak hangi pencereye bakıyor, günün hangi saatinde doluyor, bunu iki gün izleyin.
+# Hopa, Kemalpaşa ve Arhavi
+## Gümrük ve nakliye bürosu
+Şoför belgelerini beklerken masada başka aracın plakası ve telefon numarası açık olabilir. Yalnız evrak hizasını kapatmak yeterlidir. Görevlinin aracı ve kapıyı görmesi gerekir. Cam tamamen opak olursa bekleyen kişi işin başladığını anlayamaz, içeriye gereksiz yere girer ve kuyruğun akışı bozulur.
+## Hopa’da sahil daireleri
+Deniz ışığı sabah farklı, akşam farklı taraftan gelir. [Balkon cam filmi](balkon-cam-filmi) düşünmeden önce bulutlu gün sayısını da yazın. Ufuk çizgisini koyulaştıran ürün pişmanlık yaratabilir. Araç farı yüzünden rahatsız olan yatak odasında ise karartma perdesi, balkon camındaki güneşten ayrı ele alınmalıdır.
+## Arhavi’de mağaza
+Çay, tekstil ya da günlük ihtiyaç satan küçük dükkânın rengi yoldan doğru görünmelidir. Yağmurda cam zaten az ışık alır. Koyu kaplama rafı daha da geriye iter. [İş yeri cam filmi](isyeri-cam-filmi) depo kapısına uygulanabilir; ön taraf ise müşterinin dükkânın dolu ve açık olduğunu göreceği kadar sade kalmalıdır.
+## Kemalpaşa’da yol üstü çalışma
+Sınırdan geçmek için bekleyen sürücü gece de hareket eder. İşletmenin nöbetçi olduğunu dışarıdan belli eden ışık saklanmamalıdır. Güneşi azaltmak isterken geceyi unutan uygulama, müşterinin kapının kapalı olduğunu sanmasına yol açabilir. Karardan önce akşam trafiğinde dışarıdan bakmak gerekir.
+! cam-kapida-yazi|Cam kapı üzerinde yazı
+# Borçka, Camili ve orman içindeki konaklama
+## Borçka’da küçük tesis
+Misafir banyoda gizlilik, odada yeşil manzara ister. [Buzlu cam filmi](buzlu-cam-filmi) yalnız banyo penceresinde ya da koridora bakan yan camda düşünülebilir. Yataktan ormanı gösteren pencereyi kapatmak, misafirin konaklama nedenini kapatmak olur. Oda numarasını da mat bölümün içinde görünmez hale getirmeyin.
+## Camili yönü
+Uzun yol geldikten sonra ruloyu taşıyacak küçük araç gerekebilir. Kargo paketiyle montajcıyı aynı belirsiz saatte beklemek yerine teslimi önceden tamamlayın. Kar ya da yağmur yolu kapatırsa iş ertelensin. Gece karanlığında dağ yolunda son parçayı yetiştirmeye çalışmak hiçbir camın görünümünden daha değerli değildir.
+## Çay ve mutfak buharı
+Konaklama yerinde büyük çaydanlık ile banyo aynı koridoru ısıtabilir. Camın altındaki suyu yalnız müşteriye bağlamayın. Mutfak kapısını kapatıp iki gün izleyin. Buhar azalıyorsa sorun odanın penceresinde değildir. Kaynağı bulunmuş sudan sonra küçük bir film uygulaması daha güvenle planlanabilir.
+# Yusufeli ve Çoruh vadisinde güneş
+## Yeni yerleşimde konut
+Yeni binada camın üzerinde bulunan koruyucu etiketi film sanmayın. İnşaat bandını ve silikon artığını güvenli yöntemle temizletin. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) için cam üreticisinin bilgisini isteyin. Çift camın türü bilinmeden “hepsi aynı” demek, kat değişince farklı sonuç almanıza yol açabilir.
+## Vadi öğleni
+Yusufeli’nde bazı yazlar sıcak ve parlaktır, fakat dağın gölgesi yer değiştirir. Öğlen açık kalan masa ikindi serinleyebilir. Koyu örneği tek saat için seçmek kış sabahını azaltır. Pencerenin önüne oturduğunuz süreyle güneşin içeri girdiği süreyi yan yana yazmak gereken tonu daha doğru gösterir.
+## Teras ve bahçe
+Meyve ağacının gölgesi doğal perde görevi görür. Ağaç yeni dikilmişse birkaç yıl sonra gölge artabilir. Bugünkü çıplak bahçeye göre kalıcı koyu ürün almak, gelecekte yeşil manzarayı gereksizce azaltır. Arada tente ya da sökülebilir gölge kullanmak, bahçe büyüyene kadar makul bir geçiş sağlar.
+# Şavşat, Ardanuç ve Murgul
+## Şavşat’ta ahşap ev
+Yaylaya çıkan yolda evin pencere ölçüsü elle değişmiş olabilir. Dört köşeye hazır dikdörtgen parça yerleştirmeyin. Her camın kalıbını çıkarın, macunu sağlamlaştırın ve kapı gibi çalışan kanadı açıp kapatın. Dışarıdan parlak ürün ahşabın görünüşünü bastırıyorsa iç tarafta küçük mat çözüm daha uyumlu olabilir.
+## Ardanuç
+Karlı manzaraya bakan salonun parlaması bir hafta sürüp kaybolabilir. Kar varken örneği deneyin, ama haziranda da hatırlayın. Yeşil bahçe ile beyaz dağ aynı pencereden çok farklı ışık verir. Kısa süre için hareketli perde kullanmak ve yıl boyu bakış gelen küçük camı ayrıca ölçmek daha dengeli olur.
+## Murgul
+Maden ya da atölye çevresindeki ofiste toz var mı, kontrol edin. Tozu gizlemek için koyu cam almak doğru değildir. Dış yüzey yıkanmalı, makine çalışırken pencere kapalı kalmalıdır. Ofis kapısının karşısındaki yol görünmeliyse kapatılacak yükseklik güvenlikten sorumlu kişiyle birlikte belirlenmelidir.
+#### Baraj gölü seyir yerleri
+Su yüksekliği değiştiğinde yansımanın yönü de değişebilir. Kış fotoğrafına bakıp yaz için bütün cepheyi seçmek yerine dönemsel gölge çözümünü önce değerlendirin.
+# Artvin’de film türlerine göre yapılabilecekler
+## Artvin aynalı cam filmi uygulaması
+Üst yoldan bakış alan dairede gündüz denemesi iki ayrı yükseklikten yapılmalıdır. Karşıdan parlak görünen cam, yukarıdan hâlâ içeriyi gösterebilir. Gece lambanın etkisini de görün. Vadiye bakan tarafta kimse görünmüyorsa o camı açık bırakıp sadece yolu gören cephede örnek istemek yeterli olabilir.
+## Artvin buzlu cam filmi uygulaması
+Konaklama banyosu, sağlık odası, kapı yan camı ve iç ofis bölmesi için düşünülebilir. Ahşap ve nem bir aradaysa kenarın kuruluğunu kontrol edin. Orman manzarasını yitirmek istemiyorsanız tam yüzey yerine yalnız geçen kişinin gördüğü kısmı kâğıtla kapatıp bir gece içinde yaşayın.
+## Artvin güneş kontrol cam filmi uygulaması
+Yusufeli’ndeki öğlen ışığı ile Hopa’daki bulut arasındaki farkı aynı ürünle yönetmek zorunda değilsiniz. Evin yerini, kardan ya da sudan yansıma gelip gelmediğini ve çift cam etiketini gönderin. Açık örnekle başlayıp aynı masada farklı havayı beklemek, uzun süre yaşayacağınız koyuluğu seçmenize yardım eder.
+## Artvin kumlama cam filmi uygulaması
+[Kumlama cam filmi](kumlama-cam-filmi) ile oda adı, sade dağ çizgisi ya da işletme logosu hazırlanabilir. Yazı orman manzarasının koyu zemininde kaybolmasın. Uzak çizgileri değil, kapıda gereken bilgiyi öne alın. Karlı gün ve akşam koridor ışığında kâğıt örneğini okutun; anlaşılmıyorsa harfi büyütmek gerekir.
+# Evin içinde cam tercihi
+## Salon
+Dağa bakan pencere ile yola bakan yan cam aynı odada iki ayrı konu oluşturur. [Ev cam filmi](ev-cam-filmi) seçerken hangi duvarda olduğunuza dikkat edin. Yan camı örtmek, dağ manzarasını kapatmaktan daha iyi olabilir. Koltuktan bakarken ufuk çizgisini işaretleyip o bölümü mümkün olduğunca açık bırakın.
+## Mutfak
+Mısır ekmeği pişerken buhar çıkar, çünkü cam sıcak ocakla soğuk orman havası arasındadır. Davlumbazı kontrol etmeden mat ürün takmayın. Komşu evin patikası tezgâhtan görünüyorsa küçük alt bölüm düşünülebilir. Pencere açıkken ise filme güvenmek yerine patikadaki görüşü perde ve bitkiyle sınayın.
+## Yatak odası
+Sis lambası, sokak lambası ve ay ışığı aynı görünmez. Uykunuz hangisiyle bölünüyorsa onun yönünü bulun. Yalnız bir köşeden gelen ışık için camın tamamını değiştirmek gerekmez. Karartma kumaşını deneyin. Gündüz perdeniz kapalı kalıyorsa gizlilik için ayrı bir mat bölüm düşünmek daha anlaşılır olur.
+## Banyo
+Ahşap evde banyo camını her gün kapatmak küfü artırabilir. Camdan dışarıya yol görünüyorsa bile pencerenin açılan kısmı çalışmalıdır. Filmi kilit ve menteşeden uzak bırakın. Küçük camda yarım düz bant hem ışık hem hava payı bırakabilir; tam kaplamaya geçmeden önce iki gün böyle deneyin.
+# Artvin’de montaj ve uygulama için hazırlık
+## Yol ve taşıma
+Haritada aynı mesafedeki iki ev, biri geniş yol diğeri patika üzerindeyse tamamen farklı hazırlık ister. Aracın son ulaşabildiği yerin fotoğrafını çekin. Uzun paketi iki kişiyle taşıyın. Sis ya da yağmur sırasında kişiyi acele ettirmek yerine güvenli bir saat seçmek, işin düzgün görünmesi kadar önemlidir.
+- Üst viraj ve ön cephe fotoğraflandı
+- Yolun son noktası tarif edildi
+- Ahşap kenarın yumuşak yeri kontrol edildi
+- Rulo kuru ve ısınan odaya alındı
+- Elektrik ve temiz su hazırlandı
+## Camı hazırlama
+Çay, kömür ya da orman tozu görünmeyecek kadar ince olabilir. Önce kuru parçaları yavaşça alın, sonra camı temiz suyla yıkayın. Yeni ahşap boyası kokuyorsa kürlenmesini bekleyin. Uygulama biter bitmez sobayı yakıp kenara sıcak hava göndermek, kurumayı düzgün hızlandırdığı anlamına gelmez.
+# Artvin’den düşünülmüş üç olay
+Bu kişiler gerçek değildir; karar yöntemini anlatmak için seçilmiştir.
+## Virajın altındaki aile
+Aşağıdan kimse görünmüyor diye koltuk cam kenarına alınmış. Üst virajdan geçen komşu çayın rengini bile görebiliyor. Koltuk bir metre içeri çekilince yüzler kayboluyor. Kalan küçük köşe için aynalı örnek deneniyor. Vadiye bakan ikinci pencereye dokunulmuyor ve sabah manzarası olduğu gibi kalıyor.
+## Ahşap oda
+İşletmeci bütün odanın camını mat yapmayı düşünüyor. Misafir en çok ormanı fotoğraflıyor. Sadece banyoyla yatak arasındaki küçük cam rahatsızlık yaratıyor. Ahşap onarıldıktan sonra bu cam çözülüyor. Ana pencerenin önüne perde takılıyor; isteyen misafir sabah onu açıp dağa bakabiliyor.
+## Hopa’daki büro
+Memur evrakı gizlemek için bütün camı kaplatıyor ve gelen sürücüyü görmez oluyor. Deneme sökülüyor. Masa yana çekilip yalnız bir kol boyu alan kapatılıyor. Sürücü kimin çalıştığını, memur da kimin geldiğini görüyor. Aynı küçük alan iki tarafın işini de kolaylaştırıyor.
+# Filmli camın Artvin koşullarında bakımı
+Nemi yüksek evde film bakımı cam bezinden önce havalandırmayla başlar. Köşede su kalıyorsa birkaç gün izleyip kaynağı bulun. Yağmurdan sonra açık panele biriken yaprağı temizleyin. Ahşabın filme baskı yaptığı yeri görürseniz yapıştırıcı sürmeyin; kapanan kanadı önce ayarlatın.
+Konaklama yerinde her misafirden sonra aynı çekçeği kullanmayın. Ucunda kum olan alet küçük çizgiler oluşturabilir. Filmli banyo ile ormana bakan şeffaf pencereyi farklı bezlerle silin. Bir köşe açıldıysa oda numarası, yakın fotoğraf ve son temizlik biçimini not almak doğru tedaviyi bulmaya yardım eder.
+# Artvin’den sipariş verirken ölçü ve gönderim
+## Ölçü
+Yamaçtaki evde her pencereyi yönüyle yazın. Üst yol, vadi, yan kapı gibi adlar karışıklığı önler. Üç en ve üç boy ölçüp [metraj hesaplama](#metraj) ile yaklaşık toplamı bulun. Ahşap cam dikdörtgen değilse köşeleri kartonla çıkarın ve bunu siparişte özellikle belirtin.
+## Fiyat
+Tablodaki sayı film içindir. Kargo müşteri tarafından ödenir, montaj ayrı teklif edilir. Ulaşımı zor evde sonradan ikinci paket beklemek yerine doğru denemeyi ilk aşamada yapın. Camın tamamını kaplamadan önce küçük sorunlu bölümü bulmak hem ürün miktarını hem yol planını sadeleştirebilir.
+## Gönderim
+Köyde kuryenin ulaşamayacağı yer varsa merkezde bir esnafın adresini onunla konuşarak kullanın. Kutuyu kar, çay ya da banyo nemi alan yere koymayın. Teslimde uçların ezilip ezilmediğini açarak kontrol edin. Montaj aynı gün yapılmayacaksa ruloyu kapalı odada yatay bekletin ve ürün adını koruyun.
+# Artvin’deki camı vadisiyle birlikte gönderin
+Yakın bir cam fotoğrafı, uzaktan evin yeri ve en-boy ölçüsünü paylaşın. Üstteki yolu, rutubeti ya da su yansımasını özellikle yazın. Film ya da montaj tercihinizi belirtin. Başka ilçede ve şehirde camınız varsa [kargo ile gönderim](kargo-ile-gonderim) sayfasından da devam edebilirsiniz.
