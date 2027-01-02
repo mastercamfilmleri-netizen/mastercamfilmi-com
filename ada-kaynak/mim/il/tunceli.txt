@@ -1,0 +1,138 @@
+@Tunceli|tunceli|Doğu Anadolu|cam-korkuluklu-balkonlar
+T Tunceli Cam Filmi | Ev, Ofis, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Tunceli cam filmi: ev, ofis, aynalı, buzlu ve güneş kontrol film. Merkez, Pertek, Ovacık, Hozat, Çemişgezek için montaj ve kargo.
+H ev, ofis, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Merkezde nehir manzaralı daire, Ovacık’ta pansiyon, Pertek’te göl evi. Camınızı yazın; filmi Tunceli’ye gönderelim ya da montajını yapalım.
+N Munzur, Pülümür Vadisi ve göl kıyısı|Ev, ofis
+K Erzincan,Bingöl,Elazığ
+C Merkezde nehre bakan daire|Yan komşu cephesi örtülür, su görünür.|aynali
+C Ovacık’ta küçük pansiyon|Banyo ile yatak arası rahatça ayrılır.|buzlu
+C Pertek’te göl salonu|Sudan vuran öğlen ışığı hafifler.|gunes-kontrol
+C Merkezde danışma bürosu|Görüşme masası yürüyüş yolundan seçilmez.|ofis
+? Tunceli’de hangi ilçelere gönderim yapıyorsunuz?|Merkez, Pertek, Ovacık, Hozat, Çemişgezek, Mazgirt, Nazımiye ve Pülümür için ölçü ve adresinizi yazabilirsiniz.
+? Tunceli’de montaj hizmetiniz var mı?|Evet, Tunceli’de montaj hizmetimiz var. Göl geçişi, vadi yolu ve kış koşulları uygulama gününü etkileyebilir; adresi açık yazın.
+? Nehir manzarasını kapatmadan mahremiyet olur mu?|Çoğu evde olur. Suya bakan pencere açık bırakılıp yalnız komşuya ya da yürüyüş yoluna bakan kanat değerlendirilebilir.
+? Ahşap dağ evinde cam filmi kullanılabilir mi?|Camın türü, doğramanın sağlamlığı ve nem uygunsa kullanılabilir. Çalışan, açılan ya da su alan kasalar önce onarılmalıdır.
+? Filmli pencere kuşların çarpmasını önler mi?|Her film için böyle bir söz verilmez. Kuş çarpması varsa camın dışından görünen, bu iş için tasarlanmış işaretleri ayrıca araştırın.
+? Yazın kullanılan ev için ne zaman ölçü almalıyım?|Evi birkaç gün havalandırıp normal kullanmaya başladıktan sonra. Kapalı evin ilk günkü sıcaklığı ve nemi yanıltıcı olabilir.
+# Tunceli’de pencerenin en güzel işi suyu göstermektir
+Munzur merkezin içinden geçerken ne acele eder ne de susar. Nehre yakın evlerde insanlar pencereyi açıp önce sese, sonra suya bakar. Böyle bir camı “mahremiyet olsun” diye baştan sona örtmek, evin en güzel köşesinden vazgeçmektir. Bu nedenle burada ilk soru hangi camın kaplanacağı değil, hangisinin mutlaka açık kalacağıdır.
+Vadi yukarı çıktıkça daralır. Ovacık’ta gözelerden çıkan su düzlüğe yayılır, Pülümür yolunda kaya duvarlar pencerenin karşısına dikilir, Pertek ile Çemişgezek’te ise geniş bir göl başlar. Aynı nehir kimi evde serinlik, kimi evde parlama, kimi evde yalnız uzak bir ses olur. Filmi seçerken suyun evinize hangi haliyle geldiğini anlatmalısınız.
+Kışın vadilere kar iner, yaz evleri kapanır, merkezde öğrenciler aynı sıcak salonlarda buluşur. Yazın ise gurbetten dönenler balkonları doldurur. Yılın bu iki kalabalığı farklı pencerelerden bakar. Aşağıdaki bölümlerde nehir kıyısını, öğrenci evini, dağ pansiyonunu ve göl yazlığını birbirine karıştırmadan, sakin sorularla ele alıyoruz.
+## Önce açık kalacak camı işaretleyin
+Evdeki pencerelere iki renk kâğıt yapıştırın. Mavi “dokunma”, sarı “bakalım” demek olsun. Aile üyeleri kâğıtları konuşmadan yapıştırsın. Üç kişi aynı cama mavi koyduysa orası artık tartışılmaz. Sarıların toplandığı cam ise çoğunlukla arka tarafta, hiç beklemediğiniz küçük bir penceredir. Sipariş defteri oradan başlar.
+! cam-korkuluklu-balkonlar|Cam korkuluklu balkonlar
+## Suyun ışığı
+Akan su güneşi binlerce küçük parçaya böler, tavanda titreyen çizgiler bırakır. Kimi bunu izlerken dinlenir, kimi kitap okuyamaz. Kitabı bir karış yana alın. Titreşim sayfadan çekildiyse yeriniz değişsin, cam değil. Bütün odada dolaşıyorsa ince bir tül deneyin. Işığın hareketini durdurmak için odayı koyulaştırmak son basamaktır.
+## Kaya duvarın gölgesi
+Dar vadide güneş öğlen görünür, sonra kayanın arkasına girer. Evin yazı bile serin olabilir. Kışın bu kısa güneş daha da değerlenir. Komşudan gelen bakış yoksa camı açık bırakın. Çalışma masasında ekran yine parlıyorsa ışığın karşı kayadan vurduğunu düşünün; açık renkli taş, aynadan sakin ama inatçı bir ışık verir.
+# Merkezde nehir boyu, çarşı ve öğrenci evleri
+## Munzur’a bakan daire
+Balkonda oturan kişi suyu görür, yanındaki balkondan da onu görürler. Ön camla yan camı ayırın. [Aynalı cam filmi](aynali-cam-filmi) gündüz yalnız yan tarafta düşünülebilir. Akşam lambayı masanın altına yakın tutmak görünürlüğü azaltır. Nehir tarafına döndüğünüzde hiçbir şeyin değişmediğini hissediyorsanız iş gerçekten doğru yerde yapılmıştır.
+## Yürüyüş yolunun üstünde
+Su kenarında yürüyenler başını yukarı pek kaldırmaz, bankta oturanlar ise uzun süre kaldırır. Evinizin karşısında bank varsa oradan bakın. Gördüğünüz şey yalnız çiçekse rahat edin. Koltuğun üst yarısı görünüyorsa saksıyı değiştirin. Banktan okunabilen bir ekran varsa önce onu çevirin; bakışı azaltan en ucuz üç çözüm zaten evdedir.
+## Öğrenci evinde ortak salon
+Dört kişi kira böler, perde kimindir kimse bilmez. Karşı apartman yakınsa gece ışığı yandığında bütün ev görünür. Gündüz filmi bunu çözmez. Birlikte iki kalın perde almak daha doğrudur. Gündüz ders masası parlıyorsa ev sahibinden izin alıp tek camı konuşun. Taşınırken geride bırakacağınız şeye ne kadar harcayacağınızı da düşünün.
+#### Ev sahibinin izni
+Kiracıysanız uygulama ve çıkarma konusunu baştan yazılı konuşun. “Sonra sökeriz” sözü, hangi filmin nasıl söküleceği bilinmeden verildiğinde iki tarafı da zorlayabilir.
+## Çarşıda sarımsak ve peynir
+Ovacık sarımsağı, tulum peyniri ve kuru dut dükkânın önüne dizilir. Camdan çok tezgâh konuşur. Kapalı havada içeri sıcak görünmelidir. Depo ve tartım yeri dağınıksa [iş yeri cam filmi](isyeri-cam-filmi) ara bölmede sorulabilir. Sarımsağın asıldığı yer hava istediği için pencere kanadı sabitlenmemeli, desen de koluna gelmemelidir.
+# Büro, kurum ve sağlık odaları
+## Danışma bürosu
+İnsan özel bir konuyu anlatırken önce kapıya, sonra cama bakar. Masadaki sandalye yola dönükse kendini daha rahatsız hisseder. Sandalyeyi çevirin. [Ofis cam filmi](ofis-cam-filmi) yalnız geriye kalan açıda düşünülsün. Kapının üstünde açık bir bant bırakmak, içeride biri olduğunu gösterir ve çalınmadan açılmasını önler.
+## Üniversite bölümü
+Koridor ile öğretim üyesi odası arasındaki cam, “müsait mi?” sorusunu sessizce cevaplar. Tümüyle mat olunca her beş dakikada bir kapı çalınır. Gövde hizasını örtüp üstü bırakın. Kapıya küçük bir görüşme saati asın. Öğrenci hem rahatsız etmediğini bilir hem de hocasının gerçekten orada olup olmadığını koridorda anlayabilir.
+## Muayene odasında güven
+Uzak köyden gelen hasta yanında iki yakınıyla gelir. Onlar dışarıda beklerken camdan bakmaya devam eder. [Buzlu cam filmi](buzlu-cam-filmi) ayrıntıyı azaltır. Bir yakınının içeri girip girmeyeceğini de sorun. İnsan davet edildiğinde camdan bakmak zorunda kalmaz. Mahremiyet, kapalı yüzey kadar karşılıklı saygıyla da kurulan bir düzendir.
+! sehir-manzarali-genis-cam|Geniş camdan manzara
+## Basın ve çalışma ofisi
+Gün boyu ekrana bakan kişi için öğlen suyun titreşen ışığı eğlenceli değildir. Masayı pencereye yandan yerleştirin. Kamera karşısındaki toplantıda yüz renginizin doğal kalması gerekir. Örneği ekran kapalıyken değil, görüntülü görüşme sırasında inceleyin. Karşınızdaki “hasta mısın?” diye soruyorsa camın rengi işe fazla karışmıştır.
+# Ovacık, Hozat ve Munzur dağ evleri
+## Gözelere yakın pansiyon
+Soğuk suya ayağını sokan misafir odaya titreyerek döner. Banyoda sıcak su açılır, küçük pencere buğulanır. Gece hava soğuktur. Mat bölümü yalnız yatağa bakan yerde düşünün. Dış pencerede kimse yoksa geniş ve açık bırakın. Sabah kahvaltıda masaya oturan kişi, nereye geldiğini camdan bir bakışta hatırlamalıdır.
+## Ovacık düzlüğünde kar
+Kar beyazı düz arazide uzun uzun parlar. Kayak yürüyüşünden dönen biri gözünü kısmaya devam ediyorsa ilk yarım saati dinlenmeye ayırsın. Göz alıştıktan sonra masada hâlâ rahatsızlık varsa [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneğine bakın. Dışarıda yaşanan parlaklığı evin kusuru saymamak, yanlış siparişi en baştan önler.
+## Hozat’ta yüksek mahalle
+Evler tepede, yol aşağıdadır. Yoldan bakan kişi daha çok çatı ve tavan görür. Yakın komşu ise yatağı görebilir. Bu iki bakışı aynı çizgiyle çözemezsiniz. Önce komşu, sonra yol, diye sıralayın. Yakındaki iki dakika bakarken uzaktaki iki saniye bakar. Zamanla uzaklığı birlikte düşünmek kararı kolaylaştırır.
+## Nazımiye ve Pülümür yolunda ev
+Vadi boyunca araç ışığı geceleri duvarda yürür. Kalın perde bunu durdurabilir. Gündüz nehirden gelen serinlik pencereyi sık sık açtırır. Açılan pencerede mahremiyet filminin etkisi kalmaz. Çardakta mı, içeride mi yaşadığınızı sayın. Yaz boyu yalnız yatmak için girdiğiniz oda, güneş filmi konusunda en son sırada durmalıdır.
+#### Yaban keçisini gören cam
+Kayalıkta hareket eden keçiyi evden seçebilmek nadir bir keyiftir. Örneğin arkasından aynı kayaya bakın; küçük kıpırtı kayboluyorsa o cam için açık kalma kararı verin.
+# Pertek, Çemişgezek ve Mazgirt
+## Gölün ortasındaki kale
+Pertek Kalesi suyun içinde tek başına durur, akşam rengi değişir. Salonun penceresi ona bakıyorsa koyu ton almak istemezsiniz. Öğlen sudan gelen ışık yalnız bir saat sürüyorsa stor indirin. Daha uzun kalıyorsa açık örneği hem öğlen hem gün batımında tutun. Kale iki saatte de seçiliyorsa denge bozulmamıştır.
+## Feribot iskelesinde çay
+Bekleyen araçların içinden insanlar çıkar, çay bahçesine bakar. Açık ve dolu görünen yer güven verir. Kapalı cephe “hizmet yok” sanılabilir. Parlayan iki masa için güneş şemsiyesini çevirin. Mutfak kapısı görünüyorsa orayı örtün. Feribot yanaştığında herkesin aynı anda ayağa kalkacağını düşünüp geçiş yolunu camsız ve engelsiz bırakın.
+## Çemişgezek’te dut ve kaya evleri
+Dut serilen damda yaz boyu biri bulunur. Alt pencereler o saatte gözün önünde değildir, üst pencere görünür. Dut silkelenen gün cama tatlı ve yapışkan iz kalır. Temizlenmeden ölçü alınabilir, uygulama yapılamaz. Eski taş evde cephe için izin sorun, çarşıdan görünen parlak bir yüzeyin havayı değiştirebileceğini unutmayın.
+## Mazgirt’te açık arazi
+Göl uzakta, tarla yakındadır. Mahremiyet için komşu bulamayabilirsiniz. Batı odası ısınıyorsa önce damı ve dış gölgeyi kontrol edin. Gelecek yaza kalan işleri sıralarken camı en sona yazın. Çatı onarılınca ölçtüğünüz sıcaklık değişmişse, film için ayırdığınız para boşuna harcanmamış olarak elinizde durur.
+# Tunceli’de film seçenekleri
+## Tunceli aynalı cam filmi uygulaması
+Mavi kâğıt yapışmayan, yakın komşuya bakan gündüz camı uygundur. Nehir ve göl camlarında çoğunlukla gerek yoktur. Gece öğrenci evi için perdeyle birlikte anlatılmalıdır. Kuş uçuş yolu üzerindeki geniş camda yansımayı ayrıca düşünün; yalnız içerinin görünüşü değil, dışarıdaki canlının ne gördüğü de sorulmaya değerdir.
+## Tunceli buzlu cam filmi uygulaması
+Pansiyon banyosu, muayene odası, büro kapısı ve ara bölme için değerlendirilir. Dış manzara camıyla karıştırmayın. Ahşap çerçevede sıcak duştan sonra kenara bakın. Üst kısmı bırakmak odayı küçültmez. Bant ya da düz yüzey seçerken arkasında oturan kişinin başını değil, korumak istediği hareketi göz önünde tutun.
+## Tunceli güneş kontrol cam filmi uygulaması
+Pertek salonu, uzun ekran işi ve sıcak batı penceresi için açık tonlar incelenebilir. Dar vadide güneşin kaç saat geldiğini önce sayın. Su kalesinin rengi, karşı kaya ve insan yüzü doğal kalsın. Çift cam bilgisini sorun. Kışın kısa güneşini de hesaba kattığınızda daha açık bir örnek isteyebilirsiniz.
+## Tunceli kumlama cam filmi uygulaması
+Pansiyon adı, ince su çizgisi, dağ keçisi başı ya da büro saati [kumlama cam filmi](kumlama-cam-filmi) ile çalışılabilir. Keçinin bütün gövdesi küçük kapıda karışır, kıvrık boynuzu yeter. Semah ya da inanca ait bir simgeyi süs diye seçmeden önce anlamını bilen kişilere danışmak en güzel başlangıçtır.
+# Evde mavi ve sarı kâğıtların anlattığı
+## Salon
+En çok mavi burada çıkar. Aile suya bakarken televizyonun sesini kısar. Ekran nehir camının karşısındaysa ikisi birbirini yansıtır; televizyonu çevirin. [Ev cam filmi](ev-cam-filmi) sarı kâğıtlı yan pencereye ayrılabilir. Misafir mavi cama yürüdüğünde siz de seçimin neden orada durduğunu bir kez daha görürsünüz.
+## Mutfak
+Babuko için hamur açılırken tereyağı kokusu uzun süre kalır. Pencereye sıçrayan yağ, mahremiyet örneğini de kirletir. Ocağı perdeden ayırın. Karşıdaki ev tezgâhı görüyorsa kısa bir alt bölüm deneyin. Su sesi pencere açıkken daha güzel geliyorsa açılan kanadı bırakın, sabit cam için düşünün.
+## Yatak odası
+Nehir sesi uyutan, ayın suya vuran ışığı uyandıran olabilir. Perdeyi kenarlardan geniş tutun. Yaz misafiri sabah geç kalkmak ister, köyde büyüyen dede erken uyanır. Aynı oda onlara sırayla veriliyorsa hareketli çözüm daha uygundur. Kalıcı matlık ancak dışarıdaki bakış her misafir için aynıysa anlam taşır.
+## Banyo
+Dağ suyu serttir ya da yumuşaktır diye tahmin etmeyin, camda kuruyan damlaya bakın. Beyaz iz kalıyorsa temizlik ona göre olsun. Küçük pencere ormana açılıyorsa insanı değil buharı düşünün. Yola bakıyorsa gövde yüksekliğinde mat bölüm ele alınır. Taze hava ile mahremiyet aynı anda istendiğinde açılır kanadı hesaba katın.
+# Montaj için vadiye uygun hazırlık
+## Yola çıkmadan
+Vadi yolunda taş düşmesi, kar ya da çalışma olabilir. Ekip ve siz aynı haberi kontrol edin. Elektrik ve suyun evde bulunduğundan emin olun. Yaz evinin anahtarı kimde, adını yazın. Mavi kâğıtları toplamadan önce fotoğraf çekin; iş sırasında biri “bunu da yapalım” derse cevap hazır dursun.
+- Açık kalacak camlar mavi işaretlendi
+- Banktan ve yan balkondan bakıldı
+- Kiracı ile ev sahibi anlaştı
+- Göl ya da nehir yansıması iki gün izlendi
+- Vadi yolu ve anahtar bilgisi hazırlandı
+## Uygulama bittikten sonra
+Önce pencereyi değil, suyu dinleyin. Yeni bir titreşim ya da sürtünme sesi varsa kanadı zorlamayın. Mutfakta hamur açmayı ertesi güne bırakın. Kenarları gündüz ve lambayla kontrol edin. Misafir odasında kısa bir not bırakın; kimse merak edip filmin ucunu tırnağıyla kaldırmak zorunda kalmasın.
+# Tunceli için hayal edilen üç ev
+Kişiler, kararlar ve konuşmalar kurgudur. Gerçek bir müşterinin işi olarak anlatılmaz.
+## Üç mavi kâğıt
+Anne, baba ve kız salon camına ayrı ayrı mavi yapıştırıyor. Siparişi veren oğul tek başına “kaplayalım” demiş. Kâğıtları görünce gülüyor. Yan balkona bakan küçük kanatta ise dört sarı çıkıyor. Ölçü beşte bire düşüyor. Oğul akşam nehre bakarken kendi sarı kâğıdının neden yanlış yerde olduğunu anlatmaya gerek duymuyor.
+## Görüntülü toplantı
+Gazeteci ofisine koyu film istiyor. Örneği taktığı gün toplantıda herkes rahatsız olup olmadığını soruyor. Yüzü yeşilimsi görünmüş. Masayı yana çeviriyor, açık perde takıyor. Ekran rahatlıyor, yüzü kendi rengine dönüyor. Örneği geri koyarken toplantıdaki arkadaşları bu kez pencereden gelen su sesini soruyor.
+## Kale akşamı
+Pertek’te çift, göl ışığından bunalıp bütün salonu kaplatmaya karar veriyor. Gün batımında örneğin arkasından bakarken kalenin kızıllığını göremiyorlar. Öğlen için stor, akşam için hiçbir şey seçiyorlar. Stor her gün bir saat iniyor. Kale ise geceye kadar pencerenin ortasında tek başına duruyor.
+# Su damlası, dut ve orman tozuna bakım
+Yapışkan dutu kuruyunca kazımayın, ılık ve temiz bezle yumuşatın. Orman tozunu önce suyla indirin. Nehir kenarında camın hep nemli olduğunu varsaymak yerine elinizle kontrol edin. Filmli yüzeyde fazla köpük kenarda saklanabilir. Duru bez ve kuru ikinci bez, parlak bir sprey kutusundan daha çok iş görür.
+Yazlık açılırken kâğıtları yeniden dağıtın. Çocuk büyüdüyse ilk kez kendi rengini seçsin. Geçen yıl sarı olan cam bu yıl mavi çıkabilir; komşu taşınmış, ağaç büyümüş olabilir. Kenar sağlam, görünüm iyi ve herkes memnunsa bakım işi yalnız silmekten ibarettir. Yeni malzeme aramak zorunda değilsiniz.
+# Tunceli siparişi için ölçü, fiyat ve gönderim
+## Ölçü
+Sarı kâğıtlı camları sayın, yalnız onların en ve boyunu alın. [Metraj hesaplama](#metraj) toplamı gösterir. Nehir camının ölçüsünü yanlışlıkla eklemeyin. Kaya evdeki eğri açıklıkta karton şablon çıkarın. Yan balkonun panel numarasını verin; benzer paneller kutudan çıktığında hangisinin nereye ait olduğu böylece karışmaz.
+## Fiyat
+Tablodaki tutar film içindir. Gönderi ücretini alıcı karşılar, montaj ayrı anlatılır. Kiracıysanız ileride çıkarma konusunu baştan sorun. Açık kalacak camları listeye koymamak metrajı küçültür ve evi aydınlık bırakır. Burada tasarruf ile güzel görünüm aynı mavi kâğıtta buluşuyorsa kararı değiştirmek için neden aramayın.
+## Gönderim
+İlçe teslimini, göl geçişini ve yolun açık olduğu günü kontrol edin. Öğrenci evinde paketi alacak kişinin adını yazın, “evde biri vardır” demeyin. Yazlık kapalıysa merkezde bir adres seçin. Kuru yerde açtığınız kutuda rulonun ucu, ürün adı ve adedi aynı anda görünmelidir; fotoğrafı saklayın.
+! genis-camli-yatak-odasi|Geniş camlı yatak odası
+# Tunceli’de okul, yurt ve topluluk alanları
+## Yurdun sessiz çalışma odası
+Sessizlik istenen yerde camın önünden geçen her gölge başları kaldırır. Yürüyüş yönünü değiştirmek mümkün değilse gövde hizasında mat bir bölüm düşünülebilir. Kapıda küçük bir açıklık bırakın ki arkadaşını arayan herkes içeri girmesin. Masayı nehre çevirmek ise bazılarını dinlendirir, bazılarını dersten bütünüyle koparır; iki ayrı köşe yapın.
+## Cemevi ve toplantı salonu
+Toplanılan yerin camı için karar, orayı kullanan topluluğundur. Mutfak camı ile salon camını ayrı konuşun. Lokma hazırlanırken buhar çıkışı, toplantıda gün ışığı, kapıda kolay geçiş gerekir. Mahremiyet istenen tek küçük oda olabilir. Süs seçmeden önce “burada ne istiyorsunuz?” sorusunun cevabını gerçekten bekleyin.
+## Köy okulunda kuş köşesi
+Çocuklar camın önüne yem koymuşsa kuşlar geniş yansımaya yaklaşabilir. Yemi camdan uygun uzaklığa almak ve dışarıdan görülen doğru işaretleri araştırmak gerekir. İçerideki sıradan dekoratif film için güvenlik sözü vermeyin. Çocuklar bir hafta gözlem yapsın; en iyi yerleşimi çoğu zaman sabırla bakan o küçük grup bulur.
+# Tunceli için iki yazı ve son renk
+Nehir kıyısında gece görünmekten söz ediyorsanız [aynalı film gece gösterir mi](aynali-cam-filmi-gece-gosterir-mi) yazısını lambanız açıkken okuyun. Öğrenci evinde ya da büroda ışık eşyanızı soldurduysa [eşyalar neden solar](esyalar-neden-solar) yazısı yer değişikliği için sakin bir başlangıç verir.
+## Renkler karışırsa
+Aynı cama iki mavi ve iki sarı yapışabilir. O zaman hemen çoğunluk aramayın. Mavi diyenler neyi kaybetmekten, sarı diyenler neyden rahatsız olmaktan korktuğunu söylesin. Çözüm camın yarısında, perdenin boyunda ya da sandalyenin yönünde çıkabilir. Evde alınan en iyi karar bazen iki rengin yan yana kaldığı karardır.
+## Bir kâğıdı nehre götürmeyin
+Kâğıtlar artık işini bitirdiğinde suya ya da rüzgâra bırakmayın; toplayıp bir zarfa koyun. Gelecek yazın ilk yağmurlu gününde yeniden çıkarırsınız. Eski seçimlerinize gülmek güzel olur. Mavi kâğıtların çoğu hâlâ aynı camı gösteriyorsa, evinizle nehir arasında kurduğunuz ilişki sapasağlam duruyor demektir.
+# Tunceli’de yaz evi için dört günlük deneme
+## Birinci ve ikinci gün
+İlk gün yalnız havalandırın; kapalı kalan odanın ağırlığı dışarı çıksın. Kimse pencere hakkında konuşmasın. İkinci gün kâğıtları dağıtın ama yapıştırmak için akşamı bekleyin. Yolculuk yorgunluğu geçtiğinde insan, ilk saatte çok önemli sandığı leke yerine gerçekten oturmak istediği köşeyi düşünmeye başlar.
+## Üçüncü gün
+Nehre gidin, döndüğünüzde evinize dışarıdan bakın. Islak havlular, açık kapı ve konuşan akrabalar camdan daha çok görünüyorsa bu bir yaz evidir; hepsini saklamak gerekmez. Yalnız dinlenme odası da aynı kalabalığın içinde kalıyorsa sarı kâğıdı oraya taşıyın ve bakışın hangi taştan başladığını bulun.
+## Dördüncü gün
+Ölçüyü kahvaltıdan sonra, güneş gelmeden alın. Bir kişi metreyi tutsun, diğeri sayıyı yüksek sesle okusun. Sonra rakamı hemen göndermeyin; öğle uykusundan kalkınca bir kez daha bakın. Hâlâ aynı pencere ve aynı ölçü doğru geliyorsa karar artık aceleye değil, dört günlük bir hayata dayanıyordur.
+# Tunceli’de hangi pencere mutlaka açık kalacak?
+Önce mavi, sonra sarı camı anlatın; ölçü ve fotoğraf ekleyin. Filmi gönderelim, uygulamayı siz yapın ya da bize bırakın. Başka bir ilde oturan kardeşinizin evi için [kargo ile gönderim](kargo-ile-gonderim) sayfasındaki şehirlerden kendi yolunuzu seçebilirsiniz.

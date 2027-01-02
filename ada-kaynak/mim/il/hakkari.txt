@@ -1,0 +1,120 @@
+@Hakkari|hakkari|Doğu Anadolu|yansitan-camli-ev
+T Hakkari Cam Filmi | Ev, Ofis, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Hakkari cam filmi: ev, ofis, aynalı, buzlu ve güneş kontrol film. Merkez, Yüksekova, Şemdinli, Çukurca için montaj ve kargo.
+H ev, ofis, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Merkezde yamaç evi, Yüksekova’da mağaza, Çukurca’da güneşli salon. Camınızı yazın; filmi Hakkari’ye gönderelim ya da montajını yapalım.
+N Cilo zirveleri, geniş ova ve kilim|Ev, iş yeri
+K Van,Şırnak
+C Merkezde yamaç evi|Alt yoldan oda gündüz zor seçilir.|aynali
+C Yüksekova’da mağaza deposu|Vitrin açık kalır, arka raf görünmez.|isyeri
+C Çukurca’da sıcak salon|Yaz ikindisinde cam önü rahatlar.|gunes-kontrol
+C Şemdinli’de konuk banyosu|Gövde örtülür, üstten gün ışığı gelir.|buzlu
+? Hakkari’de hangi ilçelere cam filmi gönderiyorsunuz?|Merkez, Yüksekova, Şemdinli, Çukurca ve Derecik için ölçü, ürün ve teslim adresini yazarak bilgi alabilirsiniz.
+? Hakkari’de montaj hizmeti veriyor musunuz?|Evet, Hakkari’de montaj hizmetimiz de mevcuttur. Uzaklık ve yol koşulları nedeniyle işin ölçüsünü, adresini ve uygun tarihleri baştan paylaşın.
+? Yüksekova’nın soğuğunda uygulama yapılır mı?|Camın kuru, odanın uygun sıcaklıkta ve sabit olması gerekir. Dondurucu havada dış yüzde ya da ısıtılmayan dükkânda çalışılmamalıdır.
+? Çukurca sıcak olduğu için en koyu film mi gerekir?|Hayır. Camın yönü, türü ve odanın kullanım saati önemlidir. Dış gölge denenip açık tondan başlanması daha doğru olabilir.
+? Kilim desenli cam filmi hazırlanabilir mi?|Uygun ölçüde sadeleştirilmiş bir desen için görüşebilirsiniz. Küçük camda az çizgi kullanmak okunurluğu ve günlük kullanımı kolaylaştırır.
+? Birkaç komşu birlikte sipariş verebilir mi?|Her evin ölçüsü, ürünü ve adı ayrı yazılırsa tek teslimat konuşulabilir. Paket açılırken hangi parçanın kime ait olduğu belli olmalıdır.
+# Hakkari’de pencereler aynı ilde iki ayrı iklim yaşar
+Hakkari merkez dik yamaçların üstünde, Zap’ın derin vadisine bakar. Yüksekova geniş ve soğuk bir ovadır, Çukurca ise yazın sıcağı uzun tutar. Aynı sabah bir ilçede kar kürenirken ötekinde bahar konuşulabilir. Bu nedenle il adını yazmak cam için çok az şey anlatır; kapının açıldığı ilçe ve pencerenin baktığı yön asıl bilgidir.
+Dağların uzaktan birbirine benzeyen mavi çizgileri, yaklaşınca bambaşka kayalara dönüşür. Ev sorunları da böyledir. “Dışarıdan görünüyor” diyen iki kişiden biri alt yoldan, diğeri yan damdan söz eder. “Sıcak oluyor” diyen biri güneşi, öteki sobayı anlatır. Yaklaşıp kendi kayanızı görmeden aynı rengi istememelisiniz.
+Bu sayfa merkezden başlayıp ovaya, sınır yoluna, kilim atölyesine ve sıcak vadiye gidiyor. Her durakta film gereken yeri de gerekmeyen yeri de söylüyoruz. Çünkü uzak bir adrese yanlış ürün göndermek iki kez yol yapmak demektir. İyi sorulmuş bir soru ise paketten önce ulaşır ve çoğu zaman siparişi küçültür.
+## İki termometre
+Birini pencerenin yanına, diğerini odanın arka duvarına koyun. Güneş ve soba zamanlarını ayırın. Cam önü öğleden sonra yükselip arka duvar aynı kalıyorsa güneşten söz ediyorsunuz. İkisi birlikte çıkıyorsa soba ya da oda kalabalığıdır. Rakamların mükemmel olması gerekmez; aralarındaki fark size hangi yöne yürüyeceğinizi gösterir.
+! yansitan-camli-ev|Yansıtan camlı ev
+## Yamaçtaki dört bakış
+Alt yoldan, karşı yamaçtan, yan damdan ve kendi merdiveninizden pencereye bakın. Her yerde bir dakika durun. Dört bakıştan hangisi günlük, hangisi yılda bir kez? Karşı yamaç uzaksa kişi yüzü seçmez. Yan dam yakınsa fazlasını görür. Çizgiyi en yüksekteki değil, en sık kullanılan noktaya göre belirleyin.
+## Karın gölgesi
+Dik yamaçtan inen kar pencerenin önünü kapatırsa evde erken akşam olur. Böyle bir günde koyu örnek doğal olarak hoşunuza gitmez. Yağmurdan sonraki açık günde de hemen çok beğenmeyin. İki zıt günün arasındaki sıradan sabahı bulun; cam filmi, en zor güne değil yıl içinde en çok yaşanan günlere hizmet etmelidir.
+# Merkezde yamaç evleri, büro ve çarşı
+## Zap’a doğru bakan oda
+Derin vadide uzaklık insanı aldatır; karşı ev yakın gibi görünür ama yüzünüzü göremez. Telefon kamerasını yakınlaştırmadan fotoğraf çekin. Çıplak gözle oradaki kişiyi tanıyamıyorsanız o da sizi tanımıyordur. Alt yol yakınsa [aynalı cam filmi](aynali-cam-filmi) gündüz düşünülebilir. Akşam lambayı görünmez kılacak bir anlatıma güvenmeyin, perdenizi çekin.
+## Evin altındaki dükkân
+Merdivenli sokakta dükkânın camı alttan, kapısı üstten görülebilir. Yazıyı iki yönden de okutun. Çuval ve tüp dışarıyı kapatıyorsa önce onları kaldırın. [İş yeri cam filmi](isyeri-cam-filmi) depo bölümüne ayrılabilir. Karlı akşam dükkânda yanan ışık yoldan görünsün; bu küçük sarı kare kimi zaman tabeladan daha iyi yol gösterir.
+## Evrak ve danışma bürosu
+Uzak ilçeden gelen kişi belgelerini tek günde tamamlamak ister, sırada hepsini açar. Masanın yanına geniş bir bekleme sehpası koyun ki dosyayı gişeye sermesin. [Ofis cam filmi](ofis-cam-filmi) arka masaya bakan camda konuşulabilir. Kapıda hangi belgenin gerektiğini yazan büyük bir kâğıt, sıradaki gözü de kendine çeker.
+#### Eldivenle açılan kapı
+Kışın kapı kolu kar içinde parlar, desen gözden kaçar. Kolun etrafında kontrast bırakın; eldivenli parmakların uzanacağı yerde film kenarı bitmesin.
+## Okuma ve kilim odası
+İplerin koyu kırmızısı, lacivert ve siyahı gün ışığında birbirinden ayrılır. Koyu cam bu üçünü aynı gölgeye sokabilir. Tezgâhı yandan ışık alan yere çevirin. Solma kaygısı varsa hazır kilimi sergiden çekip yerini değiştirin. Dokuyan kişi iki renk arasında durup düşünmek zorunda kalıyorsa camın işi kolaylaştırmadığı açıktır.
+# Yüksekova’da geniş cadde ve soğuk ova
+## Cengiz Topel Caddesi’nde vitrin
+Mağazaların önü işlektir, soğukta müşteri içeriyi hızlı seçer. Kaban, telefon ya da ev eşyası nerede durduğunu belli etmelidir. Vitrini örtmek yerine arka rafı örtün. Sınırdan gelen müşteri farklı diller konuşuyorsa camda az yazı, büyük sayı ve açık ürün görünümü kullanın. Cam, dil bilmeden de dükkânı anlatabilir.
+## Ovadaki yeni apartman
+Düz arazide rüzgâr yüzünü binaya sürer, pencere kenarında ıslık çalar. Isınma şikâyetinin yanına bir de bu sesi yazın. Fitil ve doğrama bakılmadan film uygulamak sesi kesmez. Güneş öğlen karlı ovadan vuruyorsa masayı çevirin. Kenarı sessiz ve kuru olan pencerede kalan ışık, ancak o zaman anlam taşır.
+## Otel ve uçuş bekleyen misafir
+Hava yüzünden uçak gecikince misafir lobide saatlerce oturur, pencereden gökyüzünü yoklar. Ön camı tam kapatmayın. Birkaç koltuğu farklı yönlere koyun; biri ışığı, biri ekranı, biri kapıyı seçsin. Oda banyosunda ise duşun boyuna göre ayrı bir sınır istenebilir. Aynı otelin iki camı aynı gün iki ayrı karar alır.
+## Muayene ve eczane bankosu
+Ovadaki ilçelerden gelen aile çocuğunu muayene ederken cadde bir adım ötededir. Paravan çekili değilse çocuk daha çok ağlar, çünkü herkese görünür. [Buzlu cam filmi](buzlu-cam-filmi) bu küçük alanı ayırabilir. Eczane bankosunda yüz açık, reçete ekranı saklı olsun. İlaç anlatılırken göz teması da bilginin parçasıdır.
+! aynali-cam-filmi-plaza|Aynalı cam filmli plaza
+# Şemdinli, Derecik ve orman kıyısı
+## Arı kovanlarıyla geçen yaz
+Şemdinli’de bal zamanı ev ile orman arasında durmadan gidip gelinir. Gündüz boş kalan oturma odası için alınan film, kimseyi serinletmez. Kovan izlenen pencereyi açık bırakın. Banyo yola bakıyorsa onu seçin. Arıcı eldiveni ve balmumu cam kenarına konmamalı; güneşte yumuşayan mum, filmin bittiği yere yapışabilir.
+## Taş köprü ve ırmak evi
+Islanan taştan gelen ışık öğlen kısa süre parlar, sonra orman gölgesi düşer. Yansımayı azaltmak için güneş ürününü hemen seçmeyin. Köprüde duran ziyaretçi salonu görüyorsa iki haftalık bir gözlem yapın. Her gün mü, yalnız bayramda mı? Takvim uzadıkça kalıcı çözümün gerçek değeri de daha kolay anlaşılır.
+## Derecik’te iki yöne açılan evler
+Bir taraf yola, öteki taraf bahçeye bakıyorsa aile çoğu kez bahçede yaşar. Yola bakan oda ise misafir bekler. Misafir ayda iki gece geliyorsa perde değiştirmek yeterli olabilir. Her gün çalışılan oda oradaysa masa ve ekran konuşulsun. Az kullanılan oda için çok düşünmek, evin yaşayan yarısını gözden kaçırır.
+## Köyde ortak konuk odası
+Bir aile gelir, yerde yatak açılır; ertesi gün aynı oda toplantı yeri olur. Kalıcı matlık ikinci kullanımda ışığı azaltabilir. Gövdeyi yalnız gece örten kalın perde daha uyumludur. Banyo ya da abdest alanının küçük camı ise kullanım değişse de aynı ihtiyacı taşır. Değişmeyen yeri kalıcı ürüne ayırın.
+# Çukurca’da sıcak yaz ve taş evler
+## Vadi yönündeki salon
+Dağlar akşam rüzgârını her yere eşit vermez. Duvar gün boyu ısınır, pencere önü ikindide ağırlaşır. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) iki termometreden sonra konuşulabilir. Önce dış gölgelik, sonra açık örnek deneyin. Gece taşlar sıcaklığını hâlâ bırakıyorsa camın yapamayacağı bir işten söz ettiğinizi bilin.
+## Kalealtı sokağında tarihî ev
+Geçmişten kalan duvarın önüne parlak yeni cam koymak bakışı hemen bozar. Film seçmeden koruma bilgisini öğrenin. Dar sokakta kısa bir perde, içeriden bakan pencereye yakışabilir. Koltuğu duvara almak da yabancı bakışı uzaklaştırır. Taş ev bugüne çok şey değiştirmeden geldiyse sizin dokunuşunuzun da hafif kalması güzeldir.
+## Nar ve sumak kuruyan balkon
+Kırmızı sumakla nar kabuğu güneşte serilir, toz kenarlara siner. Balkonu bu işe ayırıyorsanız güneşi azaltmak istemezsiniz. Boş kalan yan panel komşuya bakıyorsa orayı ayrı yazın. Serili ürün kalktıktan sonra camı silip uygulamaya geçin. Mutfak için çalışan balkon, otel balkonundan başka türlü düşünülmelidir.
+# Hakkari’de film türlerini birbirinden ayırmak
+## Hakkari aynalı cam filmi uygulaması
+Yakın alt yol, yan dam ve gündüz bürosu için değerlendirilir. Uzak karşı yamaç çoğunlukla neden değildir. Karlı gündüz görünümü güçlü, lambalı gece ise farklıdır. Parlak cephenin başka eve ışık gönderip göndermediğine bakın. Dağın büyüklüğü sizi koruyormuş gibi görünse de akşam tek lamba bütün odayı anlatabilir.
+## Hakkari buzlu cam filmi uygulaması
+Konuk banyosu, muayene alanı, danışma bölmesi ve iç kapı değerlendirilebilir. Yüksekova’da donan, Çukurca’da sürekli ısınan camı aynı şekilde hazırlamayın. Üst boşluk kimin boyuna göre, alt çizgi hangi sandalyeye göre? Bu iki kişinin adını yazın. Mat alanın yeri ancak gerçek hareketle belli olur, katalog resmiyle değil.
+## Hakkari güneş kontrol cam filmi uygulaması
+Çukurca salonu, karlı ovaya dönük ekran ve sıcak ikindi odası için açık ton istenebilir. İki termometrenin kâğıdını kaybetmeyin. Çift cam ve kaplama bilgisini öğrenin. Kışın güneşi sevdiğiniz odada daha az koyuluk, yazın boş kalan odada ise belki hiçbir şey gerekir. Aynı cevabı bütün ile yaymayın.
+## Hakkari kumlama cam filmi uygulaması
+Kilimden alınmış iki yalın çizgi, büro unvanı, oda numarası ya da ters lalenin eğilen başı [kumlama cam filmi](kumlama-cam-filmi) ile düşünülebilir. Bütün kilimi kapıya taşımak küçük şekilleri birbirine değdirir. Deseni dokuyan kişiye adını sorun. Bazen doğru motifin yarısı, bütün hikâyeyi gösterip gerisini merak ettirir.
+# Evin odalarında iki termometrenin bulduğu
+## Salon
+Pencere ile soba karşılıklıysa orta koltuk hem sıcak hem parlak olabilir. Onu bir metre çekin. [Ev cam filmi](ev-cam-filmi) ancak herkesin kaçtığı yer hâlâ cam önüyse gündeme gelsin. Kürsüde, divanda ya da koltukta oturun; gözünüzün boyu değişir. Evin konuşma düzeni, dışarıdaki dağ kadar kararın içindedir.
+## Mutfak
+Doğaba için yoğurt karıştırılırken tencerenin başından ayrılamazsınız. Buhar cam önünde bir saat durur. Dışarıdan bakış varsa bile önce bacayı çalıştırın. Yemeğin başındaki kişi yola gelen çocuğu görmek istiyorsa üst bölümü bırakın. Kâğıt örneği yoğurtla kirlenmeyecek kadar yüksek, çocuğu saklamayacak kadar alçak olsun.
+## Yatak odası
+Yaylada erken, vadide geç gelen sabah aynı ailede iki yatak düzeni doğurur. Karartma perdesi uykuyu, açık cam günü taşır. Kışın petek perde arkasında kalmasın. Yazın gece pencereyi açıyorsanız kapalı camı düşünmek eksik olur. Açık kanadın önüne çekilecek kısa kumaş, filmle aynı anda planlanabilecek en sade yardımcıdır.
+## Banyo
+Temiz suyun uzaktan geldiği evde duş kısa, kurulama uzun olabilir. Küçük cam alt yoldan görünüyorsa kişi kurulanırken hangi bölüm seçiliyor, bakın. Lambayı perdeden uzağa alın. Hava sürekli nemliyse ürün değil çıkış gerekir. Mahremiyet istenirken sıcak ve kapalı bir kutu oluşturmak, başka bir rahatsızlığı davet eder.
+# Uygulama günü ve yol hazırlığı
+## Uzak adreste eksik bırakmayın
+Cam sayısı, araç yeri, su, elektrik ve oda sıcaklığı tek mesajda olsun. Bir fotoğraf eksik diye bütün yolun boşa gitmesini istemeyiz. Yüksekova’da ısıyı önceden sabitleyin; Çukurca’da sert öğle güneşini bekleyin. Aynı ilde farklı gün seçmek gerekir. Komşu işleri birlikteyse evlerin sırasını da önceden yazın.
+- Dört bakış noktası denetlendi
+- İki termometrenin farkı yazıldı
+- Alt yol ile karşı yamaç karıştırılmadı
+- Komşu siparişlerinin adı ayrıldı
+- Uygulama sıcaklığı ve yol bilgisi onaylandı
+## İş bitince yapılacak küçük tur
+Pencereden çıkıp aynı dört noktaya gidin. Yakın bakış azaldı mı, kilimin rengi yerinde mi, kapı eldivenle açılıyor mu? Bir şey değişmeliyse malzeme tazeyken konuşun. Komşunun paketiyle karışmayan kesim parçalarını toplayın. Sonra iki termometreyi yerlerine koyup ilk haftanın aynı saatlerinde okumayı sürdürün.
+# Hakkari için üç kurgu yolculuk
+Bu öykülerdeki kişi ve konuşmalar hayalîdir; ürünün sonucunu kanıtlayan müşteri kaydı değildir.
+## Karşıdaki dağ görmedi
+Evin kızı karşı yamaçtan göründüğünü düşünüp çekiniyor. Ağabeyi oraya çıkıp telefon ediyor; yalnız küçük sarı bir kare gördüğünü söylüyor. Yan damdaki komşu ise perdenin desenini bile sayıyor. Film uzak dağa değil, yan taraftaki dar cama düşünülüyor. Ağabey karşıda ilk kez kendi evinin ne kadar küçük göründüğünü öğreniyor.
+## İki termometrenin sırrı
+Çukurca’da aile pencereyi suçluyor. Arka duvardaki termometre cam önünden yüksek çıkıyor. Nedenin akşama kadar yanan ocak olduğu bulunuyor. Ocak dışarı taşınıyor. Bir hafta sonra camda kalan kısa ikindi sıcağı için küçük örnek deneniyor. Aradaki fark daha serin bir ev değil, daha doğru anlaşılan bir ev oluyor.
+## Kilimin dört rengi
+Ustanın siyah sandığı ip, kapı eşiğine gelince lacivert çıkıyor. Atölyedeki koyu örnek kaldırılıyor, tezgâh yandan ışığa dönüyor. Yıllar önce biten bir kilim duvardan indirilip daha serin yere asılıyor. Dokumanın başındaki kişi dört rengi yeniden sayıyor. Bu kez cam hiçbir şey eklemediği için tebrik ediliyor.
+# Soba isi, yün ve kar tuzuna bakım
+İs yağlıysa kuru bez onu yayar. Uygun, yumuşak temizlikle başlayın; yün liflerini ayrı toplayın. Kapıdan gelen tuz cam altını beyazlatırsa çizmeden ıslatın. Yüksekova’da dondurucu gün dış yüzeyi bekletin. Çukurca’da suyun güneşte hemen kurumasına izin vermeyin. Aynı temizlik sözü iki ilçede başka saate uygulanır.
+İlkbaharda iki termometreyi ve dört bakışı bir kez daha deneyin. Fark kapandıysa, komşu dam değiştiyse ya da atölye taşındıysa eski çözümü sorgulayın. Filmli camda kenar sağlam ve görünüm temizse yeni ürün gerekmez. Bakım, her yıl bir şey satın almak değil, daha önce aldığınızın hâlâ iş görüp görmediğini bilmektir.
+# Hakkari siparişi için ölçü, fiyat ve gönderim
+## Ölçü
+Ev sahibinin adı, ilçe, oda, en, boy ve adet birlikte yazılsın. [Metraj hesaplama](#metraj) her evi ayrı toplasın. Yan dam gördüğü için seçilen küçük camı kaybetmemek adına fotoğrafına işaret koyun. Dik yamaçta dışarı sarkmayın; ölçüyü içeriden güvenle alın ve açıklığın her iki yanını kontrol edin.
+## Fiyat
+Tabloda film fiyatı bulunur, kargo alıcı tarafından ödenir, montaj ise yerinde işin durumuna göre ayrıca konuşulur. Birkaç evin siparişi bir araya gelirse her hesap yine ayrı kalmalıdır. Kim ne aldı, hangi cam neden seçildi? Açık yazılan küçük liste, tanıdıklar arasında sonradan çıkabilecek büyük sıkıntıyı önler.
+## Gönderim
+Dağ yolları ve kar için tek gün sözü beklemeyin. Yüksekova’ya gelen paketin merkeze ya da köye nasıl ulaşacağını önceden konuşun. Kargoyu alacak kişiye evlerin isim listesini verin. Kutu açılınca ruloların üstündeki adla elinizdeki liste uyuşsun. Birinin eksik parçası, diğerinin fazlası sanılıp kesilmesin.
+! dekoratif-cam-film|Dekoratif cam film
+# Hakkari için okunacak iki yazı ve dönüş yolu
+Çukurca’da hangi renkle başlayacağınızı düşünüyorsanız [ton seçimi](gunes-kontrol-filminde-ton-secimi) yazısını termometre kâğıdınızla açın. Yüksekova’da dükkânınız varsa [dükkân cam kaplama](dukkan-cam-kaplama) yazısında vitrinin açık kalması gereken bölümlerini ayırmanıza yardım edecek örnekler bulursunuz.
+## Gördüğünüz dağı çizmeyin
+Kâğıda dağın bütün sivri uçlarını çizmek kolaydır, pencerenin küçük sorununu çizmek zordur. Önce dağı geriye bırakın ve bakışın geldiği yola bir ok koyun. Ok yoksa belki mahremiyet için ürün de gerekmiyordur. Ok varsa camda nereye değdiğini işaretleyin; bütün dağ manzarasını örtmeden başlayabilirsiniz.
+## Dönüşte aynı cevabı arayın
+Bir gün sonra başka bir kişi, sizden habersiz aynı dört noktaya gitsin. Aynı yakın bakışı buluyorsa karar sağlamdır. Bambaşka bir yer gösteriyorsa ikiniz farklı saati ya da boyu anlatıyorsunuzdur. Uzak bir adresten sipariş verirken bu ikinci yürüyüş, ikinci pakete göre çok daha kısa bir yoldur.
+# Hakkari’de önce hangi bakışı değiştirmek istersiniz?
+Noktayı, ilçeyi, ölçüyü ve saati fotoğrafla yazın. İsterseniz filmi yollarız, isterseniz montajı da üstleniriz. Başka bir şehirde oğlunuzun evi ya da dükkânınız varsa [kargo ile gönderim](kargo-ile-gonderim) bölümünden oraya ait yazıyı ayrı okuyun.
