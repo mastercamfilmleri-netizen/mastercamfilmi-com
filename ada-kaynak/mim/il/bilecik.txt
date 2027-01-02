@@ -1,0 +1,133 @@
+@Bilecik|bilecik|Marmara|cam-bolmeli-ofis-koridoru
+T Bilecik Cam Filmi | Fabrika Ofisi, Buzlu, Aynalı ve Güneş Kontrol Filmi
+D Bilecik cam filmi: fabrika ofisi, buzlu, aynalı ve güneş kontrol film. Merkez, Bozüyük, Söğüt, Osmaneli için montaj ve kargo.
+H fabrika ofisi, buzlu, aynalı ve güneş kontrol filmi uygulaması
+L Bozüyük’te seramik fabrikası, Osmaneli’de eski ev, merkezde öğrenci dairesi. Camınızı yazın; filmi Bilecik’e gönderelim ya da montajını yapalım.
+N Seramik sanayisi ve yamaç evleri|Ofis, buzlu
+K Bursa,Sakarya,Kocaeli,Bolu,Eskişehir,Kütahya
+C Bozüyük’te vardiya ofisi|Çizelge gizlenir, üretim hattı görünür.|ofis
+C Merkezde yamaç apartmanı|Üst yoldan bakan kişi salonu zor seçer.|aynali
+C Söğüt’te aile hekimliği|Kapı açılmadan muayene alanı görünmez.|buzlu
+C Yol üstünde seramik mağazası|Karo parlamaz, rengi de değişmez.|gunes-kontrol
+? Bilecik’in hangi ilçelerine cam filmi gönderirsiniz?|Merkez, Bozüyük, Söğüt, Osmaneli, Gölpazarı, Pazaryeri, İnhisar ve Yenipazar için ölçünüzü gönderebilirsiniz.
+? Bilecik’te montaj hizmeti var mı?|Var. Bozüyük’teki fabrika, merkezdeki daire ya da ilçedeki ev için cam ölçüsünü, adresi ve çalışılabilecek günleri yazmanız yeterlidir.
+? Vardiyalı fabrikada uygulama ne zaman yapılır?|Bakım duruşu ya da ofisin boş kaldığı saat seçilir. Toz ve kişi trafiği sürerken yüzeyi temiz tutmak zordur.
+? Yamaçtaki evde hangi kat daha çok görünür?|Kat numarası yanıltıcıdır. Arkadaki yol üçüncü katın hizasından geçebilir. Evin iki tarafından bakıp yakın bakışın nereden geldiğini işaretleyin.
+? Seramik mağazasında güneş kontrol filmi olur mu?|Olabilir, fakat beyaz ve gri karonun tonu örnekle denenmelidir. Parlama lambadan geliyorsa cama film yapmak sonuç vermez.
+? Osmaneli’deki eski evde film uygulanabilir mi?|Camın ve ahşabın durumu uygunsa iç bölümde düşünülebilir. Koruma altındaki binada dışarıdan görünen değişiklik için izin sorulmalıdır.
+# Bilecik’te cam filmi için önce yokuşa bakın
+Bilecik merkezde bir binanın ön kapısı zemin, arka penceresi dördüncü kat olabilir. Bu yüzden “yüksek kattayım, kimse görmez” cümlesi her zaman doğru değildir. Arkadaki yoldan geçen kişi salonla aynı hizada yürüyebilir. Camı değerlendirmek için asansör düğmesindeki sayıya değil, evin çevresindeki yola bakmak gerekir.
+Bozüyük’te ise soru başkadır: üretimi görmek isteyen amir, masadaki belgeyi saklamak ister. Aynı cam iki zıt görevi üstlenir. Filmi boydan boya çekmek yerine bu görevlerin yüksekliğini ayırmak işi çözer. Evde yol, fabrikada masa hizası ilk çizginin nereye geleceğini söyler.
+## Aynı sokaktan iki fotoğraf
+Önce aşağıdaki yoldan, sonra üstteki yoldan camınıza doğru fotoğraf çekin. İki karede görünen eşya farklıysa tek bir yükseklik yeterli olmayabilir. Salonda sizi kimin gördüğünü bulunca diğer pencereleri kapatmaktan vazgeçebilirsiniz. Yamaçtaki evin en değerli tarafı çoğu zaman açıklığıdır; onu gereksiz yere harcamayın.
+! cam-bolmeli-ofis-koridoru|Cam bölmeli ofis koridoru
+## Sakarya vadisinin sisi
+Vadiye yakın yerlerde sabah camın dışı ıslak olabilir. İç camda görülen su ise evin nemiyle ilgilidir. Parmağınızı iki yüzde de gezdirip suyun hangi tarafta olduğunu bulun. Dış ıslaklık güneşle kururken iç ıslaklık her gün dönüyorsa havalandırma ele alınmadan kenarı kapatan bir film uygulanmamalıdır.
+## Tren ve karayolu hattı
+Hızla geçen trenden içeriyi uzun uzun izlemek zordur, fakat bekleyen araç için durum farklıdır. Gürültü rahatsız ediyorsa film değil, cam ve fitil konuşulur. Gece geçen ışık huzmesi yatağa geliyorsa karartma gerekir. Görüntü, ses ve ışığı üç ayrı satıra yazmak gereksiz ürün almayı önler.
+# Bozüyük’te fabrika ve showroom camları
+## Üretim hattına bakan ofis
+Seramik fırını, paketleme ve sevkiyat aynı pencereden izlenebilir. [Ofis cam filmi](ofis-cam-filmi) evrak hizasında kalırsa amir bandın durduğunu yine görür. Masa camdan uzaklaştırılabiliyorsa önce bunu deneyin. Değişen koltuk yeriyle çizgi de değişeceğinden film ölçüsünü yerleşim tamamlandıktan sonra alın.
+Vardiya değişiminde iki ekip aynı odaya girer. O yirmi dakikada cam temizlemek, yerde koruyucu tabaka bırakmak ve merdiven açmak güvenli değildir. Ofisin sakin olduğu saati üretim şefine sorun. Randevuyu yönetim katı değil, odanın günlük düzenini bilen kişi onaylarsa hazırlık daha sorunsuz ilerler.
+## Karo ve vitrifiye showroomu
+Parlak beyaz karo aynı anda tavan lambasını, kapıyı ve güneşi yansıtabilir. Hangisinin rahatsız ettiğini bulmak için tek tek kapatın. Sorun lambadaysa camı değiştirmek faydasızdır. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) denenecekse müşterinin aldığı grinin evde de aynı gri görünmesi temel ölçü olmalıdır.
+## Depo ve sevkiyat
+Forklift sürücüsü kapının arkasındaki kişiyi görmelidir. Gizlilik için bu alanın camını kapatmak riskli olabilir. Müşteri bilgisi yazan ekran başka tarafa çevrilsin, geçiş bölgesi açık kalsın. Kapının bir yüzü kâğıtla dolmuşsa önce eski duyuruları kaldırın; belki görüşü bozan şey cam değil, yıllardır biriken bantlardır.
+#### Mühendis odası
+Teknik çizim duvarda, ekran pencerede, toplantı masası ortadaysa odanın düzeni baştan kurulabilir. Bir pencereyi koyulaştırmadan önce çizimi başka duvara asmayı deneyin.
+# Bilecik merkez ve yamaç mahalleleri
+## Arka yola bakan salon
+Gündüz yoldan geçen kişi koltuğun üstünü görebiliyorsa [aynalı cam filmi](aynali-cam-filmi) denenebilir. Akşam lambayla sonuç değişir. Yoldan baktığınızda yalnız tavan görünüyorsa filme gerek yoktur. Bu basit sınama, çevredeki herkes yaptırdı diye bütün cepheyi kapatma alışkanlığını da bozar.
+## Öğrenci dairesi
+Üniversiteye yakın evlerde odanın kullanım süresi bir eğitim yılı olabilir. Her yıl değişen kiracı için büyük cama farklı ürün yapmak yerine ev sahibi ortak bir karar verebilir. Banyoda mat, çalışma odasında hareketli perde anlaşılır bir başlangıçtır. Yatağın yerini değiştirmek ise masrafsız olduğu için önce denenmelidir.
+## Şeyh Edebali çevresi
+Ziyaretçilerin yürüdüğü yolda işletmenin açık olduğu hemen anlaşılmalıdır. Koyu cephe sakin gününüzde kapalı izlenimi verebilir. Arka hazırlık odasını kapatıp oturma yerini görünür bırakın. Tarihî dokuya yakın cephede renk değişikliği düşünüyorsanız numuneyi göstermeden önce gerekli iznin kimden alınacağını öğrenin.
+! mat-camli-cift-kapi|Mat camlı çift kapı
+# Söğüt, Osmaneli ve Gölpazarı
+## Söğüt
+Şenlik döneminde cadde kalabalıklaşır, yılın kalan kısmında daha sakindir. Camı yalnız birkaç günlük kalabalığa göre karartmak doğru olmaz. Aile hekimliği ya da hukuk bürosu gibi her gün özel görüşme yapılan yerde ise mat bölüm düzenli yarar sağlar. Süreyi yazmak kalıcı ile geçici ihtiyacı ayırır.
+## Osmaneli
+Cumbalı ve ahşap pencereli evlerde camın üstüne hazır ölçülü parça oturmayabilir. Pencere dikdörtgen gibi görünse de köşesi kaymış olabilir. İnce karton kalıp hazırlayın. Ustaya “eski ev” demek yerine camın sesini, macununu ve çatlak olup olmadığını gösteren yakın fotoğraf gönderin.
+## Gölpazarı ve Yenipazar
+Kiraz bahçesine bakan evde ilkbahar görüntüsü uğruna perde açılır. Hasat zamanı araç geldiğinde ise evin önü hareketlenir. Kapının yan camı görünüyor diye bahçe penceresini kapatmayın. Aynı eve ait iki camın bambaşka işleri olduğunu görmek, hem manzarayı korur hem gereken film miktarını düşürür.
+## Pazaryeri ve İnhisar
+Nar, şerbetçiotu ya da sebze taşınan evde depo camı ile salon camını ayırın. Ürünün ne kadar ışık alabileceğini üreticisine sorun. Cam filmini gıda saklama yöntemi gibi düşünmeyin. Salonda yola bakan alt bölüm gizlilik istiyorsa üstten bahçeyi görmeyi sürdürecek bir çizim denenebilir.
+#### Küçük ilçede işletme
+Müşteriler sizi adınızdan değil dükkânın her zamanki görünüşünden tanıyor olabilir. Cepheyi bir günde baştan başa değiştirmek yerine sadece ihtiyaç duyulan ara camı düzenleyin.
+# Bilecik’te hangi film hangi işe uygundur?
+## Bilecik aynalı cam filmi uygulaması
+Yamaçtan bakılan daireler ve gündüz çalışan bürolar için düşünülebilir. Dışarıdan üst yol ve alt yol ayrı ayrı denenmelidir. Cam aşağı yola kapalı görünürken yukarıdan içeriyi gösterebilir. Geceleri oda ışığında perde gerekip gerekmediğini, yalnız aynanın parlaklığına bakarak değil evden dışarı çıkarak anlayın.
+## Bilecik buzlu cam filmi uygulaması
+[Buzlu cam filmi](buzlu-cam-filmi) klinik, banyo, misafirhane ve fabrika bölmelerinde kullanılabilir. Üretimi izlemek gereken camda yüksekliği sınırlı tutun. Banyo camında ise suyun hangi yüzde kaldığını sorun. Tamamen mat görünen kapının üstünde oda adı ve boş-dolu bilgisi için okunur bir yer bırakılmalıdır.
+## Bilecik güneş kontrol cam filmi uygulaması
+Seramik showroomu, batıya bakan ofis ve üst kat salon için güneş saatini yazın. Camın kaplama bilgisi yoksa kenar etiketinin fotoğrafını gönderin. Vadiden gelen sis yüzünden hava her zaman aynı görünmez. Uygulama kararını bir açık gün ve bir puslu gün görmeden kesinleştirmemek daha sağlıklıdır.
+## Bilecik kumlama cam filmi uygulaması
+Logo, yönlendirme, oda adı ya da düz bant için [kumlama cam filmi](kumlama-cam-filmi) kullanılabilir. Seramik deseninin ince kenarlarını aynen küçültmek yerine üç ana çizgiyi koruyun. Yazı koridor ışığında soluk kalıyorsa daha büyük yapın. Fabrikada güvenlik işaretinin üstünü kapatan hiçbir süs kabul edilmemelidir.
+# Evde ayrı ayrı bakılacak pencereler
+## Salon
+Yamaca açılan salonun güneşi, vadiyi gören pencereden farklı zamanda gelir. İkisini bir günde izleyin. [Ev cam filmi](ev-cam-filmi) için yalnız rahatsız edeni ölçün. Komşu yolun yakınındaki köşe gündüz görünüyorsa bu, vadi tarafını da kapatmanızı gerektirmez. Kışın güneşi sevdiğiniz pencereye işaret koyun.
+## Mutfak
+Arka yol mutfakla aynı seviyedeyse çöpün yanında duran kişi içerideki tezgâhı görebilir. Lavabo önündeki camda alt bölüm düşünülebilir. Ocağın üstündeki yüzeye yaklaşmadan önce sıcaklığını bilin. Pencereyi havalandırmak için açtığınızda gizlilik biter; açma alışkanlığınız fazla ise kumaş ya da sabit panjur daha uygun olabilir.
+## Yatak odası
+Trenin ışığı ya da yol lambası uykunuzu bölüyorsa karartma kumaşını ilk sıraya koyun. Gündüz perdeyi açamıyorsanız mat bir alt bölüm ayrıca yardımcı olabilir. Yatağın camla arasında hava kalsın. Sabah kumaşın arkasında su görüyorsanız ürün takmadan önce odanın neminin nereden geldiğini araştırın.
+## Banyo
+Zeminde duran ama arka yoldan dört metre yüksekte olan banyo gerçekten görünüyor mu? Bir kişi yola çıksın, içeride lamba açılsın. Sadece siluet fark ediliyorsa küçük bir mat yüzey yeterli olabilir. Cam duşun suyunu doğrudan alıyorsa temizlik ve kenar korunumu ayrıca konuşulmadan karar vermeyin.
+# Montaj öncesinde yolu ve alanı hazırlamak
+## Bozüyük sanayide
+Giriş kartı, iş ayakkabısı ve çalışma izni son dakikaya kalmamalıdır. Kargo bölümü ile ofis ayrı kapılardaysa rulonun nereye bırakılacağını yazın. Toz üreten makineyi durdurup ofisi temizledikten sonra, çalışan kişinin eldiveninden yeni toz gelmediğine bakın. Kapı önünü kapatırken acil geçiş için yer bırakın.
+- Yamaçtan gelen iki yol işaretlendi
+- Üretimin duracağı saat belirlendi
+- Pencerenin ıslanan yüzü bulundu
+- Ahşap köşeler kartonla ölçüldü
+- Araç için uygun sokak tarif edildi
+## Evde
+Dik yolda aracı en yakın yere bırakmak her zaman güvenli değildir. Uzun kutuyu taşırken bir kişi arkadaki köşeye dikkat etsin. Basamak dönüşünü önceden görün. Odaya girince perdeleri çekip masa önünü açın. Yağmur yağdıysa dışarıdan gelen ayakkabı ve çamaşır suyu, temizlenen alana yaklaşmamalıdır.
+# Bilecik’ten üç örnek durum
+Aşağıda geçen kişiler ve işletmeler temsilîdir.
+## İki yol arasındaki daire
+Aile yalnız aşağıdaki caddeyi düşünüyor. Arkadaki yoldan bakan akraba salonu aynen görünce plan değişiyor. Aynı cam iki taraftan görülmüyor; öndeki vadi penceresi açık kalıyor, arkadaki küçük cam için gündüz denemesi yapılıyor. Ev tek parça kapanmadığı için sabah güneşini kaybetmiyor.
+## Fabrikada müdür odası
+Müdür çalışanları görmek, dosyayı saklamak istiyor. Üstü kapatınca üretim kayboluyor, altı kapatınca dosya açıkta kalıyor. Masa birkaç karış çevriliyor ve yalnız dosyanın önüne bant çekiliyor. Plan kâğıt üzerinde basit görünse de çözüm iki kişinin yer değiştirip bakmasıyla ortaya çıkıyor.
+## Seramik mağazası
+Gri karo parladığı için bütün vitrin filmi isteniyor. Mağaza sahibi sırayla ışıkları kapatınca parlak çizginin tavan lambasından geldiğini buluyor. Lamba kaydırılıyor. Vitrin aynen kalıyor. Yalnız öğleden sonra müşteri masasına vuran pencere için daha sonra ayrı bir ürün örneği isteniyor.
+# Filmli camı Bilecik’te nasıl korursunuz?
+Sanayi bölgesinde dış camı her temizlediğinizde içteki film de kirlenmiş gibi görünebilir. Önce hangi yüzün kirli olduğuna bakın. Film üstüne kuru kömür ya da seramik tozu sürmeyin. Yumuşak bez ve temiz su yeterliyse yeni kimyasal denemek gereksizdir. Köşede açılma görürseniz fotoğrafla kaydedin.
+Vadide yoğuşma varsa sabah ilk işi camı ovmak değil odayı havalandırmak olmalıdır. Fabrikada temizlik ekibi değiştiğinde kullanılan ürünü yeniden anlatın. Osmaneli’de ahşap kışın şişiyorsa pervazın filme basmadığını kontrol edin. Küçük baskıyı düzeltmek, yeni parça takmaktan daha ucuz bir bakım olabilir.
+# Bilecik’ten film siparişi ve metraj
+## Ölçü
+Üst yoldan ve alt yoldan görünen camları ayrı gruplayın. Eni üç, boyu üç yerden alın. [Metraj hesaplama](#metraj) ile yaklaşık gerekli alanı bulun. Fabrikada oda adını, evde “arka yol” gibi açık bir işareti yazın; bina krokisine gerek kalmadan hangi cama ne geleceği anlaşılır.
+## Fiyat
+Film bedeli tabloda, kargo alıcı ödemesidir; montaj ayrıca hesaplanır. Bütün cam için hemen rulo sormak yerine önce tek odanın gerçekten kapanması gerekip gerekmediğini öğrenin. Yamaçta aynı ürünün iki yönden farklı görünmesi, küçük denemenin değerini artırır ve fazla malzeme almayı engeller.
+## Gönderim
+Dik sokakta kuryenin durabileceği ayrı bir nokta belirleyin. Sanayide teslim saatinin sevkiyat yoğunluğuna gelmemesini isteyin. Ruloyu karo paletinin altına sokmayın. Paketi açınca sayıyı ve kenarı kontrol edin, hasar görürseniz aynı an fotoğraf çekin. Uygulama yapılana kadar yatay ve kuru yerde tutun.
+! gunes-alan-salon|Güneş alan salon
+# Bilecik’te okul, lojman ve ortak binalar
+## Fabrika lojmanı
+Aynı işyerinde çalışan aileler evde iş konuşmak istemez. Karşılıklı pencereler gündüz bu duyguyu azaltabilir. Her dairenin farklı film seçmesi yerine ortak dış görünüm belirlenmesi iyi olur. Gece vardiyasından gelen kişi için karartma, gündüz perdesiz oturmak isteyen için mahremiyet ayrı ayrı düşünülmelidir.
+## Okul ve atölye
+Seramik atölyesinde öğrencinin sır rengini ayırt etmesi gerekir. Bilgisayar odasında ise parlama ders akışını bozabilir. Bir koridordaki bütün camlara aynı ton vermek bu farkı siler. Öğretmen, öğrenci ve temizlik görevlisi aynı cam önünde kısa bir deneme yapsın; her biri farklı bir ihtiyacı fark edecektir.
+## Misafirhane
+Yolun yakınındaki misafir kısa süre kalır. Nereye park ettiğini ve kapının açık olup olmadığını görmek ister. Odaların alt camı mat olabilir, ama resepsiyon dışarıdan aydınlık kalmalıdır. Merdivenli ve yamaçlı yapılarda kapı numarası okunaklı olmazsa misafir gizlilikten çok yanlış odaya girmekten rahatsız olur.
+# Bilecik’te ev sahibi, kiracı ve fabrika yöneticisi için notlar
+## Evden çıkarken
+Kiracı filmin artık kendisinin olmadığını düşünürken ev sahibi sökülmesini bekleyebilir. Bunu siparişten önce bir cümleyle yazın. Çatlak ve boya izlerini ilk günden fotoğraflayın. Çıkışta filmin nasıl teslim edileceğini bilmek, son gün kazıyıcıyla camı temizlemeye çalışmaktan daha güvenli bir yoldur.
+## Bütçeyi bölmek
+Fabrikada yönetim, muhasebe, showroom ve çalışan girişi ayrı görevler taşır. Hepsini tek satırda yazınca hangi odanın aceleci olduğu belli olmaz. Önce kişisel bilgiyi açık eden bölme, sonra ekranı okunmayan masa, en son dekoratif cam gelsin. Yapılan ilk odanın sonucu ikinci odanın ürününü değiştirebilir.
+## Yönetimle konuşmak
+Apartmanda üst yoldan görülen iki daire varsa ikisi birlikte aynı ürünü inceleyebilir. Ruloyu baştan almak yerine bir camda deneme yapıp yönetime gösterin. Aynı tonu kullanacaksanız markasını değil, ürün numarasını kaydedin. “Koyu olandan” demek, aylar sonra benzer bir parça ararken çok az bilgi verir.
+# Bilecik’te cam alırken sık yapılan hatalar
+## Ön kapıya bakıp karar vermek
+Yamaçtaki binada evin önü güvenli diye arka pencereyi unutmak mümkündür. Salonu bir de merdivenin üstünden izleyin. Tersine, arka yol yakın diye bütün evi koyulaştırmak da gerekmez. Gözün geldiği çizgiyi bulmadan cam alanını hesaplamak, yanlış odayı özenle kaplamakla sonuçlanabilir.
+## Seramiğin rengini unutmak
+Showroomda güneş rahatsız ederken bir müşteri elindeki karonun gerçek rengine bakıyor olabilir. Müşterinin aldığı ürünün evde farklı görünmesi şikâyet doğurur. Filmi karonun arkasında, yanında ve dışarıdan kontrol edin. Gözünüz rahatlasa bile satılan renk değişiyorsa o camda başka bir çözüm aramak gerekir.
+## Sisli günde film suçlamak
+Vadiden çıkan sis bütün evi grileştirir. Yeni filmi ilk kez böyle bir sabah görürseniz seçiminizden pişman olabilirsiniz. Öğleden sonrayı ve açık bir günü de bekleyin. Aynı biçimde çok güneşli tek bir öğlen de karar için yetmez; ölçünüz birkaç farklı havada da anlamlı kalmalıdır.
+## Alanı ölçüp yükü unutmak
+Camın önünde duran seramik numune paleti çalışma alanını kapatabilir. Ölçü doğru olsa da merdiven girmez. Kargonun sığacağı ama insanın çalışamayacağı yer bırakmayın. Evde koltuk, fabrikada palet, öğrenci dairesinde yatak için bir gün önceden yer değiştirme planı yapmak zaman kazandırır.
+# Bilecik’te dört adımlık karar çizelgesi
+Pazartesi ön yolu, salı arka yolu, çarşamba masanın ışığını, perşembe gece görünümünü not edin. Cuma yalnız aynı notun iki kez çıktığı camı işaretleyin. Hafta sonu örneği takın ve bir misafirinize hiçbir açıklama yapmadan bakmasını isteyin. İlk söylediği söz, ölçü listesinden daha öğretici olabilir.
+Sonuç olumluysa ölçü gönderin; olumsuzsa perdeyi veya masayı değiştirip aynı haftayı tekrar edin. Genel bilgileri karşılaştırmak için [cam filmi nedir](cam-filmi-nedir) yazısını, dışarıdan görünmek rahatsız ediyorsa [mahremiyet cam filmi](mahremiyet-cam-filmi) rehberini okuyabilirsiniz. Ürün seçmeden önce bir kez düşünmek, yamaç evinde iki kez ölçmek kadar değerlidir.
+## Komşunun yokuşu sizinki değildir
+Yan binadaki film sonucu sizi ikna edebilir, fakat onun arkasından yol geçmiyor olabilir. Kendi camınızı kendi yolunuzdan gösterin. Beğendiğiniz rengi başka birinden öğrenseniz bile ölçü, güneş ve bakış notu size ait kalmalıdır. İyi bir örnek, hazır karar değil doğru soru başlatan örnektir.
+# Bilecik’teki camınızı iki yönden çekin
+Aşağıdaki yol ile yukarıdaki yolu fotoğraflayın. Ölçüyü, camın bulunduğu odayı ve film ya da montaj tercihinizi yazın. Fabrika için çalışma saatini ekleyin. Başka bir şehirdeki işletmeniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasından devam edin.
