@@ -1,0 +1,138 @@
+@Elazığ|elazig|Doğu Anadolu|sehir-manzarali-genis-cam
+T Elazığ Cam Filmi | Ev, Balkon, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Elazığ cam filmi: ev, balkon, aynalı, buzlu ve güneş kontrol film. Merkez, Kovancılar, Karakoçan, Sivrice için montaj ve kargo.
+H ev, balkon, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Yeni konut bölgesinde yüksek kat, Gazi Caddesi’nde büro, Hazar Gölü kıyısında yazlık. Camınızı yazın; filmi Elazığ’a gönderelim ya da montajını yapalım.
+N Yeni konutlar, Hazar Gölü ve Harput|Ev, balkon
+K Malatya,Erzincan,Tunceli,Bingöl,Diyarbakır
+C Yeni sitede batı dairesi|İkindi güneşi koltuktan geri çekilir.|gunes-kontrol
+C Hazar Gölü kıyısında balkon|Sahil yolundan masa gündüz zor seçilir.|balkon
+C Gazi Caddesi’nde büro|Müşteri evrakı kaldırımdan okunmaz.|ofis
+C Karşılıklı bloklarda salon|Gündüz komşu pencereden oda zor görünür.|aynali
+? Elazığ’ın hangi ilçelerine gönderim yapıyorsunuz?|Merkez, Kovancılar, Karakoçan, Palu, Sivrice, Maden, Baskil, Keban, Arıcak, Ağın ve Alacakaya için cam filmi gönderebiliriz.
+? Elazığ’da montaj hizmetiniz var mı?|Evet, Elazığ’da da montaj hizmetimiz var. Site adını, katı, asansör bilgisini ve camların yaklaşık ölçüsünü birlikte yazmanız yeterlidir.
+? Yüksek katta cam filmi dışarıdan mı takılır?|Ev ve büroda uygun ürünlerle çoğu iş iç yüzden yapılır. Dış uygulama gerekiyorsa erişim, güvenlik ve ürün ayrıca planlanmalıdır.
+? Yeni evin cam garantisi filmden etkilenir mi?|Etkilenebilir. Cam ve pencere üreticisinin koşullarını okuyun, kaplamalı camın bilgisini gönderin ve cevap almadan uygulamaya başlamayın.
+? Hazar kıyısındaki yazlıkta hangi film uygun olur?|Kullanım saatine bağlıdır. Gündüz parlama, akşam görünürlüğü ve balkonun açık kaldığı süre ayrı ayrı değerlendirilmelidir.
+? Film depremde camın kırılmasını engeller mi?|Hayır, standart dekoratif ve güneş filmi bunu vaat etmez. Yapı ve cam güvenliği konusunda ayrı uzman görüşü alınmalıdır.
+# Elazığ’da yeni pencerelere alışmak zaman ister
+Elazığ’da son yıllarda birçok aile yeni bir daireye, yeni bir mahalleye ve hiç tanımadığı bir manzaraya taşındı. Eski evde hangi saatte perdenin çekileceğini herkes bilirdi. Yeni evde güneş başka duvara düşer, karşıda başka komşu oturur. Camı örtmeden önce bu yeni düzeni tanımak, acele bir siparişten daha çok iş görür.
+Şehrin içi başka, Hazar kıyısı başka, Harput başkadır. Yüksek katta gökyüzü geniş, cadde üstünde kalabalık yakındır. Gölde su parlar, taş sokakta gölge kalır. Hepsine “güneşli pencere” demek doğru görünse de hangi güneşin kimi rahatsız ettiği değişir. Bu sayfada önce evinizin yaşına ve yerine bakmanızı istiyoruz.
+Çayda çıra oynanırken mum taşıyan el, ışığı titretmeden dengede tutar. Cam kararının da böyle bir dengesi var: bir elde mahremiyet, öbür elde gün ışığı. Birini yükseltirken diğerini düşürüyorsanız yavaşlayın. Aşağıdaki öneriler, ikisini de elde tutan küçük adımlar üzerine kuruldu.
+## Yeni evde otuz gün
+Taşındığınız günden itibaren bir ay boyunca yalnız perdeyle yaşayın. Takvimde perdeyi neden kapattığınızı bir harfle yazın: güneş için G, komşu için K, uyku için U. Ayın sonunda en çok hangi harf varsa sizin ürününüz odur. Hiç harf yoksa yeni evinize sandığınızdan daha kolay alışmışsınız demektir.
+! sehir-manzarali-genis-cam|Şehir manzaralı geniş cam
+## Yüksek katın ışığı
+Alt katta karşı binanın gölgesine giren güneş, sekizinci katta kesilmeden içeri gelir. Alt komşunun seçtiği ton bu yüzden sizin için açık kalabilir. Tersine, sizin camınız gökyüzünden uzun süre aydınlandığı için biraz fazla koyuluk bile odayı gri yapar. Örneği kendi katınızda ve kendi koltuğunuzda deneyin.
+## İnşaat çevresinde toz
+Karşı parselde kazı sürüyorsa temizlenen cam ertesi gün yeniden sararır. Uygulama iç yüzden yapılacak olsa bile açık kapıdan gelen ince toz suya karışır. Ustaların çalışmadığı bir gün seçin. Belki o bina yükselince güneşinizi de kesecek; altı ay sonraki görüntüyü düşünmeden kalıcı bir tona karar vermeyin.
+# Yeni konutlarda ev ve balkon kararları
+## Karşılıklı bloklar
+Aynı projeden yapılmış iki blokta pencereler birbirinin aynasıdır. Siz mutfaktayken karşıdaki de mutfaktadır. [Aynalı cam filmi](aynali-cam-filmi) gündüz bu karşılaşmayı azaltabilir, akşam ise lambalar eşitliği bozar. Lambayı pencereden uzaklaştırıp bir de karşı bloktan bakın. Çoğu aile bunu yaptığında hangi odanın gerçekten göründüğünü öğrenir.
+## Site yönetimi kuralları
+Dış cephenin tek renk kalması istenebilir. Filmi içeriden takmak dışarıdan görünmeyeceği anlamına gelmez. Yönetim planının bir sayfasını okuyun, örneği gündüz fotoğraflayıp sorun. Yazılı cevap aldıktan sonra ilerlemek, sökülüp yeniden yapılan bir camdan daha az yorar. Komşunun yaptığını görmek izin yerine geçmez.
+## Kapalı balkonda yaz
+Cam balkon temmuzda ısınır, çünkü hava içeride kalır. Panelleri iki uçtan açın ve farkı hissedin. [Balkon cam filmi](balkon-cam-filmi) kapalı kalmak zorunda olan bölümde düşünülürse anlamlıdır. Bütün cephe açılabiliyorsa önce rüzgârı çalıştırın. Ücretsiz esen bir akşam havasını, yanlış kapatılan bir panel yüzünden dışarıda bırakmayın.
+#### Anahtar teslim tutanağı
+Camdaki çiziği teslimde yazdırın. Filmden sonra fark edilen eski çizik, kimin sorumluluğunda olduğu belli olmayan gereksiz bir tartışmaya dönüşür.
+## Güneye ve batıya bakan iki oda
+Çocuğun odası güneyde, oturma odası batıda ise iki ayrı saat vardır. Biri ders zamanı, diğeri televizyon zamanı rahatsız eder. [Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneğini aynı gün iki odada dolaştırın. Bir odada yeterli gelen açıklık ötekinde yetmeyebilir. Farklı ton kullanacaksanız dış görünüşü de birlikte kontrol edin.
+# Gazi Caddesi, çarşı ve iş yerleri
+## Kapalıçarşı çevresi
+Öküzgözü üzümü, orcik, dut pestili ve peynir aynı sokakta yan yana durur. Müşteri tadarak ilerler, yani vitrinden çok tezgâha bakar. Orciğin parlaklığını ve cevizin tazeliğini kapatan bir cam, tatma isteğini de azaltır. [İş yeri cam filmi](isyeri-cam-filmi) arka depo ya da hazırlık geçişi için ayrılmalıdır.
+## Cadde üstü bürolar
+Birinci kattaki büroda oturan kişi, karşı kaldırımda bekleyen birinin gözüne tam denk gelebilir. Masayı pencereden bir buçuk metre içeri almak açıyı bütünüyle değiştirir. Yer yoksa [ofis cam filmi](ofis-cam-filmi) ile yalnız masa boyu düşünülür. Camın üstünden giren ışık çalışanındır; onu koridora kadar taşımak da mümkündür.
+## Hastane ve laboratuvar çevresi
+Sonuç bekleyen kişi kapıya bakar, içeriden çıkan herkesin yüzünü okumaya çalışır. Bu küçük gerilim [buzlu cam filmi](buzlu-cam-filmi) ile biraz hafifleyebilir. Yine de bekleme sırasını gösteren ekran uzakta ve açık olsun. Bilgi veren bir ekran varsa insanlar kapının camına daha az yüklenir, oda da sakinleşir.
+! aynali-cam-filmi-plaza|Plazada aynalı cam filmi
+## Mermer ve krom işletmelerinde ofis
+Vişne rengi mermerin parlatıldığı yerde su ve taş tozu birlikte sıçrar. Büronun camı sahaya değil avluya bakıyorsa temiz kalması kolaydır. Numuneleri gün ışığında göstermek gerekiyorsa camın rengi değişmemelidir. Müşteri, taşın damarını filmle değil kendi gözüyle görmek ister. Sadece fiyat defterinin durduğu köşeyi ayrı düşünün.
+# Hazar Gölü, Sivrice ve yazlık evler
+## Sahil yoluna bakan veranda
+Göl kenarında yürüyenle verandada oturan arasında çoğu zaman alçak bir duvar vardır. Masayı yarım metre geri çekmek, ayaktakinin göreceği yeri değiştirir. Gündüz kapalı camda bakışı azaltan ürün düşünülebilir. Akşam mangal yakıldığında ise herkes dışarıdadır ve camın bir görevi kalmaz; oturma düzeni asıl perdenizdir.
+## Suyun öğlen parıltısı
+Göl rüzgârsızken düz bir ayna olur. Parlama camın alt yarısından gelir. Elinizi gözünüzün altına koyduğunuzda rahatlıyorsanız sudan söz ediyoruz. Üst yarıyı açık bırakıp alt bölümde örnek denemek, Hazarbaba yönündeki dağ görüntüsünü korur. Rüzgârlı bir günde aynı denemeyi tekrarlayın; parıltı kırıldığında ihtiyaç azalabilir.
+## Yazdan sonra kapanan ev
+Ekimde kilitlenen yazlıkta cam kışı soğuk geçirir. İçeride kuruyan havlu ya da kapalı musluktan sızan su bütün kış buhar üretir. Kapatmadan önce evi bir gün havalandırın. Yeni film yapıldıysa dönüş gününü birkaç gece erteleyin. Kenarın tuttuğunu görmeden kapıyı çekmek, sonucu mayısa kadar merak etmek demektir.
+# Harput, Keban, Ağın ve Palu
+## Harput’ta taş ve manzara
+Kaleye yakın evden ova geceleri ışıl ışıl görünür. Koyu bir cam bu ışıkları da eksiltebilir. Eski yapıda kurum izni ve çerçevenin durumu ilk iki sorudur. Kürsübaşı sohbeti yapılan odada pencere zaten gece kullanılır. Gündüz ölçülen ihtiyacı bu odaya taşımayın; kalın bir perde ile alçak lamba burada daha eski ve daha doğru dostlardır.
+## Keban baraj kıyısı
+Seviyesi değişen su bazen evin önüne kadar gelir, bazen çamurlu bir kıyı bırakır. Yansıma da onunla birlikte yer değiştirir. Su çekildiğinde koltuğu geri alıyorsanız bu bir çözümdür, adı konmamıştır sadece. İki mevsim aynı koltuk boş kalıyorsa kalıcı bir örnek için pencerenin önüne geçmek anlam kazanır.
+## Ağın ve leblebi kavuran evler
+Evin altında kavurma yapılıyorsa ince kabuk tozu yukarı çıkar. Uygulama öncesi bir gün ocağı dinlendirin. Çok sıcak bacaya yakın camda ürün sınırını sorun. Üst kattaki oturma odası yola uzaksa mahremiyet aramayın. Küçük bir ilçede pencereden tanıdık sesi duymak, bazen perdeyi kapatmaktan çok daha iyi gelir.
+## Palu ve Arıcak yamaçları
+Yokuşta kurulan evde komşu çatının üstünden bakar. Camın altını kapatmak işe yaramaz. Yukarıdan geçen yolun fotoğrafını isteyin. Banyo açılınca görünüyorsa yalnız camı değil kanadın yönünü de düşünün. Merdivenli sokakta malzemenin elle taşınacağı mesafeyi yazmak, montaj gününün doğru kurulmasını sağlar.
+#### Maden ilçesi
+Dik vadide güneş geç gelir, erken gider. Koyuluk istemeden önce günün kaç saatinde lamba yandığını sayın; belki ihtiyacınız daha çok ışıktır.
+# Kovancılar, Karakoçan ve Baskil
+## Karakoçan’da yazın açılan evler
+Yurt dışından gelen aile temmuzda evi açar, ağustos sonunda kilitler. Altı haftada her iş bir arada yapılmak istenir: boya, perde, film. Boya önce bitsin, duvar kokusu gitsin. İkinci hafta ölçü, üçüncü hafta uygulama rahat bir sıradır. Gitmeye üç gün kala yapılan cam, size değil kilitli eve kalır.
+## Kovancılar sanayisi
+Yol kenarındaki satış ofisinde kamyon geçtikçe cam titreşir, toz kalkar. Kasiyer plakayı görmek ister, müşteri fiyatı. Görünmesi gereken çok şey vardır. Yalnız kasanın arkasını örtmek yeter. Akşam güneşi ekrana geliyorsa önce monitörün açısını, sonra bir saçağı, en son camı düşünmek en sade yoldur.
+## Baskil kayısı bahçeleri
+Haziranda sergilere yayılan kayısı turuncu bir zemin oluşturur ve yakın pencereye sıcak bir renk yansıtır. Bu birkaç haftalık manzaranın kimseye zararı yoktur. Bahçe evinin batı odası ise bütün yaz kavruluyorsa üstteki sacın altını inceleyin. Sıcak camdan değil çatıdan iniyorsa film o odayı serinletmeyecektir.
+# Elazığ’da film türü seçimi
+## Elazığ aynalı cam filmi uygulaması
+Karşılıklı yeni bloklar, cadde bürosu ve göl yoluna bakan kapalı bölüm değerlendirilebilir. Yansımanın karşı komşunun odasına düşüp düşmediğini sorun. Akşam oturulan salonda perde şarttır. Yönetim izniyle yapılan tek pencere denemesi, bütün cephe için fikir verir. Komşunuz rahatsızsa onun cümlesini de değerlendirmeye ekleyin.
+## Elazığ buzlu cam filmi uygulaması
+Banyo, laboratuvar kapısı, görüşme odası, balkon yan bölmesi ve yazlık duşu için düşünülebilir. Yeni yapıda silikonun kurumasını bekleyin. Yazlıkta camı silip ertesi sabah yeniden bakın. Mat bölümün üstünden gelen ışığın aynaya ulaşması günlük kullanımı kolaylaştırır; tıraş olan biriyle birlikte denemek bu yüzden iyi fikirdir.
+## Elazığ güneş kontrol cam filmi uygulaması
+Yüksek kattaki batı salonu, güneye bakan çalışma odası ve geniş cam balkon için açık örnekten başlayın. Camın kaplamasını öğrenmeden sipariş vermeyin. Kışın ova soğuk, güneş değerlidir. Örneği ocakta çıkarmak ister miydiniz? Cevap evetse hareketli gölge belki size daha uzun süre hizmet eder.
+## Elazığ kumlama cam filmi uygulaması
+Büro adı, site blok harfi, oda numarası ya da üzüm salkımı [kumlama cam filmi](kumlama-cam-filmi) ile yapılabilir. Salkımda on iki tane yeter, otuz tane uzaktan lekedir. Mermerci kapısına damar çizmek yerine şirket adını yazın; damarı içerideki numune çok daha güzel anlatır. Yazıyı göz hizasının biraz altına koymak okumayı kolaylaştırır.
+# Evde oda oda Elazığ günleri
+## Salon
+Otuz günlük takvimde en çok harf genellikle salona yazılır. G harfi çoksa koltuğu, K harfi çoksa lambayı oynatın. Değişiklikten sonra on gün daha yazın. Harfler azalmadıysa [ev cam filmi](ev-cam-filmi) için artık hangi camı konuştuğunuz bellidir. Yeni evde rastgele değil, kayıtla alınan karar sonradan kimseyi üzmez.
+## Mutfak
+Harput köftesi yuvarlanırken iki el de doludur, perdeye uzanan olmaz. Güneş gözünüze geliyorsa tezgâhın yönü değişmez, stor değişebilir. Kenger, ışkın ve otlar ayıklanırken yeşili görmek gerekir. Karşı mutfakla göz göze gelmek rahatsız ediyorsa alt bölüm düşünülür; dost bir komşuysa iki mutfak arasında selam kalsın.
+## Yatak odası
+Yeni mahallede sokak lambaları bazen daha parlaktır. Perdenin üstünden sızan ışığı görmek için gece başınızı yastığa koyun. Film değil, kornişi tavana yaklaştırmak bu çizgiyi yok eder. Gündüz çocuk uyuturken dışarıdan görünmek ayrı bir başlıktır. İkisini takvimde farklı harfle işaretlediyseniz çözüm de kendiliğinden ayrılır.
+## Banyo
+Penceresiz banyoda yalnız kapı camı vardır. Koridordaki ışık yanınca gölge belirir. Mat bölüm düşünülürken koridor ampulünü de hesaba katın. Yeni evin fanı gerçekten çekiyor mu, ince bir kâğıt tutarak bakın. Kâğıt yapışmıyorsa camdan önce fanın borusu kontrol edilmelidir; yeni olması çalıştığını kanıtlamaz.
+# Elazığ’da montaj gününe hazırlık
+## Site ve yüksek kat
+Asansörün boyunu, yük saatini ve otopark girişini öğrenin. Uzun kutu yolcu asansörüne çapraz sığabilir ya da hiç sığmaz. Güvenliğe ekip adını bırakın. Pencere önündeki koltuğu siz çekin; yeni parkede ağır eşya sürüklemek, camdan daha pahalı bir iz bırakabilir. Halının altına kayıp köpük koymayın.
+- Otuz günlük harf takvimi dolduruldu
+- Cam garantisi okundu
+- Site yönetiminden cevap alındı
+- Asansör boyu ölçüldü
+- Karşı inşaatın çalışma günü öğrenildi
+## Göl evinde
+Anahtar, su ve elektrik hazır olsun. Rüzgârın çıktığı öğleden sonra yerine sakin sabah saati seçin. Kapıdan girip çıkan çocuklara o gün başka giriş gösterin. Ekip dönmeden önce verandadan değil yürüyüş yolundan birlikte bakın. Yazlıkta beğeninin son sözü, her gün geçen yabancının gördüğü açıda gizlidir.
+# Elazığ için tasarlanmış üç olay
+Kişiler gerçek değildir. Yeni ev, çarşı ve göl için üç farklı düşünme yolunu gösterir.
+## Takvimdeki G harfi
+Aile bütün evi kaplatmak isterken takvime yirmi iki G, iki K yazıyor. G’lerin hepsi salonun sağ camında. Koltuk değişiyor, harf dokuza düşüyor. Kalan dokuz gün için tek cam deneniyor. Otuz iki metrekarelik istek, dört metrekareye inerken evdekiler ilk kez aynı pencereden söz ettiklerini fark ediyor.
+## Orcik ve ayna
+Dükkâncı parlak bir cephe istiyor. Müşteri camda kendini görüp saçını düzeltiyor ve yürüyüp gidiyor. Çırak bunu sayıyor: bir saatte on dört kişi. Örnek iniyor, orcikler ışığın altına diziliyor. Ertesi gün duranların çoğu saçına değil cevize bakıyor ve biri tatmak için içeri giriyor.
+## Hazar’da alçak duvar
+Yazlıkçı yoldan geçenlerden yakınıyor. Kızı sandalyede, babası yolda duruyor; yalnız baş ve omuz seçiliyor. Duvarın üstüne lavanta saksıları geliyor. Camlara dokunulmuyor. Akşam rüzgârında lavanta kokusu masaya ulaşıyor ve aile, film için ayırdığı parayla eski salıncağı onarıyor.
+# Yeni camı ve göl camını korumak
+Yeni evde camın üstündeki etiketi jiletle kazımayın. Ilık sabunlu su ve sabır çoğu izi alır. Gölde ise su damlası kireç bırakabilir; sulama fıskiyesini camdan uzağa çevirin. Filmli yüzde amonyaklı ürün kullanmadan önce üreticinin bakım önerisini okuyun. Bez seçimi markadan daha çok temizliğine bağlıdır.
+Taşındığınız yılın sonunda bütün camları bir kez dolaşın. Bina yerine otururken pencere kanadı ayar isteyebilir ve kenara sürtebilir. Kolu çevirirken direnç hissediyorsanız film değil menteşe konuşulmalıdır. Ayar yapılınca sürtünme biter. Kenarda iz kalmışsa fotoğrafını kolun fotoğrafıyla birlikte gönderin.
+# Elazığ siparişi için ölçü, fiyat ve kargo
+## Ölçü
+Blok, kat, oda ve yön ile başlayın. En ve boyu [metraj hesaplama](#metraj) alanına girin. Projedeki tip daire çizimine güvenmeyin; uygulamada birkaç santim değişmiş olabilir. Aynı sitede akrabanız varsa onun ölçüsünü değil, metreyi ödünç alın. Kendi camınız kendi sayısını hak eder.
+## Fiyat
+Film ücretleri tablodadır, gönderi bedelini alıcı karşılar, montaj ayrıca hesaplanır. Yeni evin perdesi, avizesi ve taşınması varken bütçe daralır. Takvimde en çok harf alan camı önce yapın. Diğerleri bir kış bekleyebilir. Evin sizi değil, sizin evi tanımanız için bu bekleme aslında bir kazançtır.
+## Gönderim
+Yeni sokakların adı haritada görünmeyebilir. Bloğun önünden konum ve yakın bir market adı ekleyin. Site güvenliği paketi kabul ediyorsa dik durmasın diye not bırakın. Göl evine kışın gönderim istemeyin, merkezdeki adresi kullanın. Teslimde kutunun uçlarını kurye yanınızdayken kontrol edin.
+! cam-korkuluklu-balkonlar|Cam korkuluklu balkonlar
+# Elazığ’da okul, yurt ve ortak alanlar
+## Üniversite çevresinde kiralık daire
+Her eylülde yeni bir grup eski grubun perdesini devralır. Perde dar geldiğinde film sorulur. Ev sahibi izin verse bile önce perdenin dikişini açtırın; on santim kumaş gündüz ve gece birlikte çalışır. Yıllardır aynı cam için her kiracı yakınıyorsa o zaman kalıcı çözümü ev sahibi düşünmelidir.
+## Sitenin çocuk kulübü
+Anneler bahçeden çocuğunu görmek, çocuklar ise resim yaparken rahat bırakılmak ister. Camın üst yarısı açık, alt yarısı renkli kâğıtlarla dolu olabilir. Kâğıtlar değişir, çocuk büyür. Kalıcı bir hayvan figürü üç ay sonra sıkar. Bu oda için en iyi yüzey, her hafta yeniden yapılabilen yüzeydir.
+## Bina girişindeki cam kapı
+Yeni ve çok temiz cam bazen fark edilmez, insanlar ona yürür. Göz hizasında ve çocuk boyunda iki ince işaret bu tehlikeyi azaltır. Blok harfi bu işaretin parçası olabilir. Kapının itileceği yönü de yazın. Taşınma günlerinde eşya taşıyan kişi, arkasını dönerek yürür ve camı en son o görür.
+# Elazığ için son denemeler ve okuma
+## Mum denemesi
+Akşam lambaları söndürüp masada tek bir küçük ışık bırakın. Dışarıdan bakan kişi ne seçiyor? Sonra büyük lambayı yakın ve sorun tekrar. Aradaki fark, gece mahremiyetinin camdan çok lambaya bağlı olduğunu size bir dakikada öğretir. Bu denemeyi yapmadan gündüz filminden gece hizmeti beklemek haksızlık olur.
+## Sessiz oda denemesi
+Yeni evde sesler yabancıdır: asansör, su borusu, karşı inşaat. Camdan geldiğini düşündüğünüz sesi dinlemek için kulağınızı fitile yaklaştırın. Başka yerden geliyorsa camı suçlamayın. Görünme, sıcaklık ve ses listesini ayrı tutan aile, aynı paradan üç kat daha çok fayda görür. Çünkü her dert kendi kapısını çalar.
+## Hangi yazıyı okumalı?
+Yeni aldığınız koltuk pencerenin önündeyse [eşyalar neden solar](esyalar-neden-solar) yazısına bugün göz atın; solma başladıktan sonra okumak geç olabilir. Karşı bloktan akşam görünmekten çekiniyorsanız [dışarıdan içeriyi göstermeyen film](disaridan-iceriyi-gostermeyen-cam-filmi) yazısı, beklentiyi doğru yere koymanıza yardımcı olur.
+Bir yıl sonra takvimi yeniden açın. Artık hangi komşunun kaçta çay içtiğini, güneşin hangi halıya düştüğünü biliyorsunuz. Yeni ev eski evinize dönmüştür. O gün hâlâ perdeye uzandığınız tek bir cam varsa onun için yapılacak iş, ilk hafta aklınıza gelen bütün fikirlerden daha doğru olacaktır.
+# Elazığ’daki yeni pencereniz size ne söylüyor?
+Takviminizde hangi harf çoğaldı? Onu ölçü, kat ve fotoğrafla yazın. Yalnız film ya da montajlı uygulama seçebilirsiniz. Başka bir ilde kalan eski eviniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasından o şehri bulabilirsiniz.

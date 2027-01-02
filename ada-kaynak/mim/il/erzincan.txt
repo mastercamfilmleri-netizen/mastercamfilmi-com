@@ -1,0 +1,142 @@
+@Erzincan|erzincan|Doğu Anadolu|modern-villa-bahce
+T Erzincan Cam Filmi | Ev, Ofis, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Erzincan cam filmi: ev, ofis, aynalı, buzlu ve güneş kontrol film. Merkez, Tercan, Üzümlü, Refahiye, Kemaliye için montaj ve kargo.
+H ev, ofis, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Merkezde az katlı ev, Ergan yolunda konaklama yeri, Kemaliye’de taş ve ahşap konak. Camınızı yazın; filmi Erzincan’a gönderelim ya da montajını yapalım.
+N Geniş ova, az katlı evler ve Kemaliye|Ev, güneş kontrol
+K Sivas,Giresun,Gümüşhane,Bayburt,Erzurum,Bingöl,Tunceli,Elazığ,Malatya
+C Merkezde bahçeli ev|Kaldırımdan geçen gündüz salonu zor seçer.|aynali
+C Ergan yolunda konuk odası|Kar ışığı masadan uzaklaşır.|gunes-kontrol
+C Kemaliye’de konak banyosu|Yokuştan bakış kesilir, ışık kalır.|buzlu
+C Fevzipaşa’da büro|Müşteri dosyası vitrinden okunmaz.|ofis
+? Erzincan’ın hangi ilçelerine cam filmi gönderirsiniz?|Merkez, Tercan, Üzümlü, Refahiye, Kemah, Kemaliye, İliç, Çayırlı ve Otlukbeli için sipariş bilgisi gönderebilirsiniz.
+? Erzincan’da montaj hizmeti veriyor musunuz?|Evet, Erzincan’da montaj hizmetimiz mevcut. Kemaliye gibi uzak ilçelerde yol, konaklama ve uygulama günü birlikte planlanmalıdır.
+? Cam filmi deprem güvenliği sağlar mı?|Dekoratif ya da güneş filmi yapıyı güçlendirmez. Cam parçalarının tutulmasıyla ilgili beklenti için ayrı güvenlik ürünü ve uzman görüşü gerekir.
+? Bahçeli evin bütün pencerelerini kaplatmak gerekir mi?|Hayır. Bahçe duvarı, ağaç ve oda kullanımı farklıdır. Yalnız gerçekten bakış ya da parlama olan camları işaretleyin.
+? Kemaliye evlerinde film için izin gerekir mi?|Koruma durumuna bağlıdır. Dışarıdan fark edilecek bir değişiklikten önce ilgili kuruma danışmanız ve yazılı cevabı beklemeniz gerekir.
+? Taş bir evde ölçüyü nereden almalıyım?|Camın görünen yüzünden alın. Duvar boşluğunu değil, eni ve boyu birkaç noktada ölçün; eğrilik varsa fotoğraf ekleyin.
+# Erzincan’da evler alçak, gökyüzü geniştir
+Erzincan’da caddeler geniş, binaların çoğu alçaktır. Güneş bir pencereye gelirken önünü kesen gökdelen bulmaz. Aynı açıklık yürüyen birinin de bahçeye ve alt kata rahatça bakmasını sağlar. Burada cam kararını kat yüksekliği değil, bahçe duvarının boyu, kaldırımın uzaklığı ve evin önündeki ağacın mevsimi belirler.
+Ovanın kenarındaki dağlar sizi yanıltmasın; güneş şehirde yazın uzun kalabilir. Kemaliye’de ise kayalık vadi gününün yarısını gölgeye çevirebilir. Üzümlü’de bağ, Tercan’da baraj, Refahiye’de çam vardır. İlin adını yazmak ilk adımdır, ama film seçmek için bu dört dünyadan hangisinde oturduğunuzu da söylemeniz gerekir.
+Evin güvenli olması burada sıradan bir konuşma değildir. Cam filmi bu kaygının yerine geçmez. Süsleyen, ışığı azaltan ya da görüntüyü dağıtan bir ürün alıp “ev güçlendi” demek yanlış olur. Güvenlikle ilgili sorularınızı ayrı yazın, güneş ve mahremiyetle ilgili olanları burada birlikte küçük parçalara ayıralım.
+## Kaldırımdan salona yürüyün
+Bahçe kapısından başlayıp pencereye kadar adım sayın. Kaçıncı adımda koltuğu, kaçıncıda yüzü görüyorsunuz? Kaldırımdan yüz seçilmiyorsa yalnız bahçe içindeki bakış kalmıştır. Orada da gelen kişi zaten sizin misafiriniz olabilir. Mesafe defteri, büyük bir camın neden küçük bir ihtiyaç taşıdığını kolayca anlatır.
+! modern-villa-bahce|Bahçeli modern villa
+## Dağa gelen ışık
+Munzur yönü sabah başka, öğleden sonra başka renge girer. Örnek tuttuğunuzda yalnız odadaki kâğıda değil, dağın rengine de bakın. Kar hâlâ beyaz, kaya hâlâ kahverengi görünüyor mu? Pencereyi dağ için seven biri bu küçük renk kaymasını her gün görür. Siz bir kez fark ederseniz o her sabah fark edecektir.
+## Sıcak ova, serin gece
+Yazın öğlen kapatılan perde akşam açılır. Aynı cam, birkaç saat içinde iki zıt istek taşır. Bu hareketi kolay bir stor sağlayabilir. Kalıcı ürün, yalnız storun gün boyu kapalı kaldığı yerde düşünülsün. Gece perdeyi açıp serinliği içeri almak istiyorsanız pencereyi de kilitli değil, güvenle açılır bırakın.
+# Merkezde bahçeli evler ve apartmanlar
+## Kaldırıma yakın salon
+Genç ağaçlar yazın bir perde olur, kışın yaprak dökülünce salon yeniden açılır. [Aynalı cam filmi](aynali-cam-filmi) gündüz için incelenebilir, fakat kış akşamında ışığın dışarı taştığını unutmayın. Ağacın dalı hangi ay boş kalıyor? O ayın fotoğrafını çekin. Yazın siparişi verip kışın şaşırmak, mevsim değil eksik bilgi sorunudur.
+## Bahçe ve mutfak kapısı
+Yemek masasının dışarı çıktığı evlerde sürgü durmadan açılır. Alt cama yapılan süs her saat bir ele değer. Önce kapıyı hangi yükseklikten tuttuğunuzu izleyin. [Ev cam filmi](ev-cam-filmi) bu bölgeyi boş bırakacak biçimde düşünülebilir. Bahçeyle mutfağı ayıran görüntü, aralarındaki yürüyüşten daha değerli olmamalıdır.
+## Az katlı apartmanda ikinci kat
+İkinci katta otururken karşı komşu sizinle aynı göz hizasında olabilir. Üçüncü kat ise çatınıza bakar. Aynı binada iki daire iki farklı bakış yaşar. Komşunuzun hazır ölçüsünü almak yerine kendi balkonunuzdan yaprak ve cam hizasını fotoğraflayın. Ardından [mahremiyet cam filmi](mahremiyet-cam-filmi) yazısındaki karşılaştırmaya geçin.
+#### Yeni ev ve gözle görünür çatlak
+Camda ya da kasada beklenmedik bir çatlak varsa üstünü kapatmayın. Önce yetkili kişiyle inceleyin, sonra filmin gerçekten gerekip gerekmediğini konuşun.
+! aynali-camli-apartman|Aynalı camlı apartman
+# Büro, mağaza ve hizmet alanları
+## Fevzipaşa Caddesi
+Öğlen alışverişi yapan kişi bürodaki ekranı kaldırımdan okuyabiliyorsa koltuğu değil ekranı çevirin. Sokağa en yakın masada duran müşteri dosyalarını kapatın. [Ofis cam filmi](ofis-cam-filmi) yalnız iki adım sonra hâlâ okunan yer için gereklidir. Dışarıdan gören kişi binayı da görmeli; içeride ne iş yapıldığı tamamen kaybolmamalıdır.
+## Tulum peyniri satan dükkân
+Peynirin beyazı, balın altın rengi camın arkasında doğal durmalıdır. Serin dolap kapısına ışık çarpıyorsa dolabın yönünü değiştirin. Vitrini koyulaştırmak ürünü daha serin yapmaz. Arkada yıkanan deri tulum görünmesin isteniyorsa iç geçişte [iş yeri cam filmi](isyeri-cam-filmi) düşünülebilir. Sıcak ve ıslak yüzey için önce uygunluk sorun.
+## Bakır işçiliği
+Çekiç izi yakından güzeldir, uzaktan yalnız büyük bir ışıktır. Cam parlıyorsa müşteriyi ürüne yaklaştırmak yerine lambayı yana alın. Bakırın ismini bir çizimle anlatacaksanız tek ibrik yeter. Her desenin altındaki ayrıntı görünür olsun diye vitrini tamamen parlatmak, el işini fabrika malı gibi düz gösterebilir.
+## Sağlık ve danışma odası
+Bekleme alanı geniş olduğunda insanlar kapıdan daha uzak otursa bile kapı açıldığında herkes dönüp bakabilir. [Buzlu cam filmi](buzlu-cam-filmi) oda doluyken de boşken de anlaşılacak bir yükseklikte kullanılmalıdır. Görüşme sesi yayılıyorsa önce sesi çözün. Görüntüyle ses, aynı kapıda duran iki ayrı mahremiyet sorunudur.
+# Kemaliye ve Karanlık Kanyon yolu
+## Kapı tokmağı ile pencere
+Kemaliye evinde kapı tokmağının bile bir sesi, pencere kafesinin ayrı bir düzeni vardır. Parlak yüzey bu konuşmayı bozabilir. Ev sahibi olarak izin durumunu öğrenin. İçte keten, dışta kepenk yetiyorsa yeni ürün eklemeyin. Bir detayın güzelliği, yanında çok fazla yeni ayrıntı olmadığında daha kolay seçilir.
+## Yokuşta konaklayan misafir
+Sokaktan gelen bakış bazen çatının üstünden, bazen alt merdivenden gelir. Banyo camını yalnız ayaktaki kişinin boyuna göre kapatmak yetmeyebilir. Misafir kapısını açık bırakıp bir kez yukarıdan, bir kez aşağıdan bakın. Mat bölüm küçük kalabiliyorsa küçük tutun. Karanlık kanyona gelmiş kişi odada daha fazla karanlık aramaz.
+## Taşın yanında nem
+Taş duvar yazın serin, kışın sudan önce uyarı verir. Pervazdaki ıslak nokta büyüyorsa filmle örtmeyin. Köşeden çatıya, oradan oluğa kadar izleyin. Kuruma başladığında aynı camın fotoğrafını yeniden çekin. Tarihî pencere için değerli olan yalnız yeni ürünün uyumu değil, eski malzemenin nefes almaya devam etmesidir.
+## Kanyon gezisinden dönen kalabalık
+Sezonda dar sokak dolar, akşam tekneden ve yürüyüşten dönenler birbirine karışır. Gündüz görünmeyen oda akşam öne çıkabilir. Konukevinin çalışanı o saatte sokağa çıkıp odaların ışıklarına baksın. Gerçekten seçilen pencere tekse bütün cepheyi değiştirmek için sebep kalmaz. Gece lambasını indirmek bile sonuç verebilir.
+# Ergan, Üzümlü ve ovanın çevresi
+## Kar üzerinde konaklama
+Kayak sonrası odaya giren misafir ıslak ayakkabısını çıkaracak yer arar. Camın önüne konan sandalye bir saat sonra su izi bırakır. Yağmurluk ve ayakkabı köşesini kapıya alın. Kar parlaması yemek masasında sürüyorsa [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneği öğlen denenebilir. Isı yalıtımı vaadiyle koyu ürün seçmeyin.
+## Üzümlü bağları
+Karaerik üzümü toplanırken sabah serin, öğlen parlak bir gün yaşanır. Bağ evinin dış yemek yeri kullanılıyorsa iç cam akşama kadar boştur. En çok görünen pencere ile en çok kullanılan pencereyi karıştırmayın. Çocukların kurutulmuş üzümü masaya serdiği camda, doğal rengi göremeyen biri tatlıyı da seçemez.
+## Girlevik’e uzanan yol
+Şelaleye giden misafir hafta sonu evinizin önünde durabilir. Pazartesi kimse yoktur. Kalıcı ürün için bir buçuk günlük kalabalığa mı, hafta boyu kalan manzaraya mı ağırlık vereceksiniz? Mümkünse iki hafta sonu sayın. Yaz bitince de sürüyorsa bakış gerçek, yalnız bir bayramda oluyorsa perdeyle yönetilebilir bir misafirliktir.
+#### Kışın açılan kapı
+Her misafir girerken soğuk hava da girer. Camdaki buğuya bakıp filme karar vermeden önce kapı önünde küçük bir rüzgârlık düşünün. Uygulamanın kenarı, kapının açıldığı ilk dakikada uzun süre ıslanmamalıdır.
+# Tercan, Refahiye, Kemah ve İliç
+## Tercan barajı
+Geniş su güneşli öğlende arka duvarı bile aydınlatır. Kış donduğunda görüntü sakinleşebilir. Su ve buz için ayrı fotoğraf isteyin. Örnek yalnız birinde işe yarıyorsa ikinci hafta sonunu bekleyin. Çalışma masası gölden uzaklaşabiliyorsa onu kaydırmak, suya baktığınız her gün için daha geniş bir manzara bırakır.
+## Refahiye çam yolu
+Ağacın gölgesi yazın serinlik, kışın gün ışığı eksikliği demektir. Koyu film bu iki dönemi birleştirip sürekli karartabilir. Ormanda gizliliği gerçekten kim bozuyor? Kamp yolu ise yolu gören cam, hiç kimse değilse yalnız alışkanlıktır. Önünde yol olmayan pencereyi örtmek, çamları da sizden gereksiz biçimde saklar.
+## Kemah ve tuz kokusu
+Sert toprakta yaşayan küçük evde pencerenin altına beyaz bir iz geliyorsa duvar tuzu mu, temizlik suyu mu, kar suyu mu öğrenin. Uygulama üçüne aynı cevabı vermez. Kale yokuşundan geçen kişi içeriyi yukarıdan görüyorsa denemeyi bu yükseklikte yapın. Camın yarısını kapatıp bakışın tamamını bırakmak kolaydır.
+## İliç’te iş yeri
+Çalışan servisinin gün içinde iki kez durduğu büro bir anda görünür, sonra sakinleşir. Mesai listesini duvardan alın. Camı kapatmak isterken gelen aracın görülmesini engellemeyin. Güvenlik izniyle çalışılacak alanlarda ekibi önceden haberdar edin. İş ile günlük yaşam aynı binadaysa iki ayrı fotoğraf ve iki ayrı ölçü listesi hazırlayın.
+# Erzincan’da film türüne nasıl bakılır?
+## Erzincan aynalı cam filmi uygulaması
+Kaldırıma yakın salon, gündüz bürosu ve karşılıklı alçak daireler değerlendirilebilir. Evin rengini ve komşunun güneşini de düşünün. Kışın uzun akşamlarında perde olmazsa içeride oturan görülebilir. Bahçede yaprak döküldüğünde bir kez daha bakın. Yaz ağacının yaptığı iş, kış filmiyle tam tamına aynı olmayabilir.
+## Erzincan buzlu cam filmi uygulaması
+Kemaliye banyosu, sağlık odası, danışma kapısı ve kapalı depo için incelenebilir. Taş evde koruma ve nem öncedir. Görüntüyü engellerken acil çıkış kolunu, kişi boyunu ve açılan kanadı koruyun. Gece lambası yanarken beliren siluetin sizi rahatsız edip etmediğini görmeden, yalnız gündüz mat olduğu için sevinmeyin.
+## Erzincan güneş kontrol cam filmi uygulaması
+Ergan yönünde kar ışığı, merkezde batı salonu, ofiste öğlen parlaması için düşünülebilir. Isıtma, güneş ve yansıma aynı şey değildir. Temmuzda kalkan bir stor, ocakta ışık geri verebilir. Ürün kalıcıysa çift camı ve saatleri kontrol edin. Güneşten rahatsız olduğunuz mevsimde bile sabahı odada geçirmeden kararı bitirmeyin.
+## Erzincan kumlama cam filmi uygulaması
+Kapı tokmağı, sade bir ibrik, mağaza adı ya da oda numarası [kumlama cam filmi](kumlama-cam-filmi) ile çizilebilir. Karanlık Kanyon’un bütün kıvrımlarını kapıya kopyalamayın. Kemaliye’yi tek kapı halkası bile hatırlatır. Yazı küçükse onu halkanın dışına alın; güzel bir çizim okunamayan isme dönüşmesin.
+# Evde güneş ve misafirlikle ilgili küçük seçimler
+## Salon
+Pazar öğlen ailenin en büyük kahvaltısı kurulduğunda koltuklar cama yaklaşır. Böyle bir güne göre her gün oturacağınız yeri değiştirmeyin. Salı sabahı aynı masada bir kişi oturuyorsa onun ışığını esas alın. Misafir kalkınca geri gelen rahatlık, sürekli yaşanan rahatsızlıktan daha az maliyetli bir plan isteyebilir.
+## Mutfak
+Kesme çorbası için hamur açılırken una gelen güneş hem güzeldir hem biraz yorar. Masanın yarısını gölgeye çekin. Alt camdan bahçe yolunu gören kişi varsa bölümü masaya göre değil yola göre hazırlayın. Çorba buharı camı kaplıyorsa fanın gücünü değil, gerçekten açık çalışıp çalışmadığını kontrol edin.
+## Yatak odası
+Serin gece için pencere aralanır, sabah sokak sesi duyulur. Film bu aralıktan giren sesi kesmez. Perdeyi kapatıp pencereyi de kapatmak odanın havasını bozabilir. Gece açık kullandığınız kanatta gündüz gizliliği için kalıcı ürün ne yapacak? Bu soruya tek cümleyle cevap veriyorsanız yerini değiştirmeniz gerekebilir.
+## Banyo
+Bahçe ışığı banyo camına gece arkadan değil önden gelebilir. Mat yüzeyde içeride duranın gölgesi yine seçilebilir. İçerideki ampulü aşağı alın. Bahçe lambasını da kontrol edin. İki ışığın ortasında kalan cam, katalogdaki örnekten çok farklı görünür. En doğru deney, gece duş yokken lambaları yakarak yapılır.
+# Montaj gününden önce bahçe ve evi hazırlayın
+## Bahçede
+Merdiveni sulanmış toprağa kurmayın. Gülün dalı ve fıskiye suyu cama ulaşıyorsa bir gün önce kapatın. Aracın ağaç dibine girmesi kökü ve boruyu ezebilir. Uygulamacıya kapının geniş tarafını gösterin. Bahçeyi dağıtmadan çalışmak, işin yarısını henüz ilk film açılmadan doğru yapmaktır.
+- Kaldırımdan adımlar sayıldı
+- Kış ve yaz ağacı karşılaştırıldı
+- Korunan evin izni soruldu
+- Bahçe ıslak değil
+- Ertesi gün camı görecek kişi belirlendi
+## Kemaliye yolunda
+Bir gece kalmayı planlıyorsanız malzeme de serin olmayan kapalı odada kalsın. Dar sokakta kutuyu taşırken alçak balkon ve tabelalara çarpmayın. Kapı tokmağının bile yerini ölçüde işaretlemek gerekebilir. İş bitince rüzgârın konağın arkasından nasıl geldiğini öğrenin; dönüşte boşluktan gelen ses film değil, eski kapı olabilir.
+# Erzincan için kurgusal üç pencere
+Bunlar gerçek müşterilerin fotoğrafından yazılmadı. Farklı evlerde aynı sözcüğün ne kadar başka anlama geldiğini gösterir.
+## Onuncu adım
+Ev sahibi kaldırımdan salonun göründüğünü söylüyor. Arkadaşı onuncu adımda kimseyi seçemiyor. On ikinci adım bahçenin içi çıkıyor. Kapının önüne küçük bir ağaç saksısı yerleştiriliyor. Salon camı açık kalıyor. Arkadaşı eve geldiğinde saksıyı değil, ilk kez fark ettiği güzel halıyı konuşuyor.
+## Peynirin rengi
+Dükkân camına koyu bir örnek tutuluyor ve beyaz peynir griye dönüyor. Müşteri daha serin göründüğünü sanıp soruyor, satıcı yanlış anlamayı hemen fark ediyor. Dolap bir metre geri gidiyor, cam olduğu gibi kalıyor. Peynirin rengi geri dönünce aynı müşteri bu kez fiyatını değil hangi yayladan geldiğini soruyor.
+## Kapı tokmağının sesi
+Konak sahibi gece odaların görülmesinden çekiniyor. İki kişi sokağa çıkıp bakıyor, yalnız en alttaki oda aydınlık. Oda lambasının yönü değişiyor, banyoya da küçük mat bölüm soruluyor. Evin dışında hiçbir değişiklik olmuyor. Ertesi sabah misafir sadece tokmağın sesini duyup hangi kapıya geldiğini anlıyor.
+# Bahçe, kar ve toprak arasında bakım
+Yazın çime yakın cam suyla birlikte toprak alır, kışın ayakkabının sesi karla içeri girer. Her mevsimde aynı bezi kullanmayın. Toprağı temiz suyla yumuşatın, kardan kalan tuzu hemen alın. Filmli yüzde tırnak ve kazıyıcı gezdirmeyin. Kir bir damlada çıkmıyorsa bir sonraki damlayı daha yavaş kullanın.
+Nisanda ağacın ilk yaprağı çıktığında pencerenin bütün kenarlarını yeniden gözleyin. Ağaç, kışın sizden gizlenen dışarıyı değiştirir. Belki artık bakış yoktur. O zaman camın temizliğini yapıp listeyi daraltın. Ürünün doğru olduğu yerle yalnız kış boyunca geçici olduğu yer böyle ayrılır.
+# Erzincan siparişinde metraj, fiyat ve kargo
+## Ölçü
+Kaldırım, bahçe ya da iç kapı diye ilk kelimeyi yazın. Sonra en, boy, adet bilgilerini [metraj hesaplama](#metraj) ile birleştirin. Evin iki yanında aynı pencere varsa ölçüleri ayrı alın; biri ağaç altında, diğeri açık güneşte olabilir. Aynı en ve boy, aynı gerçek ihtiyacı anlatmaz.
+## Fiyat
+Film bedelini tabloda bulabilirsiniz; kargo müşteriye, montaj ayrı plana aittir. Bahçeli evde gördüğünüz her camı eklemeyin. Onuncu adımda kaybolan, yirminci adımda yeniden görünen pencereyi listeden ayırmak bile metrajı azaltabilir. Kalite eksiltmeden küçülen liste, çoğu zaman en çok düşünülen listedir.
+## Gönderim
+Dağlık yolda kargo gecikirse dükkân açılışını filme bağlamayın. Merkezde teslim alan kişiyle Kemaliye’ye götürecek kişinin aynı olup olmadığını yazın. Tulum peyniri dolabının yanına soğuk ve nemli bir kutu koymayın. Ruloyu kapalı, yatay ve kuru yerde açmak ilk kontrolü de daha doğru yapar.
+! cam-bolmeli-toplanti-odasi|Cam bölmeli toplantı odası
+# Erzincan’da okul, yurt ve ortak bahçe
+## Meslek atölyesinin camı
+Öğrenci metal parçayı incelerken öğretmen kıvılcımı, koridordaki arkadaş ise yapılan işi görmek ister. Görüşü kapatmadan önce korunması gereken çizimi kenara alın. Mat bölüm yalnız kişisel dosya masasına yerleşsin. Güvenlik uyarısını okuyacak göz, filmin arkasında bir işaret aramak zorunda kalmamalıdır.
+## Yurt bahçesi
+Yazın çimde oturan öğrenciler alt katı aynı anda görür. Kışın bahçe boş kalır. Hareketli kalın perde, iki mevsimin sorusuna tek bir ürünle aldatıcı bir cevap vermez. Yıl boyunca çalışma masası bahçeden görünüyorsa camın bir bölümü denenebilir. Öğrencinin masası taşınabiliyorsa önce o adım atılmalıdır.
+## Cami avlusuna bakan ev
+Cuma günü avlu birkaç saat dolar, öbür zamanlar serin gölge kalır. Evin önünde oturup yalnız o saati değil, sıradan bir çarşamba gününü de fotoğraflayın. Yaşlı komşunun selamını gören pencere için haftalık kalabalığı büyütmek kolaydır. Bir perde kısa zamana, film sürekli duruma daha uygun olabilir.
+# Erzincan’da üç ışık ve üç mevsim
+## Bahar yaprağı
+Yaprak henüz yeni çıkarken geçen güneş dallar arasından çizgiler bırakır. Camda desen varmış gibi görünür. Bu doğal hareketi bozacak ikinci bir şekil eklemeyin. Yapraklar kalınlaştıktan sonra yeniden bakın. Bahçenin sizin için yaptığı düzeni görmeden camda sürekli bir şerit seçmek, ağacı hesaba katmamak demektir.
+## Yaz ikindisi
+Masaya düşen sıcak ışık yirmi dakika mı, üç saat mi sürüyor? Oturacağınız yerde bardağı bekletin. Buz hızla eriyorsa cam değil, perde ve hava akışı da çalışmalıdır. Işığı azaltan örnek gazeteyi karartıyorsa pencerenin kışına ayrılan hakkı kısmış olabilirsiniz. İki kazanç arasında tek kaybı açıkça yazın.
+## Kışın kar sesi
+Kar yağarken sokak sessizleşir, oda sesi artar, pencere beyaza döner. Böyle bir günde film gerekip gerekmediğini değil, evinizin nerede daha sıcak olduğunu izleyin. Bir köşede nem topluyorsa önce o bölümün boşluğunu bulun. Kar durduktan sonra bakış aynı yerde kalıyorsa yeniden konuşmak doğru olacaktır.
+#### Masadaki üç fotoğraf
+Bahar, yaz ve kış fotoğraflarını yan yana koyup hiçbirinin altına “en iyi” yazmayın. Hangisinde perdeye uzandığınızı daire içine alın. İşaret yoksa ihtiyacınız belki geçen bir öğleden ibarettir.
+# Erzincan için okuma ve son karar
+Aynalı görünümün akşam ne yapacağını bilmek istiyorsanız [gece görünürlüğü](aynali-cam-filmi-gece-gosterir-mi) yazısını mutlaka kışın da okuyun. Koyuluk ararken kaybedeceğiniz ışığı merak ediyorsanız [güneş filminde ton seçimi](gunes-kontrol-filminde-ton-secimi) yazısı, bahçeli evde iki mevsimi karşılaştırmanıza yardımcı olur.
+Kaldırımdan eve doğru bir kez daha yürüyün. Onuncu adımda sizi görmeyen kişi, kapıya gelince gülümsüyorsa belki pencere ve bahçe zaten yeterince iyi çalışıyordur. Görünmeyi istemediğiniz nokta yalnız biriyse ona odaklanın. Geniş bir şehirde ferah kalmak, bazen küçük bir bölümü doğru seçmek kadar kolaydır.
+# Erzincan’da kaçıncı adımda görünüyorsunuz?
+Adım sayısını, ölçüyü ve iki mevsimlik fotoğrafı yollayın. Yalnız film ya da montajlı seçenek isteyebilirsiniz. Başka şehirde yaşayan kardeşinizin evi için [kargo ile gönderim](kargo-ile-gonderim) sayfasından onun iline de ulaşabilirsiniz.
