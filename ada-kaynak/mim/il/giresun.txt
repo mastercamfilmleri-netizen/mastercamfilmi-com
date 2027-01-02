@@ -1,0 +1,116 @@
+@Giresun|giresun|Karadeniz|cam-korkuluklu-balkonlar
+T Giresun Cam Filmi | Balkon, Aynalı, Buzlu ve Güneş Kontrol Cam Filmi
+D Giresun cam filmi: balkon, aynalı, buzlu ve güneş kontrol film. Merkez, Bulancak, Espiye, Görele, Tirebolu için montaj ve kargo.
+H balkon, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Bulancak’ta sahil dairesi, Tirebolu’da balkon, merkezde muayenehane. Camınızı yazın; filmi Giresun’a gönderelim ya da montajını yapalım.
+N Fındık yamaçları ve deniz cephesi|Balkon, buzlu
+K Ordu,Trabzon,Sivas,Erzincan,Gümüşhane
+C Bulancak’ta sahil balkonu|Alçak güneş azalır, ufuk çizgisi kalır.|balkon
+C Merkezde yokuş üstü daire|Üst sokaktan bakan gündüz içeriyi zor seçer.|aynali
+C Görele’de muayenehane|Bekleyen kişi kapıdan hastayı görmez.|buzlu
+C Espiye’de fındık alım bürosu|Kantar görünür, hesap masası görünmez.|ofis
+? Giresun’da hangi ilçelere gönderim yapılır?|Merkez, Bulancak, Espiye, Görele, Tirebolu, Keşap, Dereli, Eynesil, Piraziz, Yağlıdere, Güce, Doğankent, Çanakçı, Alucra, Şebinkarahisar ve Çamoluk için yazabilirsiniz.
+? Giresun’da cam filmi montajı yapıyor musunuz?|Yapıyoruz. Sahilde bina ve kat bilgisini, yamaç köyünde yolun son bölümünü ve aracın nerede duracağını yazmanız yeterlidir.
+? Yağmurlu havada iç cama film yapılır mı?|İç yüz kuruysa ve oda uygunsa yapılabilir. Dışarıdaki yağmur tek başına engel değildir; içerideki terleme ise önce giderilmelidir.
+? Fındık zamanı uygulama yaptırmak doğru mu?|Harmanda toz ve taşıma yoğundur. Acil değilse hasadın bitmesini beklemek, evi hazırlamayı kolaylaştırır.
+? Tuzlu deniz havası filme zarar verir mi?|İç yüzdeki film havaya doğrudan açık değildir. Dış cam ve doğrama durulanmalı, kenardan su girip girmediği kontrol edilmelidir.
+? Balkon camında film manzarayı değiştirir mi?|Her film görüntüyü az ya da çok etkiler. Açık bir örneği bulutlu ve güneşli günde deneyip ufku oturduğunuz yerden izleyin.
+# Giresun’da cam filmi: önde deniz, arkada yamaç
+Giresun’da evin ön odası denize, arka odası fındık bahçesine bakabilir. Önde geniş bir açıklık vardır; arkada ise toprak yol pencereyle neredeyse aynı yüksekliktedir. Bu iki odaya aynı ürünü uygulamak kolay görünür, fakat biri manzarasını kaybeder, diğeri belki hâlâ dışarıdan görünür. Önce iki cepheyi ayrı düşünün.
+Gökyüzünün sık kapandığı kıyıda ışık da değerlidir. Birkaç parlak akşamüstü için bütün yıl loş kalacak bir salon seçmek istemezsiniz. Rahatsız olduğunuz günleri takvimde işaretleyin. Sayı azsa perde yeterli olabilir. Her açık günde aynı masa boşalıyorsa o masanın önündeki cam incelenmeye değer.
+## Arka yolun yüksekliği
+Mutfaktan dışarı baktığınızda insanların ayağını mı, yüzünü mü görüyorsunuz? Yüz hizasındaysa onlar da tezgâhınızı görebilir. Alt bölümü mat yapmak işe yaramayabilir, çünkü bakış yukarıdan gelir. Yola çıkıp bir arkadaşınızın nerede kaybolduğunu izlemek, çizginin yerini metreden daha iyi anlatır.
+! cam-korkuluklu-balkonlar|Cam korkuluklu balkonlar
+## Yağmur ve kapalı oda
+Günlerce açılmayan pencerede çay, çamaşır ve nefes buharı birikir. Sabah camı silmek yalnız o günü kurtarır. Kısa ama düzenli havalandırma, ıslak çamaşırı başka yere almak ve fitili kontrol etmek kalıcı adımlardır. Film uygulanacak kenarın birkaç sabah üst üste kuru kaldığını görmek gerekir.
+## Giresun Adası’na bakan pencere
+Ada ve ufuk çizgisi evin hediyesidir. Küçük örneği camın ortasına değil, baktığınız noktaya tutun. Denizin rengi donuklaşıyorsa daha açık bir seçenek isteyin. Rahatsız eden ışık yalnız alttan, su yüzünden geliyorsa üst bölümü olduğu gibi bırakmak manzaranın çoğunu korumanın bir yoludur.
+# Sahil dairelerinde balkon ve salon
+## Kapalı balkon
+Kışın rüzgârdan kaçıp oturulan balkon, yazın erken ısınabilir. [Balkon cam filmi](balkon-cam-filmi) düşünmeden önce panellerin açılma yönünü ve aralarındaki boşluğu inceleyin. Filmin kenarı diğer kanada sürtmemelidir. Her panelin numarasını yazmak, aynı görünen ama birkaç milimetre farklı olan parçaların karışmasını önler.
+Balkonda fındık, soğan ya da kışlık eşya duruyorsa güneşten önce yerleşimi konuşun. Cama dayalı çuval nemi tutar ve temizliği engeller. Eşyayı içeri aldıktan sonra balkon yeniden oturma yeri oluyorsa küçük bir gölge yeterli olabilir. Bütün panelleri kaplamak, çoğu evde ilk değil son seçenektir.
+## Sahil yoluna bakan daire
+Gündüz yürüyen kişi için [aynalı cam filmi](aynali-cam-filmi) denenebilir. Akşam yoldaki lamba ile içerideki avize arasındaki denge değişir. Arabaların farı odaya giriyorsa bu, gizlilikten ayrı bir konudur. Yatak odasında karartma, salonda açık bir perde bırakmak iki ihtiyacı daha rahat karşılayabilir.
+## Yazlıkçı komşular
+Yılın çoğunda boş duran karşı daire ağustosta dolabilir. Kışın rahat olduğunuz balkonda birden izleniyor gibi hissedersiniz. Yalnız birkaç hafta sürüyorsa hareketli bir kumaş deneyin. Her yaz aylarca devam ediyorsa camın o daireyi gören bölümünü belirleyip kalanını denize açık bırakmak mümkündür.
+#### Açık bırakılan kanat
+Sıcak akşamda cam katlanınca filmin görevi biter. Gizliliği en çok açık balkonda arıyorsanız saksı, korkuluk ve kumaş gibi pencereyle birlikte hareket etmeyen çözümleri konuşun.
+# Merkezde çarşı, büro ve sağlık
+## Gazi Caddesi ve yokuşlar
+Yürüyerek yukarı çıkan kişi, vitrinin önünde soluklanırken içeriye uzun bakar. Bu dükkân için bir fırsattır. Cephe açık kalmalı, arkadaki depo ayrılmalıdır. [İş yeri cam filmi](isyeri-cam-filmi) yalnız ara bölmede kullanıldığında müşteri ürünü görür, koliler ise görüntünün dışında kalır.
+## Muayenehane
+Küçük yerde bekleyen kişiler birbirini tanıyabilir. Muayene koltuğunu hemen herkesin gördüğü kapı, tedaviden önce sıkıntı oluşturur. [Buzlu cam filmi](buzlu-cam-filmi) oturma hizasını örtebilir. Kapının üstü açık kaldığında görevli odanın boş olup olmadığını anlar ve yanlış zamanda içeri girmez.
+## Muhasebe ve avukatlık
+Üst kattaki ofis denize, kapısı ise dar koridora bakıyorsa gizlilik sorunu kapıdadır. Deniz camını karartmak belgeyi korumaz. [Ofis cam filmi](ofis-cam-filmi) koridor bölmesinde düşünülür. Masadaki ekran pencerede yansıyorsa önce ekranı yan çevirip, çalışma saatinde yeniden bakmak gerekir.
+! mat-camli-gorusme-odasi|Mat camlı görüşme odası
+# Bulancak, Piraziz, Keşap ve Espiye
+## Bulancak ve Piraziz
+Yeni sahil bloklarında karşılıklı balkonlar yakın olabilir. Her daire kendi başına farklı renk seçtiğinde cephe parçalı görünür. Yönetime ürün numarası ve iki uzaklıktan çekilmiş fotoğraf götürün. Deniz tarafında açık, yan tarafta daha kapalı bir bölüm seçecekseniz bunun dışarıdan nasıl birleştiğini de göstermeniz gerekir.
+## Keşap
+Karayolu ile deniz arasındaki dar alanda aracın ışığı eve hızla girip çıkar. Gündüz uygulanan parlak örnek bunu göstermez. Akşam trafiğinde koltuğa oturun. Rahatsızlık televizyondaki bir çizgiyse ekranı çevirmek yeterli olabilir. Işık doğrudan yatağa geliyorsa kumaş perde daha açık bir cevap verir.
+## Espiye
+Fındık alım zamanı kantarın önünde bekleyen üretici içerideki işlemi izlemek ister. Fişi hazırlayan masayı kapatırken güven duygusunu kapatmayın. Tartı ekranı görünür, kişisel bilgiler gizli kalabilir. Camı değiştirmeden önce yazıcının ve evrak dosyasının yerini değiştirmek de aynı sonucu verebilir.
+# Tirebolu, Görele ve doğu sahili
+## Tirebolu
+Kale ve liman yönüne bakan evde cam, oturma odasının en büyük resmidir. Parlak ürün bu resmi dışarı yansıtırken içeriden rengini değiştirebilir. Manzarayı ağustosta ve kapalı bir martta deneyin. Rahatsız eden küçük bir yan pencere varsa bütün cepheye dokunmadan onu çözmek daha akıllıca olur.
+## Görele ve Eynesil
+Çarşı günü kaldırım kalabalıklaşınca alt kattaki oda görünür hale gelebilir. Haftada bir gün için bütün camı kapatmak yerine rayda duran kısa perdeyi deneyin. Her gün hasta alan bir yerde ise kalıcı mat bölüm düşünülür. Süre ve kullanım, pencerenin büyüklüğünden daha güçlü bir ölçüttür.
+## Çanakçı ve Doğankent
+Vadinin dar yerinde güneş birkaç saat görünür. Bu ışığı kesmeden önce gerçekten fazla olup olmadığını sorun. Dere nemi yüzünden pencere kenarı kurumuyorsa film bekleyebilir. Dışarıdan bakan tek yol köprüden geçiyorsa fotoğrafı köprünün üstünden çekmek, ihtiyacın küçük olduğunu gösterebilir.
+#### Yağlıdere ve Güce yolu
+Toprak kayması ya da yol çalışması varsa teslim ve montaj günü değişebilir. Merkezde paketi alabilecek bir yakınınız varsa adını yazmanız iyi olur.
+# Şebinkarahisar, Alucra ve Kulakkaya tarafı
+## Kıyıdan farklı bir iklim
+Dağın ardındaki evde deniz nemi yerini kuru soğuğa bırakır. Sahildeki akrabanızın memnun kaldığı koyuluk burada kışın fazla gelebilir. Cam önünde buz oluşuyorsa iç kenarı görmeden ürün istemeyin. Öğlenleri güneşle ısınan sandalye sevdiğiniz bir köşeyse orada camı açık bırakmak doğru olabilir.
+## Yayla evi
+Kulakkaya ve Bektaş yolunda yalnız yaz aylarında açılan evlerin camı kapalı döneme de dayanmalıdır. Örtülü eşyayı pencereye yaslamayın. Yazın ilk günü cam kurumadan uygulama yapmayın. Temizlik, havalandırma ve kontrol için bir gün ayırmak, sis bastığında işi yarım bırakmaktan daha rahat bir plandır.
+## Dereli ve fındık köyleri
+Hasatta evin önündeki yol insan ve çuvalla dolar. Bu görüntü eylülde sona ererken film kalır. Yıl boyu açık olan manzarayı üç haftalık yoğunluk için kapatmak istemeyebilirsiniz. Patozun çalıştığı gün ise cam yüzeyi, filmi kabul edecek kadar temiz tutulamaz; uygulamayı başka haftaya bırakın.
+# Giresun’da film türüne göre uygulama
+## Giresun aynalı cam filmi uygulaması
+Yamaç dairesinde ürünün hem üstten hem karşıdan nasıl göründüğüne bakılmalıdır. Kapalı gökyüzünde dışarısı loşlaşınca gündüz etkisi azalabilir. Güneşli bir saatte verilen kararı yağmurlu öğleden sonra yeniden sınayın. Gece perdesiz oturmak istiyorsanız yansıtan ürünün tek başına bu isteği karşılamayacağını bilin.
+## Giresun buzlu cam filmi uygulaması
+Banyo, muayenehane, yazıhane ve arka yola bakan küçük camlarda kullanılabilir. Nemli evde önce kenara dokunun. Su parmağınıza geliyorsa kaynak bulunmalıdır. Mat yüzey denizi de gizler; bu nedenle ön balkonda tam kaplama seçmeden önce oturduğunuz yerden ufkun kaybolduğu çizgiyi gözünüzle görün.
+## Giresun güneş kontrol cam filmi uygulaması
+[Güneş kontrol cam filmi](gunes-kontrol-cam-filmi) batıdan ışık alan salon ve balkon için açık tonla denenebilir. Denizden gelen parlama ile gökyüzündeki güneşi ayrı gözlemleyin. Çift cam etiketini gönderin. Bulutlu günlerde lamba daha erken yanıyorsa seçtiğiniz koyuluk bu kıyı için fazla olabilir.
+## Giresun kumlama cam filmi uygulaması
+Fındık dalı, oda adı, bant ya da logo hazırlanabilir. [Kumlama cam filmi](kumlama-cam-filmi) tek renk olduğundan yaprak damarlarını birebir beklemeyin. Yalnız dalın biçimi kalsın. Buğulu camda okunmayan ince harfleri de büyütün. Çizim onayını bilgisayar ekranından değil, duvara asılan kâğıttan vermek daha güvenlidir.
+# Evde dört oda, dört farklı ihtiyaç
+## Salon
+Ailenin denize dönük koltuğu ile televizyon aynı duvarda değilse iki farklı ışık gerekebilir. [Ev cam filmi](ev-cam-filmi) yalnız ekranı yansıtan camda denenebilir. Bir akşam televizyonu kapatıp denizi izleyin, sonraki akşam açın. Hangi gün perdeye uzandığınızı görmek seçiminizi kolaylaştırır.
+## Mutfak
+Karalahana, mısır ekmeği ve çay aynı ocakta pişerken cam terler. Davlumbaz dışarı üflüyor mu, yoksa buharı odada mı döndürüyor? Bunu öğrenmeden kenarı ıslak camda film yapmayın. Arka yoldan görünen mutfakta önce buhar, sonra bakış çözülürse iki işi birbirine karıştırmamış olursunuz.
+## Yatak odası
+Nemli yaz gecesinde camı açarak uyuyorsanız üzerindeki film açık bölümü kapatmaz. Sineklik ve dış panjur daha uygun olabilir. Kışın kapalı camda komşu görünüyorsa mat bölüm düşünülür. Mevsime göre cevabın değiştiği odada hareketli çözüm, çoğu zaman tek bir kalıcı koyuluktan daha kullanışlıdır.
+## Banyo
+Penceresi fındık bahçesine bakan banyo yaprak varken görünmeyebilir. Kışın dal boşaldığında yol ortaya çıkar. Fotoğrafı o dönemde çekin. Küf varsa önce temizlik ve hava akışı düzelmelidir. Filmi lekeyi örten süs gibi kullanmak, sorunu birkaç hafta sonra daha geniş bir alanda yeniden karşınıza çıkarabilir.
+# Giresun’da montaj ve uygulama nasıl hazırlanır?
+## Sahildeki apartman
+Asansöre sığmayan uzun rulonun merdiven dönüşünü önceden ölçün. Balkonda rüzgâr varsa paneli kapatın, içeride temiz su kullanın. Filmi denizden gelen nemin altında açık bırakmayın. Uygulama bittiğinde çamaşır askısını aynı gün cama yaklaştırmamak, kenarın sakin biçimde kurumasına yardım eder.
+- Arka yol ve deniz tarafı ayrı numaralandı
+- Kenar üç sabah kuru görüldü
+- Balkonda çuval ve eşya kaldırıldı
+- Açılan paneller tek tek ölçüldü
+- Yolun son bölümü telefonla anlatıldı
+## Yamaç köyünde
+Navigasyonun gösterdiği patika araç yolu olmayabilir. Büyük aracın dönebileceği yeri siz belirtin. Yağmur sonrası çamurlu ayakkabıyı kapıda bırakmak için karton serin. Elektrik kesilirse son cam nasıl tamamlanacak diye düşünün; gün ışığı varken kesim gerektiren işleri başa almak daha güvenlidir.
+# Giresun’dan temsilî üç örnek
+Aşağıdaki insanlar uydurmadır; anlatılanlar gerçek bir iş sonucu değildir.
+## Ada manzaralı salon
+Aile ikindi parladığı için bütün balkonu koyulaştırmak istiyor. Bir hafta not tutunca yalnız dört açık gün sayılıyor. İki gün koltuğu çevirmek yetiyor. Kalan saat için ince stor alınıyor. Ada her gün görünmeye devam ediyor, film ise arka sokağa bakan küçük mutfak camına ayrılıyor.
+## Fındık yazıhanesi
+Üretici hesabın görünmemesinden, memur ise herkesin ekrana bakmasından rahatsız. Cam kapatılırsa güven azalacak. Ekran içeri çevriliyor, tartı göstergesi dışarıya dönüyor. Yalnız evrak rafının önü mat oluyor. Harman kalabalığında iki taraf da görmesi gereken şeyi görmeye devam ediyor.
+## Banyodaki küf
+Ev sahibi lekeli pencereyi mat filmle gizlemeyi düşünüyor. Fanın önünün boya ile kapandığı anlaşılıyor. Fan açılıp cam birkaç hafta izleniyor. Kenar kuruduktan sonra küçük bir parça deneniyor. Leke yeniden büyümediği için bu kez ürünün neden takıldığı ve ne iş yaptığı açıkça biliniyor.
+# Giresun’da nemli cam için bakım
+Dışarıdaki tuzu önce suyla indirin. İçerideki buharı sert bezle yaymayın; pencereyi açın ve alt kenarı kurulayın. Filme yakın çamaşır asmayın. Balkon rayında biriken yaprak ve fındık kabuğu suyun çıkışını kapatabilir. Rayı açık tutmak, filmi silmekten daha önemli bir bakım olabilir.
+Yayla evinde sezonun ilk ve son günü fotoğraf çekin. Merkezde muayenehane ya da büro varsa temizlik görevlisine filmli yüzü gösterin. Açılan köşeyi yapıştırıcıyla kapatmak altta su bırakabilir. Önce cam kenarının kuru olup olmadığını anlayın, sonra yeni parça gerekip gerekmediğini sorun.
+# Giresun siparişinde metraj, fiyat ve kargo
+## Ölçü
+Her balkon panelinin numarası, eni ve boyu ayrı yazılsın. [Metraj hesaplama](#metraj) ile fireli miktarı görebilirsiniz. Arka yoldan görünen yeri fotoğrafta işaretleyin. Deniz cephesi ile küçük mutfak camını tek satırda toplamak, iki farklı ürün gerektiğinde siparişi karıştırabilir.
+## Fiyat
+Fiyat tablosu yalnız film bedelini gösterir. Gönderi ücreti müşteriye aittir, montajda yol ve iş bilgisi ayrıca konuşulur. Bütün balkon için karar vermeden tek panel deneyin. Kapalı havada da memnun kalıyorsanız alanı büyütün; böylece manzaranızı yanlış bir koyuluk yüzünden kaybetmezsiniz.
+## Gönderim
+Yamaç köyünde kurye için sahile yakın bir teslim noktası daha kolay olabilir. Kutuyu yağmurda kapı önüne bırakmamasını isteyin. Fındık çuvalının altına ya da nemli bodruma koymayın. Paketi açıp uçlarına bakın, ardından kuru odada yatay bekletin. Hasar varsa kesmeden fotoğraf gönderin.
+# Giresun’daki deniz ve yol cephesini birlikte gönderin
+Evin önünden ve arkasından birer fotoğraf, cam ölçüsü ve rahatsız olduğunuz saat yeterli bir başlangıçtır. Film mi, montaj mı istediğinizi ekleyin. Başka bir ildeki eviniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasından şehir seçebilirsiniz.
