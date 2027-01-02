@@ -1,0 +1,141 @@
+@Gümüşhane|gumushane|Karadeniz|desenli-kumlama-toplanti-odasi
+T Gümüşhane Cam Filmi | Ev, Ofis, Aynalı, Buzlu ve Güneş Kontrol Filmi
+D Gümüşhane cam filmi: ev, ofis, aynalı, buzlu ve güneş kontrol film. Merkez, Kelkit, Şiran, Torul, Kürtün için montaj ve kargo.
+H ev, ofis, aynalı, buzlu ve güneş kontrol filmi uygulaması
+L Harşit vadisinde apartman dairesi, Kelkit’te çiftlik bürosu, Karaca yolunda satış dükkânı. Camınızı yazın; filmi Gümüşhane’ye gönderelim ya da montajını yapalım.
+N Dar vadi, yüksek yayla ve pestil dükkânları|Ev, ofis
+K Trabzon,Giresun,Erzincan,Bayburt
+C Merkezde vadi dairesi|Karşı yamaç gündüz mutfağı zor seçer.|aynali
+C Pestil ve köme dükkânı|Paketleme odası gizlenir, tezgâh açık kalır.|isyeri
+C Kelkit’te çiftlik bürosu|Süt kayıtları güneş altında okunur.|gunes-kontrol
+C Yerleşkede öğrenci banyosu|Koridor penceresi sade biçimde kapanır.|buzlu
+? Gümüşhane’de hangi ilçelere cam filmi gönderiyorsunuz?|Merkez, Kelkit, Şiran, Torul, Kürtün ve Köse adresleri için ölçü ve ürün bilgisi gönderebilirsiniz.
+? Gümüşhane’de montaj hizmeti var mı?|Evet, Gümüşhane’de montaj hizmetimiz var. Yayla ya da köy adresinde yolun açık olduğu dönemi ve aracın nereye kadar geldiğini ekleyin.
+? Güneş az geliyorsa güneş filmi gerekir mi?|Çoğu zaman gerekmez. Dar vadide güneşin odada kaç dakika kaldığını yazın; kısa süre için hareketli perde yeterli olabilir.
+? Yayla evinde film donar mı?|Uzun süre soğuk kalan evde yoğuşma ve doğrama hareketi kenarı zorlayabilir. Ürün sınırlarını ve camın durumunu önceden kontrol edin.
+? Pestil dükkânının camını tamamen kaplatayım mı?|Ürünü görmek müşteriyi içeri çağırır. Yalnız hazırlık, depo ya da kişisel evrak görünen bölüm için değerlendirme yapmak daha uygundur.
+? Yamaçtaki evde bakışı nereden ölçmeliyim?|Karşı pencereden, üst yoldan ve alt merdivenden ayrı bakın. Aynı cam, her yükseklikten farklı bir odayı gösterebilir.
+# Gümüşhane’de güneş saatle değil dağla gelir
+Gümüşhane merkezde güneşin doğduğu saat takvimde yazar, evinize geldiği saati ise karşıdaki dağ belirler. Harşit boyunda oturan bir aile sabah onu beklerken, yüz metre yukarıdaki komşu çoktan perdeyi çekmiş olabilir. Bu yüzden iki kapı ötede memnun kalınan bir ürün, sizin odanızı gereğinden fazla karartabilir.
+Vadinin dar olması bakışı da değiştirir. Karşı yamaçtaki balkon size sokak kadar yakın görünür, oysa arada su ve yol vardır. Kim kimi gerçekten görüyor, kim yalnız hareketi seçiyor? Bu sorunun cevabı dürbünle değil, karşıya geçip kendi pencerenize bakarak bulunur. Çoğu kişi o an beklediğinden daha az şey görür.
+Kelkit ve Şiran’a geçtiğinizde gökyüzü birden genişler. Orada dağın gölgesi yerine ovanın uzun ikindisi vardır. Zigana yönünde sis, Köse’de ayaz, Kürtün’de nem söz alır. Sayfayı bu sırayla düzenledik: önce vadi, sonra dükkân ve büro, ardından ova ve yüksek köyler. Sizin gününüz hangisine benziyorsa oradan okuyun.
+## Dağ gölgesini işaretleyin
+Yerde güneşin ilk değdiği döşemeye küçük bir bant, çekildiği yere ikinci bir bant yapıştırın. Aradaki yolun ne kadar kısa olduğunu görmek şaşırtabilir. Bantların arasında koltuk yoksa güneş kimseyi rahatsız etmiyordur. Varsa koltuğu kaydırın. Kısa bir ışık yolunu yılın tamamına yayılan koyulukla karşılamak doğru olmayabilir.
+! desenli-kumlama-toplanti-odasi|Desenli kumlama toplantı odası
+## Sis Zigana’dan indiğinde
+Beyaz bir öğleden sonra pencere aydınlık ama manzarasızdır. Bu havada bütün örnekler birbirine benzer. Seçimi sis dağıldıktan sonra yapın. Sisli günde işe yarayan başka bir deneme vardır: lambayı yakmadan yazı okuyun. Zorlanıyorsanız eve ışık azaltan değil, ışığı artıran bir düzen gerekiyordur; açık renkli duvar bile yardımcı olur.
+## Suyun ve yolun sesi
+Harşit’in sesi bazı evlerde ninnidir, yanından geçen ağır aracın sesi değildir. İkisini de cam filmi kesmez. Ses yakınıyorsa fitile, çift camın durumuna ve açık kalan havalandırma deliğine bakın. Bu satırı baştan yazıyoruz, çünkü birçok kişi görünmek ile duyulmayı aynı pencere sorunu sayıp yanlış ürüne umut bağlıyor.
+# Merkezde yamaç daireleri ve bürolar
+## Karşı yamaca bakan mutfak
+Siron pişerken masa yoğurtla, tereyağıyla dolar. Karşı evin bunu seçip seçmediğini akşam değil öğlen kontrol edin. [Aynalı cam filmi](aynali-cam-filmi) gündüz düşünülebilir; fakat vadide hava erken kararınca lamba yanar ve etki azalır. Kısa kış günleri için perdenin hâlâ gerekli olduğunu hesaba katmadan karar vermeyin.
+## Üst yoldan görünen oda
+Yokuş evlerinde bir kat aşağısı sokaktan bodrum gibi, vadiden üçüncü kat gibi durur. Üst yoldan yürüyen kişi camın tavanına yakın kısmından içeri bakar. Alt yarıyı kapatmak bu bakışı değiştirmez. Camın üst kenarından başlayan kâğıt örneğiyle deneyin. Sizi şaşırtan ölçü, yamacın gerçek geometrisine en uygun ölçü olabilir.
+## Kamu, avukatlık ve muhasebe büroları
+Cadde dar olduğundan pencere ile kaldırım arasında neredeyse mesafe yoktur. [Ofis cam filmi](ofis-cam-filmi) evrakın durduğu hizada konuşulabilir. Ondan önce dosyaları cama dik duran dolaba taşıyın. Dolap gölge de yapar, bakışı da azaltır. Kalan açıklık bir karışsa ürünün görevi de bir karış olmalıdır.
+#### Asansörsüz apartman
+Dar merdivende iki metrelik kutu dönemeyebilir. Son sahanlığın genişliğini ölçüp yazın. Cam doğru, film doğru olsa bile köşeyi dönemeyen kutu bütün günü kapıda bekletir.
+# Pestil, köme ve çarşı dükkânları
+## Tatlıyı gösteren vitrin
+Ceviz dizili köme güneşte yumuşar, pestilin yüzü parlar. Vitrine az sayıda gösterim ürünü koyup satılacak paketi serin rafta tutun. Camı koyulaştırmak tazeliği de belirsizleştirir. Dut ve bal kaynatılan bölüm görünmesin isteniyorsa [iş yeri cam filmi](isyeri-cam-filmi) ara kapıda düşünülür. Buharın ulaştığı yerde önce kuruluk sağlanmalıdır.
+## Karaca yolundaki satış noktası
+Mağaradan dönen ziyaretçi serinlikten aydınlığa çıkar, gözü birkaç dakika alışamaz. O sırada koyu vitrin iyice karanlık görünür. Giriş kapısını açık tonda bırakın, içerideki ilk rafı aydınlatın. Otobüsten inenlerin yürüdüğü yola karşı denenen tabela, tam karşıdan tasarlanan tabeladan daha çok okunur ve daha çabuk anlaşılır.
+## Eski Gümüşhane ve taş yapılar
+Kemerli pencerenin güzelliği kalın duvarındadır. Parlayan bir film bu derinliği düzleştirir. Koruma kararı bulunan yerde cama dokunmadan önce izin alın. İçeride oturulacak bir oda yapılıyorsa keten perde, ahşap panjur ve doğru lamba üçlüsüne bakın. Eski yapının sessizliği, yeni bir yüzeyin bağırmasını istemeyebilir.
+! mat-camli-cift-kapi|Mat camlı çift kapı
+## Küçük işletmenin depo kapısı
+Kuşburnu çuvalları, bal tenekeleri ve boş kutular bir arada durduğunda dükkân olduğundan küçük görünür. Kapıyı matlaştırmadan önce depoyu yarım saat toplayın. Yine de açılan kapıda düzen bozuluyorsa kısa bir bölüm yeterlidir. Müşterinin yanlışlıkla depoya girmemesi için “Depo” yazısı, pahalı bir desenden daha kullanışlıdır.
+# Yerleşke, yurt ve kiralık öğrenci evleri
+## Kısa süreli kiracı
+Dört yıllık eğitim boyunca ev iki kez değişebilir. Kalıcı ürün için ev sahibinden yazılı onay alın. Karşı camdan görünmek sorunsa alttan yukarı açılan perde, taşınırken sizinle gelir. Kaparo konuşması istemeyen öğrenci için bu esneklik değerlidir. Filmi seçerseniz söküm koşulunu da aynı gün sorun ve saklayın.
+## Ortak banyo ve koridor
+Yurtta ışık gece boyunca yanar, kapı camında gölgeler dolaşır. [Buzlu cam filmi](buzlu-cam-filmi) görüntüyü yumuşatır, fakat güçlü lambanın gölgesini tamamen silmez. Önce lambayı kapının arkasından alın. Koridorda dolaşan kişi içeride biri olduğunu anlasın, kim olduğunu anlamasın. İyi mahremiyetin dengesi çoğu zaman bu iki cümlenin arasındadır.
+## Etüt salonunun penceresi
+Dağdan dönen ışık öğlen masayı kısa süre parlatıyorsa öğrenciler doğal olarak yer değiştirir. Herkesin on dakikada çözdüğü bir şey için bütün camı değiştirmeyin. Masalar sabitse storu indirin. Stor yıl boyunca inik kalıyorsa işte o zaman nedenini sorun; cevap güneş değil, karşıdaki kalabalık yol da çıkabilir.
+# Kelkit, Şiran ve Köse’de geniş gökyüzü
+## Kelkit’te hayvancılık
+Süt toplama bürosunda sabah erken ve ikindi olmak üzere iki yoğun zaman vardır. Ekran ikincisinde parlıyorsa [güneş kontrol cam filmi](gunes-kontrol-cam-filmi) örneğini o dakikada deneyin. Tankeri gören pencereyi koyulaştırmayın. Numune etiketindeki küçük yazı açık örnekle bile zor seçiliyorsa masayı çevirmek daha güvenilir bir adımdır.
+## Şiran ve Tomara yolu
+Şelaleye gelen misafir hafta sonu çoğalır, pazartesi sessizlik döner. Yol kenarındaki ev için iki günlük bakış, beş günlük manzaraya baskın çıkmamalıdır. Yatak odası gerçekten görünüyorsa alt bölümde küçük bir önlem düşünün. Şelalenin sesini duymak için açtığınız pencerede ise perdenin rüzgârla savrulup savrulmadığına da bakın.
+## Köse’nin soğuğu
+Yüksek düzlükte ocak güneşi evin en sevilen konuğudur. Onu azaltacak bir ürün temmuzda güzel görünebilir, kışın geri istenebilir. İki mevsimlik fotoğraf yoksa ev sahibine sorun. “O pencerenin önünde kışın ne yapıyorsunuz?” Cevap örgü, ders ya da kahvaltıysa ışığı elden geldiğince olduğu gibi bırakın.
+## Kuşburnu toplama zamanı
+Eylülde çuvallar kapı önüne yığılır, eller çizilir, cama yapışkan parmak izleri gelir. Uygulamayı o haftaya koymayın. Meyveler işlenip mutfak toplandığında camın gerçek temiz halini görürsünüz. İsterseniz kızaran bir dalı vitrinde bırakın; mevsimi anlatmak için cama basılmış bir çizimden daha içten durabilir.
+# Torul, Kürtün ve orman yerleşimleri
+## Cam seyir terası ve konaklama
+Yüksekten bakmak için gelen misafir odasında da açık bir manzara ister. Uçuruma bakan pencerede kimse yoksa gizlilik aramak gereksizdir. Girişe bakan banyo camı farklıdır. Seyir terasının zeminine herhangi bir süs ya da film eklemek ise ayrı bir mühendislik ve güvenlik konusudur; ev uygulaması gibi düşünülmemelidir.
+## Kürtün ve Örümcek Ormanları
+Uzun ağaçların altında nem geç kalkar, yosun pencere taşına kadar gelir. Dışarıdaki yosunu temizlemeden camı örtmek yalnız görüntüyü saklar. Oluğu açın, toprağı duvardan uzaklaştırın. Cam üç gün kuru kalıyorsa devam edin. Ormanda güzel bir sabahın ışığı zaten süzülmüştür; ona ikinci bir koyu katman eklemeyin.
+## Baraj yolundaki evler
+Araç virajı dönerken far bir an salonun duvarına vurur. Aynı pencere gündüz baraja bakar. İki ayrı saat için iki ayrı önlem gerekir. Geceye kalın perde, gündüz yansımaya açılı oturma yeri deneyin. Hâlâ ekran okunmuyorsa yalnız sudan ışık getiren alt bölüm için örnek istemek anlamlı olur.
+#### Yayla göçü
+Temmuzda Kadırga’ya ya da Taşköprü’ye çıkan ailenin merkezdeki evi boş kalır. Uygulama için uygun görünebilir, yine de biri ertesi gün kenarları kontrol etmelidir.
+# Gümüşhane’de film türleri ve kullanım
+## Gümüşhane aynalı cam filmi uygulaması
+Karşı yamaca, yakın caddeye ya da gündüz bürosuna bakan cam için düşünülebilir. Dağ gölgesi erken düştüğünde içerisi daha parlak olabilir ve görünürlük artar. Üç ayrı yükseklikten deneyin. Karşı evin balkonuna kuvvetli ışık gönderiyorsa başka seçenek arayın; dar vadide yansıyan parıltı uzun yol almadan komşuya ulaşır.
+## Gümüşhane buzlu cam filmi uygulaması
+Yurt kapısı, yamaç banyosu, muayenehane ve görüşme odası için uygundur. Üstten bakışı hesaba katın. Kemerli camda düz kesilmiş parça boşluk bırakabilir; şablonu kâğıttan çıkarın. Yayla evinde soğuk ve nemi değerlendirin. Mat bölüm hazır olduğunda ışığı yakıp merdivende durun, sonra yalnız rengi değil gölgeyi de inceleyin.
+## Gümüşhane güneş kontrol cam filmi uygulaması
+Kelkit ovasındaki büro, uzun ikindi alan salon ve ekran masası için açık örnek görülebilir. Merkezdeki kısa güneşte aynı yarar çıkmayabilir. Çift camın türünü bilmeden seçim yapmayın. Kışın lamba saatini not etmek, kaç lira ödediğinizden sonra ne kadar gün ışığı verdiğinizi de gösterir.
+## Gümüşhane kumlama cam filmi uygulaması
+Firma adı, oda numarası, dut yaprağı ya da gümüş işini anımsatan iki ince olmayan çizgi [kumlama cam filmi](kumlama-cam-filmi) ile yapılabilir. Telkâri deseninin bütün kıvrımlarını kopyalamaya çalışmayın. Küçük parçalar sökülürken kırılabilir. Büyük bir kıvrım, kapı çarptığında bile biçimini uzaktan anlatmayı sürdürür.
+# Evin her odası için küçük bir görev
+## Salon
+Karşı dağın rengi sonbaharda her hafta değişir. Pencereyi sırf televizyon için koyulaştırmadan önce ekranı yan duvara alın. Oda buna izin vermiyorsa [ev cam filmi](ev-cam-filmi) için yalnız yansımanın başladığı bölümü seçin. Misafir geldiğinde “ne güzel manzara” diyorsa camın ilk görevi hâlâ manzarayı getirmektir.
+## Mutfak
+Lemis, siron ya da mantı hazırlanırken un havaya karışır. Yeni yüzey yapılacaksa hamur işi bir gün beklesin. Camdan görünen masa değil musluksa bölümü musluk hizasında deneyin. Yarım metrelik bir fark, güneşi unun üzerinden çekmeden bakışı azaltabilir. Yemeği yapan kişi yerleşim planının son sözünü söylemelidir.
+## Yatak odası
+Vadide sabah geç geldiği halde sokak lambası bütün gece yanar. Sorunun hangisi olduğunu karıştırmayın. Lamba uyutmuyorsa perdeyi yanlardan uzatın, gündüz görünmek rahatsızsa camı deneyin. Pencere dağa bakıyor ve arada yol yoksa belki yalnız alışkanlıktan perdeyi kapatıyorsunuz. Bir sabah açık bırakıp nasıl hissettiğinize bakın.
+## Banyo
+Üst yoldan görülen bir kanat varsa camı açınca da görünür. Kapalı cama film koymak yarım çözüm olabilir. Kanadın içe devrilme yönünü değiştirmek ya da dışarıda uygun bir panjur sormak gerekebilir. Sadece kışın kapalı kullanıyorsanız mat bölüm işinizi görebilir. Kullanım takviminizi açıkça yazın.
+# Montaj ve uygulama öncesinde yol ve hava
+## Merkezde
+Dar sokağa aracın ne zaman girebildiğini öğrenin. Okul çıkışında merdiven indirmek zor olabilir. Camı boşaltın, üst yoldan bakan birine saat verin. Uygulama bittikten sonra o kişi yeniden baksın. Yalnız odanın içinden kontrol edilen yamaç camı, asıl baktığınız yolu açıkta bırakmış olabilir.
+- İki döşeme bandı yapıştırıldı
+- Üç yükseklikten fotoğraf alındı
+- Dar merdivenin dönüşü ölçüldü
+- Yayla yolunun açık olduğu teyit edildi
+- Uygulamanın ertesi günü evde biri olacak
+## Yaylada ve köyde
+Telefonun çektiği son noktayı, aracın durabildiği düzlüğü ve suyun açık olduğunu yazın. Ani yağmurda yol değişebilir. Camın hemen önünde boşluk ya da uçurum varsa dışarıdan çalışmayı planlamayın. Uygulama kadar geri dönüş yolunu da düşünün; aceleyle bitirilen bir iş kimseye rahatlık getirmez.
+# Gümüşhane için kurgulanan üç sahne
+Gerçek kişi ya da işletme kullanılmadı. Her sahne farklı bir ölçme hatasını anlatmak için yazıldı.
+## Kırk dakikalık güneş
+Aile salonun çok güneş aldığını söylüyor. Bantlar arasındaki yol yalnız kırk dakika sürüyor ve boş sehpanın üstünden geçiyor. Koyu ürün fikri bırakılıyor. Karşı yamaçtan görünen küçük mutfak camı ise ilk kez fark ediliyor. Hazırlanan bütçe büyük cama değil, yarım metrelik doğru yere gidiyor.
+## Kömenin vitrini
+Dükkâncı ürünler yumuşadığı için camı karartmak istiyor. Annesi, eskiden pencereye ürün değil boş kutu koyduklarını hatırlatıyor. Kömeler serine taşınıyor, vitrinde ceviz ve dut dalı kalıyor. Dükkân daha sade görünüyor, sıcaktan yapışan paket kalmıyor. Kararan tek şey, unutulan eski alışkanlığın üstündeki toz oluyor.
+## Alt yarının faydasızlığı
+Öğrenciler komşu baktığı için camın altını kapatıyor. Ertesi gün üst yoldan el sallayan arkadaşları yine içeriyi görüyor. Kâğıt yukarı alınıyor. Alttan gelen ışık masaya geri dönüyor. Dördü birlikte gülerek yamaçta yaşamanın ilk dersini öğreniyor: bakış her zaman göz hizasından gelmez.
+# Vadi nemi ve çarşı tozunda bakım
+Şeker bulaşan parmağı cama sürmeyin; kuruyunca sert bir iz bırakır. Ilık suyla yumuşatın, bezi değiştirerek alın. Vadi tarafındaki camda sabah suyunu, yol tarafında egzoz tozunu ayrı düşünün. Aynı bezle ikisini silmek kirleri birleştirir. Keskin kazıyıcı, pestil bıçağı ya da tırnak kullanmayın.
+Yaylaya gitmeden önce kenarların fotoğrafını çekin, dönünce aynı yerden yeniden bakın. Arada bir fark varsa hangi pencerenin açık kaldığını hatırlamaya çalışın. Fotoğrafsız hafıza, küçük bir çizginin yeni mi eski mi olduğunu çoğu zaman bilmez. Bir dakikalık kayıt bir aylık tartışmayı bitirebilir.
+# Gümüşhane siparişinde metraj, ücret ve kargo
+## Ölçü
+Camın altına “vadi”, “üst yol” ya da “ova” yazın. En, boy ve adet toplamını [metraj hesaplama](#metraj) alanında çıkarın. Kemerli camı dikdörtgen gibi ölçtüyseniz üst kısmın kâğıt şablonunu ayrıca gönderin. Eğik merdiven penceresinde dört kenarın uzunluğu tek başına yetmeyebilir; köşegenleri de belirtin.
+## Fiyat
+Film ücretini tabloda görürsünüz. Gönderi ücretini alıcı öder, montaj işin yeri ve büyüklüğüne göre konuşulur. Kırk dakikalık güneş alan pencere ile bütün gün kullanılan masa aynı önceliğe sahip değildir. Yanlarına kullanım süresini yazın. Dakikası az, metresi çok olan satır yeniden düşünülmeyi hak eder.
+## Gönderim
+Kışın geçitlerde gecikme olabilir. İhtiyacınız olan tarihten geriye doğru birkaç gün pay bırakın. Köy adresi yerine ilçe merkezindeki güvenilir bir iş yeri daha uygun olabilir. Kutuyu bal ya da pestil kokusunun sindiği sıcak odada değil, serin ve kuru koridorda açın; kenarları teslimde inceleyin.
+! genis-camli-yatak-odasi|Geniş camlı yatak odası
+# Gümüşhane’de ortak binalar ve ziyaretçi alanları
+## Okul servisinin beklediği kapı
+Kar yağarken veliler camın önünde toplanır, çocuk içeride montunu giyer. Kapıdaki görüş tamamen kapanırsa herkes aynı anda içeri girmek ister. Çocuğun göründüğü bir açıklık ve öğretmenin evrakını saklayan başka bir bölüm birlikte olabilir. Kimin beklediğini görmeden yapılan süs, okul kapısının sabahını zorlaştırır.
+## Sağlık biriminde küçük oda
+Kelkit’ten gelen hasta sıranın geldiğini duymak ister, içeridekinin yüzünü görmek istemez. Mat bölüm bunu sağlayabilir. Kapı camı sessizliği sağlamaz; konuşma dışarı çıkıyorsa sandalye ve fitil değişmelidir. Bilgiyi koruyan şey yalnız görüntü değildir. Görevli alçak sesle konuşuyorsa odanın ölçüsü de doğru kurulmuş demektir.
+## Apartmanın üst ve alt girişi
+Yamaç binasında iki kapı iki ayrı sokağa açılabilir. Yukarıdan girene göre eksi kat olan yer, alttan gelene göre birinci kattır. Girişe yazılan kat numarası herkes için anlaşılır olmalıdır. Kapıyı matlaştırıp bu numarayı kaybederseniz misafir ilk kez geldiğinde yanlış komşunun zilini çalacaktır.
+# Gümüşhane’de dağ gölgesiyle son deneme
+## Açık gün
+Güneşin dağdan çıkacağı dakikada pencerenin karşısında hazır olun. Yanınızda iki örnek bulunsun. İlk beş dakikadaki beyaz ışıkla yarım saat sonraki sarı ışığa bakın. Hangi örnekte kâğıdın rengi bozulmuyorsa onu ayırın. Güneş çekildikten sonra karar verin, çünkü gölgede kalan uzun bölüm de gününüze aittir.
+## Karlı gün
+Karşı yamaç bembeyaz olduğunda sizin odanızda güneş bulunmayabilir, yine de gözünüz kamaşabilir. Ekranı, karı ve örneği aynı karede görün. Beyazlık yalnız iki gün sürüyorsa bekleyin. Kış boyunca devam ediyorsa camın bir bölümünü düşünün. Yıllık karar, iki güzel kar fotoğrafının büyüsüyle verilmesin.
+## Karanlık erken düştüğünde
+Dağ saat dört buçukta akşam getirir. İçerideki lamba o andan itibaren pencereye yeni bir görev verir. Dışarıdaki kişi sizi görüyorsa gündüz etkisini beklemeyin. Perdeyi çekin, lambanın yerini değiştirin, sonra yeniden bakın. Gerekli önlem bazen iki saniyede inen kumaş kadar basittir.
+#### Son bakış
+Kararınızı yanınızda oturana açıklayın. “Çünkü dağ var” cevabı komik değil; Gümüşhane’de doğru sorunun hangi pencereden başladığını gösterebilir.
+# Gümüşhane için okuma seçenekleri
+Dükkânınızdaki vitrinin hangi bölümünün açık kalacağını düşünüyorsanız [dükkân cam kaplama](dukkan-cam-kaplama) yazısı karşılaştırmalı örnekler sunar. Yaylada sıcaklık konusunda fazla beklentiye girmeden karar vermek isterseniz [ısı yalıtımlı cam filmi](isi-yalitimli-cam-filmi) yazısındaki sınırlara göz atın.
+Son olarak bantları döşemeden çıkarmayın. Mevsim değiştiğinde güneşin yolunun da değiştiğini göreceksiniz. Haziran çizgisi ile aralık çizgisi üst üste gelmiyorsa dağ hâlâ görevdedir. Belki sizin de görevi bir bölümüyle ona bırakmanız ve camda yalnız kalan küçük ihtiyaca çözüm aramanız gerekir.
+Bantların yanına tarihi kurşun kalemle yazın; yapışkan kalırsa ılık suyla kolayca temizlenir ve döşemede iz bırakmadan kalkar. Gelecek yıl yeniden başlamak için bu iki tarih fazlasıyla yeterlidir, başka ölçüye gerek kalmaz.
+# Gümüşhane’de güneş evinize kaçta ulaşıyor?
+Dakikayı, bakışın geldiği yeri ve ölçüyü fotoğrafla birlikte yazın. Montajlı uygulama ya da yalnız film isteyebilirsiniz. Başka bir ildeki yazlığınız ve iş yeriniz için [kargo ile gönderim](kargo-ile-gonderim) sayfasından ilgili ili seçin.
