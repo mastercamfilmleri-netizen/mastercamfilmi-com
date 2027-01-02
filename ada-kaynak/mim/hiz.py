@@ -96,3 +96,11 @@ print('betik surumu',_v)
 # eski kargo adresi yeni adrese gider
 os.makedirs(O+'kargo-ile-gonderim',exist_ok=True)
 open(O+'kargo-ile-gonderim/index.html','w').write('<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Montaj ve Kargo ile Gönderim | Ada Cam Filmi</title><link rel="canonical" href="https://adacamfilmi.com/montaj-ve-kargo-ile-gonderim/"><meta http-equiv="refresh" content="0;url=/montaj-ve-kargo-ile-gonderim/"><script>location.replace("/montaj-ve-kargo-ile-gonderim/"+location.hash)</script></head><body><a href="/montaj-ve-kargo-ile-gonderim/">Montaj ve kargo ile gönderim</a></body></html>')
+# sabit hat yalniz iletisim sayfasinda gorunur, diger her yerde cep (kullanici istedi)
+def _cep(t):return t.replace('+902122940918','+905398303887').replace('0212 294 09 18','0539 830 38 87')
+for _f in _g.glob(O+'**/*.html',recursive=True):
+    _t=open(_f).read()
+    if _f.endswith('iletisim/index.html'):
+        _k=_t.rindex('<footer');_y=_t[:_k]+_cep(_t[_k:])
+    else:_y=_cep(_t)
+    if _y!=_t:open(_f,'w').write(_y)
