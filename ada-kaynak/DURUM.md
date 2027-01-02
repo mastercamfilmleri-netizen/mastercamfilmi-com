@@ -99,3 +99,4 @@ Yayın: `bash yayinla.sh "mesaj"`.
 - Marka kutuları altın sarısı (kullanıcı dikkat çekici renk istedi). "Numar" = LLumar, kullanıcı doğruladı.
 - Ana sayfa: markalar hızlı tekliften çıktı, hizmet düğmeleri ile hızlı teklif arasında ayrı şerit (.amr). Metraj hesaplama ile "Cam filmi ne işe yarar?" yer değiştirdi.
 - Hız ölçümü testlerden hemen sonra yapılırsa 98-99 çıkabiliyor; 15 sn bekleyip ölç. content-visibility denendi, menü bağlantılarını kaydırdığı için kullanılmadı.
+- Marka şeridinde orijinal logolar var (kaynak: ada-kaynak/logo/son, derlerken S/logo/son). Kullanıcıya bayilik belgesi olmadan şikâyet riski anlatıldı, logoları istedi.
